@@ -1,5 +1,93 @@
 [
   {
+    "date": "2026-11-28",
+    "title": "一个月入 8.4 万美元的 App 怎么管创作者，让 AI 先当自己插件的第一个用户",
+    "summary": "吉他音色 App 月入 8.4 万美元，几乎全靠 UGC；让 Claude 先替你用一遍自己设计的接口；Claude 被指搞砸 ML 实验，一个技能文件基本解决；Aaron Levie：多数公司会卡在第一批 AI 用例上；Ryo Lu：从“我在驾驶”到“我在旁观”",
+    "link": "https://www.jiabinlu.com/ai-practice/d/2026-11-28/",
+    "items": [
+      {
+        "headline": "吉他音色 App 月入 8.4 万美元，几乎全靠 UGC",
+        "sources": [
+          {
+            "label": "The Superwall Podcast",
+            "title": "Kyan Santiago-Callin - He Went From Broke College Student to an $84K/Month App (Full Story)",
+            "url": "https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story.mp3"
+          }
+        ]
+      },
+      {
+        "headline": "让 Claude 先替你用一遍自己设计的接口",
+        "sources": [
+          {
+            "label": "Simon Willison",
+            "title": "datasette-charts 0.4a0",
+            "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/"
+          }
+        ]
+      },
+      {
+        "headline": "Claude 被指搞砸 ML 实验，一个技能文件基本解决",
+        "sources": [
+          {
+            "label": "Latent Space",
+            "title": "[AINews] Inside the exploding Coding Data Market",
+            "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/"
+          }
+        ]
+      },
+      {
+        "headline": "Aaron Levie：多数公司会卡在第一批 AI 用例上",
+        "sources": [
+          {
+            "label": "Follow Builders (X)",
+            "title": "Aaron Levie: This is the diffusion challenge and opportunity in a nutshell. Most people will ",
+            "url": "https://x.com/levie/status/2126389098227376238"
+          }
+        ]
+      },
+      {
+        "headline": "Ryo Lu：从“我在驾驶”到“我在旁观”",
+        "sources": [
+          {
+            "label": "Follow Builders (X)",
+            "title": "Ryo Lu: the race is not inevitable\n\nlast year was fun.\n\nthe models weren't that good yet",
+            "url": "https://x.com/ryolu_/status/2126382660780167304"
+          }
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "start": 0,
+        "title": "吉他音色 App 月入 8.4 万美元，几乎全靠 UGC"
+      },
+      {
+        "start": 138,
+        "title": "让 Claude 先替你用一遍自己设计的接口"
+      },
+      {
+        "start": 221,
+        "title": "Claude 被指搞砸 ML 实验，一个技能文件基本解决"
+      },
+      {
+        "start": 323,
+        "title": "Aaron Levie：多数公司会卡在第一批 AI 用例上"
+      },
+      {
+        "start": 405,
+        "title": "Ryo Lu：从“我在驾驶”到“我在旁观”"
+      },
+      {
+        "start": 479,
+        "title": "今天可以做的一件事"
+      }
+    ],
+    "duration": 532,
+    "audioUrl": "https://audio.jiabinlu.com/ai-practice-2026-11-28.mp3",
+    "audioBytes": 3193436,
+    "publishedAt": "2026-11-28T22:45:07.110Z"
+  },
+  {
     "date": "2026-11-27",
     "title": "1500 美元给 4000 万家公司打分，在 X 上一年涨粉 8 万的 12 条做法",
     "summary": "给全球 4000 万家公司打分，Clay 算下来约 1500 美元；一年在 X 上涨粉 8 万：每天发三条，回复不交给 AI；感恩节怕漏掉问候，他从本地聊天记录里找出该联系的人；Aaron Levie：以 agent 为核心的服务公司，可以去做原来够不着的小客户",

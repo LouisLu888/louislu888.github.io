@@ -14,6 +14,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>2026-11-28 · 一个月入 8.4 万美元的 App 怎么管创作者，让 AI 先当自己插件的第一个用户</title>
+      <link>https://www.jiabinlu.com/ai-practice/d/2026-11-28/</link>
+      <description>吉他音色 App 月入 8.4 万美元，几乎全靠 UGC；让 Claude 先替你用一遍自己设计的接口；Claude 被指搞砸 ML 实验，一个技能文件基本解决；Aaron Levie：多数公司会卡在第一批 AI 用例上；Ryo Lu：从“我在驾驶”到“我在旁观”（本集语音由 AI 合成）</description>
+      <content:encoded><![CDATA[<p><a href="https://www.jiabinlu.com/ai-practice/d/2026-11-28/">图文版</a> · 本集口播稿与语音由 AI 生成合成</p><p>00:00 吉他音色 App 月入 8.4 万美元，几乎全靠 UGC<br>02:18 让 Claude 先替你用一遍自己设计的接口<br>03:41 Claude 被指搞砸 ML 实验，一个技能文件基本解决<br>05:23 Aaron Levie：多数公司会卡在第一批 AI 用例上<br>06:45 Ryo Lu：从“我在驾驶”到“我在旁观”<br>07:59 今天可以做的一件事</p><p><b>吉他音色 App 月入 8.4 万美元，几乎全靠 UGC</b><br><a href="https://www.buzzsprout.com/2522779/episodes/20189868-kyan-santiago-callin-he-went-from-broke-college-student-to-an-84k-month-app-full-story.mp3">The Superwall Podcast</a></p><p><b>让 Claude 先替你用一遍自己设计的接口</b><br><a href="https://simonwillison.net/2026/Nov/27/datasette-charts/">Simon Willison</a></p><p><b>Claude 被指搞砸 ML 实验，一个技能文件基本解决</b><br><a href="https://latent.space/p/ainews-inside-the-exploding-coding-data-market/">Latent Space</a></p><p><b>Aaron Levie：多数公司会卡在第一批 AI 用例上</b><br><a href="https://x.com/levie/status/2126389098227376238">Follow Builders (X)</a></p><p><b>Ryo Lu：从“我在驾驶”到“我在旁观”</b><br><a href="https://x.com/ryolu_/status/2126382660780167304">Follow Builders (X)</a></p>]]></content:encoded>
+      <enclosure url="https://audio.jiabinlu.com/ai-practice-2026-11-28.mp3" length="3193436" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-practice-2026-11-28</guid>
+      <pubDate>Sat, 28 Nov 2026 22:45:07 GMT</pubDate>
+      <itunes:duration>00:08:52</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-11-27 · 1500 美元给 4000 万家公司打分，在 X 上一年涨粉 8 万的 12 条做法</title>
       <link>https://www.jiabinlu.com/ai-practice/d/2026-11-27/</link>
       <description>给全球 4000 万家公司打分，Clay 算下来约 1500 美元；一年在 X 上涨粉 8 万：每天发三条，回复不交给 AI；感恩节怕漏掉问候，他从本地聊天记录里找出该联系的人；Aaron Levie：以 agent 为核心的服务公司，可以去做原来够不着的小客户（本集语音由 AI 合成）</description>
