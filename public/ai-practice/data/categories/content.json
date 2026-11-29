@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c31"
+      ],
+      "category": "content",
+      "kind": "本周演示",
+      "eventDate": "2026-11-28",
+      "headline": "Claude Code 在 Blender 里做动画短片，4K 渲染不到一小时",
+      "oneLiner": "Riley Brown 让 Claude Code 在 Blender 里做了一部 3242 帧的 4K 动画短片。他说这在 MacBook Pro 上要渲染 30 多小时，租用云端 GPU 只用了 54 分钟。",
+      "who": "AI 视频创作者 Riley Brown。这期视频由 Higgsfield 赞助，附了它的折扣链接。",
+      "how": "他用一段提示词写清角色、三个场景和剧情，让 Claude Code 在 Blender 里建模、做动画，用 Cycles 渲染 4K，再自己找免版税音乐、配音效。Claude Code 通过 MCP 连接器直接租用 Higgsfield 的 GPU。",
+      "result": "他说单次渲染从 30 多小时缩到 54 分钟。片子改了好几版，每版都要重新渲染，在 MacBook 上合计要 4 天以上，他一个下午就做完了。视频不少剪辑是在手机上完成的。",
+      "tryThis": "装好 Claude 桌面版和 Claude Code 后，先用低分辨率、少量帧的片段调提示词，画面满意了再租 GPU 渲染成片。",
+      "caveat": "GPU 按开机时长计费，片子每改一版都要重新渲染，迭代越多花得越多。用完要确认 GPU 已经关掉。",
+      "body": "Riley Brown 在[视频](https://www.youtube.com/watch?v=96dhYm4z89Y)里演示了用 Claude Code 驱动 Blender 做一部动画短片。三个角色分别是 Claude、长得像他的 Pink 和发条铁皮机器人 Rusty。剧情是 Claude 穿过花园，从机器人手里抢来一朵红花送给 Pink。整部片 3242 帧，4K，用 Cycles 渲染。他说 MacBook Pro 要跑 30 多小时，租 Higgsfield 的 GPU 用了 54 分钟。\n\n连接只需配置一次：在 Higgsfield 复制 MCP 连接器地址，在 Claude 桌面版的 Connectors 里添加自定义连接器并登录，然后在 Claude Code 会话里打开它，输入「Rent a Higgsfield GPU」。**开机前 Claude Code 会先显示每小时价格**，GPU 开着才计费。\n\n这个流程的关键在于**整部片都是代码和场景文件**。改剧情或镜头时，模型改脚本、重新渲染就行，用不着从头生成。想做短动画、产品演示或游戏素材的人可以借鉴。真正花时间的是一版版迭代，本地算力不够时，才值得把渲染这一步交给云端 GPU。",
+      "sources": [
+        {
+          "label": "Riley Brown",
+          "title": "Claude + Blender Made a 4K Movie (No GPU Needed)",
+          "url": "https://www.youtube.com/watch?v=96dhYm4z89Y"
+        }
+      ],
+      "region": "US",
+      "id": "2026-11-29-01",
+      "issueDate": "2026-11-29",
+      "issueNumber": 51
+    },
+    {
+      "candidateIds": [
         "c11",
         "c1"
       ],

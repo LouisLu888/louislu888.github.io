@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 实干派 051｜动画渲染从 30 小时缩到 54 分钟，竞品贵一倍为何客户还更多</title>
+  <meta name="description" content="Riley Brown 让 Claude Code 在 Blender 里做了一部 3242 帧的 4K 动画短片。他说这在 MacBook Pro 上要渲染 30 多小时，租用云端 GPU 只用了 54 分钟。">
+  <link rel="canonical" href="https://www.jiabinlu.com/ai-practice/d/2026-11-29/">
+  <meta property="og:site_name" content="AI 实干派">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="AI 实干派 051｜动画渲染从 30 小时缩到 54 分钟，竞品贵一倍为何客户还更多">
+  <meta property="og:description" content="Riley Brown 让 Claude Code 在 Blender 里做了一部 3242 帧的 4K 动画短片。他说这在 MacBook Pro 上要渲染 30 多小时，租用云端 GPU 只用了 54 分钟。">
+  <meta property="og:url" content="https://www.jiabinlu.com/ai-practice/d/2026-11-29/">
+  <meta property="og:image" content="https://www.jiabinlu.com/ai-practice/og/2026-11-29.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI 实干派 051｜动画渲染从 30 小时缩到 54 分钟，竞品贵一倍为何客户还更多">
+  <meta name="twitter:description" content="Riley Brown 让 Claude Code 在 Blender 里做了一部 3242 帧的 4K 动画短片。他说这在 MacBook Pro 上要渲染 30 多小时，租用云端 GPU 只用了 54 分钟。">
+  <meta name="twitter:image" content="https://www.jiabinlu.com/ai-practice/og/2026-11-29.png">
+  <link rel="icon" href="/ai-practice/logo.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 实干派" href="/ai-practice/feed.xml">
+  <link rel="stylesheet" href="/ai-practice/styles.css">
+  <script src="/vendor/amplitude-min.js" defer></script>
+  <script src="/analytics.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Jiabin Lu</a>
+      <nav class="site-nav" aria-label="站点">
+        <a href="/blog">博客</a>
+        <a href="/ai-practice/" class="active">AI 实干派</a>
+        <a href="/decks/">演讲</a>
+        <a href="/services">咨询</a>
+        <a href="/products">产品</a>
+      </nav>
+    </div>
+  </header>
+  <div class="section-bar">
+    <div class="wrap header-inner">
+      <a class="brand" href="/ai-practice/">
+        <img class="brand-mark" src="/ai-practice/logo.svg" alt="" width="34" height="34">
+        <span>
+          <span class="brand-name">AI 实干派</span>
+          <span class="brand-tag">看真正用 AI 拿到结果的人怎么做</span>
+        </span>
+      </a>
+      <nav class="tabs" aria-label="视图">
+        <a href="/ai-practice/" class="active">按日期</a>
+        <a href="/ai-practice/c/">按栏目</a>
+      </nav>
+    </div>
+    <div class="wrap"><nav class="cat-bar" aria-label="栏目"><a class="cat-chip" data-cat="perspective" href="/ai-practice/c/perspective/"><span class="dot"></span>AI 认知<span class="count">56</span></a><a class="cat-chip" data-cat="consulting" href="/ai-practice/c/consulting/"><span class="dot"></span>AI 咨询<span class="count">10</span></a><a class="cat-chip" data-cat="content" href="/ai-practice/c/content/"><span class="dot"></span>内容创作<span class="count">16</span></a><a class="cat-chip" data-cat="saas" href="/ai-practice/c/saas/"><span class="dot"></span>Micro SaaS<span class="count">25</span></a><a class="cat-chip" data-cat="app" href="/ai-practice/c/app/"><span class="dot"></span>AI App<span class="count">31</span></a><a class="cat-chip" data-cat="productivity" href="/ai-practice/c/productivity/"><span class="dot"></span>工作提效<span class="count">64</span></a><a class="cat-chip" data-cat="life" href="/ai-practice/c/life/"><span class="dot"></span>AI 生活<span class="count">31</span></a></nav></div>
+  </div>
+  <main class="wrap">
+    <article>
+      <header class="issue-head">
+        <div class="eyebrow">AI 实干派 051 · 2026 年 11 月 29 日 · 周日 · 约 8 分钟读完</div>
+        <h1>动画渲染从 30 小时缩到 54 分钟，竞品贵一倍为何客户还更多</h1>
+      </header>
+      
+      <section class="tldr">
+        <h2>30 秒速读</h2>
+        <ul><li><span class="tag" data-cat="content">内容创作</span><a href="#2026-11-29-01">Riley Brown 让 Claude Code 在 Blender 里做了一部 3242 帧的 4K 动画短片。他说这在 MacBook Pro 上要渲染 30 多小时，租用云端 GPU 只用了 54 分钟。</a></li><li><span class="tag" data-cat="productivity">工作提效</span><a href="#2026-11-29-02">Simon Willison 让 Gemini 4 Neon 生成一张 SVG 海报，截图指出问题、改了几轮后定稿。海报上的数据他逐一核对过，都准确。</a></li><li><span class="tag" data-cat="saas">Micro SaaS</span><a href="#2026-11-29-03">ZenMaid 年经常性收入 500 万美元，没有融资，做了 13 年。创始人说去年涨价让月收入多了 10 万美元以上，几乎没人流失；竞品 Jobber 的价格是它的两倍，客户却更多。</a></li><li><span class="tag" data-cat="life">AI 生活</span><a href="#2026-11-29-04">Tom&#39;s Guide 作者把同一段提示词交给 Claude Code 和 ChatGPT Work，两者第一次都做出了可交互的比价面板，Claude 的功能更全，但预算算错了。</a></li><li><span class="tag" data-cat="perspective">AI 认知</span><a href="#2026-11-29-05">Snowflake 工程负责人 Vivek Raghunathan 说，AI 让团队的代码产出翻了一倍多，测试和审查成了新瓶颈。</a></li></ul>
+      </section>
+      <section class="item" id="2026-11-29-01">
+        <div class="item-meta"><span class="tag" data-cat="content">内容创作</span><span>·</span>本周演示<span>·</span>2026-11-28<span>·</span>US</div>
+        <h3><a class="permalink" href="/ai-practice/i/2026-11-29-01/">01｜Claude Code 在 Blender 里做动画短片，4K 渲染不到一小时</a></h3>
+        <dl class="facts"><dt>谁·场景</dt><dd>AI 视频创作者 Riley Brown。这期视频由 Higgsfield 赞助，附了它的折扣链接。</dd><dt>怎么用</dt><dd>他用一段提示词写清角色、三个场景和剧情，让 Claude Code 在 Blender 里建模、做动画，用 Cycles 渲染 4K，再自己找免版税音乐、配音效。Claude Code 通过 MCP 连接器直接租用 Higgsfield 的 GPU。</dd><dt>结果</dt><dd>他说单次渲染从 30 多小时缩到 54 分钟。片子改了好几版，每版都要重新渲染，在 MacBook 上合计要 4 天以上，他一个下午就做完了。视频不少剪辑是在手机上完成的。</dd><dt>你可以试</dt><dd>装好 Claude 桌面版和 Claude Code 后，先用低分辨率、少量帧的片段调提示词，画面满意了再租 GPU 渲染成片。</dd><dt>注意</dt><dd>GPU 按开机时长计费，片子每改一版都要重新渲染，迭代越多花得越多。用完要确认 GPU 已经关掉。</dd></dl>
+        <div class="body"><p>Riley Brown 在<a href="https://www.youtube.com/watch?v=96dhYm4z89Y">视频</a>里演示了用 Claude Code 驱动 Blender 做一部动画短片。三个角色分别是 Claude、长得像他的 Pink 和发条铁皮机器人 Rusty。剧情是 Claude 穿过花园，从机器人手里抢来一朵红花送给 Pink。整部片 3242 帧，4K，用 Cycles 渲染。他说 MacBook Pro 要跑 30 多小时，租 Higgsfield 的 GPU 用了 54 分钟。</p><p>连接只需配置一次：在 Higgsfield 复制 MCP 连接器地址，在 Claude 桌面版的 Connectors 里添加自定义连接器并登录，然后在 Claude Code 会话里打开它，输入「Rent a Higgsfield GPU」。<strong>开机前 Claude Code 会先显示每小时价格</strong>，GPU 开着才计费。</p><p>这个流程的关键在于<strong>整部片都是代码和场景文件</strong>。改剧情或镜头时，模型改脚本、重新渲染就行，用不着从头生成。想做短动画、产品演示或游戏素材的人可以借鉴。真正花时间的是一版版迭代，本地算力不够时，才值得把渲染这一步交给云端 GPU。</p></div>
+        <div class="sources">原文：<a href="https://www.youtube.com/watch?v=96dhYm4z89Y" target="_blank" rel="noopener" title="Claude + Blender Made a 4K Movie (No GPU Needed)">Riley Brown</a></div>
+      </section>
+      <section class="item" id="2026-11-29-02">
+        <div class="item-meta"><span class="tag" data-cat="productivity">工作提效</span><span>·</span>本周演示<span>·</span>2026-11-28<span>·</span>US</div>
+        <h3><a class="permalink" href="/ai-practice/i/2026-11-29-02/">02｜让模型写代码画图，海报上每个元素都能单独改</a></h3>
+        <dl class="facts"><dt>谁·场景</dt><dd>开发者 Simon Willison，在自己的博客上测试 Gemini 4 Neon 的设计能力。</dd><dt>怎么用</dt><dd>他要求模型先查资料，再做一张 1970 年代风格的鸻鹦鹉保育海报，输出 SVG。AI Studio 不渲染 SVG，模型看不到自己的错，他就截图发回去，指出文字溢出了药丸形的框。</dd><dt>结果</dt><dd>海报文字、数据和构图都可用，可以直接改 SVG 源码，也能拿到 Inkscape、Illustrator 里改。他的判断是：示意图、海报、UI 组件、可视化和游戏素材用代码生成更好，写实照片还是交给图像模型。</dd><dt>你可以试</dt><dd>下次要画流程图或做宣传图时，让模型输出 SVG 或 HTML，把渲染结果截图发回去纠错，最后在矢量软件里精修。</dd><dt>注意</dt><dd>Swyx 不同意。他认为改现有界面时，图像模型给的设计方案更有创意和美感，而日常工作大多是在改现有产品。</dd></dl>
+        <div class="body"><p>Simon Willison 在<a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/">博客</a>里写道，2026 年下半年发布的前沿模型，视觉推理和设计能力明显变强了。只输出文字的模型，现在也能靠写代码做出好看的图。他用 Gemini 4 Neon 做海报，模型自己搜索了保育数据，他核对后确认全部正确。</p><p>过程中有个细节：<strong>模型看不到渲染结果，就要人来当它的眼睛。</strong>他把几处排版错误截图发回去，模型才改对。他认为代码生成的图像有两个好处：字体排版稳定，每个元素都能单独改。直接输出位图的图像模型，放大后常有瑕疵，文字也不稳定。</p><p><a href="https://x.com/swyx/status/2126892227586863557">Swyx 回应</a>说，在现有 UI 上做设计迭代，图像模型更有创意，生成新素材的成本也固定。可以按任务分工：从零做示意图和海报用代码，探索现有界面的改版方向时，可以试试图像模型。</p></div>
+        <div class="sources">原文：<a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/" target="_blank" rel="noopener" title="Code-driven AI illustrations are more useful than images from dedicated image models">Simon Willison</a><a href="https://x.com/swyx/status/2126892227586863557" target="_blank" rel="noopener" title="Swyx: mildly disagree in that ive been finding imagegen models more &quot;creative&quot; and &quot;ae">Follow Builders (X)</a></div>
+      </section>
+      <section class="item" id="2026-11-29-03">
+        <div class="item-meta"><span class="tag" data-cat="saas">Micro SaaS</span><span>·</span>经营复盘<span>·</span>2026-11-29<span>·</span>US</div>
+        <h3><a class="permalink" href="/ai-practice/i/2026-11-29-03/">03｜竞品贵一倍客户还更多，ZenMaid 涨价后几乎没人走</a></h3>
+        <dl class="facts"><dt>谁·场景</dt><dd>ZenMaid 创始人 Amar Ghose，团队 30 人，产品是家政保洁公司用的管理软件。他在 Smart Bear Live 上请 Jason Cohen 和 Mark Abbott 帮他诊断。</dd><dt>怎么用</dt><dd>他把营销当成一家面向保洁公司的媒体来做：邮件列表 3.5 万人，Facebook 群 1 万人，播客下载量约 25 万，每年办行业线上大会。他们还做了几款免费的 AI 产品，独立于 ZenMaid，面向同一群目标客户。</dd><dt>结果</dt><dd>他说公司 13 年来每月增长 0.5% 到 1.5%。他承认 Jobber 赢在付费广告和合作伙伴计划：给推荐人的佣金更高、素材更全，ZenMaid 直到最近才有正式的创作者计划。</dd><dt>你可以试</dt><dd>对照头部竞品，检查自己的推荐佣金和合作伙伴素材。Jason 的建议是：雇一个人，配上 AI 工具，专门给合作伙伴做推广素材。</dd><dt>注意</dt><dd>这套打法的前提是产品和品牌在细分市场确实领先。Amar 说约六成保洁公司还在用 Google 日历或纸笔，所以市场里新客户还多，不一定非要去抢竞品的客户。</dd></dl>
+        <div class="body"><p>在 <a href="https://smartbearlive.transistor.fm/16">Smart Bear Live 这一期</a>里，Amar 想把 ZenMaid 从 500 万美元做到 1000 万美元。Jason Cohen 一开始就问：产品更好、品牌更强，价格只要一半，怎么客户还比 Jobber 少？Amar 最后承认，原因是对方在广告和合作伙伴上投入更多，连和他私交很好的行业红人也在推荐 Jobber。</p><p>Jason 说，最好的软件只卖一半价格「不合逻辑」，用低价争取客户的做法他也连说了几个「no」。Amar 涨过一次价，几乎没人流失，这说明价格还有空间。他的建议是<strong>至少先追平竞品的推荐佣金和素材</strong>，靠产品优势胜出。</p><p>对做垂直 SaaS 的人，ZenMaid 的获客结构可以参考：<strong>先做目标客户的媒体和社群，再用免费的 AI 小工具接触潜在客户</strong>，最后靠软件收费。</p></div>
+        <div class="sources">原文：<a href="https://smartbearlive.transistor.fm/16" target="_blank" rel="noopener" title="E16 w/ Mark Abbott: His competitor charges double and still has more customers">Smart Bear Live</a></div>
+      </section>
+      <section class="item" id="2026-11-29-04">
+        <div class="item-meta"><span class="tag" data-cat="life">AI 生活</span><span>·</span>本周演示<span>·</span>2026-11-29<span>·</span>US</div>
+        <h3><a class="permalink" href="/ai-practice/i/2026-11-29-04/">04｜一段提示词，让 AI 做出黑五比价和预算追踪器</a></h3>
+        <dl class="facts"><dt>谁·场景</dt><dd>Tom&#39;s Guide 作者 Amanda Caswell，想在黑五和网络星期一期间管好购物预算。</dd><dt>怎么用</dt><dd>她在提示词里列出功能：按商品记录原价、现价、目标价，跨零售商比价，设总预算，标记已购，导出清单。她还要求 AI 不得编造实时价格，也不能假装在自动监控价格。</dd><dt>结果</dt><dd>Claude 用标了 EXAMPLE 的示例商品演示功能，有比价页、预算进度条和导出按钮。但同一台电视在三家零售商的报价，被重复计入了计划支出。ChatGPT 的界面更好看，可打开就是一片空白，没有比价页，也看不到导出按钮。</dd><dt>你可以试</dt><dd>把购物清单的需求逐条写进提示词，并加上「不要编造实时价格」。拿到工具后，先用两三件商品测一下预算算得对不对。</dd><dt>注意</dt><dd>价格要自己手动录入，替代不了 CamelCamelCamel、Keepa 这类自动追踪价格的服务。保存和导出功能是否可靠，也要自己验证。</dd></dl>
+        <div class="body"><p>Amanda Caswell 在 <a href="https://www.tomsguide.com/ai/i-asked-chatgpt-and-claude-to-build-me-a-cyber-monday-deal-tracker-and-theres-a-clear-winner">Tom&#39;s Guide</a> 上比较了 Claude Code 和 ChatGPT Work。她没写一行代码，两边都在第一次就做出了可交互的面板。整个过程不涉及银行或购物账户权限，所有数据都由她手动输入。</p><p>提示词里最有用的一句是<strong>不许编造实时价格</strong>。Claude 的处理是放入标明 EXAMPLE 的示例数据，顶部横幅说明价格是虚构的。ChatGPT 理解得更死板，干脆从零开始。</p><p>要注意的错误是：同一商品在多家店的报价，会被重复计入预算。普通人照着做，要<strong>先用几条假数据核对总数</strong>，再把真实的购物清单交给它。这个工具的作用主要是帮你守住预算，不会替你盯着降价。</p></div>
+        <div class="sources">原文：<a href="https://www.tomsguide.com/ai/i-asked-chatgpt-and-claude-to-build-me-a-cyber-monday-deal-tracker-and-theres-a-clear-winner" target="_blank" rel="noopener" title="I asked ChatGPT and Claude to build me a Cyber Monday deal tracker — and there’s a clear winner">Tom&#39;s Guide · AI</a></div>
+      </section>
+      <section class="item" id="2026-11-29-05">
+        <div class="item-meta"><span class="tag" data-cat="perspective">AI 认知</span><span>·</span>观点访谈<span>·</span>2026-11-29<span>·</span>US</div>
+        <h3><a class="permalink" href="/ai-practice/i/2026-11-29-05/">05｜Snowflake 代码产出翻倍后，测试和审查跟不上了</a></h3>
+        <dl class="facts"><dt>谁说的</dt><dd>Vivek Raghunathan，带领 Snowflake 2500 人的工程团队，在 Peter Yang 的播客 Behind the Craft 上受访。</dd><dt>核心观点</dt><dd>他让团队自由挑选 AI 工具，任由一段时间的混乱。他说现在最好的工程师主要在搭「软件工厂」，让 AI 去写代码。他还主张先交付 skills，再做 UI。</dd><dt>依据</dt><dd>他说团队的代码产出翻了一倍多，同行公司的测试系统已经快撑不住了。节目里他还演示了自己怎么用 agent 安排一天的工作。</dd><dt>对你的意义</dt><dd>评估 AI 提效时，把测试和代码审查的工作量一起算进去。代码产出翻倍之前，先想清楚谁来验收。</dd><dt>争议·条件</dt><dd>这是 2500 人工程团队的经验。小团队代码量小，审查压力不同，不一定会遇到同样的瓶颈。</dd></dl>
+        <div class="body"><p>在 <a href="https://podcasters.spotify.com/pod/show/peter-yang42/episodes/Inside-Snowflakes-2-500-Engineer-AI-Software-Factory--Vivek-Raghunathan-e3qihub">Behind the Craft 这一期</a>里，Vivek 讲了 AI 进入大型工程团队后的变化。代码产出翻了一倍多，听起来是好事，但这些代码都要有人测试、有人审查。他说同行的测试系统已经「快撑不住了」。</p><p>他还提到，<strong>决策要下放给一线</strong>，PM、设计和工程的边界正在变模糊。对在大厂的读者来说，AI 写得越快，测试、审查和验收就越成为瓶颈，懂得搭建这套检查流程的人会越来越重要。</p></div>
+        <div class="sources">原文：<a href="https://podcasters.spotify.com/pod/show/peter-yang42/episodes/Inside-Snowflakes-2-500-Engineer-AI-Software-Factory--Vivek-Raghunathan-e3qihub" target="_blank" rel="noopener" title="Inside Snowflake’s 2,500-Engineer AI Software Factory | Vivek Raghunathan">Behind the Craft (Peter Yang)</a></div>
+      </section>
+      <section class="action"><h2>今天可以做的一件事</h2><p>挑一张这周本来就要做的图，比如汇报里的流程图、活动海报或数据示意图。让模型输出 SVG 或 HTML，不要直接生成图片。打开渲染结果，把文字溢出、对不齐的地方截图发回去，让它修改。记下改了几轮、一共花了多久，最后在 Inkscape 或浏览器里手动改一处文字，体会一下「每个元素都能改」在实际工作中省了哪些返工。</p></section>
+      <nav class="pager">
+        <span><a href="/ai-practice/d/2026-11-28/">← 2026 年 11 月 28 日 · 周六</a></span>
+        <span></span>
+      </nav>
+    </article>
+  </main>
+  <footer class="wrap site-footer">
+    <form class="subscribe" action="https://buttondown.com/api/emails/embed-subscribe/325louis" method="post" target="_blank">
+  <div class="subscribe-title">订阅 AI 实干派</div>
+  <input type="hidden" name="embed" value="1">
+  <input type="hidden" name="tag" value="ai-practice">
+  <div class="subscribe-row">
+    <input type="email" name="email" placeholder="你的邮箱" required aria-label="邮箱">
+    <button type="submit">订阅</button>
+  </div>
+  <div class="subscribe-freq">
+    <label><input type="radio" name="tag" value="ai-practice-daily" checked> 每天一期</label>
+    <label><input type="radio" name="tag" value="ai-practice-weekly"> 每周精选</label>
+  </div>
+  <p class="subscribe-note">邮件由 Buttondown 发送，可随时退订。订阅后也会收到卢佳斌博客的新文章通知。</p>
+  <p class="subscribe-note">也可以听：<a href="https://podcasts.apple.com/us/podcast/ai-%E5%AE%9E%E5%B9%B2%E6%B4%BE/id6826900340" target="_blank" rel="noopener" data-track-event="CTA Clicked" data-track-cta_id="podcast_apple" data-track-location="subscribe_form">Apple 播客</a> · <a href="/ai-practice/podcast/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="podcast_rss" data-track-location="subscribe_form">播客 RSS</a></p>
+</form>
+    <p>每天从全球一手来源中挑选，由 Claude 按编辑规则成稿。收入和效果按本人披露的口径呈现，不等于审计；每条都附原文链接。<a href="/">卢佳斌</a> 编辑 · <a href="/ai-practice/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="rss" data-track-location="footer">RSS</a></p>
+  </footer>
+</body>
+</html>

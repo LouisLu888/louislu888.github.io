@@ -1,0 +1,300 @@
+{
+  "date": "2026-11-29",
+  "title": "动画渲染从 30 小时缩到 54 分钟，竞品贵一倍为何客户还更多",
+  "items": [
+    {
+      "candidateIds": [
+        "c31"
+      ],
+      "category": "content",
+      "kind": "本周演示",
+      "eventDate": "2026-11-28",
+      "headline": "Claude Code 在 Blender 里做动画短片，4K 渲染不到一小时",
+      "oneLiner": "Riley Brown 让 Claude Code 在 Blender 里做了一部 3242 帧的 4K 动画短片。他说这在 MacBook Pro 上要渲染 30 多小时，租用云端 GPU 只用了 54 分钟。",
+      "who": "AI 视频创作者 Riley Brown。这期视频由 Higgsfield 赞助，附了它的折扣链接。",
+      "how": "他用一段提示词写清角色、三个场景和剧情，让 Claude Code 在 Blender 里建模、做动画，用 Cycles 渲染 4K，再自己找免版税音乐、配音效。Claude Code 通过 MCP 连接器直接租用 Higgsfield 的 GPU。",
+      "result": "他说单次渲染从 30 多小时缩到 54 分钟。片子改了好几版，每版都要重新渲染，在 MacBook 上合计要 4 天以上，他一个下午就做完了。视频不少剪辑是在手机上完成的。",
+      "tryThis": "装好 Claude 桌面版和 Claude Code 后，先用低分辨率、少量帧的片段调提示词，画面满意了再租 GPU 渲染成片。",
+      "caveat": "GPU 按开机时长计费，片子每改一版都要重新渲染，迭代越多花得越多。用完要确认 GPU 已经关掉。",
+      "body": "Riley Brown 在[视频](https://www.youtube.com/watch?v=96dhYm4z89Y)里演示了用 Claude Code 驱动 Blender 做一部动画短片。三个角色分别是 Claude、长得像他的 Pink 和发条铁皮机器人 Rusty。剧情是 Claude 穿过花园，从机器人手里抢来一朵红花送给 Pink。整部片 3242 帧，4K，用 Cycles 渲染。他说 MacBook Pro 要跑 30 多小时，租 Higgsfield 的 GPU 用了 54 分钟。\n\n连接只需配置一次：在 Higgsfield 复制 MCP 连接器地址，在 Claude 桌面版的 Connectors 里添加自定义连接器并登录，然后在 Claude Code 会话里打开它，输入「Rent a Higgsfield GPU」。**开机前 Claude Code 会先显示每小时价格**，GPU 开着才计费。\n\n这个流程的关键在于**整部片都是代码和场景文件**。改剧情或镜头时，模型改脚本、重新渲染就行，用不着从头生成。想做短动画、产品演示或游戏素材的人可以借鉴。真正花时间的是一版版迭代，本地算力不够时，才值得把渲染这一步交给云端 GPU。",
+      "sources": [
+        {
+          "label": "Riley Brown",
+          "title": "Claude + Blender Made a 4K Movie (No GPU Needed)",
+          "url": "https://www.youtube.com/watch?v=96dhYm4z89Y"
+        }
+      ],
+      "region": "US",
+      "id": "2026-11-29-01"
+    },
+    {
+      "candidateIds": [
+        "c1",
+        "c10"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-11-28",
+      "headline": "让模型写代码画图，海报上每个元素都能单独改",
+      "oneLiner": "Simon Willison 让 Gemini 4 Neon 生成一张 SVG 海报，截图指出问题、改了几轮后定稿。海报上的数据他逐一核对过，都准确。",
+      "who": "开发者 Simon Willison，在自己的博客上测试 Gemini 4 Neon 的设计能力。",
+      "how": "他要求模型先查资料，再做一张 1970 年代风格的鸻鹦鹉保育海报，输出 SVG。AI Studio 不渲染 SVG，模型看不到自己的错，他就截图发回去，指出文字溢出了药丸形的框。",
+      "result": "海报文字、数据和构图都可用，可以直接改 SVG 源码，也能拿到 Inkscape、Illustrator 里改。他的判断是：示意图、海报、UI 组件、可视化和游戏素材用代码生成更好，写实照片还是交给图像模型。",
+      "tryThis": "下次要画流程图或做宣传图时，让模型输出 SVG 或 HTML，把渲染结果截图发回去纠错，最后在矢量软件里精修。",
+      "caveat": "Swyx 不同意。他认为改现有界面时，图像模型给的设计方案更有创意和美感，而日常工作大多是在改现有产品。",
+      "body": "Simon Willison 在[博客](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)里写道，2026 年下半年发布的前沿模型，视觉推理和设计能力明显变强了。只输出文字的模型，现在也能靠写代码做出好看的图。他用 Gemini 4 Neon 做海报，模型自己搜索了保育数据，他核对后确认全部正确。\n\n过程中有个细节：**模型看不到渲染结果，就要人来当它的眼睛。**他把几处排版错误截图发回去，模型才改对。他认为代码生成的图像有两个好处：字体排版稳定，每个元素都能单独改。直接输出位图的图像模型，放大后常有瑕疵，文字也不稳定。\n\n[Swyx 回应](https://x.com/swyx/status/2126892227586863557)说，在现有 UI 上做设计迭代，图像模型更有创意，生成新素材的成本也固定。可以按任务分工：从零做示意图和海报用代码，探索现有界面的改版方向时，可以试试图像模型。",
+      "sources": [
+        {
+          "label": "Simon Willison",
+          "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+        },
+        {
+          "label": "Follow Builders (X)",
+          "title": "Swyx: mildly disagree in that ive been finding imagegen models more \"creative\" and \"ae",
+          "url": "https://x.com/swyx/status/2126892227586863557"
+        }
+      ],
+      "region": "US",
+      "id": "2026-11-29-02"
+    },
+    {
+      "candidateIds": [
+        "c7"
+      ],
+      "category": "saas",
+      "kind": "经营复盘",
+      "eventDate": "2026-11-29",
+      "headline": "竞品贵一倍客户还更多，ZenMaid 涨价后几乎没人走",
+      "oneLiner": "ZenMaid 年经常性收入 500 万美元，没有融资，做了 13 年。创始人说去年涨价让月收入多了 10 万美元以上，几乎没人流失；竞品 Jobber 的价格是它的两倍，客户却更多。",
+      "who": "ZenMaid 创始人 Amar Ghose，团队 30 人，产品是家政保洁公司用的管理软件。他在 Smart Bear Live 上请 Jason Cohen 和 Mark Abbott 帮他诊断。",
+      "how": "他把营销当成一家面向保洁公司的媒体来做：邮件列表 3.5 万人，Facebook 群 1 万人，播客下载量约 25 万，每年办行业线上大会。他们还做了几款免费的 AI 产品，独立于 ZenMaid，面向同一群目标客户。",
+      "result": "他说公司 13 年来每月增长 0.5% 到 1.5%。他承认 Jobber 赢在付费广告和合作伙伴计划：给推荐人的佣金更高、素材更全，ZenMaid 直到最近才有正式的创作者计划。",
+      "tryThis": "对照头部竞品，检查自己的推荐佣金和合作伙伴素材。Jason 的建议是：雇一个人，配上 AI 工具，专门给合作伙伴做推广素材。",
+      "caveat": "这套打法的前提是产品和品牌在细分市场确实领先。Amar 说约六成保洁公司还在用 Google 日历或纸笔，所以市场里新客户还多，不一定非要去抢竞品的客户。",
+      "body": "在 [Smart Bear Live 这一期](https://smartbearlive.transistor.fm/16)里，Amar 想把 ZenMaid 从 500 万美元做到 1000 万美元。Jason Cohen 一开始就问：产品更好、品牌更强，价格只要一半，怎么客户还比 Jobber 少？Amar 最后承认，原因是对方在广告和合作伙伴上投入更多，连和他私交很好的行业红人也在推荐 Jobber。\n\nJason 说，最好的软件只卖一半价格「不合逻辑」，用低价争取客户的做法他也连说了几个「no」。Amar 涨过一次价，几乎没人流失，这说明价格还有空间。他的建议是**至少先追平竞品的推荐佣金和素材**，靠产品优势胜出。\n\n对做垂直 SaaS 的人，ZenMaid 的获客结构可以参考：**先做目标客户的媒体和社群，再用免费的 AI 小工具接触潜在客户**，最后靠软件收费。",
+      "sources": [
+        {
+          "label": "Smart Bear Live",
+          "title": "E16 w/ Mark Abbott: His competitor charges double and still has more customers",
+          "url": "https://smartbearlive.transistor.fm/16"
+        }
+      ],
+      "region": "US",
+      "id": "2026-11-29-03"
+    },
+    {
+      "candidateIds": [
+        "c32"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2026-11-29",
+      "headline": "一段提示词，让 AI 做出黑五比价和预算追踪器",
+      "oneLiner": "Tom's Guide 作者把同一段提示词交给 Claude Code 和 ChatGPT Work，两者第一次都做出了可交互的比价面板，Claude 的功能更全，但预算算错了。",
+      "who": "Tom's Guide 作者 Amanda Caswell，想在黑五和网络星期一期间管好购物预算。",
+      "how": "她在提示词里列出功能：按商品记录原价、现价、目标价，跨零售商比价，设总预算，标记已购，导出清单。她还要求 AI 不得编造实时价格，也不能假装在自动监控价格。",
+      "result": "Claude 用标了 EXAMPLE 的示例商品演示功能，有比价页、预算进度条和导出按钮。但同一台电视在三家零售商的报价，被重复计入了计划支出。ChatGPT 的界面更好看，可打开就是一片空白，没有比价页，也看不到导出按钮。",
+      "tryThis": "把购物清单的需求逐条写进提示词，并加上「不要编造实时价格」。拿到工具后，先用两三件商品测一下预算算得对不对。",
+      "caveat": "价格要自己手动录入，替代不了 CamelCamelCamel、Keepa 这类自动追踪价格的服务。保存和导出功能是否可靠，也要自己验证。",
+      "body": "Amanda Caswell 在 [Tom's Guide](https://www.tomsguide.com/ai/i-asked-chatgpt-and-claude-to-build-me-a-cyber-monday-deal-tracker-and-theres-a-clear-winner) 上比较了 Claude Code 和 ChatGPT Work。她没写一行代码，两边都在第一次就做出了可交互的面板。整个过程不涉及银行或购物账户权限，所有数据都由她手动输入。\n\n提示词里最有用的一句是**不许编造实时价格**。Claude 的处理是放入标明 EXAMPLE 的示例数据，顶部横幅说明价格是虚构的。ChatGPT 理解得更死板，干脆从零开始。\n\n要注意的错误是：同一商品在多家店的报价，会被重复计入预算。普通人照着做，要**先用几条假数据核对总数**，再把真实的购物清单交给它。这个工具的作用主要是帮你守住预算，不会替你盯着降价。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "I asked ChatGPT and Claude to build me a Cyber Monday deal tracker — and there’s a clear winner",
+          "url": "https://www.tomsguide.com/ai/i-asked-chatgpt-and-claude-to-build-me-a-cyber-monday-deal-tracker-and-theres-a-clear-winner"
+        }
+      ],
+      "region": "US",
+      "id": "2026-11-29-04"
+    },
+    {
+      "candidateIds": [
+        "c28"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-11-29",
+      "headline": "Snowflake 代码产出翻倍后，测试和审查跟不上了",
+      "oneLiner": "Snowflake 工程负责人 Vivek Raghunathan 说，AI 让团队的代码产出翻了一倍多，测试和审查成了新瓶颈。",
+      "who": "Vivek Raghunathan，带领 Snowflake 2500 人的工程团队，在 Peter Yang 的播客 Behind the Craft 上受访。",
+      "how": "他让团队自由挑选 AI 工具，任由一段时间的混乱。他说现在最好的工程师主要在搭「软件工厂」，让 AI 去写代码。他还主张先交付 skills，再做 UI。",
+      "result": "他说团队的代码产出翻了一倍多，同行公司的测试系统已经快撑不住了。节目里他还演示了自己怎么用 agent 安排一天的工作。",
+      "tryThis": "评估 AI 提效时，把测试和代码审查的工作量一起算进去。代码产出翻倍之前，先想清楚谁来验收。",
+      "caveat": "这是 2500 人工程团队的经验。小团队代码量小，审查压力不同，不一定会遇到同样的瓶颈。",
+      "body": "在 [Behind the Craft 这一期](https://podcasters.spotify.com/pod/show/peter-yang42/episodes/Inside-Snowflakes-2-500-Engineer-AI-Software-Factory--Vivek-Raghunathan-e3qihub)里，Vivek 讲了 AI 进入大型工程团队后的变化。代码产出翻了一倍多，听起来是好事，但这些代码都要有人测试、有人审查。他说同行的测试系统已经「快撑不住了」。\n\n他还提到，**决策要下放给一线**，PM、设计和工程的边界正在变模糊。对在大厂的读者来说，AI 写得越快，测试、审查和验收就越成为瓶颈，懂得搭建这套检查流程的人会越来越重要。",
+      "sources": [
+        {
+          "label": "Behind the Craft (Peter Yang)",
+          "title": "Inside Snowflake’s 2,500-Engineer AI Software Factory | Vivek Raghunathan",
+          "url": "https://podcasters.spotify.com/pod/show/peter-yang42/episodes/Inside-Snowflakes-2-500-Engineer-AI-Software-Factory--Vivek-Raghunathan-e3qihub"
+        }
+      ],
+      "region": "US",
+      "id": "2026-11-29-05"
+    }
+  ],
+  "action": "挑一张这周本来就要做的图，比如汇报里的流程图、活动海报或数据示意图。让模型输出 SVG 或 HTML，不要直接生成图片。打开渲染结果，把文字溢出、对不齐的地方截图发回去，让它修改。记下改了几轮、一共花了多久，最后在 Inkscape 或浏览器里手动改一处文字，体会一下「每个元素都能改」在实际工作中省了哪些返工。",
+  "readingMinutes": 8,
+  "meta": {
+    "generatedAt": "2026-11-29T14:44:46.009Z",
+    "engine": "cli",
+    "candidateCount": 32,
+    "candidatesBySource": {
+      "Simon Willison": 2,
+      "Lenny's Newsletter & Podcast": 2,
+      "Ali Abdaal": 1,
+      "Starter Story (YouTube)": 1,
+      "Smart Bear Live": 1,
+      "Follow Builders (X)": 20,
+      "Behind the Craft (Peter Yang)": 1,
+      "The AI Daily Brief": 1,
+      "Y Combinator / Lightcone (YouTube)": 1,
+      "Riley Brown": 1,
+      "Tom's Guide · AI": 1
+    },
+    "shortlist": [
+      {
+        "id": "c1",
+        "reason": "Simon Willison 亲自演示：用最新的文本模型通过代码画海报和插图，并说明为什么这样做比直接用图像模型更好改。谁、怎么用、结果三项都有。",
+        "source": "Simon Willison",
+        "title": "Code-driven AI illustrations are more useful than images from dedicated image models"
+      },
+      {
+        "id": "c7",
+        "reason": "逐字稿。ZenMaid 年营收约 500 万美元、没有融资，创始人 Amar 涨价后几乎没人流失，月营收多了 10 万多美元，主持人现场帮他判断要不要继续卖半价。真实的定价复盘，但内容不涉及 AI。",
+        "source": "Smart Bear Live",
+        "title": "E16 w/ Mark Abbott: His competitor charges double and still has more customers"
+      },
+      {
+        "id": "c31",
+        "reason": "Riley Brown 用 Claude Code 在 Blender 里做了一部动画片，再让它租 GPU 渲染 4K：3242 帧，本机要 30 多个小时，现在 54 分钟。有设置步骤和具体数字，虽然只有简介，也能照着试。",
+        "source": "Riley Brown",
+        "title": "Claude + Blender Made a 4K Movie (No GPU Needed)"
+      },
+      {
+        "id": "c32",
+        "reason": "AI 生活类。作者不写一行代码，用同一个提示词让 Claude Code 和 ChatGPT 各做一个 Cyber Monday 比价追踪工具，比较哪个更好用，普通人可以照着做。",
+        "source": "Tom's Guide · AI",
+        "title": "I asked ChatGPT and Claude to build me a Cyber Monday deal tracker — and there’s a clear winner"
+      },
+      {
+        "id": "c28",
+        "reason": "Snowflake 工程负责人 Vivek 管 2500 名工程师，AI 让代码产出翻了一倍多，带来的问题是测试和审查跟不上，最好的工程师改成搭“软件工厂”。有规模、有问题、有做法，但只有简介。",
+        "source": "Behind the Craft (Peter Yang)",
+        "title": "Inside Snowflake’s 2,500-Engineer AI Software Factory | Vivek Raghunathan"
+      },
+      {
+        "id": "c29",
+        "reason": "14 个真实例子，讲人们用 AI 给自己做的软件，比如能根据邮件和会议自动更新的 CRM，并讲怎么判断哪个重复任务值得做成工具。只有简介，细节有限。",
+        "source": "The AI Daily Brief",
+        "title": "The Personal Software People Are Actually Building With AI"
+      },
+      {
+        "id": "c6",
+        "reason": "Bogdan 不会写代码，靠 vibe coding 做了 GetEbook.ai，3 个月赚了 10 万美元。谁、怎么做、结果都有，但简介很短，需要找完整视频补充。",
+        "source": "Starter Story (YouTube)",
+        "title": "Dude never learned to code and still made $100K with a SaaS in 3 months 👀"
+      },
+      {
+        "id": "c30",
+        "reason": "YC Labs 介绍他们开源的多人协作 agent 框架 QM，有演示，也讲了 YC 团队拿它做哪些任务。小团队可以免费试用。只有章节简介。",
+        "source": "Y Combinator / Lightcone (YouTube)",
+        "title": "We Built An AI Coworker At YC That You Can Use For Free"
+      },
+      {
+        "id": "c21",
+        "reason": "认知类。Peter Yang 提出：个人开发者靠登录加订阅卖软件的模式在 AI 时代不灵了，也许该把软件免费送、靠托管或服务赚钱。互动很多（142 条回复），对做副业的人直接有用。",
+        "source": "Follow Builders (X)",
+        "title": "Peter Yang: What is the new business model for software? Especially something that a solopre"
+      },
+      {
+        "id": "c25",
+        "reason": "认知类。前 Claude Code 团队成员 Thariq 认为，人们给 AI 的容错空间比给人小 100 倍，以 Waymo 事故和编码 agent 反复请求确认为例，说明 AI 落地难在信任。",
+        "source": "Follow Builders (X)",
+        "title": "Thariq: The margin of error we give AIs is 100x less than that of a human.\n\nA single way"
+      },
+      {
+        "id": "c10",
+        "reason": "认知类，可以和 c1 放在一起写。swyx 的经验是：在已有界面上迭代设计时，图像模型更有创意，而日常工作大多是这种在原有基础上改。是一线从业者的反方观点。",
+        "source": "Follow Builders (X)",
+        "title": "Swyx: mildly disagree in that ive been finding imagegen models more \"creative\" and \"ae"
+      }
+    ],
+    "droppedForLength": [],
+    "screen": {
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 13651,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 2041,
+        "output_tokens_details": {
+          "thinking_tokens": 501
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 13651,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 2041,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 13651,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 13651
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "costUsd": 0.150036
+    },
+    "model": "claude-opus-5-5",
+    "usage": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 33444,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 7450,
+      "output_tokens_details": {
+        "thinking_tokens": 2641
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 33444,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 7450,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 33444,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 33444
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "costUsd": 0.41656000000000004
+  }
+}

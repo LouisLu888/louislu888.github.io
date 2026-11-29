@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-28T14:44:53.724Z",
+  "updatedAt": "2026-11-29T14:44:50.130Z",
   "categories": [
     {
       "id": "perspective",
       "name": "AI 认知",
       "en": "Perspectives on AI",
       "desc": "方法论与世界观：一线的人怎么看 AI 的能力边界和走向，人该怎么和 AI 一起工作",
-      "count": 55
+      "count": 56
     },
     {
       "id": "consulting",
@@ -20,14 +20,14 @@
       "name": "内容创作",
       "en": "AI content creation",
       "desc": "用 AI 辅助研究与制作，积累受众，获得广告、赞助和相关收入",
-      "count": 15
+      "count": 16
     },
     {
       "id": "saas",
       "name": "Micro SaaS",
       "en": "AI micro SaaS",
       "desc": "窄需求、首批客户、定价、模型成本、续费、利润与维护",
-      "count": 24
+      "count": 25
     },
     {
       "id": "app",
@@ -41,17 +41,55 @@
       "name": "工作提效",
       "en": "AI at work",
       "desc": "真实工作场景里的步骤、输入与产物、人工检查和失败",
-      "count": 63
+      "count": 64
     },
     {
       "id": "life",
       "name": "AI 生活",
       "en": "AI in daily life",
       "desc": "个人和家庭用 AI 办生活里的事：个人助手、清理忘了取消的订阅、打客服电话追回退款、账单、看病、出行",
-      "count": 30
+      "count": 31
     }
   ],
   "days": [
+    {
+      "date": "2026-11-29",
+      "number": 51,
+      "title": "动画渲染从 30 小时缩到 54 分钟，竞品贵一倍为何客户还更多",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 8,
+      "itemCount": 5,
+      "categoryCounts": {
+        "content": 1,
+        "productivity": 1,
+        "saas": 1,
+        "life": 1,
+        "perspective": 1
+      },
+      "headlines": [
+        {
+          "category": "content",
+          "headline": "Claude Code 在 Blender 里做动画短片，4K 渲染不到一小时"
+        },
+        {
+          "category": "productivity",
+          "headline": "让模型写代码画图，海报上每个元素都能单独改"
+        },
+        {
+          "category": "saas",
+          "headline": "竞品贵一倍客户还更多，ZenMaid 涨价后几乎没人走"
+        },
+        {
+          "category": "life",
+          "headline": "一段提示词，让 AI 做出黑五比价和预算追踪器"
+        },
+        {
+          "category": "perspective",
+          "headline": "Snowflake 代码产出翻倍后，测试和审查跟不上了"
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "number": 50,

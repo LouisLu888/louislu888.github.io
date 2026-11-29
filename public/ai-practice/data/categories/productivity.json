@@ -8,6 +8,39 @@
   "items": [
     {
       "candidateIds": [
+        "c1",
+        "c10"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-11-28",
+      "headline": "让模型写代码画图，海报上每个元素都能单独改",
+      "oneLiner": "Simon Willison 让 Gemini 4 Neon 生成一张 SVG 海报，截图指出问题、改了几轮后定稿。海报上的数据他逐一核对过，都准确。",
+      "who": "开发者 Simon Willison，在自己的博客上测试 Gemini 4 Neon 的设计能力。",
+      "how": "他要求模型先查资料，再做一张 1970 年代风格的鸻鹦鹉保育海报，输出 SVG。AI Studio 不渲染 SVG，模型看不到自己的错，他就截图发回去，指出文字溢出了药丸形的框。",
+      "result": "海报文字、数据和构图都可用，可以直接改 SVG 源码，也能拿到 Inkscape、Illustrator 里改。他的判断是：示意图、海报、UI 组件、可视化和游戏素材用代码生成更好，写实照片还是交给图像模型。",
+      "tryThis": "下次要画流程图或做宣传图时，让模型输出 SVG 或 HTML，把渲染结果截图发回去纠错，最后在矢量软件里精修。",
+      "caveat": "Swyx 不同意。他认为改现有界面时，图像模型给的设计方案更有创意和美感，而日常工作大多是在改现有产品。",
+      "body": "Simon Willison 在[博客](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)里写道，2026 年下半年发布的前沿模型，视觉推理和设计能力明显变强了。只输出文字的模型，现在也能靠写代码做出好看的图。他用 Gemini 4 Neon 做海报，模型自己搜索了保育数据，他核对后确认全部正确。\n\n过程中有个细节：**模型看不到渲染结果，就要人来当它的眼睛。**他把几处排版错误截图发回去，模型才改对。他认为代码生成的图像有两个好处：字体排版稳定，每个元素都能单独改。直接输出位图的图像模型，放大后常有瑕疵，文字也不稳定。\n\n[Swyx 回应](https://x.com/swyx/status/2126892227586863557)说，在现有 UI 上做设计迭代，图像模型更有创意，生成新素材的成本也固定。可以按任务分工：从零做示意图和海报用代码，探索现有界面的改版方向时，可以试试图像模型。",
+      "sources": [
+        {
+          "label": "Simon Willison",
+          "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+        },
+        {
+          "label": "Follow Builders (X)",
+          "title": "Swyx: mildly disagree in that ive been finding imagegen models more \"creative\" and \"ae",
+          "url": "https://x.com/swyx/status/2126892227586863557"
+        }
+      ],
+      "region": "US",
+      "id": "2026-11-29-02",
+      "issueDate": "2026-11-29",
+      "issueNumber": 51
+    },
+    {
+      "candidateIds": [
         "c1"
       ],
       "category": "productivity",

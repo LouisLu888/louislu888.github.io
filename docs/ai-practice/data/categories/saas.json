@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c7"
+      ],
+      "category": "saas",
+      "kind": "经营复盘",
+      "eventDate": "2026-11-29",
+      "headline": "竞品贵一倍客户还更多，ZenMaid 涨价后几乎没人走",
+      "oneLiner": "ZenMaid 年经常性收入 500 万美元，没有融资，做了 13 年。创始人说去年涨价让月收入多了 10 万美元以上，几乎没人流失；竞品 Jobber 的价格是它的两倍，客户却更多。",
+      "who": "ZenMaid 创始人 Amar Ghose，团队 30 人，产品是家政保洁公司用的管理软件。他在 Smart Bear Live 上请 Jason Cohen 和 Mark Abbott 帮他诊断。",
+      "how": "他把营销当成一家面向保洁公司的媒体来做：邮件列表 3.5 万人，Facebook 群 1 万人，播客下载量约 25 万，每年办行业线上大会。他们还做了几款免费的 AI 产品，独立于 ZenMaid，面向同一群目标客户。",
+      "result": "他说公司 13 年来每月增长 0.5% 到 1.5%。他承认 Jobber 赢在付费广告和合作伙伴计划：给推荐人的佣金更高、素材更全，ZenMaid 直到最近才有正式的创作者计划。",
+      "tryThis": "对照头部竞品，检查自己的推荐佣金和合作伙伴素材。Jason 的建议是：雇一个人，配上 AI 工具，专门给合作伙伴做推广素材。",
+      "caveat": "这套打法的前提是产品和品牌在细分市场确实领先。Amar 说约六成保洁公司还在用 Google 日历或纸笔，所以市场里新客户还多，不一定非要去抢竞品的客户。",
+      "body": "在 [Smart Bear Live 这一期](https://smartbearlive.transistor.fm/16)里，Amar 想把 ZenMaid 从 500 万美元做到 1000 万美元。Jason Cohen 一开始就问：产品更好、品牌更强，价格只要一半，怎么客户还比 Jobber 少？Amar 最后承认，原因是对方在广告和合作伙伴上投入更多，连和他私交很好的行业红人也在推荐 Jobber。\n\nJason 说，最好的软件只卖一半价格「不合逻辑」，用低价争取客户的做法他也连说了几个「no」。Amar 涨过一次价，几乎没人流失，这说明价格还有空间。他的建议是**至少先追平竞品的推荐佣金和素材**，靠产品优势胜出。\n\n对做垂直 SaaS 的人，ZenMaid 的获客结构可以参考：**先做目标客户的媒体和社群，再用免费的 AI 小工具接触潜在客户**，最后靠软件收费。",
+      "sources": [
+        {
+          "label": "Smart Bear Live",
+          "title": "E16 w/ Mark Abbott: His competitor charges double and still has more customers",
+          "url": "https://smartbearlive.transistor.fm/16"
+        }
+      ],
+      "region": "US",
+      "id": "2026-11-29-03",
+      "issueDate": "2026-11-29",
+      "issueNumber": 51
+    },
+    {
+      "candidateIds": [
         "c8"
       ],
       "category": "saas",

@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c32"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2026-11-29",
+      "headline": "一段提示词，让 AI 做出黑五比价和预算追踪器",
+      "oneLiner": "Tom's Guide 作者把同一段提示词交给 Claude Code 和 ChatGPT Work，两者第一次都做出了可交互的比价面板，Claude 的功能更全，但预算算错了。",
+      "who": "Tom's Guide 作者 Amanda Caswell，想在黑五和网络星期一期间管好购物预算。",
+      "how": "她在提示词里列出功能：按商品记录原价、现价、目标价，跨零售商比价，设总预算，标记已购，导出清单。她还要求 AI 不得编造实时价格，也不能假装在自动监控价格。",
+      "result": "Claude 用标了 EXAMPLE 的示例商品演示功能，有比价页、预算进度条和导出按钮。但同一台电视在三家零售商的报价，被重复计入了计划支出。ChatGPT 的界面更好看，可打开就是一片空白，没有比价页，也看不到导出按钮。",
+      "tryThis": "把购物清单的需求逐条写进提示词，并加上「不要编造实时价格」。拿到工具后，先用两三件商品测一下预算算得对不对。",
+      "caveat": "价格要自己手动录入，替代不了 CamelCamelCamel、Keepa 这类自动追踪价格的服务。保存和导出功能是否可靠，也要自己验证。",
+      "body": "Amanda Caswell 在 [Tom's Guide](https://www.tomsguide.com/ai/i-asked-chatgpt-and-claude-to-build-me-a-cyber-monday-deal-tracker-and-theres-a-clear-winner) 上比较了 Claude Code 和 ChatGPT Work。她没写一行代码，两边都在第一次就做出了可交互的面板。整个过程不涉及银行或购物账户权限，所有数据都由她手动输入。\n\n提示词里最有用的一句是**不许编造实时价格**。Claude 的处理是放入标明 EXAMPLE 的示例数据，顶部横幅说明价格是虚构的。ChatGPT 理解得更死板，干脆从零开始。\n\n要注意的错误是：同一商品在多家店的报价，会被重复计入预算。普通人照着做，要**先用几条假数据核对总数**，再把真实的购物清单交给它。这个工具的作用主要是帮你守住预算，不会替你盯着降价。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "I asked ChatGPT and Claude to build me a Cyber Monday deal tracker — and there’s a clear winner",
+          "url": "https://www.tomsguide.com/ai/i-asked-chatgpt-and-claude-to-build-me-a-cyber-monday-deal-tracker-and-theres-a-clear-winner"
+        }
+      ],
+      "region": "US",
+      "id": "2026-11-29-04",
+      "issueDate": "2026-11-29",
+      "issueNumber": 51
+    },
+    {
+      "candidateIds": [
         "c7"
       ],
       "category": "life",

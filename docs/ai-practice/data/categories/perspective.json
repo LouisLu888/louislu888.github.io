@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c28"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-11-29",
+      "headline": "Snowflake 代码产出翻倍后，测试和审查跟不上了",
+      "oneLiner": "Snowflake 工程负责人 Vivek Raghunathan 说，AI 让团队的代码产出翻了一倍多，测试和审查成了新瓶颈。",
+      "who": "Vivek Raghunathan，带领 Snowflake 2500 人的工程团队，在 Peter Yang 的播客 Behind the Craft 上受访。",
+      "how": "他让团队自由挑选 AI 工具，任由一段时间的混乱。他说现在最好的工程师主要在搭「软件工厂」，让 AI 去写代码。他还主张先交付 skills，再做 UI。",
+      "result": "他说团队的代码产出翻了一倍多，同行公司的测试系统已经快撑不住了。节目里他还演示了自己怎么用 agent 安排一天的工作。",
+      "tryThis": "评估 AI 提效时，把测试和代码审查的工作量一起算进去。代码产出翻倍之前，先想清楚谁来验收。",
+      "caveat": "这是 2500 人工程团队的经验。小团队代码量小，审查压力不同，不一定会遇到同样的瓶颈。",
+      "body": "在 [Behind the Craft 这一期](https://podcasters.spotify.com/pod/show/peter-yang42/episodes/Inside-Snowflakes-2-500-Engineer-AI-Software-Factory--Vivek-Raghunathan-e3qihub)里，Vivek 讲了 AI 进入大型工程团队后的变化。代码产出翻了一倍多，听起来是好事，但这些代码都要有人测试、有人审查。他说同行的测试系统已经「快撑不住了」。\n\n他还提到，**决策要下放给一线**，PM、设计和工程的边界正在变模糊。对在大厂的读者来说，AI 写得越快，测试、审查和验收就越成为瓶颈，懂得搭建这套检查流程的人会越来越重要。",
+      "sources": [
+        {
+          "label": "Behind the Craft (Peter Yang)",
+          "title": "Inside Snowflake’s 2,500-Engineer AI Software Factory | Vivek Raghunathan",
+          "url": "https://podcasters.spotify.com/pod/show/peter-yang42/episodes/Inside-Snowflakes-2-500-Engineer-AI-Software-Factory--Vivek-Raghunathan-e3qihub"
+        }
+      ],
+      "region": "US",
+      "id": "2026-11-29-05",
+      "issueDate": "2026-11-29",
+      "issueNumber": 51
+    },
+    {
+      "candidateIds": [
         "c20"
       ],
       "category": "perspective",
