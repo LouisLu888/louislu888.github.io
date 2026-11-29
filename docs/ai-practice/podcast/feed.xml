@@ -14,6 +14,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>2026-11-29 · 动画渲染从 30 小时缩到 54 分钟，竞品贵一倍为何客户还更多</title>
+      <link>https://www.jiabinlu.com/ai-practice/d/2026-11-29/</link>
+      <description>Claude Code 在 Blender 里做动画短片，4K 渲染不到一小时；让模型写代码画图，海报上每个元素都能单独改；竞品贵一倍客户还更多，ZenMaid 涨价后几乎没人走；一段提示词，让 AI 做出黑五比价和预算追踪器；Snowflake 代码产出翻倍后，测试和审查跟不上了（本集语音由 AI 合成）</description>
+      <content:encoded><![CDATA[<p><a href="https://www.jiabinlu.com/ai-practice/d/2026-11-29/">图文版</a> · 本集口播稿与语音由 AI 生成合成</p><p>00:00 Claude Code 在 Blender 里做动画短片，4K 渲染不到一小时<br>02:33 让模型写代码画图，海报上每个元素都能单独改<br>04:20 竞品贵一倍客户还更多，ZenMaid 涨价后几乎没人走<br>06:07 一段提示词，让 AI 做出黑五比价和预算追踪器<br>07:28 Snowflake 代码产出翻倍后，测试和审查跟不上了<br>08:29 今天可以做的一件事</p><p><b>Claude Code 在 Blender 里做动画短片，4K 渲染不到一小时</b><br><a href="https://www.youtube.com/watch?v=96dhYm4z89Y">Riley Brown</a></p><p><b>让模型写代码画图，海报上每个元素都能单独改</b><br><a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/">Simon Willison</a> · <a href="https://x.com/swyx/status/2126892227586863557">Follow Builders (X)</a></p><p><b>竞品贵一倍客户还更多，ZenMaid 涨价后几乎没人走</b><br><a href="https://smartbearlive.transistor.fm/16">Smart Bear Live</a></p><p><b>一段提示词，让 AI 做出黑五比价和预算追踪器</b><br><a href="https://www.tomsguide.com/ai/i-asked-chatgpt-and-claude-to-build-me-a-cyber-monday-deal-tracker-and-theres-a-clear-winner">Tom's Guide · AI</a></p><p><b>Snowflake 代码产出翻倍后，测试和审查跟不上了</b><br><a href="https://podcasters.spotify.com/pod/show/peter-yang42/episodes/Inside-Snowflakes-2-500-Engineer-AI-Software-Factory--Vivek-Raghunathan-e3qihub">Behind the Craft (Peter Yang)</a></p>]]></content:encoded>
+      <enclosure url="https://audio.jiabinlu.com/ai-practice-2026-11-29.mp3" length="3342332" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-practice-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 22:45:14 GMT</pubDate>
+      <itunes:duration>00:09:17</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-11-28 · 一个月入 8.4 万美元的 App 怎么管创作者，让 AI 先当自己插件的第一个用户</title>
       <link>https://www.jiabinlu.com/ai-practice/d/2026-11-28/</link>
       <description>吉他音色 App 月入 8.4 万美元，几乎全靠 UGC；让 Claude 先替你用一遍自己设计的接口；Claude 被指搞砸 ML 实验，一个技能文件基本解决；Aaron Levie：多数公司会卡在第一批 AI 用例上；Ryo Lu：从“我在驾驶”到“我在旁观”（本集语音由 AI 合成）</description>

@@ -1,5 +1,98 @@
 [
   {
+    "date": "2026-11-29",
+    "title": "动画渲染从 30 小时缩到 54 分钟，竞品贵一倍为何客户还更多",
+    "summary": "Claude Code 在 Blender 里做动画短片，4K 渲染不到一小时；让模型写代码画图，海报上每个元素都能单独改；竞品贵一倍客户还更多，ZenMaid 涨价后几乎没人走；一段提示词，让 AI 做出黑五比价和预算追踪器；Snowflake 代码产出翻倍后，测试和审查跟不上了",
+    "link": "https://www.jiabinlu.com/ai-practice/d/2026-11-29/",
+    "items": [
+      {
+        "headline": "Claude Code 在 Blender 里做动画短片，4K 渲染不到一小时",
+        "sources": [
+          {
+            "label": "Riley Brown",
+            "title": "Claude + Blender Made a 4K Movie (No GPU Needed)",
+            "url": "https://www.youtube.com/watch?v=96dhYm4z89Y"
+          }
+        ]
+      },
+      {
+        "headline": "让模型写代码画图，海报上每个元素都能单独改",
+        "sources": [
+          {
+            "label": "Simon Willison",
+            "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+            "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+          },
+          {
+            "label": "Follow Builders (X)",
+            "title": "Swyx: mildly disagree in that ive been finding imagegen models more \"creative\" and \"ae",
+            "url": "https://x.com/swyx/status/2126892227586863557"
+          }
+        ]
+      },
+      {
+        "headline": "竞品贵一倍客户还更多，ZenMaid 涨价后几乎没人走",
+        "sources": [
+          {
+            "label": "Smart Bear Live",
+            "title": "E16 w/ Mark Abbott: His competitor charges double and still has more customers",
+            "url": "https://smartbearlive.transistor.fm/16"
+          }
+        ]
+      },
+      {
+        "headline": "一段提示词，让 AI 做出黑五比价和预算追踪器",
+        "sources": [
+          {
+            "label": "Tom's Guide · AI",
+            "title": "I asked ChatGPT and Claude to build me a Cyber Monday deal tracker — and there’s a clear winner",
+            "url": "https://www.tomsguide.com/ai/i-asked-chatgpt-and-claude-to-build-me-a-cyber-monday-deal-tracker-and-theres-a-clear-winner"
+          }
+        ]
+      },
+      {
+        "headline": "Snowflake 代码产出翻倍后，测试和审查跟不上了",
+        "sources": [
+          {
+            "label": "Behind the Craft (Peter Yang)",
+            "title": "Inside Snowflake’s 2,500-Engineer AI Software Factory | Vivek Raghunathan",
+            "url": "https://podcasters.spotify.com/pod/show/peter-yang42/episodes/Inside-Snowflakes-2-500-Engineer-AI-Software-Factory--Vivek-Raghunathan-e3qihub"
+          }
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "start": 0,
+        "title": "Claude Code 在 Blender 里做动画短片，4K 渲染不到一小时"
+      },
+      {
+        "start": 153,
+        "title": "让模型写代码画图，海报上每个元素都能单独改"
+      },
+      {
+        "start": 260,
+        "title": "竞品贵一倍客户还更多，ZenMaid 涨价后几乎没人走"
+      },
+      {
+        "start": 367,
+        "title": "一段提示词，让 AI 做出黑五比价和预算追踪器"
+      },
+      {
+        "start": 448,
+        "title": "Snowflake 代码产出翻倍后，测试和审查跟不上了"
+      },
+      {
+        "start": 509,
+        "title": "今天可以做的一件事"
+      }
+    ],
+    "duration": 557,
+    "audioUrl": "https://audio.jiabinlu.com/ai-practice-2026-11-29.mp3",
+    "audioBytes": 3342332,
+    "publishedAt": "2026-11-29T22:45:14.874Z"
+  },
+  {
     "date": "2026-11-28",
     "title": "一个月入 8.4 万美元的 App 怎么管创作者，让 AI 先当自己插件的第一个用户",
     "summary": "吉他音色 App 月入 8.4 万美元，几乎全靠 UGC；让 Claude 先替你用一遍自己设计的接口；Claude 被指搞砸 ML 实验，一个技能文件基本解决；Aaron Levie：多数公司会卡在第一批 AI 用例上；Ryo Lu：从“我在驾驶”到“我在旁观”",
