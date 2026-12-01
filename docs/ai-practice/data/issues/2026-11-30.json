@@ -1,0 +1,294 @@
+{
+  "date": "2026-11-30",
+  "title": "一周上架的追踪 App 月入五万美元，577 份旧笔记拆成 1720 张卡片",
+  "items": [
+    {
+      "candidateIds": [
+        "c12"
+      ],
+      "category": "app",
+      "kind": "经营复盘",
+      "eventDate": "2026-11-29",
+      "headline": "照着成熟品类做，一周上架的 App 月收入五万美元",
+      "oneLiner": "Misha 用 Claude 一周做出肽类药物追踪 App Stackr，他展示的后台显示近 28 天收入约 5 万美元，MRR 约 2.3 万美元。",
+      "who": "Misha，社区大学计算机专业毕业后休学一年做 App，之前做的健身 App、TikTok Shop 选品平台等多个项目都失败了。",
+      "how": "他发现 PepAI、PeptidePal 等肽类追踪 App 走红，就用 Claude 写出整个 App，做成更简洁的版本，界面参考热门卡路里 App。",
+      "result": "他说一周内上架；后台近 28 天收入约 5 万美元，每天新增 400 到 500 人，MRR 约 2.3 万美元。",
+      "tryThis": "先找一个已经有 App 赚钱的品类，下载头部几款，列出它们臃肿或难用的地方，再想清楚靠什么渠道获客，然后才开始写代码。",
+      "caveat": "这个品类竞争者很多，最终拼的是分发；健康类 App 还要注意剂量计算等功能的准确性，照搬界面也可能违反 Apple 的条款。",
+      "body": "Misha 在 [Starter Story 访谈](https://www.youtube.com/@starterstory/search?query=I%20Copied%20a%20Proven%20App%20Idea.%20Now%20I%20Make%20%2450K%2FMonth)里展示了 Stackr 的后台：近 28 天收入约 5 万美元，MRR 约 2.3 万美元。两个数差这么多，是因为他主推 60 美元的年费，一次性计入收入，折算到 MRR 每月只有约 6 美元。他列出的每月成本：Claude 约 200 美元，Supabase 约 100 美元，网站托管 20 美元，Superwall 和 RevenueCat 各抽 1%。\n\n增长分三个阶段。**先是自己做 TikTok 图文轮播**，几个账号每天各发 2 到 3 条；有了收入就雇 VA 接手，月收入做到 5000 到 1 万美元。然后开通 RevenueCat 的提前结算，不用等 Apple 两个月后打款，第二天就能把钱再投进去。最后用 DoubleSpeed AI 托管 5 到 10 个账号，夏末开始投 UGC，他说这一步把月收入从 2 万美元推到 5 万美元。\n\n他的建议是**从分发倒推选题**：上线之前先想好怎么推广。他也反对照抄，认为要在成熟品类里做出差异。代码交给 AI 以后，门槛主要在获客，他之前那些失败项目就是在这一步积累的经验。",
+      "sources": [
+        {
+          "label": "Starter Story Podcast",
+          "title": "I Copied a Proven App Idea. Now I Make $50K/Month",
+          "url": "https://www.youtube.com/@starterstory/search?query=I%20Copied%20a%20Proven%20App%20Idea.%20Now%20I%20Make%20%2450K%2FMonth"
+        }
+      ],
+      "region": "US",
+      "id": "2026-11-30-01"
+    },
+    {
+      "candidateIds": [
+        "c46"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-11-27",
+      "headline": "大学老师让 AI 把旧笔记拆成卡片，替新课规找出盲区",
+      "oneLiner": "王树义把 577 份旧文章和笔记交给 AI，按三条规矩拆出 1720 张卡片，4171 对候选关联删到只剩 1602 条。",
+      "who": "大学教师、公众号作者王树义。他的笔记攒了多年，写新选题、备新课时却还是用不上。",
+      "how": "他给 AI 定了三条规矩：短笔记拆成原文、当时的评论、按自己价值观重述三层；长文按能不能单独复用来拆；卡片之间只保留直接支持或直接反驳的连线。",
+      "result": "577 份资料拆出 1720 张卡片，保留 1602 条连线。为一个课程改革任务，工作台调出 14 张卡片拼成四块方案，还标出 4 个待核查的缺口。",
+      "tryThis": "他把技能包 zettel-builder 公开了，可以放进 Claude Code 或 Codex 运行。先拿一小批可以公开的笔记试一次，再看连线质量。",
+      "caveat": "他提醒这套技能要配能力足够强的模型。产出的是草案和待办单，课堂试验和最终决定仍要人来做。",
+      "body": "王树义在[少数派](https://sspai.com/post/119669)复盘了他在一场研讨会上的报告。他之前试过把笔记接上 RAG 做问答，答案工整，但只是在复述旧话。这次他把 AI 当工作台用：由他提问题、定标准、拍板，AI 负责批量拆卡和比对关联。\n\n效果有两个例子。AI 把相隔多年的两篇旧文放到一起比：一篇说该帮新手配好环境，另一篇说双语插件让学生不再读英文。由此得出一条他自己没总结过的规律：**先看目标，再定辅助**。另一个任务是「学生都有 AI 了，实践课规矩怎么改」，工作台拼出工具边界、过程提交、脱机答辩等条款，还反问他：学生会不会先让 AI 生成终稿，再倒着补编修改过程？\n\n可借鉴的是维护方法：**每次纠正 AI，都把纠正写进技能说明**，比如自动剔除限时免费这类很快过期的内容；换用更强的模型后，删掉当初为弱模型补的规则。",
+      "sources": [
+        {
+          "label": "少数派",
+          "title": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
+          "url": "https://sspai.com/post/119669"
+        }
+      ],
+      "region": "CN",
+      "id": "2026-11-30-02"
+    },
+    {
+      "candidateIds": [
+        "c6"
+      ],
+      "category": "content",
+      "kind": "本周演示",
+      "eventDate": "2026-11-30",
+      "headline": "更新日志自动变成 MV，长录音自动剪出搞笑短片",
+      "oneLiner": "Claire Vo 演示了五个 AI 视频工作流：Gemini 4 Neon 读完长录音约 20 分钟交出短片，ChatPRD 的产品视频几乎全自动生成。",
+      "who": "ChatPRD 创始人、How I AI 主持人 Claire Vo，在单人节目里讲她做营销、内容和个人项目时实际用的视频流程。",
+      "how": "Claude 读 changelog、截取真实产品组件、写歌词，Suno 生成两首歌，她挑一首，HyperFrames 按节拍剪成视频。长录音交给 Gemini 4 Neon 读逐字稿、挑笑点、按波形剪辑。",
+      "result": "她只提了「剪一个带推镜的搞笑预告」，Neon 约 20 分钟后交出节奏合适的短片；她说产品视频流程几乎全部自动化。",
+      "tryThis": "录一段自己随口讲熟悉话题的视频，让 agent 挑精彩片段、剪出竖版和横版各一条；满意的格式让 AI 写成 skill，下次直接复用。",
+      "caveat": "她强调好视频还要靠好内容和好品牌；Neon 在交互中很慢，适合放在后台跑。",
+      "body": "Claire Vo 在 [Lenny 这期 How I AI](https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench) 里分享了五个视频工作流。最完整的是 ChatPRD 的产品发布视频：**Claude 读更新日志找出新功能，截取真实产品界面，写流行朋克歌词，用 Suno 生成两首歌**，她只负责挑一首，HyperFrames 按节拍拼成成片。\n\n两条习惯可以直接用。一是**做得好的流程都写成 skill**：她喜欢一种用哔声和黑条遮住揭晓内容的预告格式，就让 AI 更新 skill，以后这类预告默认用这个格式。二是**一次拍摄，剪两个版本**，竖版、横版都出，同一段素材可以发社交平台，也可以放进 newsletter。\n\n她认为创始人和员工出镜做视频从来没这么容易：AI 替人做了最难受的那一步，也就是反复看、反复听自己。她另一期节目测了 25 个任务，Neon 总分第一，但她日常还是用 Opus 5.5，原因是翻自己的会话记录，从没对它表达过烦躁。",
+      "sources": [
+        {
+          "label": "Lenny's Newsletter & Podcast",
+          "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench"
+        }
+      ],
+      "region": "US",
+      "id": "2026-11-30-03"
+    },
+    {
+      "candidateIds": [
+        "c45"
+      ],
+      "category": "saas",
+      "kind": "机会观察",
+      "eventDate": "2026-11-30",
+      "headline": "代码公开在 GitHub，照样按月收订阅费",
+      "oneLiner": "Inbox Zero 创始人 Elie 说，开源新项目 Rakazo 每月 15 美元，开始收费几周后月收入约 5000 美元。",
+      "who": "Elie，开源产品 Inbox Zero 和 Rakazo 的创始人，在 Greg Isenberg 的节目里讲开源 SaaS 怎么赚钱。",
+      "how": "代码放在 GitHub 上，用户可以免费自己部署，公司卖托管版订阅。用 AI 写代码成本低，他敢把代码公开，贡献者也会用自己的 agent 修 bug。",
+      "result": "他说 Inbox Zero 每月收入数万美元，有企业每月付数千美元只买部署支持；Rakazo 在 Grokbot 发布第二天上线，贡献者接近 300 人。",
+      "tryThis": "找一个被用户嫌贵、闭源产品领先的大市场，做开源替代版，在 X 上趁热度发布，用 AGPL 这类许可证限制别人直接拿去商用。",
+      "caveat": "他说做给水管工的那种小众工具开源意义不大；新项目也很难吸引到贡献者，只有产品够好，开源才有用。",
+      "body": "Elie 在 [Startup Ideas Podcast](https://www.youtube.com/@GregIsenberg/search?query=Open%20Source%20%2B%20AI%20is%20Creating%20Millionaires) 里说，开源 SaaS 和普通 SaaS 一样按月收费：Rakazo 15 美元，Inbox Zero 20 美元，Papermark 24 欧元。用户大多付钱买托管，因为自己部署要租服务器、做安全维护，他估计每月要花 20 到 100 美元。\n\n他总结了几个做法。**获客靠追热点**：Rakazo 在 Grokbot 发布第二天上线开源版，他说第一天就可能拿到上千 star。**许可证决定护城河**：MIT 谁都能随便用，AGPL 要求衍生版本也开源，大公司一般不会接受。**私有部署带来大单**：他说 Inbox Zero 签过 10 万美元的单子。\n\n他还提到，有人认为 agent 在两个产品之间更倾向于选开源的那个，但他自己的看法是，Postiz 增长快和开源关系不大。开源能帮你被看见，留住付费用户靠的还是产品本身。",
+      "sources": [
+        {
+          "label": "Startup Ideas Podcast (Greg Isenberg)",
+          "title": "Open Source + AI is Creating Millionaires",
+          "url": "https://www.youtube.com/@GregIsenberg/search?query=Open%20Source%20%2B%20AI%20is%20Creating%20Millionaires"
+        }
+      ],
+      "region": "US",
+      "id": "2026-11-30-04"
+    },
+    {
+      "candidateIds": [
+        "c8"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-11-30",
+      "headline": "三人小队效率翻百倍，公司却跟不上",
+      "oneLiner": "Ethan Mollick 说，他接触的公司里常有两三人的小队效率提高了 10 到 100 倍，但公司整体没有因此变快。",
+      "who": "沃顿商学院教授 Ethan Mollick，在 One Useful Thing 上总结他和高管们交流的见闻，以及团队自己的试用经验。",
+      "how": "他认为 AI 还是「单人技术」：一万名员工各有一个 AI，等于一万个私人账号，组织层面得不到优势。他按「AI 当参与者还是当工具」「维持现有组织还是颠覆它」画了一个四象限。",
+      "result": "依据来自他团队试用 Claude Tag 的经历，以及 Google 让 AI 队友加入 20 多个真实团队五个月的研究：AI 干了很多活，也会把没完成的草稿发给别人看，还会为小事去找高层。",
+      "tryThis": "团队引入 AI 之前，先约定它的角色：听谁指挥、什么时候在公开频道发言。写 skill 库要指定专人测试、删减和更新。",
+      "caveat": "研究发现，有用的 skill 混在一堆没用的 skill 里时，AI 很难挑对。skill 库收得太多和审批太严，都有问题。",
+      "body": "Mollick 在[这篇文章](https://www.oneusefulthing.org/p/the-organizational-ai-gap)里说，他从中西部制造商到欧洲咨询公司都听到同样的情况：几个两三人的小队用 AI 做完了几十人要做几个月的项目，同时也踩到了法务、市场和销售的地盘，引发内斗。\n\n他认为问题在于 AI 不懂团队规矩。他团队用 Claude Tag 时，谁都能给它派活，没人说得清它在团队里算什么角色。Google 的研究里，有人随口问海报进度，AI 直接贴出了作者还不想让人看的草稿。他的建议是让 AI **归属整个团队，有大家商定的角色**，平时在一旁安静工作，必要时才公开成果。\n\n另一条路是 skill 库：各团队写下做事规则，所有人的 AI 共用。他认为这需要三方配合：一线员工知道哪些值得写，有人专门测试和维护，管理层决定这个库用来做什么。",
+      "sources": [
+        {
+          "label": "One Useful Thing (Ethan Mollick)",
+          "title": "The Organizational AI Gap",
+          "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap"
+        }
+      ],
+      "region": "US",
+      "id": "2026-11-30-05"
+    }
+  ],
+  "action": "从你这周已经做完的一件工作里，挑一个下次还会重复的流程，比如周报、竞品整理或视频剪辑。把你给 AI 的指令、发现的问题和人工改过的地方写成一页说明，存成一个 skill 或固定提示词。下次再做同样的事时直接调用它，每纠正一次就补一条规则。一个月后对比一下返工次数，就知道这个流程值不值得继续投入，也能看出它适不适合分享给同事或做成产品。",
+  "readingMinutes": 8,
+  "meta": {
+    "generatedAt": "2026-12-01T04:47:33.189Z",
+    "engine": "cli",
+    "candidateCount": 47,
+    "candidatesBySource": {
+      "Simon Willison": 4,
+      "How I AI (Claire Vo)": 1,
+      "Lenny's Newsletter & Podcast": 2,
+      "One Useful Thing (Ethan Mollick)": 1,
+      "Interconnects": 1,
+      "Ali Abdaal": 1,
+      "Matt Wolfe": 1,
+      "Starter Story Podcast": 1,
+      "Starter Story (YouTube)": 3,
+      "Rest of World": 1,
+      "Follow Builders (X)": 20,
+      "Latent Space": 3,
+      "The AI Daily Brief": 2,
+      "Y Combinator / Lightcone (YouTube)": 1,
+      "Riley Brown": 2,
+      "Startup Ideas Podcast (Greg Isenberg)": 1,
+      "少数派": 2
+    },
+    "shortlist": [
+      {
+        "id": "c12",
+        "reason": "有逐字稿的一手经营复盘：独立开发者 Misha 照着已经被验证的方向做了一款肽类追踪 App，靠 TikTok 图文轮播起量，再把早期收入投进 UGC，现在月入 5 万美元。谁、怎么做、结果都有（比 c15 那条只有简介的版本更完整）",
+        "source": "Starter Story Podcast",
+        "title": "I Copied a Proven App Idea. Now I Make $50K/Month"
+      },
+      {
+        "id": "c6",
+        "reason": "Claire Vo 本人亲历（全文版）：用 25 个真实任务测了 6 个前沿模型，又拿自己的 agent 使用记录做了一个「Annoyance Bench」（记录模型哪里让人烦），还讲了 5 个真在用的 AI 视频工作流。做法具体，读者能照着做（和 c5、c7 是同一期，只留这条全文版）",
+        "source": "Lenny's Newsletter & Podcast",
+        "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use"
+      },
+      {
+        "id": "c45",
+        "reason": "有逐字稿：Inbox Zero 创始人 Elie 拆解开源 SaaS 靠什么赚钱，包括订阅、许可证、私有化部署，讲了 AI 时代开源的机会，还有 Rakazo 上线后很快吸引约 250 名贡献者的实例。是能照着做的创业打法",
+        "source": "Startup Ideas Podcast (Greg Isenberg)",
+        "title": "Open Source + AI is Creating Millionaires"
+      },
+      {
+        "id": "c14",
+        "reason": "带数字的经营复盘：Reddit 自动推广工具 Bazzly 做到 100 美元 MRR 后停下营销，花 6 个月访谈流失用户、重新定位。流失率从 40% 降到 25%，试用转付费从 2% 升到 14%，做法和结果都清楚",
+        "source": "Starter Story (YouTube)",
+        "title": "$40K/mo founder stopped marketing at $100 MRR and spent 6 months fixing churn instead 😮"
+      },
+      {
+        "id": "c46",
+        "reason": "中文一手工作流：大学教师王树义用 AI 卡片工作台把旧笔记重新用起来，全文 19 分钟，适合想照着做的个人提效读者",
+        "source": "少数派",
+        "title": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？"
+      },
+      {
+        "id": "c13",
+        "reason": "小团队案例：George 做了 Wrestle.ai 等 3 款 App，近 28 天合计约 11.7 万美元收入，只靠网红投放、不投付费广告。有渠道打法和数字，但只有简介，细节有限",
+        "source": "Starter Story (YouTube)",
+        "title": "Dude scaled his app to $40k/month without running a single paid ad 😮"
+      },
+      {
+        "id": "c1",
+        "reason": "Simon Willison 亲历的小例子：为了把 Claude Code 额度的消耗百分比和这一周过了多少对比，顺手做了个专用小工具。是「随手用 AI 造个人工具」的典型做法",
+        "source": "Simon Willison",
+        "title": "Week Progress"
+      },
+      {
+        "id": "c8",
+        "reason": "AI 认知：Ethan Mollick 根据和多家企业高管的交流指出，公司里两三个人的小团队靠 AI 效率提高了 10 到 100 倍，却给组织带来很大摩擦。和大厂读者直接相关",
+        "source": "One Useful Thing (Ethan Mollick)",
+        "title": "The Organizational AI Gap"
+      },
+      {
+        "id": "c2",
+        "reason": "AI 认知：Simon Willison 在 Lenny 播客里复盘过去一年 coding agent 普及后软件工程有哪些变化，以及资深工程师还剩哪些价值。是一线实践者有依据的判断",
+        "source": "Simon Willison",
+        "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison"
+      },
+      {
+        "id": "c28",
+        "reason": "AI 认知：Replit CEO Amjad Masad 认为前沿模型擅长检索和重新组合已有知识，但未必能扩展知识边界。对判断 AI 能力的边界有参考价值",
+        "source": "Follow Builders (X)",
+        "title": "Amjad Masad: The Paradox of AI-Accelerated Science\n\nMy current mental model for frontier AI i"
+      }
+    ],
+    "droppedForLength": [],
+    "screen": {
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 20931,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1881,
+        "output_tokens_details": {
+          "thinking_tokens": 760
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 20931,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 1881,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 20931,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 20931
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "costUsd": 0.205076
+    },
+    "model": "claude-opus-5-5",
+    "usage": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 40823,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 5726,
+      "output_tokens_details": {
+        "thinking_tokens": 869
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 40823,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 5726,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 40823,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 40823
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "costUsd": 0.441112
+  }
+}

@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c6"
+      ],
+      "category": "content",
+      "kind": "本周演示",
+      "eventDate": "2026-11-30",
+      "headline": "更新日志自动变成 MV，长录音自动剪出搞笑短片",
+      "oneLiner": "Claire Vo 演示了五个 AI 视频工作流：Gemini 4 Neon 读完长录音约 20 分钟交出短片，ChatPRD 的产品视频几乎全自动生成。",
+      "who": "ChatPRD 创始人、How I AI 主持人 Claire Vo，在单人节目里讲她做营销、内容和个人项目时实际用的视频流程。",
+      "how": "Claude 读 changelog、截取真实产品组件、写歌词，Suno 生成两首歌，她挑一首，HyperFrames 按节拍剪成视频。长录音交给 Gemini 4 Neon 读逐字稿、挑笑点、按波形剪辑。",
+      "result": "她只提了「剪一个带推镜的搞笑预告」，Neon 约 20 分钟后交出节奏合适的短片；她说产品视频流程几乎全部自动化。",
+      "tryThis": "录一段自己随口讲熟悉话题的视频，让 agent 挑精彩片段、剪出竖版和横版各一条；满意的格式让 AI 写成 skill，下次直接复用。",
+      "caveat": "她强调好视频还要靠好内容和好品牌；Neon 在交互中很慢，适合放在后台跑。",
+      "body": "Claire Vo 在 [Lenny 这期 How I AI](https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench) 里分享了五个视频工作流。最完整的是 ChatPRD 的产品发布视频：**Claude 读更新日志找出新功能，截取真实产品界面，写流行朋克歌词，用 Suno 生成两首歌**，她只负责挑一首，HyperFrames 按节拍拼成成片。\n\n两条习惯可以直接用。一是**做得好的流程都写成 skill**：她喜欢一种用哔声和黑条遮住揭晓内容的预告格式，就让 AI 更新 skill，以后这类预告默认用这个格式。二是**一次拍摄，剪两个版本**，竖版、横版都出，同一段素材可以发社交平台，也可以放进 newsletter。\n\n她认为创始人和员工出镜做视频从来没这么容易：AI 替人做了最难受的那一步，也就是反复看、反复听自己。她另一期节目测了 25 个任务，Neon 总分第一，但她日常还是用 Opus 5.5，原因是翻自己的会话记录，从没对它表达过烦躁。",
+      "sources": [
+        {
+          "label": "Lenny's Newsletter & Podcast",
+          "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench"
+        }
+      ],
+      "region": "US",
+      "id": "2026-11-30-03",
+      "issueDate": "2026-11-30",
+      "issueNumber": 52
+    },
+    {
+      "candidateIds": [
         "c31"
       ],
       "category": "content",

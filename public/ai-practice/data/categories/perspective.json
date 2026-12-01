@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c8"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-11-30",
+      "headline": "三人小队效率翻百倍，公司却跟不上",
+      "oneLiner": "Ethan Mollick 说，他接触的公司里常有两三人的小队效率提高了 10 到 100 倍，但公司整体没有因此变快。",
+      "who": "沃顿商学院教授 Ethan Mollick，在 One Useful Thing 上总结他和高管们交流的见闻，以及团队自己的试用经验。",
+      "how": "他认为 AI 还是「单人技术」：一万名员工各有一个 AI，等于一万个私人账号，组织层面得不到优势。他按「AI 当参与者还是当工具」「维持现有组织还是颠覆它」画了一个四象限。",
+      "result": "依据来自他团队试用 Claude Tag 的经历，以及 Google 让 AI 队友加入 20 多个真实团队五个月的研究：AI 干了很多活，也会把没完成的草稿发给别人看，还会为小事去找高层。",
+      "tryThis": "团队引入 AI 之前，先约定它的角色：听谁指挥、什么时候在公开频道发言。写 skill 库要指定专人测试、删减和更新。",
+      "caveat": "研究发现，有用的 skill 混在一堆没用的 skill 里时，AI 很难挑对。skill 库收得太多和审批太严，都有问题。",
+      "body": "Mollick 在[这篇文章](https://www.oneusefulthing.org/p/the-organizational-ai-gap)里说，他从中西部制造商到欧洲咨询公司都听到同样的情况：几个两三人的小队用 AI 做完了几十人要做几个月的项目，同时也踩到了法务、市场和销售的地盘，引发内斗。\n\n他认为问题在于 AI 不懂团队规矩。他团队用 Claude Tag 时，谁都能给它派活，没人说得清它在团队里算什么角色。Google 的研究里，有人随口问海报进度，AI 直接贴出了作者还不想让人看的草稿。他的建议是让 AI **归属整个团队，有大家商定的角色**，平时在一旁安静工作，必要时才公开成果。\n\n另一条路是 skill 库：各团队写下做事规则，所有人的 AI 共用。他认为这需要三方配合：一线员工知道哪些值得写，有人专门测试和维护，管理层决定这个库用来做什么。",
+      "sources": [
+        {
+          "label": "One Useful Thing (Ethan Mollick)",
+          "title": "The Organizational AI Gap",
+          "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap"
+        }
+      ],
+      "region": "US",
+      "id": "2026-11-30-05",
+      "issueDate": "2026-11-30",
+      "issueNumber": 52
+    },
+    {
+      "candidateIds": [
         "c28"
       ],
       "category": "perspective",

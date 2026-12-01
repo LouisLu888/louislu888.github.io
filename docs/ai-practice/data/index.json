@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-29T14:44:50.130Z",
+  "updatedAt": "2026-12-01T04:47:36.020Z",
   "categories": [
     {
       "id": "perspective",
       "name": "AI 认知",
       "en": "Perspectives on AI",
       "desc": "方法论与世界观：一线的人怎么看 AI 的能力边界和走向，人该怎么和 AI 一起工作",
-      "count": 56
+      "count": 57
     },
     {
       "id": "consulting",
@@ -20,28 +20,28 @@
       "name": "内容创作",
       "en": "AI content creation",
       "desc": "用 AI 辅助研究与制作，积累受众，获得广告、赞助和相关收入",
-      "count": 16
+      "count": 17
     },
     {
       "id": "saas",
       "name": "Micro SaaS",
       "en": "AI micro SaaS",
       "desc": "窄需求、首批客户、定价、模型成本、续费、利润与维护",
-      "count": 25
+      "count": 26
     },
     {
       "id": "app",
       "name": "AI App",
       "en": "AI app",
       "desc": "消费者体验与分发：获客、商店、付费转化、退款和留存",
-      "count": 31
+      "count": 32
     },
     {
       "id": "productivity",
       "name": "工作提效",
       "en": "AI at work",
       "desc": "真实工作场景里的步骤、输入与产物、人工检查和失败",
-      "count": 64
+      "count": 65
     },
     {
       "id": "life",
@@ -52,6 +52,44 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-11-30",
+      "number": 52,
+      "title": "一周上架的追踪 App 月入五万美元，577 份旧笔记拆成 1720 张卡片",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 8,
+      "itemCount": 5,
+      "categoryCounts": {
+        "app": 1,
+        "productivity": 1,
+        "content": 1,
+        "saas": 1,
+        "perspective": 1
+      },
+      "headlines": [
+        {
+          "category": "app",
+          "headline": "照着成熟品类做，一周上架的 App 月收入五万美元"
+        },
+        {
+          "category": "productivity",
+          "headline": "大学老师让 AI 把旧笔记拆成卡片，替新课规找出盲区"
+        },
+        {
+          "category": "content",
+          "headline": "更新日志自动变成 MV，长录音自动剪出搞笑短片"
+        },
+        {
+          "category": "saas",
+          "headline": "代码公开在 GitHub，照样按月收订阅费"
+        },
+        {
+          "category": "perspective",
+          "headline": "三人小队效率翻百倍，公司却跟不上"
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "number": 51,

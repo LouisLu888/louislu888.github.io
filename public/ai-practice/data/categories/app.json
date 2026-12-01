@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c12"
+      ],
+      "category": "app",
+      "kind": "经营复盘",
+      "eventDate": "2026-11-29",
+      "headline": "照着成熟品类做，一周上架的 App 月收入五万美元",
+      "oneLiner": "Misha 用 Claude 一周做出肽类药物追踪 App Stackr，他展示的后台显示近 28 天收入约 5 万美元，MRR 约 2.3 万美元。",
+      "who": "Misha，社区大学计算机专业毕业后休学一年做 App，之前做的健身 App、TikTok Shop 选品平台等多个项目都失败了。",
+      "how": "他发现 PepAI、PeptidePal 等肽类追踪 App 走红，就用 Claude 写出整个 App，做成更简洁的版本，界面参考热门卡路里 App。",
+      "result": "他说一周内上架；后台近 28 天收入约 5 万美元，每天新增 400 到 500 人，MRR 约 2.3 万美元。",
+      "tryThis": "先找一个已经有 App 赚钱的品类，下载头部几款，列出它们臃肿或难用的地方，再想清楚靠什么渠道获客，然后才开始写代码。",
+      "caveat": "这个品类竞争者很多，最终拼的是分发；健康类 App 还要注意剂量计算等功能的准确性，照搬界面也可能违反 Apple 的条款。",
+      "body": "Misha 在 [Starter Story 访谈](https://www.youtube.com/@starterstory/search?query=I%20Copied%20a%20Proven%20App%20Idea.%20Now%20I%20Make%20%2450K%2FMonth)里展示了 Stackr 的后台：近 28 天收入约 5 万美元，MRR 约 2.3 万美元。两个数差这么多，是因为他主推 60 美元的年费，一次性计入收入，折算到 MRR 每月只有约 6 美元。他列出的每月成本：Claude 约 200 美元，Supabase 约 100 美元，网站托管 20 美元，Superwall 和 RevenueCat 各抽 1%。\n\n增长分三个阶段。**先是自己做 TikTok 图文轮播**，几个账号每天各发 2 到 3 条；有了收入就雇 VA 接手，月收入做到 5000 到 1 万美元。然后开通 RevenueCat 的提前结算，不用等 Apple 两个月后打款，第二天就能把钱再投进去。最后用 DoubleSpeed AI 托管 5 到 10 个账号，夏末开始投 UGC，他说这一步把月收入从 2 万美元推到 5 万美元。\n\n他的建议是**从分发倒推选题**：上线之前先想好怎么推广。他也反对照抄，认为要在成熟品类里做出差异。代码交给 AI 以后，门槛主要在获客，他之前那些失败项目就是在这一步积累的经验。",
+      "sources": [
+        {
+          "label": "Starter Story Podcast",
+          "title": "I Copied a Proven App Idea. Now I Make $50K/Month",
+          "url": "https://www.youtube.com/@starterstory/search?query=I%20Copied%20a%20Proven%20App%20Idea.%20Now%20I%20Make%20%2450K%2FMonth"
+        }
+      ],
+      "region": "US",
+      "id": "2026-11-30-01",
+      "issueDate": "2026-11-30",
+      "issueNumber": 52
+    },
+    {
+      "candidateIds": [
         "c32"
       ],
       "category": "app",

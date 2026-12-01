@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c45"
+      ],
+      "category": "saas",
+      "kind": "机会观察",
+      "eventDate": "2026-11-30",
+      "headline": "代码公开在 GitHub，照样按月收订阅费",
+      "oneLiner": "Inbox Zero 创始人 Elie 说，开源新项目 Rakazo 每月 15 美元，开始收费几周后月收入约 5000 美元。",
+      "who": "Elie，开源产品 Inbox Zero 和 Rakazo 的创始人，在 Greg Isenberg 的节目里讲开源 SaaS 怎么赚钱。",
+      "how": "代码放在 GitHub 上，用户可以免费自己部署，公司卖托管版订阅。用 AI 写代码成本低，他敢把代码公开，贡献者也会用自己的 agent 修 bug。",
+      "result": "他说 Inbox Zero 每月收入数万美元，有企业每月付数千美元只买部署支持；Rakazo 在 Grokbot 发布第二天上线，贡献者接近 300 人。",
+      "tryThis": "找一个被用户嫌贵、闭源产品领先的大市场，做开源替代版，在 X 上趁热度发布，用 AGPL 这类许可证限制别人直接拿去商用。",
+      "caveat": "他说做给水管工的那种小众工具开源意义不大；新项目也很难吸引到贡献者，只有产品够好，开源才有用。",
+      "body": "Elie 在 [Startup Ideas Podcast](https://www.youtube.com/@GregIsenberg/search?query=Open%20Source%20%2B%20AI%20is%20Creating%20Millionaires) 里说，开源 SaaS 和普通 SaaS 一样按月收费：Rakazo 15 美元，Inbox Zero 20 美元，Papermark 24 欧元。用户大多付钱买托管，因为自己部署要租服务器、做安全维护，他估计每月要花 20 到 100 美元。\n\n他总结了几个做法。**获客靠追热点**：Rakazo 在 Grokbot 发布第二天上线开源版，他说第一天就可能拿到上千 star。**许可证决定护城河**：MIT 谁都能随便用，AGPL 要求衍生版本也开源，大公司一般不会接受。**私有部署带来大单**：他说 Inbox Zero 签过 10 万美元的单子。\n\n他还提到，有人认为 agent 在两个产品之间更倾向于选开源的那个，但他自己的看法是，Postiz 增长快和开源关系不大。开源能帮你被看见，留住付费用户靠的还是产品本身。",
+      "sources": [
+        {
+          "label": "Startup Ideas Podcast (Greg Isenberg)",
+          "title": "Open Source + AI is Creating Millionaires",
+          "url": "https://www.youtube.com/@GregIsenberg/search?query=Open%20Source%20%2B%20AI%20is%20Creating%20Millionaires"
+        }
+      ],
+      "region": "US",
+      "id": "2026-11-30-04",
+      "issueDate": "2026-11-30",
+      "issueNumber": 52
+    },
+    {
+      "candidateIds": [
         "c7"
       ],
       "category": "saas",
