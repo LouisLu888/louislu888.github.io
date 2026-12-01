@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-01",
+    "title": "本期暂停：今天的材料都太薄，写不出可照做的做法",
+    "summary": "",
+    "link": "https://www.jiabinlu.com/ai-practice/d/2026-12-01/",
+    "items": [],
+    "chapters": [
+      {
+        "start": 0,
+        "title": "今天可以做的一件事"
+      }
+    ],
+    "duration": 66,
+    "audioUrl": "https://audio.jiabinlu.com/ai-practice-2026-12-01.mp3",
+    "audioBytes": 397388,
+    "publishedAt": "2026-12-01T10:10:04.584Z"
+  },
+  {
     "date": "2026-11-29",
     "title": "动画渲染从 30 小时缩到 54 分钟，竞品贵一倍为何客户还更多",
     "summary": "Claude Code 在 Blender 里做动画短片，4K 渲染不到一小时；让模型写代码画图，海报上每个元素都能单独改；竞品贵一倍客户还更多，ZenMaid 涨价后几乎没人走；一段提示词，让 AI 做出黑五比价和预算追踪器；Snowflake 代码产出翻倍后，测试和审查跟不上了",
