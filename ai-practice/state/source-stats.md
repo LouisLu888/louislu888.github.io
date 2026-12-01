@@ -1,10 +1,10 @@
 # AI 实干派 · 来源命中率
 
-统计范围：51 期（不含样刊）。候选数和初筛数从有记录的 51 期开始累计。
+统计范围：52 期（不含样刊）。候选数和初筛数从有记录的 52 期开始累计。
 
 | 来源 | 栏目 | 候选 | 初筛入选 | 成稿 | 成稿率 | 最近成稿 |
 |---|---|---|---|---|---|---|
-| Follow Builders (X) | productivity | 1403 | 152 | 49 | 3% | 2026-11-29 |
+| Follow Builders (X) | productivity | 1425 | 158 | 49 | 3% | 2026-11-29 |
 | Simon Willison | productivity | 143 | 59 | 36 | 25% | 2026-11-29 |
 | Latent Space | perspective | 86 | 26 | 21 | 24% | 2026-11-28 |
 | Tom's Guide · AI | life | 50 | 23 | 14 | 28% | 2026-11-29 |
@@ -29,7 +29,7 @@
 | Matt Wolfe | content | 61 | 4 | 2 | 3% | 2026-11-08 |
 | Interconnects | productivity | 10 | 4 | 2 | 20% | 2026-10-31 |
 | Niche Pursuits | saas | 8 | 4 | 2 | 25% | 2026-11-18 |
-| Every (YouTube) | consulting | 80 | 3 | 2 | 3% | 2026-10-26 |
+| Every (YouTube) | consulting | 81 | 3 | 2 | 2% | 2026-10-26 |
 | 鸭哥 yage.ai | productivity | 3 | 2 | 2 | 67% | 2026-11-20 |
 | Unsupervised Learning (Redpoint) | perspective | 5 | 1 | 1 | 20% | 2026-11-05 |
 | Hamel Husain | consulting | 1 | 1 | 1 | 100% | 2026-10-20 |
@@ -38,7 +38,7 @@
 | NYT Personal Tech | life | 5 | 4 | 0 | 0% | - |
 | Rest of World | - | 21 | 3 | 0 | 0% | - |
 | Adam Lyttle | app | 7 | 3 | 0 | 0% | - |
-| Creator Science (Jay Clouse) | content | 9 | 2 | 0 | 0% | - |
+| Creator Science (Jay Clouse) | content | 10 | 2 | 0 | 0% | - |
 | Ras Mic | productivity | 9 | 1 | 0 | 0% | - |
 | No Priors | perspective | 8 | 1 | 0 | 0% | - |
 | Dwarkesh Podcast | perspective | 7 | 1 | 0 | 0% | - |

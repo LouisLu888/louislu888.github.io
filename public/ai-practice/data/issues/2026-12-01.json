@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-01",
+  "title": "本期暂停：今天的材料都太薄，写不出可照做的做法",
+  "items": [],
+  "action": "今天的候选都是一两句话的推文，看不出具体做法，所以这期暂停。你可以自己做个小实验：挑一篇你写过的文章或周报，先交给 AI 用一句话总结，再问它三个读者最可能问的问题，看它答对了几个。答错的地方，往往是原文里结论没写明、数字没交代口径的地方。把这几处改清楚，读的人会更容易看懂，用 AI 读的人也能读对。",
+  "readingMinutes": 1,
+  "meta": {
+    "generatedAt": "2026-12-01T08:32:48.110Z",
+    "engine": "cli",
+    "candidateCount": 24,
+    "candidatesBySource": {
+      "Creator Science (Jay Clouse)": 1,
+      "Every (YouTube)": 1,
+      "Follow Builders (X)": 22
+    },
+    "shortlist": [
+      {
+        "id": "c23",
+        "reason": "谁：Dan Shipper（Every CEO）和同事 Laura Entis。怎么用 AI：把顶尖网络写作者用 AI 写作的做法整理成一份上手指南。结果：Shipper 判断前沿模型的写作已经够职业写作者直接用，内容创作者可以照着试。摘录只说了指南的存在，具体步骤要看链接全文。",
+        "source": "Follow Builders (X)",
+        "title": "Dan Shipper: frontier AI writing output has passed a critical point recently: it's actually g"
+      },
+      {
+        "id": "c15",
+        "reason": "谁：AI 教程博主 Peter Yang，一线内容创作者。怎么用 AI：他的判断是，Newsletter 以后会更多由 agent 来读，写作者要同时为人和 agent 两类读者写。c14 是他同一串推文里的例子：人只想看 tl;dr，agent 能读完 100 多页。两条建议合成一条写。属 AI 认知类。",
+        "source": "Follow Builders (X)",
+        "title": "Peter Yang: Most of the takes I see on how to adjust for newsletters \"dying\" are \"just write"
+      },
+      {
+        "id": "c12",
+        "reason": "谁：Dan Shipper。怎么用 AI：他有一个固定的测试任务，让模型把一整本书做成 3D 世界加故事，并对比 Claude 和 GPT 把时间花在了哪里。属亲手实验，结果主要在配图里，摘录看不到结论，正文需要补充。",
+        "source": "Follow Builders (X)",
+        "title": "Dan Shipper: i have a benchmark task where i ask models to turn a full-length book into a 3D "
+      },
+      {
+        "id": "c10",
+        "reason": "谁：OpenClaw 作者 Peter Steinberger，一线开发者。判断：他做了 18 个月 AI 开发后发现，大家都在做同一样东西，今天难做、慢的部分到下一代就会变得容易又快。对想做 AI 产品的人有参考，可以借这条讨论护城河。属 AI 认知类。",
+        "source": "Follow Builders (X)",
+        "title": "Peter Steinberger: I did this for 18 months.\n\nEventually realized ~everyone’s building the same thi"
+      },
+      {
+        "id": "c6",
+        "reason": "谁：OpenAI Codex 负责人 Thibault Sottiaux。怎么用 AI：他观察到，花 5 分钟设置 Codex cloud 的团队，比在本地开发的团队明显更高产。有可以照着试的动作，但带自家产品立场，也没给数字，需要谨慎写。属 AI 认知类。",
+        "source": "Follow Builders (X)",
+        "title": "Thibault Sottiaux: 2027 will be the year of codex cloud. Teams that take the 5 mins to set it up se"
+      },
+      {
+        "id": "c4",
+        "reason": "谁：YC CEO Garry Tan 自己做的 GBrain。内容：项目开源，可以自托管，也有托管版本，个人可以直接试。摘录没说清 GBrain 具体做什么、效果如何，所以排在最后，可选。",
+        "source": "Follow Builders (X)",
+        "title": "Garry Tan: GBrain is open source and you can self host\n\nThe fastest to having it work is ho"
+      }
+    ],
+    "droppedForLength": [],
+    "screen": {
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 10024,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1272,
+        "output_tokens_details": {
+          "thinking_tokens": 435
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 10024,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 1272,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 10024,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 10024
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "costUsd": 0.10564
+    },
+    "model": "claude-opus-5-5",
+    "usage": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 8986,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 801,
+      "output_tokens_details": {
+        "thinking_tokens": 527
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 8986,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 801,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 8986,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 8986
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "costUsd": 0.087916
+  }
+}

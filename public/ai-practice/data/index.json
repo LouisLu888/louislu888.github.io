@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T04:47:36.020Z",
+  "updatedAt": "2026-12-01T08:32:50.877Z",
   "categories": [
     {
       "id": "perspective",
@@ -52,6 +52,17 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-01",
+      "number": 53,
+      "title": "本期暂停：今天的材料都太薄，写不出可照做的做法",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 1,
+      "itemCount": 0,
+      "categoryCounts": {},
+      "headlines": []
+    },
     {
       "date": "2026-11-30",
       "number": 52,
