@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-02",
+  "title": "一段提示词做出降临节日历，两句提示词找出性能问题",
+  "items": [
+    {
+      "candidateIds": [
+        "c53"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2026-12-01",
+      "headline": "日历断货了，她让 ChatGPT 做了一个 24 扇门的网页版",
+      "oneLiner": "三个孩子的妈妈 Amanda Caswell 用一段提示词让 ChatGPT 生成互动降临节日历，按日期解锁，不写代码，也不用再买一盒玩具。",
+      "who": "Tom's Guide 作者 Amanda Caswell 有三个孩子。孩子们想要的 Needoh 降临节日历到处断货，她也不想家里再多 24 个捏捏玩具。",
+      "how": "她开一个新的 ChatGPT 对话，用一段提示词说清主题、24 扇门背后放什么内容、开门动画、按 12 月实际日期解锁、记住哪些门已经开过、加一个预览模式，最后要求输出成一个 HTML 文件。",
+      "result": "她说不懂代码也能做出能用的日历。之后在同一个对话里还能继续加功能，比如倒计时、积分，以及全部完成后平安夜才解锁的彩蛋。",
+      "tryThis": "照她的提示词结构，写上家人的年龄和兴趣，生成后先用预览模式把 24 扇门都点一遍，再测试日期锁。",
+      "caveat": "ChatGPT 有时只给代码、不给预览，这时要自己存成 .html 文件，再用浏览器打开。门后的内容最好提前自己看一遍，确认适合孩子的年龄。",
+      "body": "Amanda Caswell 在 [Tom's Guide](https://www.tomsguide.com/ai/chatgpt/i-turned-chatgpt-into-an-interactive-advent-calendar-with-just-one-prompt-heres-how) 里公开了完整提示词：一座夜晚的圣诞村庄，24 扇可以点击的门，门后分别放笑话、节日问答、小游戏、家庭活动或挑战，开门时有动画。她特别写明三项要求：**按真实日期解锁、记住哪些门已经开过、带预览模式**，网页手机和电脑都能用。\n\n她更看重的是门后的内容可以自己定。她举的例子有：在家里找东西的寻宝游戏、当晚一起看的神秘电影、做一件善事，还有平安夜的「圣诞老人来信」。告诉 AI 孩子的年龄和兴趣，内容会更合适。\n\n这类做法适合「做一次、全家用一个月」的小东西，花钱买不值，自己从头开发也不值。**把要求一次写全**，比事后一轮轮修改省事。分享给家人之前，先把日期限制测一遍。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "I turned ChatGPT into an interactive Advent calendar with just one prompt — here's how",
+          "url": "https://www.tomsguide.com/ai/chatgpt/i-turned-chatgpt-into-an-interactive-advent-calendar-with-just-one-prompt-heres-how"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-02-01"
+    },
+    {
+      "candidateIds": [
+        "c8"
+      ],
+      "category": "content",
+      "kind": "本周演示",
+      "eventDate": "2026-12-01",
+      "headline": "先做声音再做画面，AI 视频博主测出最顺的流程",
+      "oneLiner": "Theoretically Media 用 Seed Audio 1.5 给默片配音效、把英文短片配成中文，发现它只生成声音、不改画面，「先做音频再生成视频」的流程最顺。",
+      "who": "AI 影像频道 Theoretically Media 的作者，在 Scenario 平台上测试字节跳动新发布的 Seed Audio 1.5。",
+      "how": "他给 Buster Keaton 的默片和老科幻片配音效，带时间戳的音效提示词让 Gemini 4 Neon 来写。他还测了对白修补、英文配中文，最后用「先生成音频，再由音频驱动视频」的方式做了一段黑色侦探短片。",
+      "result": "他发现模型能读视频，但只输出音频：对白重新配音后，人物的口型不会变。在几种流程里，音频先行的效果最好。这期视频由 Artlist 赞助，他还用免费 newsletter 发 Seedream 5.5 的提示词公式，吸引观众订阅。",
+      "tryThis": "做下一条短片时，先定好旁白、对白和音效轨，再生成画面；让大模型按时间戳列出每个镜头需要的声音。",
+      "caveat": "拿它改对白会出现口型对不上的问题。Seedream 5.5 生成的人物前后容易长得不一样，更适合用来做起始帧。",
+      "body": "在[这期视频](https://www.youtube.com/watch?v=Q0eTGIT3QDo)里，他介绍了 Seed Audio 1.5 的能力：一次最长生成六分钟场景音频，能拆分音轨，支持 30 种语言配音，可以参考视频来生成声音。他逐项做了测试，**踩到的坑比演示更有用**：给一个餐馆场景里的 FBI 探员换台词后，嘴型和新台词对不上。\n\n最后他认定顺手的流程是**音频先行**：先把声音做出来，再让视频跟着声音生成。另一个技巧用在出图上：给 Seedream 5.5 写提示词时用真实的胶片型号，并且不用常见的 AI 套话，起始帧就不容易带上 AI 图的「塑料感」。\n\n他也展示了内容生意的另一面：视频接品牌赞助，提示词公式放进 newsletter，用来涨订阅。做 AI 视频的创作者可以借鉴「测试过程就是内容」这个思路，从 6:15 开始看配音和音频先行这两段。",
+      "sources": [
+        {
+          "label": "Theoretically Media",
+          "title": "ByteDance Drops Seed Audio 1.5 & Seedance 3.0 Leaks Are Wild!",
+          "url": "https://www.youtube.com/watch?v=Q0eTGIT3QDo"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-02-02"
+    },
+    {
+      "candidateIds": [
+        "c38",
+        "c15"
+      ],
+      "category": "productivity",
+      "kind": "本周动态",
+      "eventDate": "2026-12-02",
+      "headline": "修性能找 Gemini，填网页表单找 Codex",
+      "oneLiner": "Swyx 只用两句提示词让 Gemini Neon 找出并修复性能问题，他说每月 200 美元基本不限量；Peter Yang 则用 Codex 预订日本行程的酒店和餐厅。",
+      "who": "Latent Space 播客主持人 Swyx 在给项目做性能优化；做 AI 教程和访谈的 Peter Yang 在为日本旅行订酒店和餐厅。",
+      "how": "Swyx 先发「find speed issues」让它找出变慢的地方，再发「fix for perf and perceived perf」，让它同时修实际性能和用户感受到的速度。Peter 让 Codex 直接操作浏览器，在老旧网站上填表单完成预订。",
+      "result": "Swyx 称 Gemini Neon 是他见过最好的性能工程师，又快又懂行，考虑得也全；但他说它的电脑操作能力远不如 Codex。Peter 说 Codex 这次「救了命」，在他看来 OpenAI 的模型在浏览器操作上仍是最强的。",
+      "tryThis": "挑一个慢页面或慢接口，第一步只让模型列问题，看过清单再让它动手改，改之前和改之后各测一次耗时。",
+      "caveat": "不同任务擅长的模型不一样，按任务分开用，订阅费就会叠加。Swyx 说的不限量用的是 200 美元一个月的档位。",
+      "body": "Swyx 在[帖子](https://x.com/swyx/status/2127851987467444559)里给出的做法只有两句提示词。值得学的是第二句：**把「实际性能」和「体感性能」分开提**。前者是真实耗时，后者包括加载提示、先显示什么内容这类改动，用户等待时的感受会不一样。\n\n同一天，Peter Yang [写道](https://x.com/petergyang/status/2127991805526634948)，旧网站上的各种表单和杂事占用了很多人的时间，Codex 帮他订完了日本行程里的酒店和餐厅。他认为这是 99% 的人都需要的用法。\n\n两条放在一起看，Swyx 自己就指出，同一个 Gemini 擅长性能优化，到电脑操作上却明显弱于 Codex。所以**按任务挑模型**，比固定只用一个更实际。读代码、诊断问题这类任务和「替你点网页」这类任务，可以分开试用、分别评估。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Swyx: ok i know im kind of late to the bandwagon but holy shit gemini neon is the best",
+          "url": "https://x.com/swyx/status/2127851987467444559"
+        },
+        {
+          "label": "Follow Builders (X)",
+          "title": "Peter Yang: I think @OpenAI's  models are still the best at browser / computer use and if yo",
+          "url": "https://x.com/petergyang/status/2127991805526634948"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-02-03"
+    },
+    {
+      "candidateIds": [
+        "c43"
+      ],
+      "category": "productivity",
+      "kind": "本周动态",
+      "eventDate": "2026-12-01",
+      "headline": "Agents.md 里不写具体指令了，改写产品理念",
+      "oneLiner": "曾在 Anthropic 做 Claude Code、现在在 OpenAI 的 Thariq 说，他的 Agents.md 不再写具体指令，而是写项目的理念和核心想法。",
+      "who": "Thariq，曾在 Anthropic 做 Claude Code，现在在 OpenAI。他讲的是自己给编程 agent 写项目说明文件的方法。",
+      "how": "Agents.md 是 agent 每次干活前都会读的项目说明。他不再在里面列一条条操作指令，改为写清楚他在做什么、背后的思路和核心想法是什么。",
+      "result": "他的理由是：agent 总有需要替他做设计决定的时候，规则没写到的地方，它只能靠对目标的理解来判断。",
+      "tryThis": "在你的 Agents.md 或 CLAUDE.md 开头加一段：产品为谁做、最在乎什么、明确不做什么。下次 agent 碰到含糊的需求时，看它的选择有没有变化。",
+      "caveat": "理念写得太空就没有用。代码格式、运行命令、禁止改动的文件这类硬性约束，仍然要明确写出来。",
+      "body": "Thariq 在[帖子](https://x.com/trq212/status/2127804892097994848)里说，他现在往 Agents.md 里写的是项目的哲学和核心想法，目的是让 agent 替他做设计决策时明白目标是什么。\n\n这和带新人的道理差不多：规则清单总有覆盖不到的情况，**知道为什么要做，才能在没人指导时选对**。agent 能独立完成的任务越长，碰到规则之外的设计选择就越多。\n\n适用条件是你自己先想清楚产品的取舍。比较实用的写法是**理念和硬约束分层写**：上面几句讲目标和取舍，下面列不能违反的规则。PM 和设计师给 AI 写需求时也能照这个结构来。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Thariq: This is why what I put in my Agents.MD now is not like specific instructions any",
+          "url": "https://x.com/trq212/status/2127804892097994848"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-02-04"
+    },
+    {
+      "candidateIds": [
+        "c52"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-02",
+      "headline": "前 AWS 副总裁：AI 数字人只能打 3 分，客服转接却已经不如它",
+      "oneLiner": "Boson AI CEO Alex Smola 给今天 AI 数字人模仿人际交流的能力打 3 分（满分 10 分），但他认为在多层转接的客服这类场景里，人们很快会更愿意找数字人。",
+      "who": "Alex Smola 是 Boson AI 联合创始人兼 CEO。他 1995 年在 Yann LeCun 实验室实习，后来做过卡内基梅隆大学（CMU）终身教授，在 AWS 当了八年副总裁。他在 Supercompanies 播客接受了 Greg Shove 的访谈。",
+      "how": "他认为人机对话的下一步在语音和视频，不在文字。今天的数字人还读不懂微表情，不会根据对方调整语气，也说服不了人。他的判断是，数字人会先在现有人工服务很差的场景里胜出。",
+      "result": "Boson 自己就从文字对话系统转向了语音，因为「大段文字」不适合自然交流。他说最难的是延迟：LLM 要几秒到几分钟才能完成的处理，要压缩到一秒以内，而音视频消耗的 token 远多于文字。他还给自己 40 人的团队做了 AI 简历筛选工具，能识别编造的履历。",
+      "tryThis": "评估 AI 能不能替代某个环节时，拿它和用户今天实际经历的服务比，比如反复转接、长时间排队，不必拿最好的人工服务比。团队用 agent 时，记录 agent 和人的工时比例，也记下哪些技能在流失。",
+      "caveat": "他提醒，让 agent 接手 SRE 服务器升级这类工作，人会丢掉相应的技能。他还讲了一家大公司让初级工程师主导架构决策的反面例子，所以主张由资深工程师来指挥 agent。",
+      "body": "[节目](https://supercompanies.captivate.fm/episode/why-senior-engineers-should-be-driving-the-agents-with-alex-smola-boson-ai)一开头，Smola 讲了打电话给有线电视公司的经历：被从一个「专家」转到另一个，二级、四级、五级都帮不上忙，每次都得把同一个故事从头讲一遍。他说，在这种场景里，**人们会很快更愿意面对数字人**。他列出的其他例子还有拖上一年的政务办理，以及养老院里只能单向播放的电视。\n\n他的判断分两层。一层是数字人的能力离真人还远，他只打 3 分；另一层是很多现有服务的体验更差。对做咨询或产品的人来说，这意味着**先找体验最差的环节**，对 AI 的能力要求更低，也更容易做出效果。\n\n在团队管理上，他认为 AI 原生的创业公司和老牌公司之间的差距正在拉大，不是在缩小。他的建议是由资深工程师指挥 agent，同时留意哪些技能因为交给 agent 而慢慢没人会了。",
+      "sources": [
+        {
+          "label": "Supercompanies (Greg Shove / Section)",
+          "title": "Why Senior Engineers Should Be Driving the Agents with Alex Smola (Boson AI)",
+          "url": "https://supercompanies.captivate.fm/episode/why-senior-engineers-should-be-driving-the-agents-with-alex-smola-boson-ai"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-02-05"
+    }
+  ],
+  "action": "打开你最常用的 AI 项目说明文件（Agents.md、CLAUDE.md，或者 ChatGPT 的自定义指令），在最上面加三句话：这件事为谁做、你最在乎什么、明确不做什么。然后拿一个之前让 AI 做过、需求写得比较含糊的任务重新跑一遍，对比前后两次的产出，记下哪些判断变了、哪些仍需要你写成硬性规则。",
+  "readingMinutes": 8,
+  "meta": {
+    "generatedAt": "2026-12-02T12:32:28.899Z",
+    "engine": "cli",
+    "candidateCount": 53,
+    "candidatesBySource": {
+      "Simon Willison": 6,
+      "Lenny's Newsletter & Podcast": 1,
+      "Theoretically Media": 1,
+      "Starter Story (YouTube)": 1,
+      "Liam Ottley / Morningside AI": 1,
+      "Every (YouTube)": 3,
+      "Follow Builders (X)": 32,
+      "Latent Space": 2,
+      "The AI Daily Brief": 1,
+      "Y Combinator / Lightcone (YouTube)": 1,
+      "Lex Fridman Podcast": 1,
+      "App Masters (Steve P. Young)": 1,
+      "Supercompanies (Greg Shove / Section)": 1,
+      "Tom's Guide · AI": 1
+    },
+    "shortlist": [
+      {
+        "id": "c38",
+        "reason": "谁：Swyx 亲测。怎么用：只给 Gemini Neon 两条提示词（“找速度问题”“按性能和体感速度修复”）做性能优化。结果：他评价是见过最好的性能工程师，每月 200 美元基本不限量，也指出电脑操作能力不如 Codex。同一件事他另发了 c34，总结出 8 类性能问题，可以合起来写。",
+        "source": "Follow Builders (X)",
+        "title": "Swyx: ok i know im kind of late to the bandwagon but holy shit gemini neon is the best"
+      },
+      {
+        "id": "c15",
+        "reason": "AI 生活类，亲历。谁：Peter Yang。怎么用：让 Codex 的浏览器操作功能帮他订日本行程的酒店和餐厅，处理老旧网站上的各种表单。结果：他说 Codex 帮了大忙，普通人照着就能试。",
+        "source": "Follow Builders (X)",
+        "title": "Peter Yang: I think @OpenAI's  models are still the best at browser / computer use and if yo"
+      },
+      {
+        "id": "c53",
+        "reason": "AI 生活类，有全文。谁：一位家长。怎么用：一条提示词让 ChatGPT 做出全家用的互动电子降临节日历，带动画、知识问答和亲子活动。结果：省下买实体日历的钱，有具体做法，读者可以照做。",
+        "source": "Tom's Guide · AI",
+        "title": "I turned ChatGPT into an interactive Advent calendar with just one prompt — here's how"
+      },
+      {
+        "id": "c43",
+        "reason": "谁：Thariq，前 Claude Code 团队、现在 OpenAI。怎么用：Agents.md 里不再写具体指令，改写产品理念和核心思路，让 agent 替他做设计决定时知道目标是什么。可以连同 c44、c45 一起写成一条可照搬的做法。",
+        "source": "Follow Builders (X)",
+        "title": "Thariq: This is why what I put in my Agents.MD now is not like specific instructions any"
+      },
+      {
+        "id": "c52",
+        "reason": "AI 认知类，有逐字稿。谁：Boson AI 创始人、前 AWS 副总裁兼杰出科学家 Alex Smola。内容：为什么该由资深工程师来驾驭 agent，以及语音和视频才是真正的前沿。逐字稿完整，编辑能写出细节。",
+        "source": "Supercompanies (Greg Shove / Section)",
+        "title": "Why Senior Engineers Should Be Driving the Agents with Alex Smola (Boson AI)"
+      },
+      {
+        "id": "c8",
+        "reason": "内容创作类实测。谁：Theoretically Media。怎么用：拿 Seed Audio 1.5 做默片拟音、修复对白、中文本地化、先做声音再做画面的黑色电影场景，还提到一个让 AI 画面去掉“AI 味”的胶片质感提示词技能。只有简介，但测试场景写得具体。",
+        "source": "Theoretically Media",
+        "title": "ByteDance Drops Seed Audio 1.5 & Seedance 3.0 Leaks Are Wild!"
+      },
+      {
+        "id": "c51",
+        "reason": "小团队可以照着试的变现做法，带数字：入门引导流程改一处让每用户平均收入涨 30%，多屏付费墙让试用开通率涨 56%，案例来自独立 App 开发者。只有简介，但做法和结果都写清了。不过材料里看不出和 AI 有关，排位靠后。",
+        "source": "App Masters (Steve P. Young)",
+        "title": "Steal These 3 NEW App Monetization Strategies Before They Stop Working"
+      },
+      {
+        "id": "c9",
+        "reason": "经营复盘。谁：开发者 Filip，7 年做了 5 个产品、月收入为零。怎么做：改成公开构建、在 X 上露脸。结果：做到月收入 1.5 万美元的 SaaS。对做副业的人有参考价值，但材料里看不出和 AI 有关，只有简介。",
+        "source": "Starter Story (YouTube)",
+        "title": "7 years of coding got him nowhere, posting on X helped him build a $15k/mo SaaS 👀"
+      },
+      {
+        "id": "c20",
+        "reason": "AI 认知类。谁：Box CEO Aaron Levie。依据：结合 Q3 财报数字（季度营收 3.33 亿美元，RPO 17 亿美元）。判断：AI agent 在推理、操作电脑、写代码上的进步会改变法律、金融等行业的工作。",
+        "source": "Follow Builders (X)",
+        "title": "Aaron Levie: We just announced our Q3 earnings at Box, coming in at $333 million in revenue f"
+      },
+      {
+        "id": "c23",
+        "reason": "AI 认知类。谁：Cursor 设计师 Ryo Lu。判断：“软件是一种媒介”——功能和版本很快过时，留下来的是交互理念。对做产品的人有启发。",
+        "source": "Follow Builders (X)",
+        "title": "Ryo Lu: software as a medium\n\nevery feature we ship becomes obsolete. versions get repla"
+      },
+      {
+        "id": "c40",
+        "reason": "小用法。谁：投资人 Nikunj Kothari。怎么用：用 Grok 根据“付费合作”标签找出 X 上的带货账号，再拉黑或静音。结果：信息流更干净，普通人能照做。",
+        "source": "Follow Builders (X)",
+        "title": "Nikunj Kothari: It’s kind of sad that most X accounts with a large following* end up becoming a "
+      }
+    ],
+    "droppedForLength": [],
+    "screen": {
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 21135,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 2337,
+        "output_tokens_details": {
+          "thinking_tokens": 981
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 21135,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 2337,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 21135,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 21135
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "costUsd": 0.21582800000000002
+    },
+    "model": "claude-opus-5-5",
+    "usage": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 34461,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 9549,
+      "output_tokens_details": {
+        "thinking_tokens": 4683
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 34461,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 9549,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 34461,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 34461
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "costUsd": 0.466676
+  }
+}

@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c52"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-02",
+      "headline": "前 AWS 副总裁：AI 数字人只能打 3 分，客服转接却已经不如它",
+      "oneLiner": "Boson AI CEO Alex Smola 给今天 AI 数字人模仿人际交流的能力打 3 分（满分 10 分），但他认为在多层转接的客服这类场景里，人们很快会更愿意找数字人。",
+      "who": "Alex Smola 是 Boson AI 联合创始人兼 CEO。他 1995 年在 Yann LeCun 实验室实习，后来做过卡内基梅隆大学（CMU）终身教授，在 AWS 当了八年副总裁。他在 Supercompanies 播客接受了 Greg Shove 的访谈。",
+      "how": "他认为人机对话的下一步在语音和视频，不在文字。今天的数字人还读不懂微表情，不会根据对方调整语气，也说服不了人。他的判断是，数字人会先在现有人工服务很差的场景里胜出。",
+      "result": "Boson 自己就从文字对话系统转向了语音，因为「大段文字」不适合自然交流。他说最难的是延迟：LLM 要几秒到几分钟才能完成的处理，要压缩到一秒以内，而音视频消耗的 token 远多于文字。他还给自己 40 人的团队做了 AI 简历筛选工具，能识别编造的履历。",
+      "tryThis": "评估 AI 能不能替代某个环节时，拿它和用户今天实际经历的服务比，比如反复转接、长时间排队，不必拿最好的人工服务比。团队用 agent 时，记录 agent 和人的工时比例，也记下哪些技能在流失。",
+      "caveat": "他提醒，让 agent 接手 SRE 服务器升级这类工作，人会丢掉相应的技能。他还讲了一家大公司让初级工程师主导架构决策的反面例子，所以主张由资深工程师来指挥 agent。",
+      "body": "[节目](https://supercompanies.captivate.fm/episode/why-senior-engineers-should-be-driving-the-agents-with-alex-smola-boson-ai)一开头，Smola 讲了打电话给有线电视公司的经历：被从一个「专家」转到另一个，二级、四级、五级都帮不上忙，每次都得把同一个故事从头讲一遍。他说，在这种场景里，**人们会很快更愿意面对数字人**。他列出的其他例子还有拖上一年的政务办理，以及养老院里只能单向播放的电视。\n\n他的判断分两层。一层是数字人的能力离真人还远，他只打 3 分；另一层是很多现有服务的体验更差。对做咨询或产品的人来说，这意味着**先找体验最差的环节**，对 AI 的能力要求更低，也更容易做出效果。\n\n在团队管理上，他认为 AI 原生的创业公司和老牌公司之间的差距正在拉大，不是在缩小。他的建议是由资深工程师指挥 agent，同时留意哪些技能因为交给 agent 而慢慢没人会了。",
+      "sources": [
+        {
+          "label": "Supercompanies (Greg Shove / Section)",
+          "title": "Why Senior Engineers Should Be Driving the Agents with Alex Smola (Boson AI)",
+          "url": "https://supercompanies.captivate.fm/episode/why-senior-engineers-should-be-driving-the-agents-with-alex-smola-boson-ai"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-02-05",
+      "issueDate": "2026-12-02",
+      "issueNumber": 54
+    },
+    {
+      "candidateIds": [
         "c8"
       ],
       "category": "perspective",

@@ -8,6 +8,66 @@
   "items": [
     {
       "candidateIds": [
+        "c38",
+        "c15"
+      ],
+      "category": "productivity",
+      "kind": "本周动态",
+      "eventDate": "2026-12-02",
+      "headline": "修性能找 Gemini，填网页表单找 Codex",
+      "oneLiner": "Swyx 只用两句提示词让 Gemini Neon 找出并修复性能问题，他说每月 200 美元基本不限量；Peter Yang 则用 Codex 预订日本行程的酒店和餐厅。",
+      "who": "Latent Space 播客主持人 Swyx 在给项目做性能优化；做 AI 教程和访谈的 Peter Yang 在为日本旅行订酒店和餐厅。",
+      "how": "Swyx 先发「find speed issues」让它找出变慢的地方，再发「fix for perf and perceived perf」，让它同时修实际性能和用户感受到的速度。Peter 让 Codex 直接操作浏览器，在老旧网站上填表单完成预订。",
+      "result": "Swyx 称 Gemini Neon 是他见过最好的性能工程师，又快又懂行，考虑得也全；但他说它的电脑操作能力远不如 Codex。Peter 说 Codex 这次「救了命」，在他看来 OpenAI 的模型在浏览器操作上仍是最强的。",
+      "tryThis": "挑一个慢页面或慢接口，第一步只让模型列问题，看过清单再让它动手改，改之前和改之后各测一次耗时。",
+      "caveat": "不同任务擅长的模型不一样，按任务分开用，订阅费就会叠加。Swyx 说的不限量用的是 200 美元一个月的档位。",
+      "body": "Swyx 在[帖子](https://x.com/swyx/status/2127851987467444559)里给出的做法只有两句提示词。值得学的是第二句：**把「实际性能」和「体感性能」分开提**。前者是真实耗时，后者包括加载提示、先显示什么内容这类改动，用户等待时的感受会不一样。\n\n同一天，Peter Yang [写道](https://x.com/petergyang/status/2127991805526634948)，旧网站上的各种表单和杂事占用了很多人的时间，Codex 帮他订完了日本行程里的酒店和餐厅。他认为这是 99% 的人都需要的用法。\n\n两条放在一起看，Swyx 自己就指出，同一个 Gemini 擅长性能优化，到电脑操作上却明显弱于 Codex。所以**按任务挑模型**，比固定只用一个更实际。读代码、诊断问题这类任务和「替你点网页」这类任务，可以分开试用、分别评估。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Swyx: ok i know im kind of late to the bandwagon but holy shit gemini neon is the best",
+          "url": "https://x.com/swyx/status/2127851987467444559"
+        },
+        {
+          "label": "Follow Builders (X)",
+          "title": "Peter Yang: I think @OpenAI's  models are still the best at browser / computer use and if yo",
+          "url": "https://x.com/petergyang/status/2127991805526634948"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-02-03",
+      "issueDate": "2026-12-02",
+      "issueNumber": 54
+    },
+    {
+      "candidateIds": [
+        "c43"
+      ],
+      "category": "productivity",
+      "kind": "本周动态",
+      "eventDate": "2026-12-01",
+      "headline": "Agents.md 里不写具体指令了，改写产品理念",
+      "oneLiner": "曾在 Anthropic 做 Claude Code、现在在 OpenAI 的 Thariq 说，他的 Agents.md 不再写具体指令，而是写项目的理念和核心想法。",
+      "who": "Thariq，曾在 Anthropic 做 Claude Code，现在在 OpenAI。他讲的是自己给编程 agent 写项目说明文件的方法。",
+      "how": "Agents.md 是 agent 每次干活前都会读的项目说明。他不再在里面列一条条操作指令，改为写清楚他在做什么、背后的思路和核心想法是什么。",
+      "result": "他的理由是：agent 总有需要替他做设计决定的时候，规则没写到的地方，它只能靠对目标的理解来判断。",
+      "tryThis": "在你的 Agents.md 或 CLAUDE.md 开头加一段：产品为谁做、最在乎什么、明确不做什么。下次 agent 碰到含糊的需求时，看它的选择有没有变化。",
+      "caveat": "理念写得太空就没有用。代码格式、运行命令、禁止改动的文件这类硬性约束，仍然要明确写出来。",
+      "body": "Thariq 在[帖子](https://x.com/trq212/status/2127804892097994848)里说，他现在往 Agents.md 里写的是项目的哲学和核心想法，目的是让 agent 替他做设计决策时明白目标是什么。\n\n这和带新人的道理差不多：规则清单总有覆盖不到的情况，**知道为什么要做，才能在没人指导时选对**。agent 能独立完成的任务越长，碰到规则之外的设计选择就越多。\n\n适用条件是你自己先想清楚产品的取舍。比较实用的写法是**理念和硬约束分层写**：上面几句讲目标和取舍，下面列不能违反的规则。PM 和设计师给 AI 写需求时也能照这个结构来。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Thariq: This is why what I put in my Agents.MD now is not like specific instructions any",
+          "url": "https://x.com/trq212/status/2127804892097994848"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-02-04",
+      "issueDate": "2026-12-02",
+      "issueNumber": 54
+    },
+    {
+      "candidateIds": [
         "c46"
       ],
       "category": "productivity",

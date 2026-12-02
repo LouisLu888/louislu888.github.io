@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c53"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2026-12-01",
+      "headline": "日历断货了，她让 ChatGPT 做了一个 24 扇门的网页版",
+      "oneLiner": "三个孩子的妈妈 Amanda Caswell 用一段提示词让 ChatGPT 生成互动降临节日历，按日期解锁，不写代码，也不用再买一盒玩具。",
+      "who": "Tom's Guide 作者 Amanda Caswell 有三个孩子。孩子们想要的 Needoh 降临节日历到处断货，她也不想家里再多 24 个捏捏玩具。",
+      "how": "她开一个新的 ChatGPT 对话，用一段提示词说清主题、24 扇门背后放什么内容、开门动画、按 12 月实际日期解锁、记住哪些门已经开过、加一个预览模式，最后要求输出成一个 HTML 文件。",
+      "result": "她说不懂代码也能做出能用的日历。之后在同一个对话里还能继续加功能，比如倒计时、积分，以及全部完成后平安夜才解锁的彩蛋。",
+      "tryThis": "照她的提示词结构，写上家人的年龄和兴趣，生成后先用预览模式把 24 扇门都点一遍，再测试日期锁。",
+      "caveat": "ChatGPT 有时只给代码、不给预览，这时要自己存成 .html 文件，再用浏览器打开。门后的内容最好提前自己看一遍，确认适合孩子的年龄。",
+      "body": "Amanda Caswell 在 [Tom's Guide](https://www.tomsguide.com/ai/chatgpt/i-turned-chatgpt-into-an-interactive-advent-calendar-with-just-one-prompt-heres-how) 里公开了完整提示词：一座夜晚的圣诞村庄，24 扇可以点击的门，门后分别放笑话、节日问答、小游戏、家庭活动或挑战，开门时有动画。她特别写明三项要求：**按真实日期解锁、记住哪些门已经开过、带预览模式**，网页手机和电脑都能用。\n\n她更看重的是门后的内容可以自己定。她举的例子有：在家里找东西的寻宝游戏、当晚一起看的神秘电影、做一件善事，还有平安夜的「圣诞老人来信」。告诉 AI 孩子的年龄和兴趣，内容会更合适。\n\n这类做法适合「做一次、全家用一个月」的小东西，花钱买不值，自己从头开发也不值。**把要求一次写全**，比事后一轮轮修改省事。分享给家人之前，先把日期限制测一遍。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "I turned ChatGPT into an interactive Advent calendar with just one prompt — here's how",
+          "url": "https://www.tomsguide.com/ai/chatgpt/i-turned-chatgpt-into-an-interactive-advent-calendar-with-just-one-prompt-heres-how"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-02-01",
+      "issueDate": "2026-12-02",
+      "issueNumber": 54
+    },
+    {
+      "candidateIds": [
         "c32"
       ],
       "category": "life",

@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-01T08:32:50.877Z",
+  "updatedAt": "2026-12-02T12:32:31.707Z",
   "categories": [
     {
       "id": "perspective",
       "name": "AI 认知",
       "en": "Perspectives on AI",
       "desc": "方法论与世界观：一线的人怎么看 AI 的能力边界和走向，人该怎么和 AI 一起工作",
-      "count": 57
+      "count": 58
     },
     {
       "id": "consulting",
@@ -20,7 +20,7 @@
       "name": "内容创作",
       "en": "AI content creation",
       "desc": "用 AI 辅助研究与制作，积累受众，获得广告、赞助和相关收入",
-      "count": 17
+      "count": 18
     },
     {
       "id": "saas",
@@ -41,17 +41,54 @@
       "name": "工作提效",
       "en": "AI at work",
       "desc": "真实工作场景里的步骤、输入与产物、人工检查和失败",
-      "count": 65
+      "count": 67
     },
     {
       "id": "life",
       "name": "AI 生活",
       "en": "AI in daily life",
       "desc": "个人和家庭用 AI 办生活里的事：个人助手、清理忘了取消的订阅、打客服电话追回退款、账单、看病、出行",
-      "count": 31
+      "count": 32
     }
   ],
   "days": [
+    {
+      "date": "2026-12-02",
+      "number": 54,
+      "title": "一段提示词做出降临节日历，两句提示词找出性能问题",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 8,
+      "itemCount": 5,
+      "categoryCounts": {
+        "life": 1,
+        "content": 1,
+        "productivity": 2,
+        "perspective": 1
+      },
+      "headlines": [
+        {
+          "category": "life",
+          "headline": "日历断货了，她让 ChatGPT 做了一个 24 扇门的网页版"
+        },
+        {
+          "category": "content",
+          "headline": "先做声音再做画面，AI 视频博主测出最顺的流程"
+        },
+        {
+          "category": "productivity",
+          "headline": "修性能找 Gemini，填网页表单找 Codex"
+        },
+        {
+          "category": "productivity",
+          "headline": "Agents.md 里不写具体指令了，改写产品理念"
+        },
+        {
+          "category": "perspective",
+          "headline": "前 AWS 副总裁：AI 数字人只能打 3 分，客服转接却已经不如它"
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "number": 53,

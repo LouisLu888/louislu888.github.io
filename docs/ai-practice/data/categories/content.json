@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c8"
+      ],
+      "category": "content",
+      "kind": "本周演示",
+      "eventDate": "2026-12-01",
+      "headline": "先做声音再做画面，AI 视频博主测出最顺的流程",
+      "oneLiner": "Theoretically Media 用 Seed Audio 1.5 给默片配音效、把英文短片配成中文，发现它只生成声音、不改画面，「先做音频再生成视频」的流程最顺。",
+      "who": "AI 影像频道 Theoretically Media 的作者，在 Scenario 平台上测试字节跳动新发布的 Seed Audio 1.5。",
+      "how": "他给 Buster Keaton 的默片和老科幻片配音效，带时间戳的音效提示词让 Gemini 4 Neon 来写。他还测了对白修补、英文配中文，最后用「先生成音频，再由音频驱动视频」的方式做了一段黑色侦探短片。",
+      "result": "他发现模型能读视频，但只输出音频：对白重新配音后，人物的口型不会变。在几种流程里，音频先行的效果最好。这期视频由 Artlist 赞助，他还用免费 newsletter 发 Seedream 5.5 的提示词公式，吸引观众订阅。",
+      "tryThis": "做下一条短片时，先定好旁白、对白和音效轨，再生成画面；让大模型按时间戳列出每个镜头需要的声音。",
+      "caveat": "拿它改对白会出现口型对不上的问题。Seedream 5.5 生成的人物前后容易长得不一样，更适合用来做起始帧。",
+      "body": "在[这期视频](https://www.youtube.com/watch?v=Q0eTGIT3QDo)里，他介绍了 Seed Audio 1.5 的能力：一次最长生成六分钟场景音频，能拆分音轨，支持 30 种语言配音，可以参考视频来生成声音。他逐项做了测试，**踩到的坑比演示更有用**：给一个餐馆场景里的 FBI 探员换台词后，嘴型和新台词对不上。\n\n最后他认定顺手的流程是**音频先行**：先把声音做出来，再让视频跟着声音生成。另一个技巧用在出图上：给 Seedream 5.5 写提示词时用真实的胶片型号，并且不用常见的 AI 套话，起始帧就不容易带上 AI 图的「塑料感」。\n\n他也展示了内容生意的另一面：视频接品牌赞助，提示词公式放进 newsletter，用来涨订阅。做 AI 视频的创作者可以借鉴「测试过程就是内容」这个思路，从 6:15 开始看配音和音频先行这两段。",
+      "sources": [
+        {
+          "label": "Theoretically Media",
+          "title": "ByteDance Drops Seed Audio 1.5 & Seedance 3.0 Leaks Are Wild!",
+          "url": "https://www.youtube.com/watch?v=Q0eTGIT3QDo"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-02-02",
+      "issueDate": "2026-12-02",
+      "issueNumber": 54
+    },
+    {
+      "candidateIds": [
         "c6"
       ],
       "category": "content",
