@@ -1,5 +1,98 @@
 [
   {
+    "date": "2026-12-02",
+    "title": "一段提示词做出降临节日历，两句提示词找出性能问题",
+    "summary": "日历断货了，她让 ChatGPT 做了一个 24 扇门的网页版；先做声音再做画面，AI 视频博主测出最顺的流程；修性能找 Gemini，填网页表单找 Codex；Agents.md 里不写具体指令了，改写产品理念；前 AWS 副总裁：AI 数字人只能打 3 分，客服转接却已经不如它",
+    "link": "https://www.jiabinlu.com/ai-practice/d/2026-12-02/",
+    "items": [
+      {
+        "headline": "日历断货了，她让 ChatGPT 做了一个 24 扇门的网页版",
+        "sources": [
+          {
+            "label": "Tom's Guide · AI",
+            "title": "I turned ChatGPT into an interactive Advent calendar with just one prompt — here's how",
+            "url": "https://www.tomsguide.com/ai/chatgpt/i-turned-chatgpt-into-an-interactive-advent-calendar-with-just-one-prompt-heres-how"
+          }
+        ]
+      },
+      {
+        "headline": "先做声音再做画面，AI 视频博主测出最顺的流程",
+        "sources": [
+          {
+            "label": "Theoretically Media",
+            "title": "ByteDance Drops Seed Audio 1.5 & Seedance 3.0 Leaks Are Wild!",
+            "url": "https://www.youtube.com/watch?v=Q0eTGIT3QDo"
+          }
+        ]
+      },
+      {
+        "headline": "修性能找 Gemini，填网页表单找 Codex",
+        "sources": [
+          {
+            "label": "Follow Builders (X)",
+            "title": "Swyx: ok i know im kind of late to the bandwagon but holy shit gemini neon is the best",
+            "url": "https://x.com/swyx/status/2127851987467444559"
+          },
+          {
+            "label": "Follow Builders (X)",
+            "title": "Peter Yang: I think @OpenAI's  models are still the best at browser / computer use and if yo",
+            "url": "https://x.com/petergyang/status/2127991805526634948"
+          }
+        ]
+      },
+      {
+        "headline": "Agents.md 里不写具体指令了，改写产品理念",
+        "sources": [
+          {
+            "label": "Follow Builders (X)",
+            "title": "Thariq: This is why what I put in my Agents.MD now is not like specific instructions any",
+            "url": "https://x.com/trq212/status/2127804892097994848"
+          }
+        ]
+      },
+      {
+        "headline": "前 AWS 副总裁：AI 数字人只能打 3 分，客服转接却已经不如它",
+        "sources": [
+          {
+            "label": "Supercompanies (Greg Shove / Section)",
+            "title": "Why Senior Engineers Should Be Driving the Agents with Alex Smola (Boson AI)",
+            "url": "https://supercompanies.captivate.fm/episode/why-senior-engineers-should-be-driving-the-agents-with-alex-smola-boson-ai"
+          }
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "start": 0,
+        "title": "日历断货了，她让 ChatGPT 做了一个 24 扇门的网页版"
+      },
+      {
+        "start": 147,
+        "title": "先做声音再做画面，AI 视频博主测出最顺的流程"
+      },
+      {
+        "start": 257,
+        "title": "修性能找 Gemini，填网页表单找 Codex"
+      },
+      {
+        "start": 356,
+        "title": "Agents.md 里不写具体指令了，改写产品理念"
+      },
+      {
+        "start": 443,
+        "title": "前 AWS 副总裁：AI 数字人只能打 3 分，客服转接却已经不如它"
+      },
+      {
+        "start": 580,
+        "title": "今天可以做的一件事"
+      }
+    ],
+    "duration": 626,
+    "audioUrl": "https://audio.jiabinlu.com/ai-practice-2026-12-02.mp3",
+    "audioBytes": 3757052,
+    "publishedAt": "2026-12-02T17:03:34.283Z"
+  },
+  {
     "date": "2026-12-01",
     "title": "本期暂停：今天的材料都太薄，写不出可照做的做法",
     "summary": "",

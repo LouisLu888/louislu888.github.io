@@ -14,6 +14,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>2026-12-02 · 一段提示词做出降临节日历，两句提示词找出性能问题</title>
+      <link>https://www.jiabinlu.com/ai-practice/d/2026-12-02/</link>
+      <description>日历断货了，她让 ChatGPT 做了一个 24 扇门的网页版；先做声音再做画面，AI 视频博主测出最顺的流程；修性能找 Gemini，填网页表单找 Codex；Agents.md 里不写具体指令了，改写产品理念；前 AWS 副总裁：AI 数字人只能打 3 分，客服转接却已经不如它（本集语音由 AI 合成）</description>
+      <content:encoded><![CDATA[<p><a href="https://www.jiabinlu.com/ai-practice/d/2026-12-02/">图文版</a> · 本集口播稿与语音由 AI 生成合成</p><p>00:00 日历断货了，她让 ChatGPT 做了一个 24 扇门的网页版<br>02:27 先做声音再做画面，AI 视频博主测出最顺的流程<br>04:17 修性能找 Gemini，填网页表单找 Codex<br>05:56 Agents.md 里不写具体指令了，改写产品理念<br>07:23 前 AWS 副总裁：AI 数字人只能打 3 分，客服转接却已经不如它<br>09:40 今天可以做的一件事</p><p><b>日历断货了，她让 ChatGPT 做了一个 24 扇门的网页版</b><br><a href="https://www.tomsguide.com/ai/chatgpt/i-turned-chatgpt-into-an-interactive-advent-calendar-with-just-one-prompt-heres-how">Tom's Guide · AI</a></p><p><b>先做声音再做画面，AI 视频博主测出最顺的流程</b><br><a href="https://www.youtube.com/watch?v=Q0eTGIT3QDo">Theoretically Media</a></p><p><b>修性能找 Gemini，填网页表单找 Codex</b><br><a href="https://x.com/swyx/status/2127851987467444559">Follow Builders (X)</a> · <a href="https://x.com/petergyang/status/2127991805526634948">Follow Builders (X)</a></p><p><b>Agents.md 里不写具体指令了，改写产品理念</b><br><a href="https://x.com/trq212/status/2127804892097994848">Follow Builders (X)</a></p><p><b>前 AWS 副总裁：AI 数字人只能打 3 分，客服转接却已经不如它</b><br><a href="https://supercompanies.captivate.fm/episode/why-senior-engineers-should-be-driving-the-agents-with-alex-smola-boson-ai">Supercompanies (Greg Shove / Section)</a></p>]]></content:encoded>
+      <enclosure url="https://audio.jiabinlu.com/ai-practice-2026-12-02.mp3" length="3757052" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-practice-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 17:03:34 GMT</pubDate>
+      <itunes:duration>00:10:26</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-01 · 本期暂停：今天的材料都太薄，写不出可照做的做法</title>
       <link>https://www.jiabinlu.com/ai-practice/d/2026-12-01/</link>
       <description>（本集语音由 AI 合成）</description>
