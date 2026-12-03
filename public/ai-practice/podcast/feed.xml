@@ -14,6 +14,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>2026-12-03 · 不会写代码，接手 App 做到月收入 1.5 万美元；搜索数据帮一个计算器网站扩出 1500 页</title>
+      <link>https://www.jiabinlu.com/ai-practice/d/2026-12-03/</link>
+      <description>从没写过代码，接手焦虑 App 后月收入翻了三倍；零基础用 Claude 做税务计算器，月广告收入 1000 美元；给维修公司做一个夜间接电话的 AI 前台；Codex 团队把发版值班交给了常驻 agent；花 46 美元微调小模型，运行成本约为 Claude 千分之一（本集语音由 AI 合成）</description>
+      <content:encoded><![CDATA[<p><a href="https://www.jiabinlu.com/ai-practice/d/2026-12-03/">图文版</a> · 本集口播稿与语音由 AI 生成合成</p><p>00:00 从没写过代码，接手焦虑 App 后月收入翻了三倍<br>02:51 零基础用 Claude 做税务计算器，月广告收入 1000 美元<br>04:39 给维修公司做一个夜间接电话的 AI 前台<br>06:20 Codex 团队把发版值班交给了常驻 agent<br>07:37 花 46 美元微调小模型，运行成本约为 Claude 千分之一<br>08:58 今天可以做的一件事</p><p><b>从没写过代码，接手焦虑 App 后月收入翻了三倍</b><br><a href="https://www.youtube.com/@starterstory/search?query=I%20Can't%20Code.%20My%20App%20Makes%20%2415K%2FMonth">Starter Story Podcast</a></p><p><b>零基础用 Claude 做税务计算器，月广告收入 1000 美元</b><br><a href="https://www.nichepursuits.com/daniel-kloss/">Niche Pursuits</a></p><p><b>给维修公司做一个夜间接电话的 AI 前台</b><br><a href="https://www.youtube.com/@GregIsenberg/search?query=Voice%20AI%20is%20getting%20too%20good">Startup Ideas Podcast (Greg Isenberg)</a></p><p><b>Codex 团队把发版值班交给了常驻 agent</b><br><a href="https://www.youtube.com/@EveryInc/search?query=How%20OpenAI%20Decides%20What%20to%20Ship">The Every Podcast (AI &amp; I)</a></p><p><b>花 46 美元微调小模型，运行成本约为 Claude 千分之一</b><br><a href="https://www.youtube.com/watch?v=78uR65ljtUU">Y Combinator / Lightcone (YouTube)</a></p>]]></content:encoded>
+      <enclosure url="https://audio.jiabinlu.com/ai-practice-2026-12-03.mp3" length="3505916" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-practice-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 21:13:18 GMT</pubDate>
+      <itunes:duration>00:09:44</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-02 · 一段提示词做出降临节日历，两句提示词找出性能问题</title>
       <link>https://www.jiabinlu.com/ai-practice/d/2026-12-02/</link>
       <description>日历断货了，她让 ChatGPT 做了一个 24 扇门的网页版；先做声音再做画面，AI 视频博主测出最顺的流程；修性能找 Gemini，填网页表单找 Codex；Agents.md 里不写具体指令了，改写产品理念；前 AWS 副总裁：AI 数字人只能打 3 分，客服转接却已经不如它（本集语音由 AI 合成）</description>

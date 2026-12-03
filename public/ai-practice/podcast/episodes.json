@@ -1,5 +1,93 @@
 [
   {
+    "date": "2026-12-03",
+    "title": "不会写代码，接手 App 做到月收入 1.5 万美元；搜索数据帮一个计算器网站扩出 1500 页",
+    "summary": "从没写过代码，接手焦虑 App 后月收入翻了三倍；零基础用 Claude 做税务计算器，月广告收入 1000 美元；给维修公司做一个夜间接电话的 AI 前台；Codex 团队把发版值班交给了常驻 agent；花 46 美元微调小模型，运行成本约为 Claude 千分之一",
+    "link": "https://www.jiabinlu.com/ai-practice/d/2026-12-03/",
+    "items": [
+      {
+        "headline": "从没写过代码，接手焦虑 App 后月收入翻了三倍",
+        "sources": [
+          {
+            "label": "Starter Story Podcast",
+            "title": "I Can't Code. My App Makes $15K/Month",
+            "url": "https://www.youtube.com/@starterstory/search?query=I%20Can't%20Code.%20My%20App%20Makes%20%2415K%2FMonth"
+          }
+        ]
+      },
+      {
+        "headline": "零基础用 Claude 做税务计算器，月广告收入 1000 美元",
+        "sources": [
+          {
+            "label": "Niche Pursuits",
+            "title": "How Daniel Kloss Built a $1,000/Month AI Tax Calculator With No Coding Experience",
+            "url": "https://www.nichepursuits.com/daniel-kloss/"
+          }
+        ]
+      },
+      {
+        "headline": "给维修公司做一个夜间接电话的 AI 前台",
+        "sources": [
+          {
+            "label": "Startup Ideas Podcast (Greg Isenberg)",
+            "title": "Voice AI is getting too good",
+            "url": "https://www.youtube.com/@GregIsenberg/search?query=Voice%20AI%20is%20getting%20too%20good"
+          }
+        ]
+      },
+      {
+        "headline": "Codex 团队把发版值班交给了常驻 agent",
+        "sources": [
+          {
+            "label": "The Every Podcast (AI & I)",
+            "title": "How OpenAI Decides What to Ship",
+            "url": "https://www.youtube.com/@EveryInc/search?query=How%20OpenAI%20Decides%20What%20to%20Ship"
+          }
+        ]
+      },
+      {
+        "headline": "花 46 美元微调小模型，运行成本约为 Claude 千分之一",
+        "sources": [
+          {
+            "label": "Y Combinator / Lightcone (YouTube)",
+            "title": "He Helped Build Grok. Now He’s Betting Against the Labs.",
+            "url": "https://www.youtube.com/watch?v=78uR65ljtUU"
+          }
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "start": 0,
+        "title": "从没写过代码，接手焦虑 App 后月收入翻了三倍"
+      },
+      {
+        "start": 171,
+        "title": "零基础用 Claude 做税务计算器，月广告收入 1000 美元"
+      },
+      {
+        "start": 279,
+        "title": "给维修公司做一个夜间接电话的 AI 前台"
+      },
+      {
+        "start": 380,
+        "title": "Codex 团队把发版值班交给了常驻 agent"
+      },
+      {
+        "start": 457,
+        "title": "花 46 美元微调小模型，运行成本约为 Claude 千分之一"
+      },
+      {
+        "start": 538,
+        "title": "今天可以做的一件事"
+      }
+    ],
+    "duration": 584,
+    "audioUrl": "https://audio.jiabinlu.com/ai-practice-2026-12-03.mp3",
+    "audioBytes": 3505916,
+    "publishedAt": "2026-12-03T21:13:18.213Z"
+  },
+  {
     "date": "2026-12-02",
     "title": "一段提示词做出降临节日历，两句提示词找出性能问题",
     "summary": "日历断货了，她让 ChatGPT 做了一个 24 扇门的网页版；先做声音再做画面，AI 视频博主测出最顺的流程；修性能找 Gemini，填网页表单找 Codex；Agents.md 里不写具体指令了，改写产品理念；前 AWS 副总裁：AI 数字人只能打 3 分，客服转接却已经不如它",
