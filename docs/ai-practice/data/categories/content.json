@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c11"
+      ],
+      "category": "content",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-02",
+      "headline": "零基础用 Claude 做税务计算器，月广告收入 1000 美元",
+      "oneLiner": "Daniel Kloss 用 Claude 做了覆盖 111 个国家的税务计算器网站。他说月活跃用户 4 万至 5 万，广告收入每月约 1000 美元，被收录的页面约 2300 个。",
+      "who": "Daniel Kloss 以前只做行政办公类的电脑工作，从没建过网站。他听说有人靠计算器网站一年赚 1 万美元，花了约 30 分钟选方向，选了国际税务计算器。",
+      "how": "他用 Claude 写计算器和配套页面，让它读 Google 的内容质量文档、整理成每页上线前都要过的检查清单，再通过免费的 MCP 把 Claude 接上 Google Search Console 和 Bing 的数据。",
+      "result": "他说页面覆盖 111 个国家、美国所有州和加拿大各省，约 1500 个页面的选题来自搜索数据。还有约 600 页没被收录，其中包括已删除或重定向的页面。",
+      "tryThis": "如果你有一个已上线的网站，把 Search Console 的数据交给 AI，找出「有曝光、但站内没有对应页面」的搜索词，先挑十个写成专门的页面试试。",
+      "caveat": "做到 20 至 40 个国家时，他发现部分数字有错，AI 还会引用不可靠的来源。涉及钱的数据需要人工核对来源，持续维护。",
+      "body": "Daniel Kloss 在 [Niche Pursuits 访谈](https://www.nichepursuits.com/daniel-kloss/)中讲了 CountryTaxCalc 的做法。他先查了狗狗年龄计算器，竞品太多就放弃了；国际税务计算器的现有工具界面老旧、用起来别扭，他判断自己用图表和配色就能做得更好用。\n\n选题方法最值得借鉴：**用 Search Console 里已经有曝光、但站内还没有专门页面的搜索词决定下一页写什么**，不另付钱买关键词工具。主计算器之外，他还做了「Texas 对比 Florida」这类对比页，按季节能带来几千次浏览。遇到没被收录的页面，他导出数据让 Claude 分析原因，并且会追问，不直接采纳第一个解释。\n\n限制也是他自己说的。大约半年前，他从「多发页面」转向**先改正确率**：数字优先取政府官网，没有就找权威替代来源，上线前让 Claude 复核，之后定期审计，税法变了就回头更新。即便如此，他也不保证 100% 准确，网站上加了免责声明。",
+      "sources": [
+        {
+          "label": "Niche Pursuits",
+          "title": "How Daniel Kloss Built a $1,000/Month AI Tax Calculator With No Coding Experience",
+          "url": "https://www.nichepursuits.com/daniel-kloss/"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-03-02",
+      "issueDate": "2026-12-03",
+      "issueNumber": 55
+    },
+    {
+      "candidateIds": [
         "c8"
       ],
       "category": "content",

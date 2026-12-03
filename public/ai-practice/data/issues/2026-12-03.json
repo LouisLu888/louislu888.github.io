@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-03",
+  "title": "不会写代码，接手 App 做到月收入 1.5 万美元；搜索数据帮一个计算器网站扩出 1500 页",
+  "items": [
+    {
+      "candidateIds": [
+        "c8"
+      ],
+      "category": "app",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-02",
+      "headline": "从没写过代码，接手焦虑 App 后月收入翻了三倍",
+      "oneLiner": "Jonny Miller 用 Claude Code 花几周重做朋友留下的焦虑 App，他说月收入从约 5000 美元的平台期涨到 1.4 万至 1.5 万美元，主要增长来自一位每天发视频的心理学家。",
+      "who": "Jonny Miller 经营一门 1500 美元的神经系统调节课程。朋友做的 App StateShift 停在月收入约 5000 美元，朋友离开后，他接手了代码库。",
+      "how": "他靠 Claude Code（每月 200 美元）和 Codex 重做 App，用 MCP 参考其他 App 的引导流程、生成多版设计稿，再让 Claude 按 hashtag 搜出合作创作者，做成跟进看板。",
+      "result": "他说重做只花了几周，最近几个月月收入涨到 1.4 万至 1.5 万美元。这是收入，不是利润。",
+      "tryThis": "如果你已有课程或社群，先找出嫌主产品太贵的那部分人，为他们做一个低价 App，再让 AI 列出你所在领域的候选创作者，自己挑人谈合作。",
+      "caveat": "他接手的是一个已经在赚钱的代码库，手上还有约 1.5 万至 2 万人的 newsletter 和 1.5 万 Twitter 关注者。创作者合作每月 500 至 1000 美元，是固定成本。",
+      "body": "Jonny Miller 在 [Starter Story 节目](https://www.youtube.com/@starterstory/search?query=I%20Can't%20Code.%20My%20App%20Makes%20%2415K%2FMonth)里说，今年之前他连 GitHub 是什么都不知道。StateShift 最早由朋友开发，月收入到 5000 美元左右就停住了。朋友离开后，他问 Claude「我能不能接手重做」，照着它的指引装好工具，几周就把 App 重做了一遍。他自己的课程卖 1500 美元，很多听众说付不起，这个 App 就是给他们的低价选择。\n\n具体做法有几处可以照搬。**Mobbin MCP 用来参考别家 App 的引导流程**；另一个 MCP 提供设计组件，他让 Claude「出 10 版设计稿」再从中挑。他还把 Starter Story 的节目逐字稿交给 Claude，让它**排出 20 个增长实验**，自己挑几个去跑。付费墙的文案会引用用户在引导问卷里选的目标，比如「帮你更容易入睡」。他自己隔一阵就把 App 从头走一遍，记下十几二十条卡顿或无聊的地方，交给 Claude 改进下一个版本。\n\n增长几乎全靠一位创作者：英国临床心理学家 Izzy。视频开头先列出心悸、人格解体这类身体上的焦虑症状，让有这些症状的观众对号入座，中段再提到这个 App。这个格式她基本每天发一条。他现在的价格是每天发帖每月 1000 美元，隔天发每月 500 美元，挑的都是自己有过焦虑经历的创作者。",
+      "sources": [
+        {
+          "label": "Starter Story Podcast",
+          "title": "I Can't Code. My App Makes $15K/Month",
+          "url": "https://www.youtube.com/@starterstory/search?query=I%20Can't%20Code.%20My%20App%20Makes%20%2415K%2FMonth"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-03-01"
+    },
+    {
+      "candidateIds": [
+        "c11"
+      ],
+      "category": "content",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-02",
+      "headline": "零基础用 Claude 做税务计算器，月广告收入 1000 美元",
+      "oneLiner": "Daniel Kloss 用 Claude 做了覆盖 111 个国家的税务计算器网站。他说月活跃用户 4 万至 5 万，广告收入每月约 1000 美元，被收录的页面约 2300 个。",
+      "who": "Daniel Kloss 以前只做行政办公类的电脑工作，从没建过网站。他听说有人靠计算器网站一年赚 1 万美元，花了约 30 分钟选方向，选了国际税务计算器。",
+      "how": "他用 Claude 写计算器和配套页面，让它读 Google 的内容质量文档、整理成每页上线前都要过的检查清单，再通过免费的 MCP 把 Claude 接上 Google Search Console 和 Bing 的数据。",
+      "result": "他说页面覆盖 111 个国家、美国所有州和加拿大各省，约 1500 个页面的选题来自搜索数据。还有约 600 页没被收录，其中包括已删除或重定向的页面。",
+      "tryThis": "如果你有一个已上线的网站，把 Search Console 的数据交给 AI，找出「有曝光、但站内没有对应页面」的搜索词，先挑十个写成专门的页面试试。",
+      "caveat": "做到 20 至 40 个国家时，他发现部分数字有错，AI 还会引用不可靠的来源。涉及钱的数据需要人工核对来源，持续维护。",
+      "body": "Daniel Kloss 在 [Niche Pursuits 访谈](https://www.nichepursuits.com/daniel-kloss/)中讲了 CountryTaxCalc 的做法。他先查了狗狗年龄计算器，竞品太多就放弃了；国际税务计算器的现有工具界面老旧、用起来别扭，他判断自己用图表和配色就能做得更好用。\n\n选题方法最值得借鉴：**用 Search Console 里已经有曝光、但站内还没有专门页面的搜索词决定下一页写什么**，不另付钱买关键词工具。主计算器之外，他还做了「Texas 对比 Florida」这类对比页，按季节能带来几千次浏览。遇到没被收录的页面，他导出数据让 Claude 分析原因，并且会追问，不直接采纳第一个解释。\n\n限制也是他自己说的。大约半年前，他从「多发页面」转向**先改正确率**：数字优先取政府官网，没有就找权威替代来源，上线前让 Claude 复核，之后定期审计，税法变了就回头更新。即便如此，他也不保证 100% 准确，网站上加了免责声明。",
+      "sources": [
+        {
+          "label": "Niche Pursuits",
+          "title": "How Daniel Kloss Built a $1,000/Month AI Tax Calculator With No Coding Experience",
+          "url": "https://www.nichepursuits.com/daniel-kloss/"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-03-02"
+    },
+    {
+      "candidateIds": [
+        "c50"
+      ],
+      "category": "consulting",
+      "kind": "机会观察",
+      "eventDate": "2026-12-03",
+      "headline": "给维修公司做一个夜间接电话的 AI 前台",
+      "oneLiner": "Greg Isenberg 演示了三种做语音前台的方法，按 Google 估算，五分钟一通电话约 10 美分；他还总结了真实语音客服团队反复提到的几条经验。",
+      "who": "Greg Isenberg 在 Startup Ideas Podcast 的个人节目里讲语音 AI，本期由 Google 赞助，演示用的是 Gemini 3.8 Live。示例是一家暖通维修公司的下班后前台。",
+      "how": "最简单的做法是在 Google AI Studio 里写三段系统指令；进一步用编码 agent 加 Google 的 skill 接入预约功能；接真实电话号码则交给 LiveKit、Pipecat，或 Vapi、Retell、Bland 这类托管平台。",
+      "result": "他引用 Invoca 的数据：7000 万通商家来电中只有 56% 有人接听，78% 的受访者说因为电话没人接放弃过一家店。",
+      "tryThis": "找一家你认识的诊所或维修店，在 AI Studio 里按「为谁服务、怎么说话、绝不能做什么」三段写指令，用手机在车里或厨房里打几通测试。",
+      "caveat": "电话音质差，背景噪音可能让识别准确率下降 30% 以上。地址、报价、退款这类出错代价高的环节，要保留转人工的路径。",
+      "body": "Greg Isenberg 在[这期节目](https://www.youtube.com/@GregIsenberg/search?query=Voice%20AI%20is%20getting%20too%20good)里把语音 AI 当成一门给小商家做实施的生意来讲：水管工、牙医下班后接不到电话，客户就会打给下一家。\n\n系统指令分三段：**为谁服务**（某暖通公司的夜间前台，语气温和、利落）；**怎么说话**（每次一两句，一次只问一个问题，记下姓名、地址和问题）；**绝不能做什么**（不报价；对方闻到燃气味，就让他先离开房子并联系燃气公司）。他总结的经验包括：开场由 agent 先说话；查日程时说一句「我查一下排期」，不让来电者干等；关键信息复述一遍，比如「明早九点，Maple 街 14 号，对吗」；把街道名、员工名这类专有词提前录进识别词表，最多一千个。\n\n他判断一个点子好不好用四个问题：人们是不是本来就会打电话来，漏接一通是不是损失真金白银，这件事有没有明确的终点，结果能不能直接落进日历或 CRM。想做 AI 咨询的人，可以先拿一个本地行业做样品。",
+      "sources": [
+        {
+          "label": "Startup Ideas Podcast (Greg Isenberg)",
+          "title": "Voice AI is getting too good",
+          "url": "https://www.youtube.com/@GregIsenberg/search?query=Voice%20AI%20is%20getting%20too%20good"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-03-03"
+    },
+    {
+      "candidateIds": [
+        "c4"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-02",
+      "headline": "Codex 团队把发版值班交给了常驻 agent",
+      "oneLiner": "OpenAI Codex 团队每周要发好几次桌面版，Andrew Ambrosino 说他们干脆把催进度、合代码的值班交给一个常驻 agent「dot」。",
+      "who": "Andrew Ambrosino 是 OpenAI 员工，参与构建 Codex。他在 Every 的 Thesis: 2027 活动上与 Dan Shipper 对谈。",
+      "how": "团队有人专门在 Slack 里等同事说「我的改动也要合进今天的版本」，后来这件事交给一个 dot，问它发布状态，它会把流程跑完。他还让自己的 dot 读会议记录，标出他没参加的会里那些五五开、需要他拍板的决定。",
+      "result": "他说发版流程现在由 dot 处理，Twitter 上的用户反馈也交给 dot 分类整理。",
+      "tryThis": "挑一件需要有人值班等消息的重复工作，比如收集发版改动或整理反馈，先让 agent 负责汇总状态，最后一步由人确认。",
+      "caveat": "团队级 agent 涉及权限问题，他说要防止它把某人的私信内容泄露出去。每次换新模型，原有的工作流也可能要重新调整。",
+      "body": "在 [Every 的这场对谈](https://www.youtube.com/@EveryInc/search?query=How%20OpenAI%20Decides%20What%20to%20Ship)里，Ambrosino 讲了 Codex 团队内部怎么用常驻 agent。桌面版每周发好几次，过去得有人在 Slack 上等大家报要合进去的改动。他们问自己「为什么还要人来值这个班」，然后把它做成了一个 dot。\n\n现场有人问：模型一升级，自己搭的工作流就乱了，怎么办？他的建议是**先问清楚自己到底要什么结果**，工具和技能会变，结果不会变。Dan Shipper 介绍了 Every 的做法：**设一个 frontier 小组，不承担产品任务，专门试新模型**，把跑通的工作流整理好再交给其他人，其他人就可以专心交付。\n\n这个分工适合有几个人以上的团队。一个人工作的话，可以给自己固定一个「试新工具」的时间段，平时的工作流不随每次发布去改。",
+      "sources": [
+        {
+          "label": "The Every Podcast (AI & I)",
+          "title": "How OpenAI Decides What to Ship",
+          "url": "https://www.youtube.com/@EveryInc/search?query=How%20OpenAI%20Decides%20What%20to%20Ship"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-03-04"
+    },
+    {
+      "candidateIds": [
+        "c46"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-02",
+      "headline": "花 46 美元微调小模型，运行成本约为 Claude 千分之一",
+      "oneLiner": "YC 的 Jared 只写了一条 prompt，花 46 美元额度让 Claude 微调一个开源模型，在他的测试里效果略好于 Claude，运行成本约为它的千分之一。",
+      "who": "Igor Babuschkin 是 xAI 联合创始人，参与构建 Grok，现在创办 River AI，在 YC 的 Lightcone 节目里讨论创业公司什么时候该训练自己的模型。公司称融资超过 10 亿美元，年经常性收入已超过 1 亿美元。",
+      "how": "他认为，token 账单越来越大、手上又有自家客户数据的公司，应该拥有自己的模型，不只是租用别人的。",
+      "result": "Jared 用一条 prompt 加 46 美元的 River 额度，让 Claude 微调一个开源模型来编造 YC 公司简介。在他的盲测里，微调模型编得比 Claude 略像真的，运行成本约为千分之一。",
+      "tryThis": "如果你的产品每月模型费用不小，任务又窄而且重复，可以拿一批真实样本试一次低成本微调，和现在用的大模型并排比效果和单价。",
+      "caveat": "Jared 的测试是一个任务窄、数据好找的例子。任务越开放，或者缺少自家数据，微调的优势越难成立。",
+      "body": "在 [Lightcone 这期节目](https://www.youtube.com/watch?v=78uR65ljtUU)里，Jared 当场验证 Igor Babuschkin 的主张：他让 Claude 去微调一个开源模型，专门编造 YC 创业公司的简介，再拿一真一假两段描述让 Igor 猜哪家是 YC 真投过的。结果微调模型编的假简介比 Claude 写的略更可信，运行成本约为千分之一。\n\nIgor 的判断是：**模型账单随用量增长、又有独家数据的公司，现在又值得认真考虑微调了。** 他还谈到，agent 可能让五个人的创业公司和几千人的公司竞争；他也说到，要让 agent 从一位同事的反馈里学到东西，再用到所有人身上，还需要哪些条件。\n\n对做 Micro SaaS 的人，这会影响定价时的成本测算：窄任务用小模型，单次成本可能低很多。前提是先拿一批真实样本做盲测，效果过关了，再考虑切换。",
+      "sources": [
+        {
+          "label": "Y Combinator / Lightcone (YouTube)",
+          "title": "He Helped Build Grok. Now He’s Betting Against the Labs.",
+          "url": "https://www.youtube.com/watch?v=78uR65ljtUU"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-03-05"
+    }
+  ],
+  "action": "打开你手上任何一个已上线页面的 Google Search Console（个人博客、作品集、公司小站都可以），导出过去三个月的搜索词，交给 Claude 或 ChatGPT，让它列出「有曝光、但站内没有专门页面回答」的前 20 个词，再按你能写好的程度排序。挑排在最前的一个，今天写成一页。四周后回来看这一页的曝光和点击，就知道这个方法对你的站有没有用。",
+  "readingMinutes": 9,
+  "meta": {
+    "generatedAt": "2026-12-03T16:41:27.754Z",
+    "engine": "cli",
+    "candidateCount": 51,
+    "candidatesBySource": {
+      "Simon Willison": 3,
+      "The Every Podcast (AI & I)": 1,
+      "Interconnects": 1,
+      "Matt Wolfe": 1,
+      "Theoretically Media": 1,
+      "Starter Story Podcast": 1,
+      "Starter Story (YouTube)": 2,
+      "Niche Pursuits": 1,
+      "Every (YouTube)": 3,
+      "Rest of World": 1,
+      "Follow Builders (X)": 26,
+      "No Priors": 1,
+      "Latent Space": 2,
+      "The AI Daily Brief": 1,
+      "Y Combinator / Lightcone (YouTube)": 1,
+      "Dwarkesh Podcast": 1,
+      "Riley Brown": 2,
+      "Startup Ideas Podcast (Greg Isenberg)": 1,
+      "Lifehacker": 1
+    },
+    "shortlist": [
+      {
+        "id": "c8",
+        "reason": "Who: Jonny, who had never written code. How: rebuilt an app on his own with Claude Code and Codex, then marketed it through one creator. Result: over $15K a month. Full transcript, so the editor can cover the process and numbers. (c9 is the summary-only version of the same episode and was dropped.)",
+        "source": "Starter Story Podcast",
+        "title": "I Can't Code. My App Makes $15K/Month"
+      },
+      {
+        "id": "c11",
+        "reason": "Who: Daniel Kloss, no coding background. How: used Claude to build a tax calculator site covering 111 countries, over 2,000 indexed pages, plus an AI-assisted SEO workflow. Result: 40,000–50,000 monthly users and about $1,000 a month in ad revenue. Only a summary, but the method and numbers are already in it.",
+        "source": "Niche Pursuits",
+        "title": "How Daniel Kloss Built a $1,000/Month AI Tax Calculator With No Coding Experience"
+      },
+      {
+        "id": "c50",
+        "reason": "Who: Greg Isenberg, explaining voice AI for non-technical builders. How: shows three ways to build an after-hours receptionist with Gemini Live, with repos and tools. A business small teams can copy. Full transcript, though the episode is sponsored by Google.",
+        "source": "Startup Ideas Podcast (Greg Isenberg)",
+        "title": "Voice AI is getting too good"
+      },
+      {
+        "id": "c46",
+        "reason": "Who: YC partner Jared. How: with one prompt and $46 in credits, had Claude fine-tune an open model to write fake YC startup descriptions. Result: its fakes were slightly more convincing. Shows when it makes sense for a startup to train its own model. Summary only, but the test steps and outcome are clear.",
+        "source": "Y Combinator / Lightcone (YouTube)",
+        "title": "He Helped Build Grok. Now He’s Betting Against the Labs."
+      },
+      {
+        "id": "c42",
+        "reason": "Who: Lumaril's founders (formerly behind Palantir Foundry). How: connect AI to a plant's existing sensors, cameras and ERP systems and learn from the best human operators. Result: one grain elevator got about 20% more throughput with no new equipment. Real customer case. Summary only.",
+        "source": "No Priors",
+        "title": "Why AGI Misses the Real Manufacturing Problem with Lumaril Founders Ben Duffield and Mark Elliot"
+      },
+      {
+        "id": "c4",
+        "reason": "AI opinion: Andrew Ambrosino, who helped build Codex at OpenAI, on why builders shouldn't get attached to features the next model may make obsolete, and on cutting back an overgrown app. Useful for anyone building products. Has a transcript. (Same talk as c12 and c38, so those were dropped.)",
+        "source": "The Every Podcast (AI & I)",
+        "title": "How OpenAI Decides What to Ship"
+      },
+      {
+        "id": "c48",
+        "reason": "Who: Riley Brown. How: shows his own workflows, such as editing video with Claude Code, giving an agent its own computer, and having AI check its own work. Gives readers specific ideas to try. Has a '9 use cases' headline, but it shows real workflows; summary only, so lower priority.",
+        "source": "Riley Brown",
+        "title": "How Smart People Will Use AI in 2027 (9 Insane Use Cases)"
+      },
+      {
+        "id": "c10",
+        "reason": "Who: Misha, a broke college student whose earlier app ideas all failed. How: switched to building an app in a category that already worked. Result: $50K a month. Firsthand founder story. Summary is thin, so it sits low.",
+        "source": "Starter Story (YouTube)",
+        "title": "Broke college kid failed at every idea...then copied an app and hit $50K/month"
+      },
+      {
+        "id": "c47",
+        "reason": "AI opinion: Dwarkesh Patel argues labs should release their stronger internal models and close the gap with public ones. Links to today's posts from Thariq and Amjad Masad. Summary with chapter list only.",
+        "source": "Dwarkesh Podcast",
+        "title": "Anthropic & OpenAI should release their secret internal models"
+      },
+      {
+        "id": "c51",
+        "reason": "AI and everyday life: step-by-step guide to stopping Google from using your Search, Maps and Shopping history to train its AI, without turning off search history. Full article, readers can do it right away.",
+        "source": "Lifehacker",
+        "title": "Google Is Using Your Search History to Train Its AI, but You Can Stop It"
+      }
+    ],
+    "droppedForLength": [],
+    "screen": {
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 21068,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 2198,
+        "output_tokens_details": {
+          "thinking_tokens": 590
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 21068,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 2198,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 21068,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 21068
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "costUsd": 0.212512
+    },
+    "model": "claude-opus-5-5",
+    "usage": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 39058,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 6913,
+      "output_tokens_details": {
+        "thinking_tokens": 1745
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 39058,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 6913,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 39058,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 39058
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "costUsd": 0.450732
+  }
+}

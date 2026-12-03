@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c46"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-02",
+      "headline": "花 46 美元微调小模型，运行成本约为 Claude 千分之一",
+      "oneLiner": "YC 的 Jared 只写了一条 prompt，花 46 美元额度让 Claude 微调一个开源模型，在他的测试里效果略好于 Claude，运行成本约为它的千分之一。",
+      "who": "Igor Babuschkin 是 xAI 联合创始人，参与构建 Grok，现在创办 River AI，在 YC 的 Lightcone 节目里讨论创业公司什么时候该训练自己的模型。公司称融资超过 10 亿美元，年经常性收入已超过 1 亿美元。",
+      "how": "他认为，token 账单越来越大、手上又有自家客户数据的公司，应该拥有自己的模型，不只是租用别人的。",
+      "result": "Jared 用一条 prompt 加 46 美元的 River 额度，让 Claude 微调一个开源模型来编造 YC 公司简介。在他的盲测里，微调模型编得比 Claude 略像真的，运行成本约为千分之一。",
+      "tryThis": "如果你的产品每月模型费用不小，任务又窄而且重复，可以拿一批真实样本试一次低成本微调，和现在用的大模型并排比效果和单价。",
+      "caveat": "Jared 的测试是一个任务窄、数据好找的例子。任务越开放，或者缺少自家数据，微调的优势越难成立。",
+      "body": "在 [Lightcone 这期节目](https://www.youtube.com/watch?v=78uR65ljtUU)里，Jared 当场验证 Igor Babuschkin 的主张：他让 Claude 去微调一个开源模型，专门编造 YC 创业公司的简介，再拿一真一假两段描述让 Igor 猜哪家是 YC 真投过的。结果微调模型编的假简介比 Claude 写的略更可信，运行成本约为千分之一。\n\nIgor 的判断是：**模型账单随用量增长、又有独家数据的公司，现在又值得认真考虑微调了。** 他还谈到，agent 可能让五个人的创业公司和几千人的公司竞争；他也说到，要让 agent 从一位同事的反馈里学到东西，再用到所有人身上，还需要哪些条件。\n\n对做 Micro SaaS 的人，这会影响定价时的成本测算：窄任务用小模型，单次成本可能低很多。前提是先拿一批真实样本做盲测，效果过关了，再考虑切换。",
+      "sources": [
+        {
+          "label": "Y Combinator / Lightcone (YouTube)",
+          "title": "He Helped Build Grok. Now He’s Betting Against the Labs.",
+          "url": "https://www.youtube.com/watch?v=78uR65ljtUU"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-03-05",
+      "issueDate": "2026-12-03",
+      "issueNumber": 55
+    },
+    {
+      "candidateIds": [
         "c52"
       ],
       "category": "perspective",

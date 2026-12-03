@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c4"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-02",
+      "headline": "Codex 团队把发版值班交给了常驻 agent",
+      "oneLiner": "OpenAI Codex 团队每周要发好几次桌面版，Andrew Ambrosino 说他们干脆把催进度、合代码的值班交给一个常驻 agent「dot」。",
+      "who": "Andrew Ambrosino 是 OpenAI 员工，参与构建 Codex。他在 Every 的 Thesis: 2027 活动上与 Dan Shipper 对谈。",
+      "how": "团队有人专门在 Slack 里等同事说「我的改动也要合进今天的版本」，后来这件事交给一个 dot，问它发布状态，它会把流程跑完。他还让自己的 dot 读会议记录，标出他没参加的会里那些五五开、需要他拍板的决定。",
+      "result": "他说发版流程现在由 dot 处理，Twitter 上的用户反馈也交给 dot 分类整理。",
+      "tryThis": "挑一件需要有人值班等消息的重复工作，比如收集发版改动或整理反馈，先让 agent 负责汇总状态，最后一步由人确认。",
+      "caveat": "团队级 agent 涉及权限问题，他说要防止它把某人的私信内容泄露出去。每次换新模型，原有的工作流也可能要重新调整。",
+      "body": "在 [Every 的这场对谈](https://www.youtube.com/@EveryInc/search?query=How%20OpenAI%20Decides%20What%20to%20Ship)里，Ambrosino 讲了 Codex 团队内部怎么用常驻 agent。桌面版每周发好几次，过去得有人在 Slack 上等大家报要合进去的改动。他们问自己「为什么还要人来值这个班」，然后把它做成了一个 dot。\n\n现场有人问：模型一升级，自己搭的工作流就乱了，怎么办？他的建议是**先问清楚自己到底要什么结果**，工具和技能会变，结果不会变。Dan Shipper 介绍了 Every 的做法：**设一个 frontier 小组，不承担产品任务，专门试新模型**，把跑通的工作流整理好再交给其他人，其他人就可以专心交付。\n\n这个分工适合有几个人以上的团队。一个人工作的话，可以给自己固定一个「试新工具」的时间段，平时的工作流不随每次发布去改。",
+      "sources": [
+        {
+          "label": "The Every Podcast (AI & I)",
+          "title": "How OpenAI Decides What to Ship",
+          "url": "https://www.youtube.com/@EveryInc/search?query=How%20OpenAI%20Decides%20What%20to%20Ship"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-03-04",
+      "issueDate": "2026-12-03",
+      "issueNumber": 55
+    },
+    {
+      "candidateIds": [
         "c38",
         "c15"
       ],

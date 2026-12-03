@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>给维修公司做一个夜间接电话的 AI 前台｜AI 实干派</title>
+  <meta name="description" content="Greg Isenberg 演示了三种做语音前台的方法，按 Google 估算，五分钟一通电话约 10 美分；他还总结了真实语音客服团队反复提到的几条经验。">
+  <link rel="canonical" href="https://www.jiabinlu.com/ai-practice/i/2026-12-03-03/">
+  <meta property="og:site_name" content="AI 实干派">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="给维修公司做一个夜间接电话的 AI 前台｜AI 实干派">
+  <meta property="og:description" content="Greg Isenberg 演示了三种做语音前台的方法，按 Google 估算，五分钟一通电话约 10 美分；他还总结了真实语音客服团队反复提到的几条经验。">
+  <meta property="og:url" content="https://www.jiabinlu.com/ai-practice/i/2026-12-03-03/">
+  <meta property="og:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-03.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="给维修公司做一个夜间接电话的 AI 前台｜AI 实干派">
+  <meta name="twitter:description" content="Greg Isenberg 演示了三种做语音前台的方法，按 Google 估算，五分钟一通电话约 10 美分；他还总结了真实语音客服团队反复提到的几条经验。">
+  <meta name="twitter:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-03.png">
+  <link rel="icon" href="/ai-practice/logo.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 实干派" href="/ai-practice/feed.xml">
+  <link rel="stylesheet" href="/ai-practice/styles.css">
+  <script src="/vendor/amplitude-min.js" defer></script>
+  <script src="/analytics.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Jiabin Lu</a>
+      <nav class="site-nav" aria-label="站点">
+        <a href="/blog">博客</a>
+        <a href="/ai-practice/" class="active">AI 实干派</a>
+        <a href="/decks/">演讲</a>
+        <a href="/services">咨询</a>
+        <a href="/products">产品</a>
+      </nav>
+    </div>
+  </header>
+  <div class="section-bar">
+    <div class="wrap header-inner">
+      <a class="brand" href="/ai-practice/">
+        <img class="brand-mark" src="/ai-practice/logo.svg" alt="" width="34" height="34">
+        <span>
+          <span class="brand-name">AI 实干派</span>
+          <span class="brand-tag">看真正用 AI 拿到结果的人怎么做</span>
+        </span>
+      </a>
+      <nav class="tabs" aria-label="视图">
+        <a href="/ai-practice/">按日期</a>
+        <a href="/ai-practice/c/">按栏目</a>
+      </nav>
+    </div>
+    <div class="wrap"><nav class="cat-bar" aria-label="栏目"><a class="cat-chip" data-cat="perspective" href="/ai-practice/c/perspective/"><span class="dot"></span>AI 认知<span class="count">59</span></a><a class="cat-chip active" data-cat="consulting" href="/ai-practice/c/consulting/"><span class="dot"></span>AI 咨询<span class="count">11</span></a><a class="cat-chip" data-cat="content" href="/ai-practice/c/content/"><span class="dot"></span>内容创作<span class="count">19</span></a><a class="cat-chip" data-cat="saas" href="/ai-practice/c/saas/"><span class="dot"></span>Micro SaaS<span class="count">26</span></a><a class="cat-chip" data-cat="app" href="/ai-practice/c/app/"><span class="dot"></span>AI App<span class="count">33</span></a><a class="cat-chip" data-cat="productivity" href="/ai-practice/c/productivity/"><span class="dot"></span>工作提效<span class="count">68</span></a><a class="cat-chip" data-cat="life" href="/ai-practice/c/life/"><span class="dot"></span>AI 生活<span class="count">32</span></a></nav></div>
+  </div>
+  <main class="wrap">
+    <article>
+      <div class="eyebrow"><a href="/ai-practice/d/2026-12-03/">AI 实干派 055 · 2026 年 12 月 3 日 · 周四</a></div>
+      <section class="item item-single">
+        <div class="item-meta"><span class="tag" data-cat="consulting">AI 咨询</span><span>·</span>机会观察<span>·</span>2026-12-03<span>·</span>US</div>
+        <h1>给维修公司做一个夜间接电话的 AI 前台</h1>
+        <p class="summary">Greg Isenberg 演示了三种做语音前台的方法，按 Google 估算，五分钟一通电话约 10 美分；他还总结了真实语音客服团队反复提到的几条经验。</p>
+        <dl class="facts"><dt>谁·场景</dt><dd>Greg Isenberg 在 Startup Ideas Podcast 的个人节目里讲语音 AI，本期由 Google 赞助，演示用的是 Gemini 3.8 Live。示例是一家暖通维修公司的下班后前台。</dd><dt>怎么用</dt><dd>最简单的做法是在 Google AI Studio 里写三段系统指令；进一步用编码 agent 加 Google 的 skill 接入预约功能；接真实电话号码则交给 LiveKit、Pipecat，或 Vapi、Retell、Bland 这类托管平台。</dd><dt>结果</dt><dd>他引用 Invoca 的数据：7000 万通商家来电中只有 56% 有人接听，78% 的受访者说因为电话没人接放弃过一家店。</dd><dt>你可以试</dt><dd>找一家你认识的诊所或维修店，在 AI Studio 里按「为谁服务、怎么说话、绝不能做什么」三段写指令，用手机在车里或厨房里打几通测试。</dd><dt>注意</dt><dd>电话音质差，背景噪音可能让识别准确率下降 30% 以上。地址、报价、退款这类出错代价高的环节，要保留转人工的路径。</dd></dl>
+        <div class="body"><p>Greg Isenberg 在<a href="https://www.youtube.com/@GregIsenberg/search?query=Voice%20AI%20is%20getting%20too%20good">这期节目</a>里把语音 AI 当成一门给小商家做实施的生意来讲：水管工、牙医下班后接不到电话，客户就会打给下一家。</p><p>系统指令分三段：<strong>为谁服务</strong>（某暖通公司的夜间前台，语气温和、利落）；<strong>怎么说话</strong>（每次一两句，一次只问一个问题，记下姓名、地址和问题）；<strong>绝不能做什么</strong>（不报价；对方闻到燃气味，就让他先离开房子并联系燃气公司）。他总结的经验包括：开场由 agent 先说话；查日程时说一句「我查一下排期」，不让来电者干等；关键信息复述一遍，比如「明早九点，Maple 街 14 号，对吗」；把街道名、员工名这类专有词提前录进识别词表，最多一千个。</p><p>他判断一个点子好不好用四个问题：人们是不是本来就会打电话来，漏接一通是不是损失真金白银，这件事有没有明确的终点，结果能不能直接落进日历或 CRM。想做 AI 咨询的人，可以先拿一个本地行业做样品。</p></div>
+        <div class="sources">原文：<a href="https://www.youtube.com/@GregIsenberg/search?query=Voice%20AI%20is%20getting%20too%20good" target="_blank" rel="noopener" title="Voice AI is getting too good">Startup Ideas Podcast (Greg Isenberg)</a></div>
+      </section>
+      <nav class="pager">
+        <span><a href="/ai-practice/d/2026-12-03/">← 当期全部 5 条</a></span>
+        <span><a href="/ai-practice/c/consulting/">更多「AI 咨询」→</a></span>
+      </nav>
+    </article>
+  </main>
+  <footer class="wrap site-footer">
+    <form class="subscribe" action="https://buttondown.com/api/emails/embed-subscribe/325louis" method="post" target="_blank">
+  <div class="subscribe-title">订阅 AI 实干派</div>
+  <input type="hidden" name="embed" value="1">
+  <input type="hidden" name="tag" value="ai-practice">
+  <div class="subscribe-row">
+    <input type="email" name="email" placeholder="你的邮箱" required aria-label="邮箱">
+    <button type="submit">订阅</button>
+  </div>
+  <div class="subscribe-freq">
+    <label><input type="radio" name="tag" value="ai-practice-daily" checked> 每天一期</label>
+    <label><input type="radio" name="tag" value="ai-practice-weekly"> 每周精选</label>
+  </div>
+  <p class="subscribe-note">邮件由 Buttondown 发送，可随时退订。订阅后也会收到卢佳斌博客的新文章通知。</p>
+  <p class="subscribe-note">也可以听：<a href="https://podcasts.apple.com/us/podcast/ai-%E5%AE%9E%E5%B9%B2%E6%B4%BE/id6826900340" target="_blank" rel="noopener" data-track-event="CTA Clicked" data-track-cta_id="podcast_apple" data-track-location="subscribe_form">Apple 播客</a> · <a href="/ai-practice/podcast/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="podcast_rss" data-track-location="subscribe_form">播客 RSS</a></p>
+</form>
+    <p>每天从全球一手来源中挑选，由 Claude 按编辑规则成稿。收入和效果按本人披露的口径呈现，不等于审计；每条都附原文链接。<a href="/">卢佳斌</a> 编辑 · <a href="/ai-practice/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="rss" data-track-location="footer">RSS</a></p>
+  </footer>
+</body>
+</html>
