@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c45"
+      ],
+      "category": "consulting",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-04",
+      "headline": "两个工程师带一个兼职 PM，靠超额交付拿下一个个大客户",
+      "oneLiner": "AI 服务公司 Ode 没有销售团队，单个项目常由两名工程师加一位兼职产品经理完成；他们曾提议按节省成本分成，客户没有接受。",
+      "who": "Ode with Anthropic 的 CTO Eddie Siegel 和工程师 Hugh Wimberly，在 Latent Space 节目里谈 AI 服务生意。Ode 前身 Fractional AI，今年获得 15 亿美元投资。",
+      "how": "先帮私募投资组合里的一家公司做好 CEO 关心的项目，再靠口碑扩展到同一基金的其他公司；工程师用 Claude Code 交付，客户要的东西变了就跟着改，不死守合同。",
+      "result": "他们说，第一个 PE 客户在董事会上提到了这个项目，之后投资人主动来找，现在仍然没有传统销售团队。很长一段时间，一个项目由两名工程师加一位兼职产品经理完成。",
+      "tryThis": "做 AI 咨询，先在一个客户那里把老板最在意的一件事做出超预期的结果，再请对方介绍同圈子的客户。",
+      "caveat": "按效果收费不好落地：要先建设几个月才能衡量效果，客户用得少数据就差，还可能做到一半才发现衡量的指标不对。",
+      "body": "[Latent Space 这期访谈](https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/)讲了 AI 服务公司的打法。Ode 起步时和私募圈没有关系，**靠一个项目做得足够好，让客户在董事会上提起**，随后投资人来问能不能给组合里的其他公司也做。客户的数据安全负责人不让用真实数据，他们就自己造合成数据接着做，不为此延长合同。\n\n定价有个具体例子。一家客户处理每份文档约花 1 美元，Ode 估计能降到 8 美分，于是提议收固定费用，再加上单价降到 20 美分以下那部分节省的分成。客户相信他们做得到，所以拒绝了，想把省下的钱全部留给自己。Siegel 认为按小时收费的公司处境更难：Claude Code 让工时减半，就需要多一倍的项目才能维持原来的收入。\n\n他们也会拒绝不少需求。如果判断一年内 Claude Desktop 加几个 MCP server 就能解决，就不为它单独做产品。",
+      "sources": [
+        {
+          "label": "Latent Space",
+          "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+          "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-04-02",
+      "issueDate": "2026-12-04",
+      "issueNumber": 56
+    },
+    {
+      "candidateIds": [
         "c50"
       ],
       "category": "consulting",

@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c37"
+      ],
+      "category": "content",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-03",
+      "headline": "读者开始让 AI 替自己看内容，创作者怎么赚钱",
+      "oneLiner": "Peter Yang 说，他现在看网上的内容大多通过 AI 对话；他认为付费墙有上限，广告和赞助也会受到 agent 摘要的冲击。",
+      "who": "前产品经理、AI 教程作者 Peter Yang，在 X 上发布一篇关于 AI 如何冲击媒体的长文。",
+      "how": "他认为创作者要同时服务两类读者：想看要点的人，和能读上百页的 agent。他还认为内容价值要从实用信息转向情感和归属感。",
+      "result": "他的依据是自己的经验，以及和头部 newsletter 作者的交流：付费订阅流失严重，订阅者更愿意为福利和社群付钱，不太为读完全文付钱。",
+      "tryThis": "检查自己的内容：哪些只是信息汇总，容易被 AI 摘要替代；哪些是个人经历和观点。优先投入后者，并考虑用社群做付费点。",
+      "caveat": "他自己也说，还没有人想清楚怎么从 agent 带来的流量里赚钱，这部分目前没有答案。",
+      "body": "Peter Yang 在[这条帖子](https://x.com/petergyang/status/2128547882261532843)里说，他现在大部分网上内容都通过 AI 对话来看。由此他得出几个判断。第一，内容要同时写给人和 agent，人要的是要点，agent 可以读完上百页原文。第二，付费墙有上限。他和几位 newsletter 头部作者交流后发现，**订阅者更愿意为福利和社群付费**，不太会为了读完一篇文章付钱。第三，广告和赞助依赖人亲眼看到，读者改用 agent 读摘要以后，这个模式也会受冲击。\n\n他引用 Elena Verna 的说法，内容要沿着马斯洛需求层次往上走，从实用信息走到情感和归属感。做内容副业的人可以据此调整投入：纯信息汇总最容易被替代，个人经历、有立场的观点和社群更难被替代。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Peter Yang: I don’t think it’s an exaggeration to say that I now consume most content online",
+          "url": "https://x.com/petergyang/status/2128547882261532843"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-04-05",
+      "issueDate": "2026-12-04",
+      "issueNumber": 56
+    },
+    {
+      "candidateIds": [
         "c11"
       ],
       "category": "content",

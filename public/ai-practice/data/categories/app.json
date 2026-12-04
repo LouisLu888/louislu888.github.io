@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c53"
+      ],
+      "category": "app",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-03",
+      "headline": "没钱投广告，他按播放量分成招了 1.2 万名创作者",
+      "oneLiner": "大二学生 Ace Altay 用收入分成招募 1.2 万名创作者推广 GoPrep.gg，他说十个月做到 500 万美元年化收入，其中 80% 来自自然流量的用户生成内容。",
+      "who": "波士顿的大二学生 Assylzhan (Ace) Altay，在 Superwall 播客分享消费类 App 的冷启动方法。",
+      "how": "按每千次播放 0.40 美元付费给创作者，单条视频至少 2,000 次播放才结算，单条最多付 500 美元；转化上用问卷式引导，再接一个用要点列出好处的付费墙。",
+      "result": "他说，1.2 万名创作者里约 50 人贡献了大部分效果；从引导问卷的一个问题里衍生出新产品 GoSpeak，上线三周月收入 20 万美元。",
+      "tryThis": "给自己的 App 定一个按播放结算、有起付线和封顶的分成规则，先找 20 个小创作者试一个月。",
+      "caveat": "爆款视频带来的收入要过 3 到 4 天才显现，只看当天数据容易误判；大多数创作者贡献很少，需要找出并重点维护那少数几个。",
+      "body": "在 [Superwall 播客](https://www.buzzsprout.com/2522779/episodes/20221546-ace-altay-he-built-a-5m-year-app-with-no-money.mp3)里，Ace Altay 讲了一套几乎不花钱的获客办法：没有预算请广告和网红，就**用收入分成换内容**。他的规则是每千次播放 0.40 美元，起付线 2,000 次播放，单条封顶 500 美元。按这个规则，最坏情况下的成本是可控的。\n\n效果高度集中，1.2 万人里约 50 人带来了大部分结果。转化端，他说问卷式引导加要点式付费墙在多数细分品类里都有效。引导问卷还有另一个用途：用户回答里暴露出来的需求，催生了第二款产品 GoSpeak。\n\n他给的选题标准是：找一个紧迫的问题，用户不解决就会难受。另外要注意结算节奏，爆款视频带来的收入 3 到 4 天后才到账，评估创作者时要往后多看几天。",
+      "sources": [
+        {
+          "label": "The Superwall Podcast",
+          "title": "Ace Altay - He Built a $5M/Year App With No Money",
+          "url": "https://www.buzzsprout.com/2522779/episodes/20221546-ace-altay-he-built-a-5m-year-app-with-no-money.mp3"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-04-03",
+      "issueDate": "2026-12-04",
+      "issueNumber": 56
+    },
+    {
+      "candidateIds": [
         "c8"
       ],
       "category": "app",

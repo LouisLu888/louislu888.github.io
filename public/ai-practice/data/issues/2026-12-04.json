@@ -1,0 +1,293 @@
+{
+  "date": "2026-12-04",
+  "title": "Basecamp 用两天的 demo 替代提案，一个文档处理成本从 1 美元降到 8 美分",
+  "items": [
+    {
+      "candidateIds": [
+        "c4"
+      ],
+      "category": "productivity",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-04",
+      "headline": "Basecamp 不再看提案：有想法先花两天做出来",
+      "oneLiner": "Jason Fried 说，客服同事开始用 Claude 自己修 bug、提交 PR；原本要一年多的 Hey 六平台原生重写，他们预计约 10 周完成。",
+      "who": "37signals 联合创始人、Basecamp CEO Jason Fried，在 Every 播客上和 Dan Shipper 谈公司一年来怎么改用 AI。一年前他们还不让 AI 写代码。",
+      "how": "员工有新想法，不再写提案，花两天直接做出可用的原型，大家一起试；客服遇到客户报的 bug，用 Claude 自己修；产品同时提供 CLI，方便 agent 调用。",
+      "result": "Fried 说，过去要六周的项目现在约六天；Hey 要在六个平台同时原生重写，他预计约 10 周完成，以前一个接一个做要一年以上。",
+      "tryThis": "下次想推动一个功能，先用 AI 花一两天做个能点的原型，拿给决策人看，不再只交文档。",
+      "caveat": "他提醒，人人都能加功能，产品很容易像郊区一样无序扩张，需要有人坚决删减；agent 产生的大量动态还会淹没人的消息，这个问题他们也还没解决。",
+      "body": "Basecamp 的 Jason Fried 在 [Every 播客](https://www.youtube.com/@EveryInc/search?query=Is%20the%20SaaSpocalypse%20Real%3F%20With%20Basecamp%20CEO%20Jason%20Fried)里讲了公司这一年的变化。最明显的是**从写提案改成看 demo**：在公司全员问答上，有人问有想法该怎么办，他的回答是「花两天把它做出来，我们一起看」。提案和草图都是抽象的东西，原型能让大家直接判断手感。客服同事也第一次开始提交 PR，客户报了 bug，他们用 Claude 自己修掉。\n\n他说，有些想法以前要花六周，现在大约六天就能做完。项目方法论 Shape Up 的新版写到一半停了，因为工作方式还在变。他判断变化的关键是：试错便宜了，「要不要做」就变成「做出来看看」。\n\n他也讲了新问题。产品里接入 agent 后，活动页几乎全是 agent 的动态，人的更新被淹没了。暂时的办法是加一个隐藏 agent 动态的开关，他自己也说这只是权宜之计。功能上线后，更新帮助文档、通知客服和客户这几步，他们正在尝试做成自动化。",
+      "sources": [
+        {
+          "label": "The Every Podcast (AI & I)",
+          "title": "Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried",
+          "url": "https://www.youtube.com/@EveryInc/search?query=Is%20the%20SaaSpocalypse%20Real%3F%20With%20Basecamp%20CEO%20Jason%20Fried"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-04-01"
+    },
+    {
+      "candidateIds": [
+        "c45"
+      ],
+      "category": "consulting",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-04",
+      "headline": "两个工程师带一个兼职 PM，靠超额交付拿下一个个大客户",
+      "oneLiner": "AI 服务公司 Ode 没有销售团队，单个项目常由两名工程师加一位兼职产品经理完成；他们曾提议按节省成本分成，客户没有接受。",
+      "who": "Ode with Anthropic 的 CTO Eddie Siegel 和工程师 Hugh Wimberly，在 Latent Space 节目里谈 AI 服务生意。Ode 前身 Fractional AI，今年获得 15 亿美元投资。",
+      "how": "先帮私募投资组合里的一家公司做好 CEO 关心的项目，再靠口碑扩展到同一基金的其他公司；工程师用 Claude Code 交付，客户要的东西变了就跟着改，不死守合同。",
+      "result": "他们说，第一个 PE 客户在董事会上提到了这个项目，之后投资人主动来找，现在仍然没有传统销售团队。很长一段时间，一个项目由两名工程师加一位兼职产品经理完成。",
+      "tryThis": "做 AI 咨询，先在一个客户那里把老板最在意的一件事做出超预期的结果，再请对方介绍同圈子的客户。",
+      "caveat": "按效果收费不好落地：要先建设几个月才能衡量效果，客户用得少数据就差，还可能做到一半才发现衡量的指标不对。",
+      "body": "[Latent Space 这期访谈](https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/)讲了 AI 服务公司的打法。Ode 起步时和私募圈没有关系，**靠一个项目做得足够好，让客户在董事会上提起**，随后投资人来问能不能给组合里的其他公司也做。客户的数据安全负责人不让用真实数据，他们就自己造合成数据接着做，不为此延长合同。\n\n定价有个具体例子。一家客户处理每份文档约花 1 美元，Ode 估计能降到 8 美分，于是提议收固定费用，再加上单价降到 20 美分以下那部分节省的分成。客户相信他们做得到，所以拒绝了，想把省下的钱全部留给自己。Siegel 认为按小时收费的公司处境更难：Claude Code 让工时减半，就需要多一倍的项目才能维持原来的收入。\n\n他们也会拒绝不少需求。如果判断一年内 Claude Desktop 加几个 MCP server 就能解决，就不为它单独做产品。",
+      "sources": [
+        {
+          "label": "Latent Space",
+          "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+          "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-04-02"
+    },
+    {
+      "candidateIds": [
+        "c53"
+      ],
+      "category": "app",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-03",
+      "headline": "没钱投广告，他按播放量分成招了 1.2 万名创作者",
+      "oneLiner": "大二学生 Ace Altay 用收入分成招募 1.2 万名创作者推广 GoPrep.gg，他说十个月做到 500 万美元年化收入，其中 80% 来自自然流量的用户生成内容。",
+      "who": "波士顿的大二学生 Assylzhan (Ace) Altay，在 Superwall 播客分享消费类 App 的冷启动方法。",
+      "how": "按每千次播放 0.40 美元付费给创作者，单条视频至少 2,000 次播放才结算，单条最多付 500 美元；转化上用问卷式引导，再接一个用要点列出好处的付费墙。",
+      "result": "他说，1.2 万名创作者里约 50 人贡献了大部分效果；从引导问卷的一个问题里衍生出新产品 GoSpeak，上线三周月收入 20 万美元。",
+      "tryThis": "给自己的 App 定一个按播放结算、有起付线和封顶的分成规则，先找 20 个小创作者试一个月。",
+      "caveat": "爆款视频带来的收入要过 3 到 4 天才显现，只看当天数据容易误判；大多数创作者贡献很少，需要找出并重点维护那少数几个。",
+      "body": "在 [Superwall 播客](https://www.buzzsprout.com/2522779/episodes/20221546-ace-altay-he-built-a-5m-year-app-with-no-money.mp3)里，Ace Altay 讲了一套几乎不花钱的获客办法：没有预算请广告和网红，就**用收入分成换内容**。他的规则是每千次播放 0.40 美元，起付线 2,000 次播放，单条封顶 500 美元。按这个规则，最坏情况下的成本是可控的。\n\n效果高度集中，1.2 万人里约 50 人带来了大部分结果。转化端，他说问卷式引导加要点式付费墙在多数细分品类里都有效。引导问卷还有另一个用途：用户回答里暴露出来的需求，催生了第二款产品 GoSpeak。\n\n他给的选题标准是：找一个紧迫的问题，用户不解决就会难受。另外要注意结算节奏，爆款视频带来的收入 3 到 4 天后才到账，评估创作者时要往后多看几天。",
+      "sources": [
+        {
+          "label": "The Superwall Podcast",
+          "title": "Ace Altay - He Built a $5M/Year App With No Money",
+          "url": "https://www.buzzsprout.com/2522779/episodes/20221546-ace-altay-he-built-a-5m-year-app-with-no-money.mp3"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-04-03"
+    },
+    {
+      "candidateIds": [
+        "c55"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2026-12-04",
+      "headline": "把邮箱和日历交给 ChatGPT Dots 和 Meta Muse，测了一周",
+      "oneLiner": "Lifehacker 作者 David Nield 授权两款 AI 助手读 Gmail 和 Google Calendar，让它们找邮件、建日程、每小时报路况，没有出现明显错误。",
+      "who": "Lifehacker 科技作者 David Nield，在日常生活里对比测试 ChatGPT Dots（需 20 美元/月订阅）和 Meta Muse（免费，付费 20 美元/月可提速）。",
+      "how": "授权两者访问 Gmail 和 Google Calendar，让它们把下周日程整理成邮件发给联系人、从邮件里找出发布会信息并建日程、按条件找酒店、每小时报告去某地的通勤时间、中午推送科技新闻简报。",
+      "result": "他说两者都完成了任务，没有严重错误或幻觉；发邮件和付款前都会请他确认。Dots 的新闻简报更好，Muse 的五条简报基本是同一则新闻。",
+      "tryThis": "先从只读类任务试起，例如「从邮箱里找到某封邮件并建日程」或「每小时告诉我通勤时间」，发送和付款仍由自己确认。",
+      "caveat": "AI 分不清哪些邮件重要；挑酒店时可能漏看评论和照片里的细节；Muse 会主动发消息、自行起草回复，有人会觉得打扰。",
+      "body": "David Nield 在 [Lifehacker](https://lifehacker.com/tech/chatgpt-dots-vs-meta-muse?utm_medium=RSS) 测了两款个人 AI 助手。他交出的权限是 **Gmail 和 Google Calendar**，风险控制靠产品自带的确认步骤：发邮件前会生成草稿等他确认，订酒店、花钱前也要他点头。他最看重的用法是找回一封只记得大概的邮件，并直接生成对应的日程。\n\n后台定时任务也有用。他让助手每小时报一次去某地的通勤时间，好知道早高峰什么时候过去。两款都能按时给出结果，Muse 还附带了小地图。\n\n他的边界也很清楚。找酒店时两者给出的候选完全一样，他仍然更愿意自己挑，担心 AI 漏看评论里的问题。如果只追求最低价，交给助手就可以。他打算以后用 Dots，因为很多个人信息已经存在 ChatGPT 里。",
+      "sources": [
+        {
+          "label": "Lifehacker",
+          "title": "I Tested ChatGPT Dots and Meta Muse, and Here's What They're Bad At",
+          "url": "https://lifehacker.com/tech/chatgpt-dots-vs-meta-muse?utm_medium=RSS"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-04-04"
+    },
+    {
+      "candidateIds": [
+        "c37"
+      ],
+      "category": "content",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-03",
+      "headline": "读者开始让 AI 替自己看内容，创作者怎么赚钱",
+      "oneLiner": "Peter Yang 说，他现在看网上的内容大多通过 AI 对话；他认为付费墙有上限，广告和赞助也会受到 agent 摘要的冲击。",
+      "who": "前产品经理、AI 教程作者 Peter Yang，在 X 上发布一篇关于 AI 如何冲击媒体的长文。",
+      "how": "他认为创作者要同时服务两类读者：想看要点的人，和能读上百页的 agent。他还认为内容价值要从实用信息转向情感和归属感。",
+      "result": "他的依据是自己的经验，以及和头部 newsletter 作者的交流：付费订阅流失严重，订阅者更愿意为福利和社群付钱，不太为读完全文付钱。",
+      "tryThis": "检查自己的内容：哪些只是信息汇总，容易被 AI 摘要替代；哪些是个人经历和观点。优先投入后者，并考虑用社群做付费点。",
+      "caveat": "他自己也说，还没有人想清楚怎么从 agent 带来的流量里赚钱，这部分目前没有答案。",
+      "body": "Peter Yang 在[这条帖子](https://x.com/petergyang/status/2128547882261532843)里说，他现在大部分网上内容都通过 AI 对话来看。由此他得出几个判断。第一，内容要同时写给人和 agent，人要的是要点，agent 可以读完上百页原文。第二，付费墙有上限。他和几位 newsletter 头部作者交流后发现，**订阅者更愿意为福利和社群付费**，不太会为了读完一篇文章付钱。第三，广告和赞助依赖人亲眼看到，读者改用 agent 读摘要以后，这个模式也会受冲击。\n\n他引用 Elena Verna 的说法，内容要沿着马斯洛需求层次往上走，从实用信息走到情感和归属感。做内容副业的人可以据此调整投入：纯信息汇总最容易被替代，个人经历、有立场的观点和社群更难被替代。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Peter Yang: I don’t think it’s an exaggeration to say that I now consume most content online",
+          "url": "https://x.com/petergyang/status/2128547882261532843"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-04-05"
+    }
+  ],
+  "action": "挑一个你本来打算写文档去说服别人的想法，今天用 Claude 或 Codex 花两小时做一个能点、能试的粗糙原型，不写提案。做完记录三件事：从开始到能演示用了多久，原型暴露了哪些写文档时没想到的问题，拿给一位同事试用后他的第一反应是什么。这份记录本身就能说明 demo 是否比提案更有效。",
+  "readingMinutes": 8,
+  "meta": {
+    "generatedAt": "2026-12-04T22:03:45.550Z",
+    "engine": "cli",
+    "candidateCount": 56,
+    "candidatesBySource": {
+      "Simon Willison": 3,
+      "The Every Podcast (AI & I)": 1,
+      "Matt Wolfe": 1,
+      "Starter Story (YouTube)": 2,
+      "Every (YouTube)": 3,
+      "Rest of World": 1,
+      "Follow Builders (X)": 32,
+      "Minus One (South Park Commons)": 1,
+      "Latent Space": 3,
+      "The AI Daily Brief": 2,
+      "Y Combinator / Lightcone (YouTube)": 1,
+      "Riley Brown": 2,
+      "The Superwall Podcast": 1,
+      "Adam Lyttle": 1,
+      "Lifehacker": 1,
+      "Tom's Guide · AI": 1
+    },
+    "shortlist": [
+      {
+        "id": "c53",
+        "reason": "谁：大二学生 Ace Altay；怎么做：没花广告费，按收入分成招来 1.2 万名创作者做 UGC 推广，简介里写了按 CPM 0.4 美元付费、问答式引导流程加付费墙等细节；结果：10 个月做到年收入 500 万美元，新 App GoSpeak 三周做到月入 20 万美元。虽然只有简介，但做法和数字已经很具体",
+        "source": "The Superwall Podcast",
+        "title": "Ace Altay - He Built a $5M/Year App With No Money"
+      },
+      {
+        "id": "c4",
+        "reason": "有逐字稿。谁：Basecamp CEO Jason Fried；讲什么：人人都能用 AI 写出定制软件后，他公司做产品的原则怎么变，为什么让用户为新软件付钱比以前更难。是一线创始人有依据的判断（认知类）。c8 是同一期节目但只有简介，保留这条",
+        "source": "The Every Podcast (AI & I)",
+        "title": "Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried"
+      },
+      {
+        "id": "c13",
+        "reason": "谁：Cursor 团队的 Lauren 和 mattyp；怎么用：团队每人一个 Slack 机器人，让自己的机器人去找同事的机器人对接改动、直接提 PR，新人入职也靠机器人，不用去问经理；结果：机器人发现了一个 Lauren 在会上漏掉的性能优化点。是团队级的工作流实例",
+        "source": "Follow Builders (X)",
+        "title": "Swyx: 🆕 Deep Dive on Grok Bot 1.0\n\n@poteto tells her bot to go talk to a coworker’s b"
+      },
+      {
+        "id": "c52",
+        "reason": "谁：Riley Brown；怎么用：用新版 ChatGPT 手机 App 远程启动 Mac 和云端的 Codex 任务，用对话设定定期更新，语音改文档，散步时让 Dot 处理邮件；结果：在手机上同时跑好几个任务。一步步演示，可以照着做",
+        "source": "Riley Brown",
+        "title": "The New ChatGPT App Is WAY More Powerful Than You Think"
+      },
+      {
+        "id": "c55",
+        "reason": "AI 生活类。谁：Lifehacker 作者亲自试用；怎么用：让 ChatGPT Dots 和 Meta Muse 这两个面向普通人的 AI 代理替他处理邮件、整理文件、网购；结果：写清了它们做不好的地方。有全文",
+        "source": "Lifehacker",
+        "title": "I Tested ChatGPT Dots and Meta Muse, and Here's What They're Bad At"
+      },
+      {
+        "id": "c37",
+        "reason": "谁：Peter Yang，靠写作谋生的内容创作者；讲什么：结合自己和头部 newsletter 作者的经验，判断 AI 怎么改变内容消费，比如内容要同时写给人和 AI 代理看，付费订阅有流失上限；对做内容副业的读者有直接参考（认知类）",
+        "source": "Follow Builders (X)",
+        "title": "Peter Yang: I don’t think it’s an exaggeration to say that I now consume most content online"
+      },
+      {
+        "id": "c54",
+        "reason": "谁：独立开发者 Adam Lyttle；怎么做：用 AI 生成 TikTok 图文轮播给 App 引流，不用剪视频也不用写脚本；结果：引用了几个案例，比如 40 天 4900 美元、9000 用户，6 周 1000 美元且零广告费。只有简介，但个人照着就能试",
+        "source": "Adam Lyttle",
+        "title": "How to promote your app with TikTok Slideshows (for free!)"
+      },
+      {
+        "id": "c45",
+        "reason": "谁：Anthropic 支持的 AI 服务公司 Ode 的 CTO 和工程师；讲什么：写代码和用模型都变便宜后，服务和咨询生意会怎么变，公司从 Fractional AI 一路做大。和做咨询的读者直接相关，但只有简介",
+        "source": "Latent Space",
+        "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly"
+      },
+      {
+        "id": "c29",
+        "reason": "谁：一线研究者 Nathan Lambert；讲什么：编程之后 AI 接下来会自动化哪些工作、什么时候，为什么他不相信只靠软件就能实现奇点，以及开放模型后训练实际要花多少钱。有章节目录，可作认知类",
+        "source": "Follow Builders (X)",
+        "title": "Matt Turck: Google's Comeback, US vs. China & What Happens Next in AI: My conversation with "
+      },
+      {
+        "id": "c6",
+        "reason": "谁：大专毕业后休学一年的 Misha；经过：一年里做了好几个 App 都失败了（健身 App、TikTok Shop 选品平台等），最后做到月经常性收入 5 万美元。是带失败经历的复盘，但简介没写清 AI 具体怎么用，排在后面",
+        "source": "Starter Story (YouTube)",
+        "title": "Bro spent a whole year building apps that flopped until he hit $50k MRR 😭"
+      }
+    ],
+    "droppedForLength": [],
+    "screen": {
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 23032,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1908,
+        "output_tokens_details": {
+          "thinking_tokens": 565
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 23032,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 1908,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 23032,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 23032
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "costUsd": 0.222424
+    },
+    "model": "claude-opus-5-5",
+    "usage": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 26851,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 5481,
+      "output_tokens_details": {
+        "thinking_tokens": 768
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 26851,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 5481,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 26851,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 26851
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "costUsd": 0.324436
+  }
+}

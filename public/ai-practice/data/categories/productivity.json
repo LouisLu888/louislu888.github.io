@@ -11,6 +11,33 @@
         "c4"
       ],
       "category": "productivity",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-04",
+      "headline": "Basecamp 不再看提案：有想法先花两天做出来",
+      "oneLiner": "Jason Fried 说，客服同事开始用 Claude 自己修 bug、提交 PR；原本要一年多的 Hey 六平台原生重写，他们预计约 10 周完成。",
+      "who": "37signals 联合创始人、Basecamp CEO Jason Fried，在 Every 播客上和 Dan Shipper 谈公司一年来怎么改用 AI。一年前他们还不让 AI 写代码。",
+      "how": "员工有新想法，不再写提案，花两天直接做出可用的原型，大家一起试；客服遇到客户报的 bug，用 Claude 自己修；产品同时提供 CLI，方便 agent 调用。",
+      "result": "Fried 说，过去要六周的项目现在约六天；Hey 要在六个平台同时原生重写，他预计约 10 周完成，以前一个接一个做要一年以上。",
+      "tryThis": "下次想推动一个功能，先用 AI 花一两天做个能点的原型，拿给决策人看，不再只交文档。",
+      "caveat": "他提醒，人人都能加功能，产品很容易像郊区一样无序扩张，需要有人坚决删减；agent 产生的大量动态还会淹没人的消息，这个问题他们也还没解决。",
+      "body": "Basecamp 的 Jason Fried 在 [Every 播客](https://www.youtube.com/@EveryInc/search?query=Is%20the%20SaaSpocalypse%20Real%3F%20With%20Basecamp%20CEO%20Jason%20Fried)里讲了公司这一年的变化。最明显的是**从写提案改成看 demo**：在公司全员问答上，有人问有想法该怎么办，他的回答是「花两天把它做出来，我们一起看」。提案和草图都是抽象的东西，原型能让大家直接判断手感。客服同事也第一次开始提交 PR，客户报了 bug，他们用 Claude 自己修掉。\n\n他说，有些想法以前要花六周，现在大约六天就能做完。项目方法论 Shape Up 的新版写到一半停了，因为工作方式还在变。他判断变化的关键是：试错便宜了，「要不要做」就变成「做出来看看」。\n\n他也讲了新问题。产品里接入 agent 后，活动页几乎全是 agent 的动态，人的更新被淹没了。暂时的办法是加一个隐藏 agent 动态的开关，他自己也说这只是权宜之计。功能上线后，更新帮助文档、通知客服和客户这几步，他们正在尝试做成自动化。",
+      "sources": [
+        {
+          "label": "The Every Podcast (AI & I)",
+          "title": "Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried",
+          "url": "https://www.youtube.com/@EveryInc/search?query=Is%20the%20SaaSpocalypse%20Real%3F%20With%20Basecamp%20CEO%20Jason%20Fried"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-04-01",
+      "issueDate": "2026-12-04",
+      "issueNumber": 56
+    },
+    {
+      "candidateIds": [
+        "c4"
+      ],
+      "category": "productivity",
       "kind": "本周演示",
       "eventDate": "2026-12-02",
       "headline": "Codex 团队把发版值班交给了常驻 agent",

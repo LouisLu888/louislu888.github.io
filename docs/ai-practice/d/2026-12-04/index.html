@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 实干派 056｜Basecamp 用两天的 demo 替代提案，一个文档处理成本从 1 美元降到 8 美分</title>
+  <meta name="description" content="Jason Fried 说，客服同事开始用 Claude 自己修 bug、提交 PR；原本要一年多的 Hey 六平台原生重写，他们预计约 10 周完成。 AI 服务公司 Ode 没有销售团队，单个项目常由两名工程师加一位兼职产品经理完成；">
+  <link rel="canonical" href="https://www.jiabinlu.com/ai-practice/d/2026-12-04/">
+  <meta property="og:site_name" content="AI 实干派">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="AI 实干派 056｜Basecamp 用两天的 demo 替代提案，一个文档处理成本从 1 美元降到 8 美分">
+  <meta property="og:description" content="Jason Fried 说，客服同事开始用 Claude 自己修 bug、提交 PR；原本要一年多的 Hey 六平台原生重写，他们预计约 10 周完成。 AI 服务公司 Ode 没有销售团队，单个项目常由两名工程师加一位兼职产品经理完成；">
+  <meta property="og:url" content="https://www.jiabinlu.com/ai-practice/d/2026-12-04/">
+  <meta property="og:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-04.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI 实干派 056｜Basecamp 用两天的 demo 替代提案，一个文档处理成本从 1 美元降到 8 美分">
+  <meta name="twitter:description" content="Jason Fried 说，客服同事开始用 Claude 自己修 bug、提交 PR；原本要一年多的 Hey 六平台原生重写，他们预计约 10 周完成。 AI 服务公司 Ode 没有销售团队，单个项目常由两名工程师加一位兼职产品经理完成；">
+  <meta name="twitter:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-04.png">
+  <link rel="icon" href="/ai-practice/logo.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 实干派" href="/ai-practice/feed.xml">
+  <link rel="stylesheet" href="/ai-practice/styles.css">
+  <script src="/vendor/amplitude-min.js" defer></script>
+  <script src="/analytics.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Jiabin Lu</a>
+      <nav class="site-nav" aria-label="站点">
+        <a href="/blog">博客</a>
+        <a href="/ai-practice/" class="active">AI 实干派</a>
+        <a href="/decks/">演讲</a>
+        <a href="/services">咨询</a>
+        <a href="/products">产品</a>
+      </nav>
+    </div>
+  </header>
+  <div class="section-bar">
+    <div class="wrap header-inner">
+      <a class="brand" href="/ai-practice/">
+        <img class="brand-mark" src="/ai-practice/logo.svg" alt="" width="34" height="34">
+        <span>
+          <span class="brand-name">AI 实干派</span>
+          <span class="brand-tag">看真正用 AI 拿到结果的人怎么做</span>
+        </span>
+      </a>
+      <nav class="tabs" aria-label="视图">
+        <a href="/ai-practice/" class="active">按日期</a>
+        <a href="/ai-practice/c/">按栏目</a>
+      </nav>
+    </div>
+    <div class="wrap"><nav class="cat-bar" aria-label="栏目"><a class="cat-chip" data-cat="perspective" href="/ai-practice/c/perspective/"><span class="dot"></span>AI 认知<span class="count">59</span></a><a class="cat-chip" data-cat="consulting" href="/ai-practice/c/consulting/"><span class="dot"></span>AI 咨询<span class="count">12</span></a><a class="cat-chip" data-cat="content" href="/ai-practice/c/content/"><span class="dot"></span>内容创作<span class="count">20</span></a><a class="cat-chip" data-cat="saas" href="/ai-practice/c/saas/"><span class="dot"></span>Micro SaaS<span class="count">26</span></a><a class="cat-chip" data-cat="app" href="/ai-practice/c/app/"><span class="dot"></span>AI App<span class="count">34</span></a><a class="cat-chip" data-cat="productivity" href="/ai-practice/c/productivity/"><span class="dot"></span>工作提效<span class="count">69</span></a><a class="cat-chip" data-cat="life" href="/ai-practice/c/life/"><span class="dot"></span>AI 生活<span class="count">33</span></a></nav></div>
+  </div>
+  <main class="wrap">
+    <article>
+      <header class="issue-head">
+        <div class="eyebrow">AI 实干派 056 · 2026 年 12 月 4 日 · 周五 · 约 8 分钟读完</div>
+        <h1>Basecamp 用两天的 demo 替代提案，一个文档处理成本从 1 美元降到 8 美分</h1>
+      </header>
+      
+      <section class="tldr">
+        <h2>30 秒速读</h2>
+        <ul><li><span class="tag" data-cat="productivity">工作提效</span><a href="#2026-12-04-01">Jason Fried 说，客服同事开始用 Claude 自己修 bug、提交 PR；原本要一年多的 Hey 六平台原生重写，他们预计约 10 周完成。</a></li><li><span class="tag" data-cat="consulting">AI 咨询</span><a href="#2026-12-04-02">AI 服务公司 Ode 没有销售团队，单个项目常由两名工程师加一位兼职产品经理完成；他们曾提议按节省成本分成，客户没有接受。</a></li><li><span class="tag" data-cat="app">AI App</span><a href="#2026-12-04-03">大二学生 Ace Altay 用收入分成招募 1.2 万名创作者推广 GoPrep.gg，他说十个月做到 500 万美元年化收入，其中 80% 来自自然流量的用户生成内容。</a></li><li><span class="tag" data-cat="life">AI 生活</span><a href="#2026-12-04-04">Lifehacker 作者 David Nield 授权两款 AI 助手读 Gmail 和 Google Calendar，让它们找邮件、建日程、每小时报路况，没有出现明显错误。</a></li><li><span class="tag" data-cat="content">内容创作</span><a href="#2026-12-04-05">Peter Yang 说，他现在看网上的内容大多通过 AI 对话；他认为付费墙有上限，广告和赞助也会受到 agent 摘要的冲击。</a></li></ul>
+      </section>
+      <section class="item" id="2026-12-04-01">
+        <div class="item-meta"><span class="tag" data-cat="productivity">工作提效</span><span>·</span>观点访谈<span>·</span>2026-12-04<span>·</span>US</div>
+        <h3><a class="permalink" href="/ai-practice/i/2026-12-04-01/">01｜Basecamp 不再看提案：有想法先花两天做出来</a></h3>
+        <dl class="facts"><dt>谁·场景</dt><dd>37signals 联合创始人、Basecamp CEO Jason Fried，在 Every 播客上和 Dan Shipper 谈公司一年来怎么改用 AI。一年前他们还不让 AI 写代码。</dd><dt>怎么用</dt><dd>员工有新想法，不再写提案，花两天直接做出可用的原型，大家一起试；客服遇到客户报的 bug，用 Claude 自己修；产品同时提供 CLI，方便 agent 调用。</dd><dt>结果</dt><dd>Fried 说，过去要六周的项目现在约六天；Hey 要在六个平台同时原生重写，他预计约 10 周完成，以前一个接一个做要一年以上。</dd><dt>你可以试</dt><dd>下次想推动一个功能，先用 AI 花一两天做个能点的原型，拿给决策人看，不再只交文档。</dd><dt>注意</dt><dd>他提醒，人人都能加功能，产品很容易像郊区一样无序扩张，需要有人坚决删减；agent 产生的大量动态还会淹没人的消息，这个问题他们也还没解决。</dd></dl>
+        <div class="body"><p>Basecamp 的 Jason Fried 在 <a href="https://www.youtube.com/@EveryInc/search?query=Is%20the%20SaaSpocalypse%20Real%3F%20With%20Basecamp%20CEO%20Jason%20Fried">Every 播客</a>里讲了公司这一年的变化。最明显的是<strong>从写提案改成看 demo</strong>：在公司全员问答上，有人问有想法该怎么办，他的回答是「花两天把它做出来，我们一起看」。提案和草图都是抽象的东西，原型能让大家直接判断手感。客服同事也第一次开始提交 PR，客户报了 bug，他们用 Claude 自己修掉。</p><p>他说，有些想法以前要花六周，现在大约六天就能做完。项目方法论 Shape Up 的新版写到一半停了，因为工作方式还在变。他判断变化的关键是：试错便宜了，「要不要做」就变成「做出来看看」。</p><p>他也讲了新问题。产品里接入 agent 后，活动页几乎全是 agent 的动态，人的更新被淹没了。暂时的办法是加一个隐藏 agent 动态的开关，他自己也说这只是权宜之计。功能上线后，更新帮助文档、通知客服和客户这几步，他们正在尝试做成自动化。</p></div>
+        <div class="sources">原文：<a href="https://www.youtube.com/@EveryInc/search?query=Is%20the%20SaaSpocalypse%20Real%3F%20With%20Basecamp%20CEO%20Jason%20Fried" target="_blank" rel="noopener" title="Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried">The Every Podcast (AI &amp; I)</a></div>
+      </section>
+      <section class="item" id="2026-12-04-02">
+        <div class="item-meta"><span class="tag" data-cat="consulting">AI 咨询</span><span>·</span>经营复盘<span>·</span>2026-12-04<span>·</span>US</div>
+        <h3><a class="permalink" href="/ai-practice/i/2026-12-04-02/">02｜两个工程师带一个兼职 PM，靠超额交付拿下一个个大客户</a></h3>
+        <dl class="facts"><dt>谁·场景</dt><dd>Ode with Anthropic 的 CTO Eddie Siegel 和工程师 Hugh Wimberly，在 Latent Space 节目里谈 AI 服务生意。Ode 前身 Fractional AI，今年获得 15 亿美元投资。</dd><dt>怎么用</dt><dd>先帮私募投资组合里的一家公司做好 CEO 关心的项目，再靠口碑扩展到同一基金的其他公司；工程师用 Claude Code 交付，客户要的东西变了就跟着改，不死守合同。</dd><dt>结果</dt><dd>他们说，第一个 PE 客户在董事会上提到了这个项目，之后投资人主动来找，现在仍然没有传统销售团队。很长一段时间，一个项目由两名工程师加一位兼职产品经理完成。</dd><dt>你可以试</dt><dd>做 AI 咨询，先在一个客户那里把老板最在意的一件事做出超预期的结果，再请对方介绍同圈子的客户。</dd><dt>注意</dt><dd>按效果收费不好落地：要先建设几个月才能衡量效果，客户用得少数据就差，还可能做到一半才发现衡量的指标不对。</dd></dl>
+        <div class="body"><p><a href="https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/">Latent Space 这期访谈</a>讲了 AI 服务公司的打法。Ode 起步时和私募圈没有关系，<strong>靠一个项目做得足够好，让客户在董事会上提起</strong>，随后投资人来问能不能给组合里的其他公司也做。客户的数据安全负责人不让用真实数据，他们就自己造合成数据接着做，不为此延长合同。</p><p>定价有个具体例子。一家客户处理每份文档约花 1 美元，Ode 估计能降到 8 美分，于是提议收固定费用，再加上单价降到 20 美分以下那部分节省的分成。客户相信他们做得到，所以拒绝了，想把省下的钱全部留给自己。Siegel 认为按小时收费的公司处境更难：Claude Code 让工时减半，就需要多一倍的项目才能维持原来的收入。</p><p>他们也会拒绝不少需求。如果判断一年内 Claude Desktop 加几个 MCP server 就能解决，就不为它单独做产品。</p></div>
+        <div class="sources">原文：<a href="https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/" target="_blank" rel="noopener" title="Inside Ode with Anthropic&#39;s $1.5B AI Services Bet | Eddie Siegel &amp; Hugh Wimberly">Latent Space</a></div>
+      </section>
+      <section class="item" id="2026-12-04-03">
+        <div class="item-meta"><span class="tag" data-cat="app">AI App</span><span>·</span>经营复盘<span>·</span>2026-12-03<span>·</span>US</div>
+        <h3><a class="permalink" href="/ai-practice/i/2026-12-04-03/">03｜没钱投广告，他按播放量分成招了 1.2 万名创作者</a></h3>
+        <dl class="facts"><dt>谁·场景</dt><dd>波士顿的大二学生 Assylzhan (Ace) Altay，在 Superwall 播客分享消费类 App 的冷启动方法。</dd><dt>怎么用</dt><dd>按每千次播放 0.40 美元付费给创作者，单条视频至少 2,000 次播放才结算，单条最多付 500 美元；转化上用问卷式引导，再接一个用要点列出好处的付费墙。</dd><dt>结果</dt><dd>他说，1.2 万名创作者里约 50 人贡献了大部分效果；从引导问卷的一个问题里衍生出新产品 GoSpeak，上线三周月收入 20 万美元。</dd><dt>你可以试</dt><dd>给自己的 App 定一个按播放结算、有起付线和封顶的分成规则，先找 20 个小创作者试一个月。</dd><dt>注意</dt><dd>爆款视频带来的收入要过 3 到 4 天才显现，只看当天数据容易误判；大多数创作者贡献很少，需要找出并重点维护那少数几个。</dd></dl>
+        <div class="body"><p>在 <a href="https://www.buzzsprout.com/2522779/episodes/20221546-ace-altay-he-built-a-5m-year-app-with-no-money.mp3">Superwall 播客</a>里，Ace Altay 讲了一套几乎不花钱的获客办法：没有预算请广告和网红，就<strong>用收入分成换内容</strong>。他的规则是每千次播放 0.40 美元，起付线 2,000 次播放，单条封顶 500 美元。按这个规则，最坏情况下的成本是可控的。</p><p>效果高度集中，1.2 万人里约 50 人带来了大部分结果。转化端，他说问卷式引导加要点式付费墙在多数细分品类里都有效。引导问卷还有另一个用途：用户回答里暴露出来的需求，催生了第二款产品 GoSpeak。</p><p>他给的选题标准是：找一个紧迫的问题，用户不解决就会难受。另外要注意结算节奏，爆款视频带来的收入 3 到 4 天后才到账，评估创作者时要往后多看几天。</p></div>
+        <div class="sources">原文：<a href="https://www.buzzsprout.com/2522779/episodes/20221546-ace-altay-he-built-a-5m-year-app-with-no-money.mp3" target="_blank" rel="noopener" title="Ace Altay - He Built a $5M/Year App With No Money">The Superwall Podcast</a></div>
+      </section>
+      <section class="item" id="2026-12-04-04">
+        <div class="item-meta"><span class="tag" data-cat="life">AI 生活</span><span>·</span>本周演示<span>·</span>2026-12-04<span>·</span>US</div>
+        <h3><a class="permalink" href="/ai-practice/i/2026-12-04-04/">04｜把邮箱和日历交给 ChatGPT Dots 和 Meta Muse，测了一周</a></h3>
+        <dl class="facts"><dt>谁·场景</dt><dd>Lifehacker 科技作者 David Nield，在日常生活里对比测试 ChatGPT Dots（需 20 美元/月订阅）和 Meta Muse（免费，付费 20 美元/月可提速）。</dd><dt>怎么用</dt><dd>授权两者访问 Gmail 和 Google Calendar，让它们把下周日程整理成邮件发给联系人、从邮件里找出发布会信息并建日程、按条件找酒店、每小时报告去某地的通勤时间、中午推送科技新闻简报。</dd><dt>结果</dt><dd>他说两者都完成了任务，没有严重错误或幻觉；发邮件和付款前都会请他确认。Dots 的新闻简报更好，Muse 的五条简报基本是同一则新闻。</dd><dt>你可以试</dt><dd>先从只读类任务试起，例如「从邮箱里找到某封邮件并建日程」或「每小时告诉我通勤时间」，发送和付款仍由自己确认。</dd><dt>注意</dt><dd>AI 分不清哪些邮件重要；挑酒店时可能漏看评论和照片里的细节；Muse 会主动发消息、自行起草回复，有人会觉得打扰。</dd></dl>
+        <div class="body"><p>David Nield 在 <a href="https://lifehacker.com/tech/chatgpt-dots-vs-meta-muse?utm_medium=RSS">Lifehacker</a> 测了两款个人 AI 助手。他交出的权限是 <strong>Gmail 和 Google Calendar</strong>，风险控制靠产品自带的确认步骤：发邮件前会生成草稿等他确认，订酒店、花钱前也要他点头。他最看重的用法是找回一封只记得大概的邮件，并直接生成对应的日程。</p><p>后台定时任务也有用。他让助手每小时报一次去某地的通勤时间，好知道早高峰什么时候过去。两款都能按时给出结果，Muse 还附带了小地图。</p><p>他的边界也很清楚。找酒店时两者给出的候选完全一样，他仍然更愿意自己挑，担心 AI 漏看评论里的问题。如果只追求最低价，交给助手就可以。他打算以后用 Dots，因为很多个人信息已经存在 ChatGPT 里。</p></div>
+        <div class="sources">原文：<a href="https://lifehacker.com/tech/chatgpt-dots-vs-meta-muse?utm_medium=RSS" target="_blank" rel="noopener" title="I Tested ChatGPT Dots and Meta Muse, and Here&#39;s What They&#39;re Bad At">Lifehacker</a></div>
+      </section>
+      <section class="item" id="2026-12-04-05">
+        <div class="item-meta"><span class="tag" data-cat="content">内容创作</span><span>·</span>观点访谈<span>·</span>2026-12-03<span>·</span>US</div>
+        <h3><a class="permalink" href="/ai-practice/i/2026-12-04-05/">05｜读者开始让 AI 替自己看内容，创作者怎么赚钱</a></h3>
+        <dl class="facts"><dt>谁·场景</dt><dd>前产品经理、AI 教程作者 Peter Yang，在 X 上发布一篇关于 AI 如何冲击媒体的长文。</dd><dt>怎么用</dt><dd>他认为创作者要同时服务两类读者：想看要点的人，和能读上百页的 agent。他还认为内容价值要从实用信息转向情感和归属感。</dd><dt>结果</dt><dd>他的依据是自己的经验，以及和头部 newsletter 作者的交流：付费订阅流失严重，订阅者更愿意为福利和社群付钱，不太为读完全文付钱。</dd><dt>你可以试</dt><dd>检查自己的内容：哪些只是信息汇总，容易被 AI 摘要替代；哪些是个人经历和观点。优先投入后者，并考虑用社群做付费点。</dd><dt>注意</dt><dd>他自己也说，还没有人想清楚怎么从 agent 带来的流量里赚钱，这部分目前没有答案。</dd></dl>
+        <div class="body"><p>Peter Yang 在<a href="https://x.com/petergyang/status/2128547882261532843">这条帖子</a>里说，他现在大部分网上内容都通过 AI 对话来看。由此他得出几个判断。第一，内容要同时写给人和 agent，人要的是要点，agent 可以读完上百页原文。第二，付费墙有上限。他和几位 newsletter 头部作者交流后发现，<strong>订阅者更愿意为福利和社群付费</strong>，不太会为了读完一篇文章付钱。第三，广告和赞助依赖人亲眼看到，读者改用 agent 读摘要以后，这个模式也会受冲击。</p><p>他引用 Elena Verna 的说法，内容要沿着马斯洛需求层次往上走，从实用信息走到情感和归属感。做内容副业的人可以据此调整投入：纯信息汇总最容易被替代，个人经历、有立场的观点和社群更难被替代。</p></div>
+        <div class="sources">原文：<a href="https://x.com/petergyang/status/2128547882261532843" target="_blank" rel="noopener" title="Peter Yang: I don’t think it’s an exaggeration to say that I now consume most content online">Follow Builders (X)</a></div>
+      </section>
+      <section class="action"><h2>今天可以做的一件事</h2><p>挑一个你本来打算写文档去说服别人的想法，今天用 Claude 或 Codex 花两小时做一个能点、能试的粗糙原型，不写提案。做完记录三件事：从开始到能演示用了多久，原型暴露了哪些写文档时没想到的问题，拿给一位同事试用后他的第一反应是什么。这份记录本身就能说明 demo 是否比提案更有效。</p></section>
+      <nav class="pager">
+        <span><a href="/ai-practice/d/2026-12-03/">← 2026 年 12 月 3 日 · 周四</a></span>
+        <span></span>
+      </nav>
+    </article>
+  </main>
+  <footer class="wrap site-footer">
+    <form class="subscribe" action="https://buttondown.com/api/emails/embed-subscribe/325louis" method="post" target="_blank">
+  <div class="subscribe-title">订阅 AI 实干派</div>
+  <input type="hidden" name="embed" value="1">
+  <input type="hidden" name="tag" value="ai-practice">
+  <div class="subscribe-row">
+    <input type="email" name="email" placeholder="你的邮箱" required aria-label="邮箱">
+    <button type="submit">订阅</button>
+  </div>
+  <div class="subscribe-freq">
+    <label><input type="radio" name="tag" value="ai-practice-daily" checked> 每天一期</label>
+    <label><input type="radio" name="tag" value="ai-practice-weekly"> 每周精选</label>
+  </div>
+  <p class="subscribe-note">邮件由 Buttondown 发送，可随时退订。订阅后也会收到卢佳斌博客的新文章通知。</p>
+  <p class="subscribe-note">也可以听：<a href="https://podcasts.apple.com/us/podcast/ai-%E5%AE%9E%E5%B9%B2%E6%B4%BE/id6826900340" target="_blank" rel="noopener" data-track-event="CTA Clicked" data-track-cta_id="podcast_apple" data-track-location="subscribe_form">Apple 播客</a> · <a href="/ai-practice/podcast/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="podcast_rss" data-track-location="subscribe_form">播客 RSS</a></p>
+</form>
+    <p>每天从全球一手来源中挑选，由 Claude 按编辑规则成稿。收入和效果按本人披露的口径呈现，不等于审计；每条都附原文链接。<a href="/">卢佳斌</a> 编辑 · <a href="/ai-practice/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="rss" data-track-location="footer">RSS</a></p>
+  </footer>
+</body>
+</html>

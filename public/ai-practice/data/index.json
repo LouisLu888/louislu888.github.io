@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T16:41:30.766Z",
+  "updatedAt": "2026-12-04T22:03:48.416Z",
   "categories": [
     {
       "id": "perspective",
@@ -13,14 +13,14 @@
       "name": "AI 咨询",
       "en": "AI consulting",
       "desc": "找客户、诊断业务、界定交付、培训、实施与维护",
-      "count": 11
+      "count": 12
     },
     {
       "id": "content",
       "name": "内容创作",
       "en": "AI content creation",
       "desc": "用 AI 辅助研究与制作，积累受众，获得广告、赞助和相关收入",
-      "count": 19
+      "count": 20
     },
     {
       "id": "saas",
@@ -34,24 +34,62 @@
       "name": "AI App",
       "en": "AI app",
       "desc": "消费者体验与分发：获客、商店、付费转化、退款和留存",
-      "count": 33
+      "count": 34
     },
     {
       "id": "productivity",
       "name": "工作提效",
       "en": "AI at work",
       "desc": "真实工作场景里的步骤、输入与产物、人工检查和失败",
-      "count": 68
+      "count": 69
     },
     {
       "id": "life",
       "name": "AI 生活",
       "en": "AI in daily life",
       "desc": "个人和家庭用 AI 办生活里的事：个人助手、清理忘了取消的订阅、打客服电话追回退款、账单、看病、出行",
-      "count": 32
+      "count": 33
     }
   ],
   "days": [
+    {
+      "date": "2026-12-04",
+      "number": 56,
+      "title": "Basecamp 用两天的 demo 替代提案，一个文档处理成本从 1 美元降到 8 美分",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 8,
+      "itemCount": 5,
+      "categoryCounts": {
+        "productivity": 1,
+        "consulting": 1,
+        "app": 1,
+        "life": 1,
+        "content": 1
+      },
+      "headlines": [
+        {
+          "category": "productivity",
+          "headline": "Basecamp 不再看提案：有想法先花两天做出来"
+        },
+        {
+          "category": "consulting",
+          "headline": "两个工程师带一个兼职 PM，靠超额交付拿下一个个大客户"
+        },
+        {
+          "category": "app",
+          "headline": "没钱投广告，他按播放量分成招了 1.2 万名创作者"
+        },
+        {
+          "category": "life",
+          "headline": "把邮箱和日历交给 ChatGPT Dots 和 Meta Muse，测了一周"
+        },
+        {
+          "category": "content",
+          "headline": "读者开始让 AI 替自己看内容，创作者怎么赚钱"
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "number": 55,
