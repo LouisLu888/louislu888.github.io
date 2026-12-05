@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>让 Claude 修家里 Wi-Fi，它说该查的不是路由器｜AI 实干派</title>
+  <meta name="description" content="Amanda Caswell 让 Claude Code 和 Codex 在本机跑诊断查家里网速，Claude 测出电脑到路由器只要约 5 毫秒，判断瓶颈在 AT&amp;T 固定无线这段外网，并建议别动 Wi-Fi 信道。">
+  <link rel="canonical" href="https://www.jiabinlu.com/ai-practice/i/2026-12-05-01/">
+  <meta property="og:site_name" content="AI 实干派">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="让 Claude 修家里 Wi-Fi，它说该查的不是路由器｜AI 实干派">
+  <meta property="og:description" content="Amanda Caswell 让 Claude Code 和 Codex 在本机跑诊断查家里网速，Claude 测出电脑到路由器只要约 5 毫秒，判断瓶颈在 AT&amp;T 固定无线这段外网，并建议别动 Wi-Fi 信道。">
+  <meta property="og:url" content="https://www.jiabinlu.com/ai-practice/i/2026-12-05-01/">
+  <meta property="og:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-05.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="让 Claude 修家里 Wi-Fi，它说该查的不是路由器｜AI 实干派">
+  <meta name="twitter:description" content="Amanda Caswell 让 Claude Code 和 Codex 在本机跑诊断查家里网速，Claude 测出电脑到路由器只要约 5 毫秒，判断瓶颈在 AT&amp;T 固定无线这段外网，并建议别动 Wi-Fi 信道。">
+  <meta name="twitter:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-05.png">
+  <link rel="icon" href="/ai-practice/logo.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 实干派" href="/ai-practice/feed.xml">
+  <link rel="stylesheet" href="/ai-practice/styles.css">
+  <script src="/vendor/amplitude-min.js" defer></script>
+  <script src="/analytics.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Jiabin Lu</a>
+      <nav class="site-nav" aria-label="站点">
+        <a href="/blog">博客</a>
+        <a href="/ai-practice/" class="active">AI 实干派</a>
+        <a href="/decks/">演讲</a>
+        <a href="/services">咨询</a>
+        <a href="/products">产品</a>
+      </nav>
+    </div>
+  </header>
+  <div class="section-bar">
+    <div class="wrap header-inner">
+      <a class="brand" href="/ai-practice/">
+        <img class="brand-mark" src="/ai-practice/logo.svg" alt="" width="34" height="34">
+        <span>
+          <span class="brand-name">AI 实干派</span>
+          <span class="brand-tag">看真正用 AI 拿到结果的人怎么做</span>
+        </span>
+      </a>
+      <nav class="tabs" aria-label="视图">
+        <a href="/ai-practice/">按日期</a>
+        <a href="/ai-practice/c/">按栏目</a>
+      </nav>
+    </div>
+    <div class="wrap"><nav class="cat-bar" aria-label="栏目"><a class="cat-chip" data-cat="perspective" href="/ai-practice/c/perspective/"><span class="dot"></span>AI 认知<span class="count">60</span></a><a class="cat-chip" data-cat="consulting" href="/ai-practice/c/consulting/"><span class="dot"></span>AI 咨询<span class="count">12</span></a><a class="cat-chip" data-cat="content" href="/ai-practice/c/content/"><span class="dot"></span>内容创作<span class="count">21</span></a><a class="cat-chip" data-cat="saas" href="/ai-practice/c/saas/"><span class="dot"></span>Micro SaaS<span class="count">26</span></a><a class="cat-chip" data-cat="app" href="/ai-practice/c/app/"><span class="dot"></span>AI App<span class="count">34</span></a><a class="cat-chip" data-cat="productivity" href="/ai-practice/c/productivity/"><span class="dot"></span>工作提效<span class="count">71</span></a><a class="cat-chip active" data-cat="life" href="/ai-practice/c/life/"><span class="dot"></span>AI 生活<span class="count">34</span></a></nav></div>
+  </div>
+  <main class="wrap">
+    <article>
+      <div class="eyebrow"><a href="/ai-practice/d/2026-12-05/">AI 实干派 057 · 2026 年 12 月 5 日 · 周六</a></div>
+      <section class="item item-single">
+        <div class="item-meta"><span class="tag" data-cat="life">AI 生活</span><span>·</span>本周演示<span>·</span>2026-12-05<span>·</span>US</div>
+        <h1>让 Claude 修家里 Wi-Fi，它说该查的不是路由器</h1>
+        <p class="summary">Amanda Caswell 让 Claude Code 和 Codex 在本机跑诊断查家里网速，Claude 测出电脑到路由器只要约 5 毫秒，判断瓶颈在 AT&amp;T 固定无线这段外网，并建议别动 Wi-Fi 信道。</p>
+        <dl class="facts"><dt>谁·场景</dt><dd>Tom&#39;s Guide 作者 Amanda Caswell 在家办公，家里用 AT&amp;T 网络，网速经常变慢或掉线，孩子还在打 Fortnite。</dd><dt>怎么用</dt><dd>她在桌面版 App 里开本地会话，Claude Code 配 Chrome 插件，ChatGPT 用 Codex。两边用同一段提示词：先诊断，改设置前要征得同意，每改一项重新测速，还列出禁止改动的项。</dd><dt>结果</dt><dd>Claude 测出电脑到路由器约 5 毫秒，路由器到外网的延迟明显更高，推测她用的是固定无线而不是光纤，并按预期效果给建议排了序。Codex 第一次连不上网关，只给她布置了手动任务，重试后才查到类似线索。</dd><dt>你可以试</dt><dd>用 ipconfig 或 Mac 的网络设置查到路由器地址，先截图保存原有设置，再照她的提示词结构让本地 agent 先诊断、后提建议。</dd><dt>注意</dt><dd>要装桌面版编程工具、批准它执行命令。路由器管理页的自签名证书会挡住浏览器，登录和输入密码都得自己来。</dd></dl>
+        <div class="body"><p>Amanda Caswell 在 <a href="https://www.tomsguide.com/ai/i-asked-chatgpt-and-claude-to-speed-up-my-home-wi-fi-heres-which-one-actually-worked">Tom&#39;s Guide</a> 记录了这次测试。她给 AI 的任务是不买新设备、不升级套餐，把家里网速提上去。她用的是两家的编程 agent，而不是普通聊天窗口，因为本地会话能在电脑上直接执行网络诊断命令。</p><p>Claude 跑完诊断后提出了另一种解释：电脑到路由器即使在高负载下也只要约 5 毫秒，延迟主要出在路由器到外网这一段。它结合 IPv6 地址等线索，推测她用的是 AT&amp;T 的固定无线服务，于是建议信道、信道宽度、频段引导都<strong>保持不动</strong>，接下来要她提供蜂窝信号读数。浏览器因为证书问题打不开管理页时，它没有绕过，而是让她自己登录。Codex 的建议同样有用，还提醒她截图可能泄露网络信息。但它要求她先处理本地运行环境和沙盒权限，普通用户很难跨过这一步。</p><p>可以借鉴的是她的测试方法和提示词。<strong>每轮记录下载、上传、延迟的中位数，在家里同样几个位置测，并对比到达路由器和到达设备的速度</strong>，这样能分清是宽带的问题还是无线的问题。换下一个 AI 测试前，她会先恢复原设置。提示词里明确写了不能改的东西：Wi-Fi 名称和密码、安全功能、防火墙、恢复出厂设置，并要求 AI 不收集密码，密码由她自己输入。</p></div>
+        <div class="sources">原文：<a href="https://www.tomsguide.com/ai/i-asked-chatgpt-and-claude-to-speed-up-my-home-wi-fi-heres-which-one-actually-worked" target="_blank" rel="noopener" title="I asked ChatGPT and Claude to speed up my home Wi-Fi — here&#39;s which one actually worked">Tom&#39;s Guide · AI</a></div>
+      </section>
+      <nav class="pager">
+        <span><a href="/ai-practice/d/2026-12-05/">← 当期全部 5 条</a></span>
+        <span><a href="/ai-practice/c/life/">更多「AI 生活」→</a></span>
+      </nav>
+    </article>
+  </main>
+  <footer class="wrap site-footer">
+    <form class="subscribe" action="https://buttondown.com/api/emails/embed-subscribe/325louis" method="post" target="_blank">
+  <div class="subscribe-title">订阅 AI 实干派</div>
+  <input type="hidden" name="embed" value="1">
+  <input type="hidden" name="tag" value="ai-practice">
+  <div class="subscribe-row">
+    <input type="email" name="email" placeholder="你的邮箱" required aria-label="邮箱">
+    <button type="submit">订阅</button>
+  </div>
+  <div class="subscribe-freq">
+    <label><input type="radio" name="tag" value="ai-practice-daily" checked> 每天一期</label>
+    <label><input type="radio" name="tag" value="ai-practice-weekly"> 每周精选</label>
+  </div>
+  <p class="subscribe-note">邮件由 Buttondown 发送，可随时退订。订阅后也会收到卢佳斌博客的新文章通知。</p>
+  <p class="subscribe-note">也可以听：<a href="https://podcasts.apple.com/us/podcast/ai-%E5%AE%9E%E5%B9%B2%E6%B4%BE/id6826900340" target="_blank" rel="noopener" data-track-event="CTA Clicked" data-track-cta_id="podcast_apple" data-track-location="subscribe_form">Apple 播客</a> · <a href="/ai-practice/podcast/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="podcast_rss" data-track-location="subscribe_form">播客 RSS</a></p>
+</form>
+    <p>每天从全球一手来源中挑选，由 Claude 按编辑规则成稿。收入和效果按本人披露的口径呈现，不等于审计；每条都附原文链接。<a href="/">卢佳斌</a> 编辑 · <a href="/ai-practice/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="rss" data-track-location="footer">RSS</a></p>
+  </footer>
+</body>
+</html>

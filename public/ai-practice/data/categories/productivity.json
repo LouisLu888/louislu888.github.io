@@ -8,6 +8,60 @@
   "items": [
     {
       "candidateIds": [
+        "c37"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-04",
+      "headline": "一个月合并 1.1 万个 PR，新功能不到五分之一",
+      "oneLiner": "Cursor 的 Lauren Tan 估计，团队 10 月合并约 11,000 个 PR，用在新功能上的不到五分之一，大部分是修 bug、打磨和提速。",
+      "who": "Cursor 的 Lauren Tan 和 Matt Palmer 在 Latent Space 节目里讲他们做的 Grok Bot 1.0，一个进 Slack、进会议的团队 bot。",
+      "how": "Matt 入职时把早期 bot 接上团队知识库，有问题先问它，不去找经理。Bot 会旁听会议，挑出和某人工作相关的那句话转给他。一个 bot 在 X 上收集反馈，再交给另一个 bot 启动云端编程 agent。",
+      "result": "Matt 发现很多答案原本就在 Slack 里。Lauren 在演讲里把 PR 数量和回滚率、应用性能指标放在一起展示。",
+      "tryThis": "新入职或接手项目时，先让 AI 读团队知识库和 Slack 记录来回答问题，把真正需要问人的问题留下来。",
+      "caveat": "需要给 bot 开知识库和 Slack 的访问权限。PR 数量不说明质量，要和回滚率一起看。",
+      "body": "[Latent Space](https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/) 这期从一个入职小实验讲起：Matt Palmer 刚加入 Cursor 时给自己定了个挑战，看能不能尽量不在 Slack 上问经理 Lee Robinson。他把早期 bot 接上团队知识库，像问同事一样提问，发现不少答案原来就在 Slack 里。\n\n后面的用法更进一步。Lauren 举例说，她在做性能优化，如果错过了一场有人提出提速方案的会，旁听的 bot 能认出这和她的工作有关，再转给她。**知道每个人在做什么，bot 才有理由注意 45 分钟会议里的那一句话。** 她的团队 10 月合并约 11,000 个 PR，她估计用在新功能上的不到五分之一。\n\n对工程和 PM 团队，可以借鉴两个小做法：让 skill **先复述任务再动手**；用盲测对比和评分表评估 agent skill 的好坏。节目 15:27 讲 PR 数量和回滚率，17:22 讲复述任务。",
+      "sources": [
+        {
+          "label": "Latent Space",
+          "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+          "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-05-03",
+      "issueDate": "2026-12-05",
+      "issueNumber": 57
+    },
+    {
+      "candidateIds": [
+        "c35"
+      ],
+      "category": "productivity",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-04",
+      "headline": "云端 agent 适合写代码，日常知识工作卡在登录和大文件",
+      "oneLiner": "Peter Yang 说，云端 agent 用不了他的主浏览器，需要保持登录的网站很难处理；剪视频也不想先上传好几个 GB。这条帖子引来 113 条回复。",
+      "who": "做 AI 教程和访谈的创作者 Peter Yang，在 X 上谈自己的日常知识工作。",
+      "how": "他认为云端线程适合编程，但日常知识工作有两道坎：登录态和大文件。",
+      "result": "在虚拟机里登录的网站经常被登出；视频和内容素材动辄几个 GB，上传到云端只为改几处不划算。",
+      "tryThis": "分配任务前先问两件事：要不要用你已登录的账号？文件大不大？两项都是的，优先用本地 agent。",
+      "caveat": "这是他个人工作流的判断。纯代码任务他也认为云端合适。",
+      "body": "Peter Yang 在 [X 上](https://x.com/petergyang/status/2128900038587998660)问：日常知识工作用云端线程到底好在哪？他列了两个理由。一是云端 agent 用不了他的主浏览器和电脑，需要保持登录的网站很难处理，虚拟机里登录了也常被踢出来。二是剪视频、做内容时，他不想为了改几处先上传好几个 GB。\n\n这和头条里 Wi-Fi 测试的经验一致：Codex 必须**在本地运行**才能看到家里的网络。选工具时可以按任务来分：代码仓库里的活交给云端，并行跑；要用个人账号、本地文件和本地网络的活，留在自己电脑上做。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Peter Yang: Maybe I'm a dinosaur, but I don't get the hype around cloud threads for everyday",
+          "url": "https://x.com/petergyang/status/2128900038587998660"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-05-05",
+      "issueDate": "2026-12-05",
+      "issueNumber": 57
+    },
+    {
+      "candidateIds": [
         "c4"
       ],
       "category": "productivity",

@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-04T22:03:48.416Z",
+  "updatedAt": "2026-12-05T21:58:43.026Z",
   "categories": [
     {
       "id": "perspective",
       "name": "AI 认知",
       "en": "Perspectives on AI",
       "desc": "方法论与世界观：一线的人怎么看 AI 的能力边界和走向，人该怎么和 AI 一起工作",
-      "count": 59
+      "count": 60
     },
     {
       "id": "consulting",
@@ -20,7 +20,7 @@
       "name": "内容创作",
       "en": "AI content creation",
       "desc": "用 AI 辅助研究与制作，积累受众，获得广告、赞助和相关收入",
-      "count": 20
+      "count": 21
     },
     {
       "id": "saas",
@@ -41,17 +41,54 @@
       "name": "工作提效",
       "en": "AI at work",
       "desc": "真实工作场景里的步骤、输入与产物、人工检查和失败",
-      "count": 69
+      "count": 71
     },
     {
       "id": "life",
       "name": "AI 生活",
       "en": "AI in daily life",
       "desc": "个人和家庭用 AI 办生活里的事：个人助手、清理忘了取消的订阅、打客服电话追回退款、账单、看病、出行",
-      "count": 33
+      "count": 34
     }
   ],
   "days": [
+    {
+      "date": "2026-12-05",
+      "number": 57,
+      "title": "让 AI 查家里 Wi-Fi，它先劝别乱调设置；37signals 十周重写六个 App",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 8,
+      "itemCount": 5,
+      "categoryCounts": {
+        "life": 1,
+        "perspective": 1,
+        "productivity": 2,
+        "content": 1
+      },
+      "headlines": [
+        {
+          "category": "life",
+          "headline": "让 Claude 修家里 Wi-Fi，它说该查的不是路由器"
+        },
+        {
+          "category": "perspective",
+          "headline": "Basecamp 创始人：一年前不用 AI 写代码，现在十周重写六个 App"
+        },
+        {
+          "category": "productivity",
+          "headline": "一个月合并 1.1 万个 PR，新功能不到五分之一"
+        },
+        {
+          "category": "content",
+          "headline": "别给 AI 派任务，交给它一项长期职责"
+        },
+        {
+          "category": "productivity",
+          "headline": "云端 agent 适合写代码，日常知识工作卡在登录和大文件"
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "number": 56,

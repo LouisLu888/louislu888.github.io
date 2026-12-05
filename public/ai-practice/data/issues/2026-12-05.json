@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-05",
+  "title": "让 AI 查家里 Wi-Fi，它先劝别乱调设置；37signals 十周重写六个 App",
+  "items": [
+    {
+      "candidateIds": [
+        "c41"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2026-12-05",
+      "headline": "让 Claude 修家里 Wi-Fi，它说该查的不是路由器",
+      "oneLiner": "Amanda Caswell 让 Claude Code 和 Codex 在本机跑诊断查家里网速，Claude 测出电脑到路由器只要约 5 毫秒，判断瓶颈在 AT&T 固定无线这段外网，并建议别动 Wi-Fi 信道。",
+      "who": "Tom's Guide 作者 Amanda Caswell 在家办公，家里用 AT&T 网络，网速经常变慢或掉线，孩子还在打 Fortnite。",
+      "how": "她在桌面版 App 里开本地会话，Claude Code 配 Chrome 插件，ChatGPT 用 Codex。两边用同一段提示词：先诊断，改设置前要征得同意，每改一项重新测速，还列出禁止改动的项。",
+      "result": "Claude 测出电脑到路由器约 5 毫秒，路由器到外网的延迟明显更高，推测她用的是固定无线而不是光纤，并按预期效果给建议排了序。Codex 第一次连不上网关，只给她布置了手动任务，重试后才查到类似线索。",
+      "tryThis": "用 ipconfig 或 Mac 的网络设置查到路由器地址，先截图保存原有设置，再照她的提示词结构让本地 agent 先诊断、后提建议。",
+      "caveat": "要装桌面版编程工具、批准它执行命令。路由器管理页的自签名证书会挡住浏览器，登录和输入密码都得自己来。",
+      "body": "Amanda Caswell 在 [Tom's Guide](https://www.tomsguide.com/ai/i-asked-chatgpt-and-claude-to-speed-up-my-home-wi-fi-heres-which-one-actually-worked) 记录了这次测试。她给 AI 的任务是不买新设备、不升级套餐，把家里网速提上去。她用的是两家的编程 agent，而不是普通聊天窗口，因为本地会话能在电脑上直接执行网络诊断命令。\n\nClaude 跑完诊断后提出了另一种解释：电脑到路由器即使在高负载下也只要约 5 毫秒，延迟主要出在路由器到外网这一段。它结合 IPv6 地址等线索，推测她用的是 AT&T 的固定无线服务，于是建议信道、信道宽度、频段引导都**保持不动**，接下来要她提供蜂窝信号读数。浏览器因为证书问题打不开管理页时，它没有绕过，而是让她自己登录。Codex 的建议同样有用，还提醒她截图可能泄露网络信息。但它要求她先处理本地运行环境和沙盒权限，普通用户很难跨过这一步。\n\n可以借鉴的是她的测试方法和提示词。**每轮记录下载、上传、延迟的中位数，在家里同样几个位置测，并对比到达路由器和到达设备的速度**，这样能分清是宽带的问题还是无线的问题。换下一个 AI 测试前，她会先恢复原设置。提示词里明确写了不能改的东西：Wi-Fi 名称和密码、安全功能、防火墙、恢复出厂设置，并要求 AI 不收集密码，密码由她自己输入。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "I asked ChatGPT and Claude to speed up my home Wi-Fi — here's which one actually worked",
+          "url": "https://www.tomsguide.com/ai/i-asked-chatgpt-and-claude-to-speed-up-my-home-wi-fi-heres-which-one-actually-worked"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-05-01"
+    },
+    {
+      "candidateIds": [
+        "c32"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-04",
+      "headline": "Basecamp 创始人：一年前不用 AI 写代码，现在十周重写六个 App",
+      "oneLiner": "Jason Fried 说，37signals 一年前还没用 AI 写代码，现在用约 10 周同时把 HEY 重写成六个原生 App，以前要一年以上。",
+      "who": "Basecamp 联合创始人兼 CEO Jason Fried，Shape Up 方法的提出者，在 Every Podcast 接受 Dan Shipper 访谈。",
+      "how": "他认为代码变便宜了，但「SaaS 末日」的说法太笼统。价格低的团队软件被替代的动力小，给 60 个人用的软件比给自己做的「难一千倍」。产品纪律也要保留，否则产品会像郊区一样无序扩张。",
+      "result": "他说过去六周的项目现在六天能做完，客服团队的人第一次提交了 PR。有了想法不用再写提案，直接做出来大家一起看。",
+      "tryThis": "如果你想做 Micro SaaS，可以先避开一个人周末就能自己 vibe code 出来的单人工具，看看多人协作、多人依赖的场景。",
+      "caveat": "他自己也说，现在从零开始做软件公司更难了，他那样的职业路径今天很难复制。已有客户和名声的公司处境好得多。",
+      "body": "Dan Shipper 在 [Every Podcast](https://x.com/danshipper/status/2128905274945872095) 问 Jason Fried：任何人都能用一个周末 vibe code 出粗糙版 Basecamp，Basecamp 还有什么未来？Fried 给出的回答，一半是 37signals 自己的变化，一半是对 SaaS 生意的判断。\n\n变化很具体。他说一年前团队还没用 AI 写代码，现在正用约 10 周同时把 HEY 重写成六个原生 App。在 Basecamp 里，agent 又快又多产，动态流里人类的更新都被淹没了，他形容像「两个物种在同一个空间工作」。\n\n判断方面，他认为 **价格和使用人数决定被替代的风险**：一个月 79 美元的 Basecamp，客户没多少动力自己造；软件要让 60 个人依赖着跑业务，比给自己做难得多。他还觉得现在新公司「更难并上高速」。对想做产品的人，这意味着光能写出来不够，还要有分发和信任。节目 37:30 起讲 SaaS 是否真的到头了。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Dan Shipper: What is the future of Basecamp in a world where anyone can vibe code a rough ver",
+          "url": "https://x.com/danshipper/status/2128905274945872095"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-05-02"
+    },
+    {
+      "candidateIds": [
+        "c37"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-04",
+      "headline": "一个月合并 1.1 万个 PR，新功能不到五分之一",
+      "oneLiner": "Cursor 的 Lauren Tan 估计，团队 10 月合并约 11,000 个 PR，用在新功能上的不到五分之一，大部分是修 bug、打磨和提速。",
+      "who": "Cursor 的 Lauren Tan 和 Matt Palmer 在 Latent Space 节目里讲他们做的 Grok Bot 1.0，一个进 Slack、进会议的团队 bot。",
+      "how": "Matt 入职时把早期 bot 接上团队知识库，有问题先问它，不去找经理。Bot 会旁听会议，挑出和某人工作相关的那句话转给他。一个 bot 在 X 上收集反馈，再交给另一个 bot 启动云端编程 agent。",
+      "result": "Matt 发现很多答案原本就在 Slack 里。Lauren 在演讲里把 PR 数量和回滚率、应用性能指标放在一起展示。",
+      "tryThis": "新入职或接手项目时，先让 AI 读团队知识库和 Slack 记录来回答问题，把真正需要问人的问题留下来。",
+      "caveat": "需要给 bot 开知识库和 Slack 的访问权限。PR 数量不说明质量，要和回滚率一起看。",
+      "body": "[Latent Space](https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/) 这期从一个入职小实验讲起：Matt Palmer 刚加入 Cursor 时给自己定了个挑战，看能不能尽量不在 Slack 上问经理 Lee Robinson。他把早期 bot 接上团队知识库，像问同事一样提问，发现不少答案原来就在 Slack 里。\n\n后面的用法更进一步。Lauren 举例说，她在做性能优化，如果错过了一场有人提出提速方案的会，旁听的 bot 能认出这和她的工作有关，再转给她。**知道每个人在做什么，bot 才有理由注意 45 分钟会议里的那一句话。** 她的团队 10 月合并约 11,000 个 PR，她估计用在新功能上的不到五分之一。\n\n对工程和 PM 团队，可以借鉴两个小做法：让 skill **先复述任务再动手**；用盲测对比和评分表评估 agent skill 的好坏。节目 15:27 讲 PR 数量和回滚率，17:22 讲复述任务。",
+      "sources": [
+        {
+          "label": "Latent Space",
+          "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+          "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-05-03"
+    },
+    {
+      "candidateIds": [
+        "c39"
+      ],
+      "category": "content",
+      "kind": "本周演示",
+      "eventDate": "2026-12-04",
+      "headline": "别给 AI 派任务，交给它一项长期职责",
+      "oneLiner": "Riley Brown 把 ChatGPT Dots 的用法从一次派一个任务改成交给它长期职责，例子包括盯住剪辑师的卡点、用 Codex 把长视频切成草稿短片。",
+      "who": "YouTube 创作者 Riley Brown，本期视频由 OpenAI 赞助。",
+      "how": "他用自己的 ROCKETS 框架决定哪些工作交出去、哪些要他批准、什么时候要汇报，再把工作写成「职责」，让 Dots 持续跟进，不用他每次提醒。",
+      "result": "视频演示了三项职责：让剪辑师不被卡住、跟踪一次试用期、自动剪辑 YouTube 短片。Dots 启动一个 Codex 会话产出了第一条草稿片段，他每周五再调整这项职责。",
+      "tryThis": "从每周都在做的一件事开始，用他公开的模板写清交付物、审批点和汇报频率，先只交一两项。",
+      "caveat": "草稿片段仍要人看过再用。职责要每周回顾调整，一下子交太多会失控。",
+      "body": "Riley Brown 在[这期视频](https://www.youtube.com/watch?v=djB-2L5STiA)里说，他以前给 ChatGPT Dots 一次派一个任务，现在交给它的是「职责」，也就是不用他记着再问、它自己持续跟踪的工作。\n\n他的 ROCKETS 框架回答三个问题：**什么交出去，什么仍要我批准，什么时候给我更新。** 第一项职责是让剪辑师不被卡住，Dots 负责发现阻碍。第二项是跟踪一次工作试用。第三项和内容生产直接相关：Dots 启动 Codex 会话，把长视频切成草稿短片，他在 17:21 看了第一条成片。\n\n做内容的人可以先从剪辑协作或切片这种每周重复的环节试。7:40 起是第一项职责的完整设置，19:08 他建议起步只做一两项。",
+      "sources": [
+        {
+          "label": "Riley Brown",
+          "title": "I Finally Figured Out ChatGPT Dots (It’s Scary Good)",
+          "url": "https://www.youtube.com/watch?v=djB-2L5STiA"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-05-04"
+    },
+    {
+      "candidateIds": [
+        "c35"
+      ],
+      "category": "productivity",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-04",
+      "headline": "云端 agent 适合写代码，日常知识工作卡在登录和大文件",
+      "oneLiner": "Peter Yang 说，云端 agent 用不了他的主浏览器，需要保持登录的网站很难处理；剪视频也不想先上传好几个 GB。这条帖子引来 113 条回复。",
+      "who": "做 AI 教程和访谈的创作者 Peter Yang，在 X 上谈自己的日常知识工作。",
+      "how": "他认为云端线程适合编程，但日常知识工作有两道坎：登录态和大文件。",
+      "result": "在虚拟机里登录的网站经常被登出；视频和内容素材动辄几个 GB，上传到云端只为改几处不划算。",
+      "tryThis": "分配任务前先问两件事：要不要用你已登录的账号？文件大不大？两项都是的，优先用本地 agent。",
+      "caveat": "这是他个人工作流的判断。纯代码任务他也认为云端合适。",
+      "body": "Peter Yang 在 [X 上](https://x.com/petergyang/status/2128900038587998660)问：日常知识工作用云端线程到底好在哪？他列了两个理由。一是云端 agent 用不了他的主浏览器和电脑，需要保持登录的网站很难处理，虚拟机里登录了也常被踢出来。二是剪视频、做内容时，他不想为了改几处先上传好几个 GB。\n\n这和头条里 Wi-Fi 测试的经验一致：Codex 必须**在本地运行**才能看到家里的网络。选工具时可以按任务来分：代码仓库里的活交给云端，并行跑；要用个人账号、本地文件和本地网络的活，留在自己电脑上做。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Peter Yang: Maybe I'm a dinosaur, but I don't get the hype around cloud threads for everyday",
+          "url": "https://x.com/petergyang/status/2128900038587998660"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-05-05"
+    }
+  ],
+  "action": "从家里或工作中挑一个反复出问题的技术小事，比如网速、打印机、一台变慢的电脑，照 Amanda Caswell 的结构写一段提示词：先写目标和不花钱的约束，再要求 AI 先诊断、改动前征得你同意、每改一项重新测试，最后列出它不能碰的设置和密码。动手前截图保存原有设置，记下改动前后的数字。哪怕 AI 最后只告诉你「这些不用改」，你也能少走一段弯路。",
+  "readingMinutes": 8,
+  "meta": {
+    "generatedAt": "2026-12-05T21:58:39.220Z",
+    "engine": "cli",
+    "candidateCount": 41,
+    "candidatesBySource": {
+      "Simon Willison": 4,
+      "Lenny's Newsletter & Podcast": 1,
+      "Matt Wolfe": 1,
+      "Starter Story (YouTube)": 1,
+      "Every (YouTube)": 3,
+      "Follow Builders (X)": 25,
+      "Latent Space": 2,
+      "Y Combinator / Lightcone (YouTube)": 1,
+      "Riley Brown": 1,
+      "App Masters (Steve P. Young)": 1,
+      "Tom's Guide · AI": 1
+    },
+    "shortlist": [
+      {
+        "id": "c41",
+        "reason": "在家办公的作者亲自让 ChatGPT 和 Claude 排查 AT&T 家里网速慢的问题，有过程有对比结果，全文可用，是本期最好的生活类素材",
+        "source": "Tom's Guide · AI",
+        "title": "I asked ChatGPT and Claude to speed up my home Wi-Fi — here's which one actually worked"
+      },
+      {
+        "id": "c32",
+        "reason": "Basecamp 的 Jason Fried：团队一年前还不用 AI 写代码，现在六周的活六天做完，正用 agent 从头重写 HEY。老牌 SaaS 的一手转型，但材料只是宣传播客的推文",
+        "source": "Follow Builders (X)",
+        "title": "Dan Shipper: What is the future of Basecamp in a world where anyone can vibe code a rough ver"
+      },
+      {
+        "id": "c39",
+        "reason": "Riley Brown 演示 ROCKETS 框架：怎么把整件事交给 ChatGPT 持续跟进、哪些要他批准、何时汇报，还用 Codex 把长视频剪成草稿片段。附模板可照做（只有简介，OpenAI 赞助）",
+        "source": "Riley Brown",
+        "title": "I Finally Figured Out ChatGPT Dots (It’s Scary Good)"
+      },
+      {
+        "id": "c37",
+        "reason": "Matt Palmer 刚到 Cursor 时，用 Grok Bot 读团队知识库来上手而不问经理，之后 bot 进 Slack 讨论和会议并接手后续工作。只有简介，但人、做法、效果都写清了",
+        "source": "Latent Space",
+        "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI"
+      },
+      {
+        "id": "c7",
+        "reason": "George 的 3 个 App 近 28 天收入约 11.7 万美元，800 多条 TikTok 只有 3 条过 10 万播放，说明收入几乎不靠创始人自己发内容。有具体数字的经营复盘（只有简介）",
+        "source": "Starter Story (YouTube)",
+        "title": "$117k MRR founder posted 800+ TikToks but none of them moved the needle 🤔"
+      },
+      {
+        "id": "c40",
+        "reason": "Quittr 首席产品官讲一个自力更生的 App 两年做到 200 万下载、300 万美元收入，重点在用户信任和降低流失。有数字（只有简介，和 AI 关系较弱）",
+        "source": "App Masters (Steve P. Young)",
+        "title": "Bootstrap an App to $3M in Revenue: The Growth Iceberg Nobody Talks About"
+      },
+      {
+        "id": "c29",
+        "reason": "Every 的做法：给 DSPy 例子和打分方式，让它自动重写提示词，不用每次换模型都手改，附 Every 负责评测的人写的指南，小团队可照着试",
+        "source": "Follow Builders (X)",
+        "title": "Dan Shipper: if you're rewriting your prompts by hand every time a new model comes out, try D"
+      },
+      {
+        "id": "c35",
+        "reason": "Peter Yang 一线使用后的判断：云端 agent 适合写代码，但日常工作里保持网站登录、处理大视频文件都很麻烦，评论区讨论多",
+        "source": "Follow Builders (X)",
+        "title": "Peter Yang: Maybe I'm a dinosaur, but I don't get the hype around cloud threads for everyday"
+      },
+      {
+        "id": "c12",
+        "reason": "Box CEO Aaron Levie（认知类）：以 agent 为核心建起来的知识型公司，10 人能做出 100 人的产出，工作流和信息管理方式都要重新设计",
+        "source": "Follow Builders (X)",
+        "title": "Aaron Levie: This is increasingly true. Companies that are primarily focused on knowledge wor"
+      },
+      {
+        "id": "c18",
+        "reason": "Garry Tan 提到一家公司 3 个联合创始人加一批 agent，7 个月做到年化 8000 万美元。数字惊人，但推文没有细节，编辑需要看链接",
+        "source": "Follow Builders (X)",
+        "title": "Garry Tan: Zero to $80M annualized run rate in 7 months, 3 cofounders, fleet of agents\n\nA n"
+      },
+      {
+        "id": "c2",
+        "reason": "Lessig（认知类）：既然大人物用幕僚代笔没人说，就不该羞辱普通人用 AI 写作，回应了普通人用 AI 时的心理负担",
+        "source": "Simon Willison",
+        "title": "Quoting Lawrence Lessig"
+      },
+      {
+        "id": "c21",
+        "reason": "（认知类）Anthropic 支持的 FDE（派驻客户现场的工程师）公司约 100 人做服务生意，融到 15 亿美元，播客讲为什么好的 FDE 难得又值钱。对想做 AI 咨询的读者有参考价值，但主要是融资背景",
+        "source": "Follow Builders (X)",
+        "title": "Swyx: Forward Deployed Engineering is the fastest growing tech job sector according to"
+      }
+    ],
+    "droppedForLength": [],
+    "screen": {
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 16465,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 2824,
+        "output_tokens_details": {
+          "thinking_tokens": 419
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 16465,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 2824,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 16465,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 16465
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "costUsd": 0.18820800000000001
+    },
+    "model": "claude-opus-5-5",
+    "usage": {
+      "input_tokens": 4,
+      "cache_creation_input_tokens": 24669,
+      "cache_read_input_tokens": 17960,
+      "output_tokens": 11971,
+      "output_tokens_details": {
+        "thinking_tokens": 2214
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 24669,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 4725,
+          "cache_read_input_tokens": 17960,
+          "cache_creation_input_tokens": 6709,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 6709
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "costUsd": 0.44038
+  }
+}

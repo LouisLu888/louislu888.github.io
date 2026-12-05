@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c32"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-04",
+      "headline": "Basecamp 创始人：一年前不用 AI 写代码，现在十周重写六个 App",
+      "oneLiner": "Jason Fried 说，37signals 一年前还没用 AI 写代码，现在用约 10 周同时把 HEY 重写成六个原生 App，以前要一年以上。",
+      "who": "Basecamp 联合创始人兼 CEO Jason Fried，Shape Up 方法的提出者，在 Every Podcast 接受 Dan Shipper 访谈。",
+      "how": "他认为代码变便宜了，但「SaaS 末日」的说法太笼统。价格低的团队软件被替代的动力小，给 60 个人用的软件比给自己做的「难一千倍」。产品纪律也要保留，否则产品会像郊区一样无序扩张。",
+      "result": "他说过去六周的项目现在六天能做完，客服团队的人第一次提交了 PR。有了想法不用再写提案，直接做出来大家一起看。",
+      "tryThis": "如果你想做 Micro SaaS，可以先避开一个人周末就能自己 vibe code 出来的单人工具，看看多人协作、多人依赖的场景。",
+      "caveat": "他自己也说，现在从零开始做软件公司更难了，他那样的职业路径今天很难复制。已有客户和名声的公司处境好得多。",
+      "body": "Dan Shipper 在 [Every Podcast](https://x.com/danshipper/status/2128905274945872095) 问 Jason Fried：任何人都能用一个周末 vibe code 出粗糙版 Basecamp，Basecamp 还有什么未来？Fried 给出的回答，一半是 37signals 自己的变化，一半是对 SaaS 生意的判断。\n\n变化很具体。他说一年前团队还没用 AI 写代码，现在正用约 10 周同时把 HEY 重写成六个原生 App。在 Basecamp 里，agent 又快又多产，动态流里人类的更新都被淹没了，他形容像「两个物种在同一个空间工作」。\n\n判断方面，他认为 **价格和使用人数决定被替代的风险**：一个月 79 美元的 Basecamp，客户没多少动力自己造；软件要让 60 个人依赖着跑业务，比给自己做难得多。他还觉得现在新公司「更难并上高速」。对想做产品的人，这意味着光能写出来不够，还要有分发和信任。节目 37:30 起讲 SaaS 是否真的到头了。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Dan Shipper: What is the future of Basecamp in a world where anyone can vibe code a rough ver",
+          "url": "https://x.com/danshipper/status/2128905274945872095"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-05-02",
+      "issueDate": "2026-12-05",
+      "issueNumber": 57
+    },
+    {
+      "candidateIds": [
         "c46"
       ],
       "category": "perspective",

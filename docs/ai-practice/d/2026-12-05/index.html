@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 实干派 057｜让 AI 查家里 Wi-Fi，它先劝别乱调设置；37signals 十周重写六个 App</title>
+  <meta name="description" content="Amanda Caswell 让 Claude Code 和 Codex 在本机跑诊断查家里网速，Claude 测出电脑到路由器只要约 5 毫秒，判断瓶颈在 AT&amp;T 固定无线这段外网，并建议别动 Wi-Fi 信道。">
+  <link rel="canonical" href="https://www.jiabinlu.com/ai-practice/d/2026-12-05/">
+  <meta property="og:site_name" content="AI 实干派">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="AI 实干派 057｜让 AI 查家里 Wi-Fi，它先劝别乱调设置；37signals 十周重写六个 App">
+  <meta property="og:description" content="Amanda Caswell 让 Claude Code 和 Codex 在本机跑诊断查家里网速，Claude 测出电脑到路由器只要约 5 毫秒，判断瓶颈在 AT&amp;T 固定无线这段外网，并建议别动 Wi-Fi 信道。">
+  <meta property="og:url" content="https://www.jiabinlu.com/ai-practice/d/2026-12-05/">
+  <meta property="og:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-05.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI 实干派 057｜让 AI 查家里 Wi-Fi，它先劝别乱调设置；37signals 十周重写六个 App">
+  <meta name="twitter:description" content="Amanda Caswell 让 Claude Code 和 Codex 在本机跑诊断查家里网速，Claude 测出电脑到路由器只要约 5 毫秒，判断瓶颈在 AT&amp;T 固定无线这段外网，并建议别动 Wi-Fi 信道。">
+  <meta name="twitter:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-05.png">
+  <link rel="icon" href="/ai-practice/logo.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 实干派" href="/ai-practice/feed.xml">
+  <link rel="stylesheet" href="/ai-practice/styles.css">
+  <script src="/vendor/amplitude-min.js" defer></script>
+  <script src="/analytics.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Jiabin Lu</a>
+      <nav class="site-nav" aria-label="站点">
+        <a href="/blog">博客</a>
+        <a href="/ai-practice/" class="active">AI 实干派</a>
+        <a href="/decks/">演讲</a>
+        <a href="/services">咨询</a>
+        <a href="/products">产品</a>
+      </nav>
+    </div>
+  </header>
+  <div class="section-bar">
+    <div class="wrap header-inner">
+      <a class="brand" href="/ai-practice/">
+        <img class="brand-mark" src="/ai-practice/logo.svg" alt="" width="34" height="34">
+        <span>
+          <span class="brand-name">AI 实干派</span>
+          <span class="brand-tag">看真正用 AI 拿到结果的人怎么做</span>
+        </span>
+      </a>
+      <nav class="tabs" aria-label="视图">
+        <a href="/ai-practice/" class="active">按日期</a>
+        <a href="/ai-practice/c/">按栏目</a>
+      </nav>
+    </div>
+    <div class="wrap"><nav class="cat-bar" aria-label="栏目"><a class="cat-chip" data-cat="perspective" href="/ai-practice/c/perspective/"><span class="dot"></span>AI 认知<span class="count">60</span></a><a class="cat-chip" data-cat="consulting" href="/ai-practice/c/consulting/"><span class="dot"></span>AI 咨询<span class="count">12</span></a><a class="cat-chip" data-cat="content" href="/ai-practice/c/content/"><span class="dot"></span>内容创作<span class="count">21</span></a><a class="cat-chip" data-cat="saas" href="/ai-practice/c/saas/"><span class="dot"></span>Micro SaaS<span class="count">26</span></a><a class="cat-chip" data-cat="app" href="/ai-practice/c/app/"><span class="dot"></span>AI App<span class="count">34</span></a><a class="cat-chip" data-cat="productivity" href="/ai-practice/c/productivity/"><span class="dot"></span>工作提效<span class="count">71</span></a><a class="cat-chip" data-cat="life" href="/ai-practice/c/life/"><span class="dot"></span>AI 生活<span class="count">34</span></a></nav></div>
+  </div>
+  <main class="wrap">
+    <article>
+      <header class="issue-head">
+        <div class="eyebrow">AI 实干派 057 · 2026 年 12 月 5 日 · 周六 · 约 8 分钟读完</div>
+        <h1>让 AI 查家里 Wi-Fi，它先劝别乱调设置；37signals 十周重写六个 App</h1>
+      </header>
+      
+      <section class="tldr">
+        <h2>30 秒速读</h2>
+        <ul><li><span class="tag" data-cat="life">AI 生活</span><a href="#2026-12-05-01">Amanda Caswell 让 Claude Code 和 Codex 在本机跑诊断查家里网速，Claude 测出电脑到路由器只要约 5 毫秒，判断瓶颈在 AT&amp;T 固定无线这段外网，并建议别动 Wi-Fi 信道。</a></li><li><span class="tag" data-cat="perspective">AI 认知</span><a href="#2026-12-05-02">Jason Fried 说，37signals 一年前还没用 AI 写代码，现在用约 10 周同时把 HEY 重写成六个原生 App，以前要一年以上。</a></li><li><span class="tag" data-cat="productivity">工作提效</span><a href="#2026-12-05-03">Cursor 的 Lauren Tan 估计，团队 10 月合并约 11,000 个 PR，用在新功能上的不到五分之一，大部分是修 bug、打磨和提速。</a></li><li><span class="tag" data-cat="content">内容创作</span><a href="#2026-12-05-04">Riley Brown 把 ChatGPT Dots 的用法从一次派一个任务改成交给它长期职责，例子包括盯住剪辑师的卡点、用 Codex 把长视频切成草稿短片。</a></li><li><span class="tag" data-cat="productivity">工作提效</span><a href="#2026-12-05-05">Peter Yang 说，云端 agent 用不了他的主浏览器，需要保持登录的网站很难处理；剪视频也不想先上传好几个 GB。这条帖子引来 113 条回复。</a></li></ul>
+      </section>
+      <section class="item" id="2026-12-05-01">
+        <div class="item-meta"><span class="tag" data-cat="life">AI 生活</span><span>·</span>本周演示<span>·</span>2026-12-05<span>·</span>US</div>
+        <h3><a class="permalink" href="/ai-practice/i/2026-12-05-01/">01｜让 Claude 修家里 Wi-Fi，它说该查的不是路由器</a></h3>
+        <dl class="facts"><dt>谁·场景</dt><dd>Tom&#39;s Guide 作者 Amanda Caswell 在家办公，家里用 AT&amp;T 网络，网速经常变慢或掉线，孩子还在打 Fortnite。</dd><dt>怎么用</dt><dd>她在桌面版 App 里开本地会话，Claude Code 配 Chrome 插件，ChatGPT 用 Codex。两边用同一段提示词：先诊断，改设置前要征得同意，每改一项重新测速，还列出禁止改动的项。</dd><dt>结果</dt><dd>Claude 测出电脑到路由器约 5 毫秒，路由器到外网的延迟明显更高，推测她用的是固定无线而不是光纤，并按预期效果给建议排了序。Codex 第一次连不上网关，只给她布置了手动任务，重试后才查到类似线索。</dd><dt>你可以试</dt><dd>用 ipconfig 或 Mac 的网络设置查到路由器地址，先截图保存原有设置，再照她的提示词结构让本地 agent 先诊断、后提建议。</dd><dt>注意</dt><dd>要装桌面版编程工具、批准它执行命令。路由器管理页的自签名证书会挡住浏览器，登录和输入密码都得自己来。</dd></dl>
+        <div class="body"><p>Amanda Caswell 在 <a href="https://www.tomsguide.com/ai/i-asked-chatgpt-and-claude-to-speed-up-my-home-wi-fi-heres-which-one-actually-worked">Tom&#39;s Guide</a> 记录了这次测试。她给 AI 的任务是不买新设备、不升级套餐，把家里网速提上去。她用的是两家的编程 agent，而不是普通聊天窗口，因为本地会话能在电脑上直接执行网络诊断命令。</p><p>Claude 跑完诊断后提出了另一种解释：电脑到路由器即使在高负载下也只要约 5 毫秒，延迟主要出在路由器到外网这一段。它结合 IPv6 地址等线索，推测她用的是 AT&amp;T 的固定无线服务，于是建议信道、信道宽度、频段引导都<strong>保持不动</strong>，接下来要她提供蜂窝信号读数。浏览器因为证书问题打不开管理页时，它没有绕过，而是让她自己登录。Codex 的建议同样有用，还提醒她截图可能泄露网络信息。但它要求她先处理本地运行环境和沙盒权限，普通用户很难跨过这一步。</p><p>可以借鉴的是她的测试方法和提示词。<strong>每轮记录下载、上传、延迟的中位数，在家里同样几个位置测，并对比到达路由器和到达设备的速度</strong>，这样能分清是宽带的问题还是无线的问题。换下一个 AI 测试前，她会先恢复原设置。提示词里明确写了不能改的东西：Wi-Fi 名称和密码、安全功能、防火墙、恢复出厂设置，并要求 AI 不收集密码，密码由她自己输入。</p></div>
+        <div class="sources">原文：<a href="https://www.tomsguide.com/ai/i-asked-chatgpt-and-claude-to-speed-up-my-home-wi-fi-heres-which-one-actually-worked" target="_blank" rel="noopener" title="I asked ChatGPT and Claude to speed up my home Wi-Fi — here&#39;s which one actually worked">Tom&#39;s Guide · AI</a></div>
+      </section>
+      <section class="item" id="2026-12-05-02">
+        <div class="item-meta"><span class="tag" data-cat="perspective">AI 认知</span><span>·</span>观点访谈<span>·</span>2026-12-04<span>·</span>US</div>
+        <h3><a class="permalink" href="/ai-practice/i/2026-12-05-02/">02｜Basecamp 创始人：一年前不用 AI 写代码，现在十周重写六个 App</a></h3>
+        <dl class="facts"><dt>谁说的</dt><dd>Basecamp 联合创始人兼 CEO Jason Fried，Shape Up 方法的提出者，在 Every Podcast 接受 Dan Shipper 访谈。</dd><dt>核心观点</dt><dd>他认为代码变便宜了，但「SaaS 末日」的说法太笼统。价格低的团队软件被替代的动力小，给 60 个人用的软件比给自己做的「难一千倍」。产品纪律也要保留，否则产品会像郊区一样无序扩张。</dd><dt>依据</dt><dd>他说过去六周的项目现在六天能做完，客服团队的人第一次提交了 PR。有了想法不用再写提案，直接做出来大家一起看。</dd><dt>对你的意义</dt><dd>如果你想做 Micro SaaS，可以先避开一个人周末就能自己 vibe code 出来的单人工具，看看多人协作、多人依赖的场景。</dd><dt>争议·条件</dt><dd>他自己也说，现在从零开始做软件公司更难了，他那样的职业路径今天很难复制。已有客户和名声的公司处境好得多。</dd></dl>
+        <div class="body"><p>Dan Shipper 在 <a href="https://x.com/danshipper/status/2128905274945872095">Every Podcast</a> 问 Jason Fried：任何人都能用一个周末 vibe code 出粗糙版 Basecamp，Basecamp 还有什么未来？Fried 给出的回答，一半是 37signals 自己的变化，一半是对 SaaS 生意的判断。</p><p>变化很具体。他说一年前团队还没用 AI 写代码，现在正用约 10 周同时把 HEY 重写成六个原生 App。在 Basecamp 里，agent 又快又多产，动态流里人类的更新都被淹没了，他形容像「两个物种在同一个空间工作」。</p><p>判断方面，他认为 <strong>价格和使用人数决定被替代的风险</strong>：一个月 79 美元的 Basecamp，客户没多少动力自己造；软件要让 60 个人依赖着跑业务，比给自己做难得多。他还觉得现在新公司「更难并上高速」。对想做产品的人，这意味着光能写出来不够，还要有分发和信任。节目 37:30 起讲 SaaS 是否真的到头了。</p></div>
+        <div class="sources">原文：<a href="https://x.com/danshipper/status/2128905274945872095" target="_blank" rel="noopener" title="Dan Shipper: What is the future of Basecamp in a world where anyone can vibe code a rough ver">Follow Builders (X)</a></div>
+      </section>
+      <section class="item" id="2026-12-05-03">
+        <div class="item-meta"><span class="tag" data-cat="productivity">工作提效</span><span>·</span>本周演示<span>·</span>2026-12-04<span>·</span>US</div>
+        <h3><a class="permalink" href="/ai-practice/i/2026-12-05-03/">03｜一个月合并 1.1 万个 PR，新功能不到五分之一</a></h3>
+        <dl class="facts"><dt>谁·场景</dt><dd>Cursor 的 Lauren Tan 和 Matt Palmer 在 Latent Space 节目里讲他们做的 Grok Bot 1.0，一个进 Slack、进会议的团队 bot。</dd><dt>怎么用</dt><dd>Matt 入职时把早期 bot 接上团队知识库，有问题先问它，不去找经理。Bot 会旁听会议，挑出和某人工作相关的那句话转给他。一个 bot 在 X 上收集反馈，再交给另一个 bot 启动云端编程 agent。</dd><dt>结果</dt><dd>Matt 发现很多答案原本就在 Slack 里。Lauren 在演讲里把 PR 数量和回滚率、应用性能指标放在一起展示。</dd><dt>你可以试</dt><dd>新入职或接手项目时，先让 AI 读团队知识库和 Slack 记录来回答问题，把真正需要问人的问题留下来。</dd><dt>注意</dt><dd>需要给 bot 开知识库和 Slack 的访问权限。PR 数量不说明质量，要和回滚率一起看。</dd></dl>
+        <div class="body"><p><a href="https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/">Latent Space</a> 这期从一个入职小实验讲起：Matt Palmer 刚加入 Cursor 时给自己定了个挑战，看能不能尽量不在 Slack 上问经理 Lee Robinson。他把早期 bot 接上团队知识库，像问同事一样提问，发现不少答案原来就在 Slack 里。</p><p>后面的用法更进一步。Lauren 举例说，她在做性能优化，如果错过了一场有人提出提速方案的会，旁听的 bot 能认出这和她的工作有关，再转给她。<strong>知道每个人在做什么，bot 才有理由注意 45 分钟会议里的那一句话。</strong> 她的团队 10 月合并约 11,000 个 PR，她估计用在新功能上的不到五分之一。</p><p>对工程和 PM 团队，可以借鉴两个小做法：让 skill <strong>先复述任务再动手</strong>；用盲测对比和评分表评估 agent skill 的好坏。节目 15:27 讲 PR 数量和回滚率，17:22 讲复述任务。</p></div>
+        <div class="sources">原文：<a href="https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/" target="_blank" rel="noopener" title="Deep Dive on Grok Bot 1.0 — Lauren Tan &amp; Matt Palmer, SpaceXSI">Latent Space</a></div>
+      </section>
+      <section class="item" id="2026-12-05-04">
+        <div class="item-meta"><span class="tag" data-cat="content">内容创作</span><span>·</span>本周演示<span>·</span>2026-12-04<span>·</span>US</div>
+        <h3><a class="permalink" href="/ai-practice/i/2026-12-05-04/">04｜别给 AI 派任务，交给它一项长期职责</a></h3>
+        <dl class="facts"><dt>谁·场景</dt><dd>YouTube 创作者 Riley Brown，本期视频由 OpenAI 赞助。</dd><dt>怎么用</dt><dd>他用自己的 ROCKETS 框架决定哪些工作交出去、哪些要他批准、什么时候要汇报，再把工作写成「职责」，让 Dots 持续跟进，不用他每次提醒。</dd><dt>结果</dt><dd>视频演示了三项职责：让剪辑师不被卡住、跟踪一次试用期、自动剪辑 YouTube 短片。Dots 启动一个 Codex 会话产出了第一条草稿片段，他每周五再调整这项职责。</dd><dt>你可以试</dt><dd>从每周都在做的一件事开始，用他公开的模板写清交付物、审批点和汇报频率，先只交一两项。</dd><dt>注意</dt><dd>草稿片段仍要人看过再用。职责要每周回顾调整，一下子交太多会失控。</dd></dl>
+        <div class="body"><p>Riley Brown 在<a href="https://www.youtube.com/watch?v=djB-2L5STiA">这期视频</a>里说，他以前给 ChatGPT Dots 一次派一个任务，现在交给它的是「职责」，也就是不用他记着再问、它自己持续跟踪的工作。</p><p>他的 ROCKETS 框架回答三个问题：<strong>什么交出去，什么仍要我批准，什么时候给我更新。</strong> 第一项职责是让剪辑师不被卡住，Dots 负责发现阻碍。第二项是跟踪一次工作试用。第三项和内容生产直接相关：Dots 启动 Codex 会话，把长视频切成草稿短片，他在 17:21 看了第一条成片。</p><p>做内容的人可以先从剪辑协作或切片这种每周重复的环节试。7:40 起是第一项职责的完整设置，19:08 他建议起步只做一两项。</p></div>
+        <div class="sources">原文：<a href="https://www.youtube.com/watch?v=djB-2L5STiA" target="_blank" rel="noopener" title="I Finally Figured Out ChatGPT Dots (It’s Scary Good)">Riley Brown</a></div>
+      </section>
+      <section class="item" id="2026-12-05-05">
+        <div class="item-meta"><span class="tag" data-cat="productivity">工作提效</span><span>·</span>观点访谈<span>·</span>2026-12-04<span>·</span>US</div>
+        <h3><a class="permalink" href="/ai-practice/i/2026-12-05-05/">05｜云端 agent 适合写代码，日常知识工作卡在登录和大文件</a></h3>
+        <dl class="facts"><dt>谁·场景</dt><dd>做 AI 教程和访谈的创作者 Peter Yang，在 X 上谈自己的日常知识工作。</dd><dt>怎么用</dt><dd>他认为云端线程适合编程，但日常知识工作有两道坎：登录态和大文件。</dd><dt>结果</dt><dd>在虚拟机里登录的网站经常被登出；视频和内容素材动辄几个 GB，上传到云端只为改几处不划算。</dd><dt>你可以试</dt><dd>分配任务前先问两件事：要不要用你已登录的账号？文件大不大？两项都是的，优先用本地 agent。</dd><dt>注意</dt><dd>这是他个人工作流的判断。纯代码任务他也认为云端合适。</dd></dl>
+        <div class="body"><p>Peter Yang 在 <a href="https://x.com/petergyang/status/2128900038587998660">X 上</a>问：日常知识工作用云端线程到底好在哪？他列了两个理由。一是云端 agent 用不了他的主浏览器和电脑，需要保持登录的网站很难处理，虚拟机里登录了也常被踢出来。二是剪视频、做内容时，他不想为了改几处先上传好几个 GB。</p><p>这和头条里 Wi-Fi 测试的经验一致：Codex 必须<strong>在本地运行</strong>才能看到家里的网络。选工具时可以按任务来分：代码仓库里的活交给云端，并行跑；要用个人账号、本地文件和本地网络的活，留在自己电脑上做。</p></div>
+        <div class="sources">原文：<a href="https://x.com/petergyang/status/2128900038587998660" target="_blank" rel="noopener" title="Peter Yang: Maybe I&#39;m a dinosaur, but I don&#39;t get the hype around cloud threads for everyday">Follow Builders (X)</a></div>
+      </section>
+      <section class="action"><h2>今天可以做的一件事</h2><p>从家里或工作中挑一个反复出问题的技术小事，比如网速、打印机、一台变慢的电脑，照 Amanda Caswell 的结构写一段提示词：先写目标和不花钱的约束，再要求 AI 先诊断、改动前征得你同意、每改一项重新测试，最后列出它不能碰的设置和密码。动手前截图保存原有设置，记下改动前后的数字。哪怕 AI 最后只告诉你「这些不用改」，你也能少走一段弯路。</p></section>
+      <nav class="pager">
+        <span><a href="/ai-practice/d/2026-12-04/">← 2026 年 12 月 4 日 · 周五</a></span>
+        <span></span>
+      </nav>
+    </article>
+  </main>
+  <footer class="wrap site-footer">
+    <form class="subscribe" action="https://buttondown.com/api/emails/embed-subscribe/325louis" method="post" target="_blank">
+  <div class="subscribe-title">订阅 AI 实干派</div>
+  <input type="hidden" name="embed" value="1">
+  <input type="hidden" name="tag" value="ai-practice">
+  <div class="subscribe-row">
+    <input type="email" name="email" placeholder="你的邮箱" required aria-label="邮箱">
+    <button type="submit">订阅</button>
+  </div>
+  <div class="subscribe-freq">
+    <label><input type="radio" name="tag" value="ai-practice-daily" checked> 每天一期</label>
+    <label><input type="radio" name="tag" value="ai-practice-weekly"> 每周精选</label>
+  </div>
+  <p class="subscribe-note">邮件由 Buttondown 发送，可随时退订。订阅后也会收到卢佳斌博客的新文章通知。</p>
+  <p class="subscribe-note">也可以听：<a href="https://podcasts.apple.com/us/podcast/ai-%E5%AE%9E%E5%B9%B2%E6%B4%BE/id6826900340" target="_blank" rel="noopener" data-track-event="CTA Clicked" data-track-cta_id="podcast_apple" data-track-location="subscribe_form">Apple 播客</a> · <a href="/ai-practice/podcast/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="podcast_rss" data-track-location="subscribe_form">播客 RSS</a></p>
+</form>
+    <p>每天从全球一手来源中挑选，由 Claude 按编辑规则成稿。收入和效果按本人披露的口径呈现，不等于审计；每条都附原文链接。<a href="/">卢佳斌</a> 编辑 · <a href="/ai-practice/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="rss" data-track-location="footer">RSS</a></p>
+  </footer>
+</body>
+</html>

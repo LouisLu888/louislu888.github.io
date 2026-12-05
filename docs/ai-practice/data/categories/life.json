@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c41"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2026-12-05",
+      "headline": "让 Claude 修家里 Wi-Fi，它说该查的不是路由器",
+      "oneLiner": "Amanda Caswell 让 Claude Code 和 Codex 在本机跑诊断查家里网速，Claude 测出电脑到路由器只要约 5 毫秒，判断瓶颈在 AT&T 固定无线这段外网，并建议别动 Wi-Fi 信道。",
+      "who": "Tom's Guide 作者 Amanda Caswell 在家办公，家里用 AT&T 网络，网速经常变慢或掉线，孩子还在打 Fortnite。",
+      "how": "她在桌面版 App 里开本地会话，Claude Code 配 Chrome 插件，ChatGPT 用 Codex。两边用同一段提示词：先诊断，改设置前要征得同意，每改一项重新测速，还列出禁止改动的项。",
+      "result": "Claude 测出电脑到路由器约 5 毫秒，路由器到外网的延迟明显更高，推测她用的是固定无线而不是光纤，并按预期效果给建议排了序。Codex 第一次连不上网关，只给她布置了手动任务，重试后才查到类似线索。",
+      "tryThis": "用 ipconfig 或 Mac 的网络设置查到路由器地址，先截图保存原有设置，再照她的提示词结构让本地 agent 先诊断、后提建议。",
+      "caveat": "要装桌面版编程工具、批准它执行命令。路由器管理页的自签名证书会挡住浏览器，登录和输入密码都得自己来。",
+      "body": "Amanda Caswell 在 [Tom's Guide](https://www.tomsguide.com/ai/i-asked-chatgpt-and-claude-to-speed-up-my-home-wi-fi-heres-which-one-actually-worked) 记录了这次测试。她给 AI 的任务是不买新设备、不升级套餐，把家里网速提上去。她用的是两家的编程 agent，而不是普通聊天窗口，因为本地会话能在电脑上直接执行网络诊断命令。\n\nClaude 跑完诊断后提出了另一种解释：电脑到路由器即使在高负载下也只要约 5 毫秒，延迟主要出在路由器到外网这一段。它结合 IPv6 地址等线索，推测她用的是 AT&T 的固定无线服务，于是建议信道、信道宽度、频段引导都**保持不动**，接下来要她提供蜂窝信号读数。浏览器因为证书问题打不开管理页时，它没有绕过，而是让她自己登录。Codex 的建议同样有用，还提醒她截图可能泄露网络信息。但它要求她先处理本地运行环境和沙盒权限，普通用户很难跨过这一步。\n\n可以借鉴的是她的测试方法和提示词。**每轮记录下载、上传、延迟的中位数，在家里同样几个位置测，并对比到达路由器和到达设备的速度**，这样能分清是宽带的问题还是无线的问题。换下一个 AI 测试前，她会先恢复原设置。提示词里明确写了不能改的东西：Wi-Fi 名称和密码、安全功能、防火墙、恢复出厂设置，并要求 AI 不收集密码，密码由她自己输入。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "I asked ChatGPT and Claude to speed up my home Wi-Fi — here's which one actually worked",
+          "url": "https://www.tomsguide.com/ai/i-asked-chatgpt-and-claude-to-speed-up-my-home-wi-fi-heres-which-one-actually-worked"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-05-01",
+      "issueDate": "2026-12-05",
+      "issueNumber": 57
+    },
+    {
+      "candidateIds": [
         "c55"
       ],
       "category": "life",
