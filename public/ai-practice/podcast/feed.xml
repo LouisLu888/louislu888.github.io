@@ -14,6 +14,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>2026-12-04 · Basecamp 用两天的 demo 替代提案，一个文档处理成本从 1 美元降到 8 美分</title>
+      <link>https://www.jiabinlu.com/ai-practice/d/2026-12-04/</link>
+      <description>Basecamp 不再看提案：有想法先花两天做出来；两个工程师带一个兼职 PM，靠超额交付拿下一个个大客户；没钱投广告，他按播放量分成招了 1.2 万名创作者；把邮箱和日历交给 ChatGPT Dots 和 Meta Muse，测了一周；读者开始让 AI 替自己看内容，创作者怎么赚钱（本集语音由 AI 合成）</description>
+      <content:encoded><![CDATA[<p><a href="https://www.jiabinlu.com/ai-practice/d/2026-12-04/">图文版</a> · 本集口播稿与语音由 AI 生成合成</p><p>00:00 Basecamp 不再看提案：有想法先花两天做出来<br>02:18 两个工程师带一个兼职 PM，靠超额交付拿下一个个大客户<br>04:10 没钱投广告，他按播放量分成招了 1.2 万名创作者<br>05:42 把邮箱和日历交给 ChatGPT Dots 和 Meta Muse，测了一周<br>07:16 读者开始让 AI 替自己看内容，创作者怎么赚钱<br>08:31 今天可以做的一件事</p><p><b>Basecamp 不再看提案：有想法先花两天做出来</b><br><a href="https://www.youtube.com/@EveryInc/search?query=Is%20the%20SaaSpocalypse%20Real%3F%20With%20Basecamp%20CEO%20Jason%20Fried">The Every Podcast (AI &amp; I)</a></p><p><b>两个工程师带一个兼职 PM，靠超额交付拿下一个个大客户</b><br><a href="https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/">Latent Space</a></p><p><b>没钱投广告，他按播放量分成招了 1.2 万名创作者</b><br><a href="https://www.buzzsprout.com/2522779/episodes/20221546-ace-altay-he-built-a-5m-year-app-with-no-money.mp3">The Superwall Podcast</a></p><p><b>把邮箱和日历交给 ChatGPT Dots 和 Meta Muse，测了一周</b><br><a href="https://lifehacker.com/tech/chatgpt-dots-vs-meta-muse?utm_medium=RSS">Lifehacker</a></p><p><b>读者开始让 AI 替自己看内容，创作者怎么赚钱</b><br><a href="https://x.com/petergyang/status/2128547882261532843">Follow Builders (X)</a></p>]]></content:encoded>
+      <enclosure url="https://audio.jiabinlu.com/ai-practice-2026-12-04.mp3" length="3338444" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-practice-2026-12-04</guid>
+      <pubDate>Sat, 05 Dec 2026 03:04:44 GMT</pubDate>
+      <itunes:duration>00:09:16</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-03 · 不会写代码，接手 App 做到月收入 1.5 万美元；搜索数据帮一个计算器网站扩出 1500 页</title>
       <link>https://www.jiabinlu.com/ai-practice/d/2026-12-03/</link>
       <description>从没写过代码，接手焦虑 App 后月收入翻了三倍；零基础用 Claude 做税务计算器，月广告收入 1000 美元；给维修公司做一个夜间接电话的 AI 前台；Codex 团队把发版值班交给了常驻 agent；花 46 美元微调小模型，运行成本约为 Claude 千分之一（本集语音由 AI 合成）</description>

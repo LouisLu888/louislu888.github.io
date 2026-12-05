@@ -1,5 +1,93 @@
 [
   {
+    "date": "2026-12-04",
+    "title": "Basecamp 用两天的 demo 替代提案，一个文档处理成本从 1 美元降到 8 美分",
+    "summary": "Basecamp 不再看提案：有想法先花两天做出来；两个工程师带一个兼职 PM，靠超额交付拿下一个个大客户；没钱投广告，他按播放量分成招了 1.2 万名创作者；把邮箱和日历交给 ChatGPT Dots 和 Meta Muse，测了一周；读者开始让 AI 替自己看内容，创作者怎么赚钱",
+    "link": "https://www.jiabinlu.com/ai-practice/d/2026-12-04/",
+    "items": [
+      {
+        "headline": "Basecamp 不再看提案：有想法先花两天做出来",
+        "sources": [
+          {
+            "label": "The Every Podcast (AI & I)",
+            "title": "Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried",
+            "url": "https://www.youtube.com/@EveryInc/search?query=Is%20the%20SaaSpocalypse%20Real%3F%20With%20Basecamp%20CEO%20Jason%20Fried"
+          }
+        ]
+      },
+      {
+        "headline": "两个工程师带一个兼职 PM，靠超额交付拿下一个个大客户",
+        "sources": [
+          {
+            "label": "Latent Space",
+            "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+            "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
+          }
+        ]
+      },
+      {
+        "headline": "没钱投广告，他按播放量分成招了 1.2 万名创作者",
+        "sources": [
+          {
+            "label": "The Superwall Podcast",
+            "title": "Ace Altay - He Built a $5M/Year App With No Money",
+            "url": "https://www.buzzsprout.com/2522779/episodes/20221546-ace-altay-he-built-a-5m-year-app-with-no-money.mp3"
+          }
+        ]
+      },
+      {
+        "headline": "把邮箱和日历交给 ChatGPT Dots 和 Meta Muse，测了一周",
+        "sources": [
+          {
+            "label": "Lifehacker",
+            "title": "I Tested ChatGPT Dots and Meta Muse, and Here's What They're Bad At",
+            "url": "https://lifehacker.com/tech/chatgpt-dots-vs-meta-muse?utm_medium=RSS"
+          }
+        ]
+      },
+      {
+        "headline": "读者开始让 AI 替自己看内容，创作者怎么赚钱",
+        "sources": [
+          {
+            "label": "Follow Builders (X)",
+            "title": "Peter Yang: I don’t think it’s an exaggeration to say that I now consume most content online",
+            "url": "https://x.com/petergyang/status/2128547882261532843"
+          }
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "start": 0,
+        "title": "Basecamp 不再看提案：有想法先花两天做出来"
+      },
+      {
+        "start": 138,
+        "title": "两个工程师带一个兼职 PM，靠超额交付拿下一个个大客户"
+      },
+      {
+        "start": 250,
+        "title": "没钱投广告，他按播放量分成招了 1.2 万名创作者"
+      },
+      {
+        "start": 342,
+        "title": "把邮箱和日历交给 ChatGPT Dots 和 Meta Muse，测了一周"
+      },
+      {
+        "start": 436,
+        "title": "读者开始让 AI 替自己看内容，创作者怎么赚钱"
+      },
+      {
+        "start": 511,
+        "title": "今天可以做的一件事"
+      }
+    ],
+    "duration": 556,
+    "audioUrl": "https://audio.jiabinlu.com/ai-practice-2026-12-04.mp3",
+    "audioBytes": 3338444,
+    "publishedAt": "2026-12-05T03:04:44.028Z"
+  },
+  {
     "date": "2026-12-03",
     "title": "不会写代码，接手 App 做到月收入 1.5 万美元；搜索数据帮一个计算器网站扩出 1500 页",
     "summary": "从没写过代码，接手焦虑 App 后月收入翻了三倍；零基础用 Claude 做税务计算器，月广告收入 1000 美元；给维修公司做一个夜间接电话的 AI 前台；Codex 团队把发版值班交给了常驻 agent；花 46 美元微调小模型，运行成本约为 Claude 千分之一",
