@@ -8,6 +8,60 @@
   "items": [
     {
       "candidateIds": [
+        "c34"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-06",
+      "headline": "swyx：AI 用不起来，先查卡在四个瓶颈中的哪一个",
+      "oneLiner": "swyx 认为，AI 做不成一件事，原因可以归到四类：模型不够聪明、成本太高、上下文不够、算力不够。他还提醒，AI 产出的半成品太多，反而会让交付变慢。",
+      "who": "swyx 是 Latent Space 主理人，提出过「AI Engineer」的说法。这篇文章由他在 NeurIPS 2026 的 AI Engineer Sydney 主题演讲整理而成。",
+      "how": "他把「为什么这件事今天还没法交给 AI」归为四类：智能不够、成本太高、上下文不够、吞吐量不够。他主张借用约束理论和系统思维，先找出真正的瓶颈再动手，少靠感觉判断。",
+      "result": "他引用的数据有两面：模型公司的人均营收翻了三倍；但高盛和美联储估计，AI 在 2026 年只把 GDP 拉高 0.1%，很多 CFO 也说不清 AI 支出带来了什么回报。他还引用了一个例子：荷兰的同款住宅，电表装在门厅比装在地下室省电 30%。",
+      "tryThis": "下次 AI 交不出结果，先判断属于哪一类：换更强的模型、控制成本，还是补上下文。另外，把执行日志和成本数据开放给 agent 和团队，让他们看着反馈自己调整。",
+      "caveat": "这套框架是一种思考方式，他本人也希望由此引出更严谨的讨论。他把可靠性也算进成本问题，理由是多派 agent 就能换来可靠性，这个前提要预算撑得住。",
+      "body": "[swyx 在这篇文章里](https://latent.space/p/aisys/)批评现在 AI 工程圈的讨论太多靠感觉，于是给出四类瓶颈。**智能**：给足条件，模型也想不出来。**成本**：做得到，但时间或钱超出预算。**上下文**：agent 拿不到完成任务需要的信息，包括组织知识和个人记忆。**吞吐量**：算力或调用频率不够，没法把所有任务都跑完。\n\n对团队来说，更有用的是他引用的排队理论。瓶颈环节的处理量不变时，AI 涌入大量 PR、原型和分支，交付周期反而会拉长。系统越接近满负荷，等待时间增长得越快，而 AI 输出的波动又让情况更糟。他还引用 Goldratt 的观点：现实中的约束大多来自制度，比如组织架构、批量规则、交接流程，技术限制反而少。\n\n他认为最划算的改动是**把反馈信息放到做决定的地方**：让 agent 和人能直接看到自己的运行、构建和 token 消耗日志，往往就能自己改进。",
+      "sources": [
+        {
+          "label": "Latent Space",
+          "title": "The Case for AI Systems Engineering",
+          "url": "https://latent.space/p/aisys/"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-06-03",
+      "issueDate": "2026-12-06",
+      "issueNumber": 58
+    },
+    {
+      "candidateIds": [
+        "c33"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-06",
+      "headline": "10 人公司一个月合并 7 万个 PR，上线不经人工审批",
+      "oneLiner": "Spawn 联合创始人 Jacob Sansbury 说，公司只有 10 名员工，每年在 Claude 上花 3,200 万美元，agent 一个月合并超过 7 万个 PR，并且直接发布到生产环境。",
+      "who": "Jacob Sansbury 是 Spawn 联合创始人，在 Peter Yang 的 Behind the Craft 节目里演示了团队怎么和 agent 一起工作。",
+      "how": "团队在 Slack 里调度一群 agent，每小时直接发布到生产环境，不经过人工审批。公司不维护 wiki、文档和仪表盘。他认为 agent 搞坏生产环境，并不比人搞坏更糟。",
+      "result": "他说这些 agent 完成的工作量相当于约 1,000 人。节目里他还讲了怎么衡量 token 支出的回报，并现场用 Spawn 做了一个游戏。",
+      "tryThis": "大多数团队还做不到无审批上线。可以先挑一个出了错也容易回滚的内部项目，让 agent 小批量频繁发布，记录故障率和恢复时间，再和人工发布对比。",
+      "caveat": "每年 3,200 万美元的模型支出，绝大多数团队负担不起。不经审批直接上线，要有足够的自动验证和回滚能力。他也承认，有些环节仍然要靠人的品味判断。",
+      "body": "在 [Behind the Craft 这一期](https://podcasters.spotify.com/pod/show/peter-yang42/episodes/How-I-Built-the-Most-AI-Pilled-Company-in-the-World--Jacob-Sansbury-e3tauc8)里，Jacob Sansbury 演示了 Spawn 在 Slack 里运行的 agent 团队：每小时直接往生产环境发布，不经人工审批。他给出的规模是 10 名员工、每年 3,200 万美元的 Claude 支出、一个月超过 7 万个 PR。\n\n他的几个判断和多数公司的习惯相反：**agent 搞坏生产环境不比人更糟**；公司不需要 wiki、文档和仪表盘；人主要负责品味判断。节目从 09:21 起讲他怎么衡量 token 支出的回报，31:29 起讲哪些地方仍需要人的品味。\n\n把这一条和上一条放在一起看：一个是取消人工审批，一个是靠测试兜底。两条路都依赖同一个前提，出了问题能很快发现、很快回滚。",
+      "sources": [
+        {
+          "label": "Behind the Craft (Peter Yang)",
+          "title": "How I Built the Most AI-Pilled Company in the World | Jacob Sansbury",
+          "url": "https://podcasters.spotify.com/pod/show/peter-yang42/episodes/How-I-Built-the-Most-AI-Pilled-Company-in-the-World--Jacob-Sansbury-e3tauc8"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-06-05",
+      "issueDate": "2026-12-06",
+      "issueNumber": 58
+    },
+    {
+      "candidateIds": [
         "c32"
       ],
       "category": "perspective",

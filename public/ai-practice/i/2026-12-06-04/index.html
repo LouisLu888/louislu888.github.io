@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>6.4 万行代码重写成 6 千行，前提是有足够多的测试｜AI 实干派</title>
+  <meta name="description" content="Google 的 Josh Woodward 说，一位工程师把 Gemini iOS 的聊天界面从 6.4 万行重写成 6 千行。">
+  <link rel="canonical" href="https://www.jiabinlu.com/ai-practice/i/2026-12-06-04/">
+  <meta property="og:site_name" content="AI 实干派">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="6.4 万行代码重写成 6 千行，前提是有足够多的测试｜AI 实干派">
+  <meta property="og:description" content="Google 的 Josh Woodward 说，一位工程师把 Gemini iOS 的聊天界面从 6.4 万行重写成 6 千行。">
+  <meta property="og:url" content="https://www.jiabinlu.com/ai-practice/i/2026-12-06-04/">
+  <meta property="og:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-06.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="6.4 万行代码重写成 6 千行，前提是有足够多的测试｜AI 实干派">
+  <meta name="twitter:description" content="Google 的 Josh Woodward 说，一位工程师把 Gemini iOS 的聊天界面从 6.4 万行重写成 6 千行。">
+  <meta name="twitter:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-06.png">
+  <link rel="icon" href="/ai-practice/logo.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 实干派" href="/ai-practice/feed.xml">
+  <link rel="stylesheet" href="/ai-practice/styles.css">
+  <script src="/vendor/amplitude-min.js" defer></script>
+  <script src="/analytics.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Jiabin Lu</a>
+      <nav class="site-nav" aria-label="站点">
+        <a href="/blog">博客</a>
+        <a href="/ai-practice/" class="active">AI 实干派</a>
+        <a href="/decks/">演讲</a>
+        <a href="/services">咨询</a>
+        <a href="/products">产品</a>
+      </nav>
+    </div>
+  </header>
+  <div class="section-bar">
+    <div class="wrap header-inner">
+      <a class="brand" href="/ai-practice/">
+        <img class="brand-mark" src="/ai-practice/logo.svg" alt="" width="34" height="34">
+        <span>
+          <span class="brand-name">AI 实干派</span>
+          <span class="brand-tag">看真正用 AI 拿到结果的人怎么做</span>
+        </span>
+      </a>
+      <nav class="tabs" aria-label="视图">
+        <a href="/ai-practice/">按日期</a>
+        <a href="/ai-practice/c/">按栏目</a>
+      </nav>
+    </div>
+    <div class="wrap"><nav class="cat-bar" aria-label="栏目"><a class="cat-chip" data-cat="perspective" href="/ai-practice/c/perspective/"><span class="dot"></span>AI 认知<span class="count">62</span></a><a class="cat-chip" data-cat="consulting" href="/ai-practice/c/consulting/"><span class="dot"></span>AI 咨询<span class="count">12</span></a><a class="cat-chip" data-cat="content" href="/ai-practice/c/content/"><span class="dot"></span>内容创作<span class="count">21</span></a><a class="cat-chip" data-cat="saas" href="/ai-practice/c/saas/"><span class="dot"></span>Micro SaaS<span class="count">27</span></a><a class="cat-chip" data-cat="app" href="/ai-practice/c/app/"><span class="dot"></span>AI App<span class="count">34</span></a><a class="cat-chip active" data-cat="productivity" href="/ai-practice/c/productivity/"><span class="dot"></span>工作提效<span class="count">72</span></a><a class="cat-chip" data-cat="life" href="/ai-practice/c/life/"><span class="dot"></span>AI 生活<span class="count">35</span></a></nav></div>
+  </div>
+  <main class="wrap">
+    <article>
+      <div class="eyebrow"><a href="/ai-practice/d/2026-12-06/">AI 实干派 058 · 2026 年 12 月 6 日 · 周日</a></div>
+      <section class="item item-single">
+        <div class="item-meta"><span class="tag" data-cat="productivity">工作提效</span><span>·</span>本周动态<span>·</span>2026-12-06<span>·</span>US</div>
+        <h1>6.4 万行代码重写成 6 千行，前提是有足够多的测试</h1>
+        <p class="summary">Google 的 Josh Woodward 说，一位工程师把 Gemini iOS 的聊天界面从 6.4 万行重写成 6 千行。Vercel CEO Guillermo Rauch 则强调，每次发版要过约 3 万项验证，这让 agent 合并代码更快。</p>
+        <dl class="facts"><dt>谁·场景</dt><dd>Josh Woodward 是 Google 副总裁，负责 Gemini App，介绍的是自家团队的重写。Guillermo Rauch 是 Vercel CEO，谈的是他们一个项目的测试体系。</dd><dt>怎么用</dt><dd>Gemini iOS 的聊天界面多年下来积累了大量技术债，一位工程师借助 Gemini 4 模型把它整体重写。Rauch 那边的做法是持续扩大测试集，用它来检验 agent 提交的改动。</dd><dt>结果</dt><dd>Woodward 说代码少了 90%，消息加载更快，动画更流畅，各项指标都在上升，App 里还有好几处在做类似重写。Rauch 说这个项目已经通过 2 万项核心测试，每次发版总共要跑约 3 万项验证。</dd><dt>你可以试</dt><dd>想让 AI 重写一块老代码，先给它补上测试，让测试覆盖现有行为，再让 agent 重写，用测试和线上指标验收。</dd><dt>注意</dt><dd>重写能放心交给 AI，前提是有足够的测试和指标兜底。没有测试的老代码，先补测试本身就要花不少时间。</dd></dl>
+        <div class="body"><p>Josh Woodward 在 <a href="https://x.com/joshwoodward/status/2129386299610267982">X 上</a>说，Gemini iOS 的聊天界面控制器膨胀到 6.4 万行，一位工程师把它重写成 6 千行。重写后消息加载更快、动画更流畅、布局更精确，App 里还有好几处在做类似的重写。</p><p>同一天，Guillermo Rauch 在 <a href="https://x.com/rauchg/status/2129406860239520128">X 上</a>提到，他们一个项目已通过 2 万项核心测试，每次发版约有 3 万项验证。他的看法是：<strong>验证体系越强，agent 合并 PR 越快，产品质量也越高</strong>，这笔投入会不断累积回报。</p><p>两条放在一起看，大规模重写能交给 AI，前提是有一套能自动判断对错的检验。适合先试的是行为明确、指标可量化的模块。</p></div>
+        <div class="sources">原文：<a href="https://x.com/joshwoodward/status/2129386299610267982" target="_blank" rel="noopener" title="Josh Woodward: ✅ Papercut fixed: Gemini iOS app has faster message loading, smoother animations">Follow Builders (X)</a><a href="https://x.com/rauchg/status/2129406860239520128" target="_blank" rel="noopener" title="Guillermo Rauch: https://t.co/3Z4NESzNKd has passed 20,000 core tests, out of ~30,000 total verif">Follow Builders (X)</a></div>
+      </section>
+      <nav class="pager">
+        <span><a href="/ai-practice/d/2026-12-06/">← 当期全部 5 条</a></span>
+        <span><a href="/ai-practice/c/productivity/">更多「工作提效」→</a></span>
+      </nav>
+    </article>
+  </main>
+  <footer class="wrap site-footer">
+    <form class="subscribe" action="https://buttondown.com/api/emails/embed-subscribe/325louis" method="post" target="_blank">
+  <div class="subscribe-title">订阅 AI 实干派</div>
+  <input type="hidden" name="embed" value="1">
+  <input type="hidden" name="tag" value="ai-practice">
+  <div class="subscribe-row">
+    <input type="email" name="email" placeholder="你的邮箱" required aria-label="邮箱">
+    <button type="submit">订阅</button>
+  </div>
+  <div class="subscribe-freq">
+    <label><input type="radio" name="tag" value="ai-practice-daily" checked> 每天一期</label>
+    <label><input type="radio" name="tag" value="ai-practice-weekly"> 每周精选</label>
+  </div>
+  <p class="subscribe-note">邮件由 Buttondown 发送，可随时退订。订阅后也会收到卢佳斌博客的新文章通知。</p>
+  <p class="subscribe-note">也可以听：<a href="https://podcasts.apple.com/us/podcast/ai-%E5%AE%9E%E5%B9%B2%E6%B4%BE/id6826900340" target="_blank" rel="noopener" data-track-event="CTA Clicked" data-track-cta_id="podcast_apple" data-track-location="subscribe_form">Apple 播客</a> · <a href="/ai-practice/podcast/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="podcast_rss" data-track-location="subscribe_form">播客 RSS</a></p>
+</form>
+    <p>每天从全球一手来源中挑选，由 Claude 按编辑规则成稿。收入和效果按本人披露的口径呈现，不等于审计；每条都附原文链接。<a href="/">卢佳斌</a> 编辑 · <a href="/ai-practice/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="rss" data-track-location="footer">RSS</a></p>
+  </footer>
+</body>
+</html>

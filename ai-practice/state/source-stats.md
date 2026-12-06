@@ -1,21 +1,21 @@
 # AI 实干派 · 来源命中率
 
-统计范围：56 期（不含样刊）。候选数和初筛数从有记录的 56 期开始累计。
+统计范围：57 期（不含样刊）。候选数和初筛数从有记录的 57 期开始累计。
 
 | 来源 | 栏目 | 候选 | 初筛入选 | 成稿 | 成稿率 | 最近成稿 |
 |---|---|---|---|---|---|---|
-| Follow Builders (X) | productivity | 1540 | 173 | 54 | 4% | 2026-12-05 |
-| Simon Willison | productivity | 159 | 60 | 36 | 23% | 2026-11-29 |
-| Latent Space | perspective | 95 | 28 | 23 | 24% | 2026-12-05 |
-| Tom's Guide · AI | life | 53 | 25 | 16 | 30% | 2026-12-05 |
+| Follow Builders (X) | productivity | 1562 | 177 | 55 | 4% | 2026-12-06 |
+| Simon Willison | productivity | 162 | 62 | 36 | 22% | 2026-11-29 |
+| Latent Space | perspective | 97 | 29 | 24 | 25% | 2026-12-06 |
+| Tom's Guide · AI | life | 54 | 26 | 17 | 31% | 2026-12-06 |
 | Startup Ideas Podcast (Greg Isenberg) | app | 18 | 15 | 15 | 83% | 2026-12-03 |
-| Lenny's Newsletter & Podcast | productivity | 41 | 20 | 14 | 34% | 2026-11-30 |
+| Lenny's Newsletter & Podcast | productivity | 42 | 20 | 14 | 33% | 2026-11-30 |
 | Starter Story Podcast | saas | 16 | 14 | 14 | 88% | 2026-12-03 |
 | 陈然 ranchen.org | content | 13 | 11 | 10 | 77% | 2026-11-26 |
 | 少数派 | life | 20 | 8 | 8 | 40% | 2026-11-30 |
+| Smart Bear Live | saas | 8 | 8 | 8 | 100% | 2026-12-06 |
 | Lifehacker | life | 23 | 13 | 7 | 30% | 2026-12-04 |
-| Smart Bear Live | saas | 7 | 7 | 7 | 100% | 2026-11-29 |
-| Starter Story (YouTube) | saas | 75 | 47 | 6 | 8% | 2026-11-19 |
+| Starter Story (YouTube) | saas | 77 | 48 | 6 | 8% | 2026-11-19 |
 | How I AI (Claire Vo) | productivity | 15 | 9 | 6 | 40% | 2026-11-23 |
 | The Every Podcast (AI & I) | productivity | 9 | 7 | 6 | 67% | 2026-12-04 |
 | Riley Brown | productivity | 34 | 16 | 5 | 15% | 2026-12-05 |
@@ -23,18 +23,18 @@
 | Supercompanies (Greg Shove / Section) | consulting | 7 | 7 | 4 | 57% | 2026-12-02 |
 | The Superwall Podcast | app | 7 | 6 | 4 | 57% | 2026-12-04 |
 | App Masters (Steve P. Young) | app | 17 | 9 | 3 | 18% | 2026-11-24 |
+| Behind the Craft (Peter Yang) | productivity | 9 | 9 | 3 | 33% | 2026-12-06 |
 | Niche Pursuits | saas | 9 | 5 | 3 | 33% | 2026-12-03 |
 | Sub Club (RevenueCat) | app | 4 | 3 | 3 | 75% | 2026-11-25 |
 | One Useful Thing (Ethan Mollick) | perspective | 3 | 3 | 3 | 100% | 2026-11-30 |
-| Behind the Craft (Peter Yang) | productivity | 8 | 8 | 2 | 25% | 2026-11-29 |
 | Matt Wolfe | content | 64 | 4 | 2 | 3% | 2026-11-08 |
 | Interconnects | productivity | 11 | 4 | 2 | 18% | 2026-10-31 |
-| Every (YouTube) | consulting | 93 | 3 | 2 | 2% | 2026-10-26 |
+| Every (YouTube) | consulting | 96 | 3 | 2 | 2% | 2026-10-26 |
 | 鸭哥 yage.ai | productivity | 3 | 2 | 2 | 67% | 2026-11-20 |
 | Y Combinator / Lightcone (YouTube) | saas | 40 | 10 | 1 | 3% | 2026-12-03 |
 | Unsupervised Learning (Redpoint) | perspective | 5 | 1 | 1 | 20% | 2026-11-05 |
 | Hamel Husain | consulting | 1 | 1 | 1 | 100% | 2026-10-20 |
-| The AI Daily Brief | perspective | 55 | 10 | 0 | 0% | - |
+| The AI Daily Brief | perspective | 56 | 11 | 0 | 0% | - |
 | Adam Lyttle | app | 8 | 4 | 0 | 0% | - |
 | NYT Personal Tech | life | 5 | 4 | 0 | 0% | - |
 | Rest of World | - | 23 | 3 | 0 | 0% | - |

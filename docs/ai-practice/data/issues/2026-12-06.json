@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-06",
+  "title": "把拖了一年的家务事交给 AI，SEO 流量被分走后的一张 4 万美元展会账单",
+  "items": [
+    {
+      "candidateIds": [
+        "c37"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2026-12-06",
+      "headline": "拖了一年的五件家务事，她交给了 ChatGPT Dots",
+      "oneLiner": "Tom's Guide 作者 Amanda Caswell 把五件拖了近一年的事交给 ChatGPT Dots，它翻邮箱发现一件夹克的退货期是一年，她原以为只有 30 天。",
+      "who": "Amanda Caswell 全职工作，要养三个孩子。Dots 这周向 Plus 用户开放，她拿年底积压的家务事做了测试。",
+      "how": "给 dot 连上邮箱，派五个长任务：查订阅和账单、找没回的邮件、做家庭年册、排家居维修计划、找能追回的钱。每条提示词都写明，没有她批准不能取消、发送、购买或删除。",
+      "result": "她说 dot 发现儿子没穿过的夹克还有一年退货期。卡住的后门也查清了，换个新把手就能修。做年册要分好几次会话，dot 能接着上次的进度做下去。",
+      "tryThis": "先做「找回被忘掉的钱」：让它查邮箱里的礼品卡、退款、商店积分和可以申请价格调整的订单，核实期限，估算金额，起草信件等你批准。需要 Plus 订阅。",
+      "caveat": "她不建议把金融账户直接交给 ChatGPT，账单用截图上传。dot 只做查找和起草，退货、取消、发出邮件都要本人确认。",
+      "body": "Amanda Caswell 在 [Tom's Guide](https://www.tomsguide.com/ai/i-gave-chatgpt-dots-5-things-ive-been-putting-off-all-year-heres-what-happened) 里介绍了 Dots 和普通对话的区别：dot 有自己的云端电脑，能在已连接的应用之间操作，你不在线时它也能继续推进，还会主动跟进没做完的事。她的建议是，交给它真正烦人、费时间的任务，不要拿 30 秒就能答完的问题去试。\n\n她的提示词结构值得照抄：**范围（过去 12 个月的邮件）→ 要找什么（重复扣费、涨价、重复订阅）→ 要产出什么（按优先级排的省钱清单、回复草稿）→ 禁止什么（未经批准不取消、不发送）。** 最后一条是控制风险的关键。查账时她没有开放银行权限，账单是截图上传的。\n\n能核对的收获是那件夹克的退货期。这类任务的价值在于把你本来会放弃的小钱和小事捡回来，结果大小取决于你邮箱里积了多少订单和收据。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "I gave ChatGPT Dots 5 things I've been putting off all year — here's what happened",
+          "url": "https://www.tomsguide.com/ai/i-gave-chatgpt-dots-5-things-ive-been-putting-off-all-year-heres-what-happened"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-06-01"
+    },
+    {
+      "candidateIds": [
+        "c7"
+      ],
+      "category": "saas",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-06",
+      "headline": "SEO 被 AI 搜索分流，试用量减半，他花 4 万美元去美国找客户",
+      "oneLiner": "Content Snare 自筹资金做了九年，年营收数百万美元。创始人 James Rose 说，SEO 被 AI 搜索分走后，试用量减少近一半；他在英国花约 4 万美元参展，换来约 140 条线索。",
+      "who": "James Rose 做的 Content Snare 帮会计和记账事务所向客户收集资料。他在 Smart Bear Live 当嘉宾，让 Jason Cohen 和 David Cristello 帮他拆解进入美国市场的难题。",
+      "how": "SEO 带来的试用变少后，他把一部分流量换成了 GEO，也就是让 AI 搜索推荐自己，但量不如从前。其他渠道是线下会计展会、赞助邮件列表和网络研讨会，还有一次在 CPA Academy 讲课。",
+      "result": "他说澳洲 XeroCon 展台派了 6 个人，现场让客户绑卡开三个月试用、送 Yeti 杯，当天签下的客户就够 12 个月回本。英国那场全部花费约 4 万美元，目标 300 条线索，实际约 140 条，质量也差。",
+      "tryThis": "先算清楚能接受的获客成本。按他的数字，客户终身价值约 2,000 美元，获客成本 1,000 美元可以接受，那么一场 4 万美元的展会要签到 40 个客户才算值。",
+      "caveat": "澳洲的打法有效，靠的是他在当地多年的口碑。到了英国，他没有照搬现场签约的做法，只收集线索。CPA Academy 那次来的多是为了拿继续教育学分的员工，不是能拍板的人。",
+      "body": "在 [Smart Bear Live 这一期](https://smartbearlive.transistor.fm/17)里，James Rose 说现在每月试用量基本持平，但比之前少了近一半，主要原因是过去两年 SEO 的变化。他用 GEO 补回了一部分，量还是不够，所以推荐等其他渠道的占比变大了。\n\n主持人 Jason Cohen 追问获客成本，他一开始答不上来。按终身价值约 2,000 美元算下来，**能接受的获客成本约 1,000 美元，一场 4 万美元的展会要签 40 个客户才划算**。Jason 认为英国那次最大的失误是放弃了澳洲验证过的现场签约，改成只收线索。David Cristello 的建议是：先查美国现有客户集中在哪些州、常去哪些展会，请几位老客户到展位帮忙，或者请他们带朋友来吃饭。\n\n内容上，Jason 直说这个产品很有用，但「没什么有意思的话可讲」。David 建议借会计行业对 AI 的兴趣，讲「互联互通的新型事务所」长什么样，再把产品放进这个场景里。这类品牌内容很难归因，要不要做，取决于你信不信它有用。",
+      "sources": [
+        {
+          "label": "Smart Bear Live",
+          "title": "E17 w/ David Cristello: He's winning in Australia. How can he win in the US?",
+          "url": "https://smartbearlive.transistor.fm/17"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-06-02"
+    },
+    {
+      "candidateIds": [
+        "c34"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-06",
+      "headline": "swyx：AI 用不起来，先查卡在四个瓶颈中的哪一个",
+      "oneLiner": "swyx 认为，AI 做不成一件事，原因可以归到四类：模型不够聪明、成本太高、上下文不够、算力不够。他还提醒，AI 产出的半成品太多，反而会让交付变慢。",
+      "who": "swyx 是 Latent Space 主理人，提出过「AI Engineer」的说法。这篇文章由他在 NeurIPS 2026 的 AI Engineer Sydney 主题演讲整理而成。",
+      "how": "他把「为什么这件事今天还没法交给 AI」归为四类：智能不够、成本太高、上下文不够、吞吐量不够。他主张借用约束理论和系统思维，先找出真正的瓶颈再动手，少靠感觉判断。",
+      "result": "他引用的数据有两面：模型公司的人均营收翻了三倍；但高盛和美联储估计，AI 在 2026 年只把 GDP 拉高 0.1%，很多 CFO 也说不清 AI 支出带来了什么回报。他还引用了一个例子：荷兰的同款住宅，电表装在门厅比装在地下室省电 30%。",
+      "tryThis": "下次 AI 交不出结果，先判断属于哪一类：换更强的模型、控制成本，还是补上下文。另外，把执行日志和成本数据开放给 agent 和团队，让他们看着反馈自己调整。",
+      "caveat": "这套框架是一种思考方式，他本人也希望由此引出更严谨的讨论。他把可靠性也算进成本问题，理由是多派 agent 就能换来可靠性，这个前提要预算撑得住。",
+      "body": "[swyx 在这篇文章里](https://latent.space/p/aisys/)批评现在 AI 工程圈的讨论太多靠感觉，于是给出四类瓶颈。**智能**：给足条件，模型也想不出来。**成本**：做得到，但时间或钱超出预算。**上下文**：agent 拿不到完成任务需要的信息，包括组织知识和个人记忆。**吞吐量**：算力或调用频率不够，没法把所有任务都跑完。\n\n对团队来说，更有用的是他引用的排队理论。瓶颈环节的处理量不变时，AI 涌入大量 PR、原型和分支，交付周期反而会拉长。系统越接近满负荷，等待时间增长得越快，而 AI 输出的波动又让情况更糟。他还引用 Goldratt 的观点：现实中的约束大多来自制度，比如组织架构、批量规则、交接流程，技术限制反而少。\n\n他认为最划算的改动是**把反馈信息放到做决定的地方**：让 agent 和人能直接看到自己的运行、构建和 token 消耗日志，往往就能自己改进。",
+      "sources": [
+        {
+          "label": "Latent Space",
+          "title": "The Case for AI Systems Engineering",
+          "url": "https://latent.space/p/aisys/"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-06-03"
+    },
+    {
+      "candidateIds": [
+        "c15",
+        "c11"
+      ],
+      "category": "productivity",
+      "kind": "本周动态",
+      "eventDate": "2026-12-06",
+      "headline": "6.4 万行代码重写成 6 千行，前提是有足够多的测试",
+      "oneLiner": "Google 的 Josh Woodward 说，一位工程师把 Gemini iOS 的聊天界面从 6.4 万行重写成 6 千行。Vercel CEO Guillermo Rauch 则强调，每次发版要过约 3 万项验证，这让 agent 合并代码更快。",
+      "who": "Josh Woodward 是 Google 副总裁，负责 Gemini App，介绍的是自家团队的重写。Guillermo Rauch 是 Vercel CEO，谈的是他们一个项目的测试体系。",
+      "how": "Gemini iOS 的聊天界面多年下来积累了大量技术债，一位工程师借助 Gemini 4 模型把它整体重写。Rauch 那边的做法是持续扩大测试集，用它来检验 agent 提交的改动。",
+      "result": "Woodward 说代码少了 90%，消息加载更快，动画更流畅，各项指标都在上升，App 里还有好几处在做类似重写。Rauch 说这个项目已经通过 2 万项核心测试，每次发版总共要跑约 3 万项验证。",
+      "tryThis": "想让 AI 重写一块老代码，先给它补上测试，让测试覆盖现有行为，再让 agent 重写，用测试和线上指标验收。",
+      "caveat": "重写能放心交给 AI，前提是有足够的测试和指标兜底。没有测试的老代码，先补测试本身就要花不少时间。",
+      "body": "Josh Woodward 在 [X 上](https://x.com/joshwoodward/status/2129386299610267982)说，Gemini iOS 的聊天界面控制器膨胀到 6.4 万行，一位工程师把它重写成 6 千行。重写后消息加载更快、动画更流畅、布局更精确，App 里还有好几处在做类似的重写。\n\n同一天，Guillermo Rauch 在 [X 上](https://x.com/rauchg/status/2129406860239520128)提到，他们一个项目已通过 2 万项核心测试，每次发版约有 3 万项验证。他的看法是：**验证体系越强，agent 合并 PR 越快，产品质量也越高**，这笔投入会不断累积回报。\n\n两条放在一起看，大规模重写能交给 AI，前提是有一套能自动判断对错的检验。适合先试的是行为明确、指标可量化的模块。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Josh Woodward: ✅ Papercut fixed: Gemini iOS app has faster message loading, smoother animations",
+          "url": "https://x.com/joshwoodward/status/2129386299610267982"
+        },
+        {
+          "label": "Follow Builders (X)",
+          "title": "Guillermo Rauch: https://t.co/3Z4NESzNKd has passed 20,000 core tests, out of ~30,000 total verif",
+          "url": "https://x.com/rauchg/status/2129406860239520128"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-06-04"
+    },
+    {
+      "candidateIds": [
+        "c33"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-06",
+      "headline": "10 人公司一个月合并 7 万个 PR，上线不经人工审批",
+      "oneLiner": "Spawn 联合创始人 Jacob Sansbury 说，公司只有 10 名员工，每年在 Claude 上花 3,200 万美元，agent 一个月合并超过 7 万个 PR，并且直接发布到生产环境。",
+      "who": "Jacob Sansbury 是 Spawn 联合创始人，在 Peter Yang 的 Behind the Craft 节目里演示了团队怎么和 agent 一起工作。",
+      "how": "团队在 Slack 里调度一群 agent，每小时直接发布到生产环境，不经过人工审批。公司不维护 wiki、文档和仪表盘。他认为 agent 搞坏生产环境，并不比人搞坏更糟。",
+      "result": "他说这些 agent 完成的工作量相当于约 1,000 人。节目里他还讲了怎么衡量 token 支出的回报，并现场用 Spawn 做了一个游戏。",
+      "tryThis": "大多数团队还做不到无审批上线。可以先挑一个出了错也容易回滚的内部项目，让 agent 小批量频繁发布，记录故障率和恢复时间，再和人工发布对比。",
+      "caveat": "每年 3,200 万美元的模型支出，绝大多数团队负担不起。不经审批直接上线，要有足够的自动验证和回滚能力。他也承认，有些环节仍然要靠人的品味判断。",
+      "body": "在 [Behind the Craft 这一期](https://podcasters.spotify.com/pod/show/peter-yang42/episodes/How-I-Built-the-Most-AI-Pilled-Company-in-the-World--Jacob-Sansbury-e3tauc8)里，Jacob Sansbury 演示了 Spawn 在 Slack 里运行的 agent 团队：每小时直接往生产环境发布，不经人工审批。他给出的规模是 10 名员工、每年 3,200 万美元的 Claude 支出、一个月超过 7 万个 PR。\n\n他的几个判断和多数公司的习惯相反：**agent 搞坏生产环境不比人更糟**；公司不需要 wiki、文档和仪表盘；人主要负责品味判断。节目从 09:21 起讲他怎么衡量 token 支出的回报，31:29 起讲哪些地方仍需要人的品味。\n\n把这一条和上一条放在一起看：一个是取消人工审批，一个是靠测试兜底。两条路都依赖同一个前提，出了问题能很快发现、很快回滚。",
+      "sources": [
+        {
+          "label": "Behind the Craft (Peter Yang)",
+          "title": "How I Built the Most AI-Pilled Company in the World | Jacob Sansbury",
+          "url": "https://podcasters.spotify.com/pod/show/peter-yang42/episodes/How-I-Built-the-Most-AI-Pilled-Company-in-the-World--Jacob-Sansbury-e3tauc8"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-06-05"
+    }
+  ],
+  "action": "打开邮箱，用 ChatGPT、Claude 或任何能读邮件的助手跑一次「找回被忘掉的钱」：让它查过去 12 个月的订单、礼品卡、退款和商店积分，列出每一项的金额、截止日期和要做的动作，并写明「不发送、不取消，只给我清单和草稿」。不想开放邮箱，就把最近三个月的账单截图上传。拿到清单后，先处理截止日期最近的一项，记下花了多少分钟、追回多少钱。",
+  "readingMinutes": 9,
+  "meta": {
+    "generatedAt": "2026-12-06T21:57:38.905Z",
+    "engine": "cli",
+    "candidateCount": 37,
+    "candidatesBySource": {
+      "Simon Willison": 3,
+      "Lenny's Newsletter & Podcast": 1,
+      "Starter Story (YouTube)": 2,
+      "Smart Bear Live": 1,
+      "Every (YouTube)": 3,
+      "Follow Builders (X)": 22,
+      "Behind the Craft (Peter Yang)": 1,
+      "Latent Space": 2,
+      "The AI Daily Brief": 1,
+      "Tom's Guide · AI": 1
+    },
+    "shortlist": [
+      {
+        "id": "c33",
+        "reason": "谁：Spawn 联合创始人 Jacob，10 人团队；怎么用：在 Slack 里跑一群 agent，不经人工审批直接上线生产；结果：一个月合并 7 万多个 PR，一年在 Claude 上花 3200 万美元。只有简介，但数字和做法都写清了。",
+        "source": "Behind the Craft (Peter Yang)",
+        "title": "How I Built the Most AI-Pilled Company in the World | Jacob Sansbury"
+      },
+      {
+        "id": "c37",
+        "reason": "AI 生活类亲历全文：一位全职上班、带三个孩子的作者，把拖了一年的 5 件麻烦事交给 ChatGPT Dots，逐件讲做法和结果。",
+        "source": "Tom's Guide · AI",
+        "title": "I gave ChatGPT Dots 5 things I've been putting off all year — here's what happened"
+      },
+      {
+        "id": "c15",
+        "reason": "谁：Google Gemini iOS 团队的一名工程师；怎么用：借助 Gemini 4 重写聊天视图；结果：代码从 6.4 万行减到 6 千行，各项指标上升。",
+        "source": "Follow Builders (X)",
+        "title": "Josh Woodward: ✅ Papercut fixed: Gemini iOS app has faster message loading, smoother animations"
+      },
+      {
+        "id": "c22",
+        "reason": "Peter Steinberger 的个人小妙招：通过 iMessage 把位置共享给自己的 dot，再接上一个工具，他一到健身房 dot 就自动放歌。个人可以照着试。",
+        "source": "Follow Builders (X)",
+        "title": "Peter Steinberger: You can share your location to your dot via iMessage. \n\nCombine this with https:"
+      },
+      {
+        "id": "c2",
+        "reason": "Simon Willison 的视频演示：用 Datasette Agent 让 AI 分析 SQLite 里的数据，并在图表上加注释解释数据缺口。有公开实例可以自己上手试。",
+        "source": "Simon Willison",
+        "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)"
+      },
+      {
+        "id": "c1",
+        "reason": "Simon Willison 的演示：用 Datasette Apps 对着鸟类观测数据搭了一个自定义仪表盘，个人可以照做的数据工作流。",
+        "source": "Simon Willison",
+        "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)"
+      },
+      {
+        "id": "c11",
+        "reason": "AI 认知类：Vercel CEO Rauch 有依据的判断：验证测试越强，agent 合并 PR 越快、产品质量越高。附数字：每次发布约 3 万项验证，其中 2 万多项核心测试已通过。",
+        "source": "Follow Builders (X)",
+        "title": "Guillermo Rauch: https://t.co/3Z4NESzNKd has passed 20,000 core tests, out of ~30,000 total verif"
+      },
+      {
+        "id": "c34",
+        "reason": "AI 认知类：swyx 的主题演讲全文，追问「AI 提效到底体现在哪」，主张转向 AI 系统工程。属于一线从业者的判断。",
+        "source": "Latent Space",
+        "title": "The Case for AI Systems Engineering"
+      },
+      {
+        "id": "c19",
+        "reason": "AI 认知类：Steinberger 的一线观察：新一代模型能直接打开 sqlite，不再需要他自己写的 CLI 工具，这对做工具的人选方向有提醒作用。",
+        "source": "Follow Builders (X)",
+        "title": "Peter Steinberger: bitter lesson strikes again. Latest gen models don’t need my clis anymore, they "
+      },
+      {
+        "id": "c7",
+        "reason": "有逐字稿的经营复盘：自己出资的 SaaS 公司 Content Snare，年收入数百万美元，花 4 万美元参展打美国市场，并讨论试用量下滑的问题。AI 含量低，但商业闭环的细节足。",
+        "source": "Smart Bear Live",
+        "title": "E17 w/ David Cristello: He's winning in Australia. How can he win in the US?"
+      },
+      {
+        "id": "c6",
+        "reason": "谁：从没写过代码的 Jonny Miller；怎么用：卡住就问 Claude；结果：第一个 App 月入约 1.5 万美元。只有简介，内容偏薄。",
+        "source": "Starter Story (YouTube)",
+        "title": "Bro never coded, never heard of GitHub, and his first app now makes $15K a month 😮"
+      },
+      {
+        "id": "c36",
+        "reason": "NLW 分享工作中用好 AI 的 15 种做法，其中有一个具体案例：把节目逐字稿改写成 6000 字、能直接发表的配套长文。只有简介，放在末位备选。",
+        "source": "The AI Daily Brief",
+        "title": "15 Ways to Do More With AI Right Now"
+      }
+    ],
+    "droppedForLength": [],
+    "screen": {
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 14802,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 2049,
+        "output_tokens_details": {
+          "thinking_tokens": 587
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 14802,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 2049,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 14802,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 14802
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "costUsd": 0.159404
+    },
+    "model": "claude-opus-5-5",
+    "usage": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 33747,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 7850,
+      "output_tokens_details": {
+        "thinking_tokens": 2639
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 33747,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 7850,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 33747,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 33747
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "costUsd": 0.426984
+  }
+}

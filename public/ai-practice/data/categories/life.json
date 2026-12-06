@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c37"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2026-12-06",
+      "headline": "拖了一年的五件家务事，她交给了 ChatGPT Dots",
+      "oneLiner": "Tom's Guide 作者 Amanda Caswell 把五件拖了近一年的事交给 ChatGPT Dots，它翻邮箱发现一件夹克的退货期是一年，她原以为只有 30 天。",
+      "who": "Amanda Caswell 全职工作，要养三个孩子。Dots 这周向 Plus 用户开放，她拿年底积压的家务事做了测试。",
+      "how": "给 dot 连上邮箱，派五个长任务：查订阅和账单、找没回的邮件、做家庭年册、排家居维修计划、找能追回的钱。每条提示词都写明，没有她批准不能取消、发送、购买或删除。",
+      "result": "她说 dot 发现儿子没穿过的夹克还有一年退货期。卡住的后门也查清了，换个新把手就能修。做年册要分好几次会话，dot 能接着上次的进度做下去。",
+      "tryThis": "先做「找回被忘掉的钱」：让它查邮箱里的礼品卡、退款、商店积分和可以申请价格调整的订单，核实期限，估算金额，起草信件等你批准。需要 Plus 订阅。",
+      "caveat": "她不建议把金融账户直接交给 ChatGPT，账单用截图上传。dot 只做查找和起草，退货、取消、发出邮件都要本人确认。",
+      "body": "Amanda Caswell 在 [Tom's Guide](https://www.tomsguide.com/ai/i-gave-chatgpt-dots-5-things-ive-been-putting-off-all-year-heres-what-happened) 里介绍了 Dots 和普通对话的区别：dot 有自己的云端电脑，能在已连接的应用之间操作，你不在线时它也能继续推进，还会主动跟进没做完的事。她的建议是，交给它真正烦人、费时间的任务，不要拿 30 秒就能答完的问题去试。\n\n她的提示词结构值得照抄：**范围（过去 12 个月的邮件）→ 要找什么（重复扣费、涨价、重复订阅）→ 要产出什么（按优先级排的省钱清单、回复草稿）→ 禁止什么（未经批准不取消、不发送）。** 最后一条是控制风险的关键。查账时她没有开放银行权限，账单是截图上传的。\n\n能核对的收获是那件夹克的退货期。这类任务的价值在于把你本来会放弃的小钱和小事捡回来，结果大小取决于你邮箱里积了多少订单和收据。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "I gave ChatGPT Dots 5 things I've been putting off all year — here's what happened",
+          "url": "https://www.tomsguide.com/ai/i-gave-chatgpt-dots-5-things-ive-been-putting-off-all-year-heres-what-happened"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-06-01",
+      "issueDate": "2026-12-06",
+      "issueNumber": 58
+    },
+    {
+      "candidateIds": [
         "c41"
       ],
       "category": "life",
