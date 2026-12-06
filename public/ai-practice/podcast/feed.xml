@@ -14,6 +14,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>2026-12-05 · 让 AI 查家里 Wi-Fi，它先劝别乱调设置；37signals 十周重写六个 App</title>
+      <link>https://www.jiabinlu.com/ai-practice/d/2026-12-05/</link>
+      <description>让 Claude 修家里 Wi-Fi，它说该查的不是路由器；Basecamp 创始人：一年前不用 AI 写代码，现在十周重写六个 App；一个月合并 1.1 万个 PR，新功能不到五分之一；别给 AI 派任务，交给它一项长期职责；云端 agent 适合写代码，日常知识工作卡在登录和大文件（本集语音由 AI 合成）</description>
+      <content:encoded><![CDATA[<p><a href="https://www.jiabinlu.com/ai-practice/d/2026-12-05/">图文版</a> · 本集口播稿与语音由 AI 生成合成</p><p>00:00 让 Claude 修家里 Wi-Fi，它说该查的不是路由器<br>03:04 Basecamp 创始人：一年前不用 AI 写代码，现在十周重写六个 App<br>04:43 一个月合并 1.1 万个 PR，新功能不到五分之一<br>06:23 别给 AI 派任务，交给它一项长期职责<br>07:31 云端 agent 适合写代码，日常知识工作卡在登录和大文件<br>08:31 今天可以做的一件事</p><p><b>让 Claude 修家里 Wi-Fi，它说该查的不是路由器</b><br><a href="https://www.tomsguide.com/ai/i-asked-chatgpt-and-claude-to-speed-up-my-home-wi-fi-heres-which-one-actually-worked">Tom's Guide · AI</a></p><p><b>Basecamp 创始人：一年前不用 AI 写代码，现在十周重写六个 App</b><br><a href="https://x.com/danshipper/status/2128905274945872095">Follow Builders (X)</a></p><p><b>一个月合并 1.1 万个 PR，新功能不到五分之一</b><br><a href="https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/">Latent Space</a></p><p><b>别给 AI 派任务，交给它一项长期职责</b><br><a href="https://www.youtube.com/watch?v=djB-2L5STiA">Riley Brown</a></p><p><b>云端 agent 适合写代码，日常知识工作卡在登录和大文件</b><br><a href="https://x.com/petergyang/status/2128900038587998660">Follow Builders (X)</a></p>]]></content:encoded>
+      <enclosure url="https://audio.jiabinlu.com/ai-practice-2026-12-05.mp3" length="3360044" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-practice-2026-12-05</guid>
+      <pubDate>Sun, 06 Dec 2026 02:45:47 GMT</pubDate>
+      <itunes:duration>00:09:20</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-04 · Basecamp 用两天的 demo 替代提案，一个文档处理成本从 1 美元降到 8 美分</title>
       <link>https://www.jiabinlu.com/ai-practice/d/2026-12-04/</link>
       <description>Basecamp 不再看提案：有想法先花两天做出来；两个工程师带一个兼职 PM，靠超额交付拿下一个个大客户；没钱投广告，他按播放量分成招了 1.2 万名创作者；把邮箱和日历交给 ChatGPT Dots 和 Meta Muse，测了一周；读者开始让 AI 替自己看内容，创作者怎么赚钱（本集语音由 AI 合成）</description>
