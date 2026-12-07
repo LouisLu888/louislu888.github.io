@@ -1,5 +1,98 @@
 [
   {
+    "date": "2026-12-06",
+    "title": "把拖了一年的家务事交给 AI，SEO 流量被分走后的一张 4 万美元展会账单",
+    "summary": "拖了一年的五件家务事，她交给了 ChatGPT Dots；SEO 被 AI 搜索分流，试用量减半，他花 4 万美元去美国找客户；swyx：AI 用不起来，先查卡在四个瓶颈中的哪一个；6.4 万行代码重写成 6 千行，前提是有足够多的测试；10 人公司一个月合并 7 万个 PR，上线不经人工审批",
+    "link": "https://www.jiabinlu.com/ai-practice/d/2026-12-06/",
+    "items": [
+      {
+        "headline": "拖了一年的五件家务事，她交给了 ChatGPT Dots",
+        "sources": [
+          {
+            "label": "Tom's Guide · AI",
+            "title": "I gave ChatGPT Dots 5 things I've been putting off all year — here's what happened",
+            "url": "https://www.tomsguide.com/ai/i-gave-chatgpt-dots-5-things-ive-been-putting-off-all-year-heres-what-happened"
+          }
+        ]
+      },
+      {
+        "headline": "SEO 被 AI 搜索分流，试用量减半，他花 4 万美元去美国找客户",
+        "sources": [
+          {
+            "label": "Smart Bear Live",
+            "title": "E17 w/ David Cristello: He's winning in Australia. How can he win in the US?",
+            "url": "https://smartbearlive.transistor.fm/17"
+          }
+        ]
+      },
+      {
+        "headline": "swyx：AI 用不起来，先查卡在四个瓶颈中的哪一个",
+        "sources": [
+          {
+            "label": "Latent Space",
+            "title": "The Case for AI Systems Engineering",
+            "url": "https://latent.space/p/aisys/"
+          }
+        ]
+      },
+      {
+        "headline": "6.4 万行代码重写成 6 千行，前提是有足够多的测试",
+        "sources": [
+          {
+            "label": "Follow Builders (X)",
+            "title": "Josh Woodward: ✅ Papercut fixed: Gemini iOS app has faster message loading, smoother animations",
+            "url": "https://x.com/joshwoodward/status/2129386299610267982"
+          },
+          {
+            "label": "Follow Builders (X)",
+            "title": "Guillermo Rauch: https://t.co/3Z4NESzNKd has passed 20,000 core tests, out of ~30,000 total verif",
+            "url": "https://x.com/rauchg/status/2129406860239520128"
+          }
+        ]
+      },
+      {
+        "headline": "10 人公司一个月合并 7 万个 PR，上线不经人工审批",
+        "sources": [
+          {
+            "label": "Behind the Craft (Peter Yang)",
+            "title": "How I Built the Most AI-Pilled Company in the World | Jacob Sansbury",
+            "url": "https://podcasters.spotify.com/pod/show/peter-yang42/episodes/How-I-Built-the-Most-AI-Pilled-Company-in-the-World--Jacob-Sansbury-e3tauc8"
+          }
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "start": 0,
+        "title": "拖了一年的五件家务事，她交给了 ChatGPT Dots"
+      },
+      {
+        "start": 158,
+        "title": "SEO 被 AI 搜索分流，试用量减半，他花 4 万美元去美国找客户"
+      },
+      {
+        "start": 262,
+        "title": "swyx：AI 用不起来，先查卡在四个瓶颈中的哪一个"
+      },
+      {
+        "start": 351,
+        "title": "6.4 万行代码重写成 6 千行，前提是有足够多的测试"
+      },
+      {
+        "start": 423,
+        "title": "10 人公司一个月合并 7 万个 PR，上线不经人工审批"
+      },
+      {
+        "start": 490,
+        "title": "今天可以做的一件事"
+      }
+    ],
+    "duration": 541,
+    "audioUrl": "https://audio.jiabinlu.com/ai-practice-2026-12-06.mp3",
+    "audioBytes": 3247580,
+    "publishedAt": "2026-12-07T02:54:45.307Z"
+  },
+  {
     "date": "2026-12-05",
     "title": "让 AI 查家里 Wi-Fi，它先劝别乱调设置；37signals 十周重写六个 App",
     "summary": "让 Claude 修家里 Wi-Fi，它说该查的不是路由器；Basecamp 创始人：一年前不用 AI 写代码，现在十周重写六个 App；一个月合并 1.1 万个 PR，新功能不到五分之一；别给 AI 派任务，交给它一项长期职责；云端 agent 适合写代码，日常知识工作卡在登录和大文件",

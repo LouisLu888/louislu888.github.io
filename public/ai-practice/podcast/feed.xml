@@ -14,6 +14,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>2026-12-06 · 把拖了一年的家务事交给 AI，SEO 流量被分走后的一张 4 万美元展会账单</title>
+      <link>https://www.jiabinlu.com/ai-practice/d/2026-12-06/</link>
+      <description>拖了一年的五件家务事，她交给了 ChatGPT Dots；SEO 被 AI 搜索分流，试用量减半，他花 4 万美元去美国找客户；swyx：AI 用不起来，先查卡在四个瓶颈中的哪一个；6.4 万行代码重写成 6 千行，前提是有足够多的测试；10 人公司一个月合并 7 万个 PR，上线不经人工审批（本集语音由 AI 合成）</description>
+      <content:encoded><![CDATA[<p><a href="https://www.jiabinlu.com/ai-practice/d/2026-12-06/">图文版</a> · 本集口播稿与语音由 AI 生成合成</p><p>00:00 拖了一年的五件家务事，她交给了 ChatGPT Dots<br>02:38 SEO 被 AI 搜索分流，试用量减半，他花 4 万美元去美国找客户<br>04:22 swyx：AI 用不起来，先查卡在四个瓶颈中的哪一个<br>05:51 6.4 万行代码重写成 6 千行，前提是有足够多的测试<br>07:03 10 人公司一个月合并 7 万个 PR，上线不经人工审批<br>08:10 今天可以做的一件事</p><p><b>拖了一年的五件家务事，她交给了 ChatGPT Dots</b><br><a href="https://www.tomsguide.com/ai/i-gave-chatgpt-dots-5-things-ive-been-putting-off-all-year-heres-what-happened">Tom's Guide · AI</a></p><p><b>SEO 被 AI 搜索分流，试用量减半，他花 4 万美元去美国找客户</b><br><a href="https://smartbearlive.transistor.fm/17">Smart Bear Live</a></p><p><b>swyx：AI 用不起来，先查卡在四个瓶颈中的哪一个</b><br><a href="https://latent.space/p/aisys/">Latent Space</a></p><p><b>6.4 万行代码重写成 6 千行，前提是有足够多的测试</b><br><a href="https://x.com/joshwoodward/status/2129386299610267982">Follow Builders (X)</a> · <a href="https://x.com/rauchg/status/2129406860239520128">Follow Builders (X)</a></p><p><b>10 人公司一个月合并 7 万个 PR，上线不经人工审批</b><br><a href="https://podcasters.spotify.com/pod/show/peter-yang42/episodes/How-I-Built-the-Most-AI-Pilled-Company-in-the-World--Jacob-Sansbury-e3tauc8">Behind the Craft (Peter Yang)</a></p>]]></content:encoded>
+      <enclosure url="https://audio.jiabinlu.com/ai-practice-2026-12-06.mp3" length="3247580" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-practice-2026-12-06</guid>
+      <pubDate>Mon, 07 Dec 2026 02:54:45 GMT</pubDate>
+      <itunes:duration>00:09:01</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-05 · 让 AI 查家里 Wi-Fi，它先劝别乱调设置；37signals 十周重写六个 App</title>
       <link>https://www.jiabinlu.com/ai-practice/d/2026-12-05/</link>
       <description>让 Claude 修家里 Wi-Fi，它说该查的不是路由器；Basecamp 创始人：一年前不用 AI 写代码，现在十周重写六个 App；一个月合并 1.1 万个 PR，新功能不到五分之一；别给 AI 派任务，交给它一项长期职责；云端 agent 适合写代码，日常知识工作卡在登录和大文件（本集语音由 AI 合成）</description>
