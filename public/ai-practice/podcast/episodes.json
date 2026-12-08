@@ -1,5 +1,93 @@
 [
   {
+    "date": "2026-12-07",
+    "title": "每周花 1 毛钱找爆款，一个习惯 App 改完新手引导后次日留存升到 57%",
+    "summary": "每次 1 毛钱找爆款格式，Claude 剪片，百名创作者铺量；慢工做一年的习惯 App，改完新手引导次日留存升到 57%；篮球教练用 Claude Code 做助理教练，六小时球探变几分钟；让 Chrome 自己比价、凑购物车，他在登录页叫停；Box CEO：AI 落地的实施层是持续性的生意",
+    "link": "https://www.jiabinlu.com/ai-practice/d/2026-12-07/",
+    "items": [
+      {
+        "headline": "每次 1 毛钱找爆款格式，Claude 剪片，百名创作者铺量",
+        "sources": [
+          {
+            "label": "Startup Ideas Podcast (Greg Isenberg)",
+            "title": "How to go viral (without getting lucky)",
+            "url": "https://www.youtube.com/@GregIsenberg/search?query=How%20to%20go%20viral%20(without%20getting%20lucky)"
+          }
+        ]
+      },
+      {
+        "headline": "慢工做一年的习惯 App，改完新手引导次日留存升到 57%",
+        "sources": [
+          {
+            "label": "Starter Story Podcast",
+            "title": "How I Built It: $20K/Month Mobile App",
+            "url": "https://www.youtube.com/@starterstory/search?query=How%20I%20Built%20It%3A%20%2420K%2FMonth%20Mobile%20App"
+          }
+        ]
+      },
+      {
+        "headline": "篮球教练用 Claude Code 做助理教练，六小时球探变几分钟",
+        "sources": [
+          {
+            "label": "Lenny's Newsletter & Podcast",
+            "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
+            "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches"
+          }
+        ]
+      },
+      {
+        "headline": "让 Chrome 自己比价、凑购物车，他在登录页叫停",
+        "sources": [
+          {
+            "label": "Lifehacker",
+            "title": "I Tested Gemini's 'Auto Browse' Feature in Chrome, and Here's When It's Actually Helpful",
+            "url": "https://lifehacker.com/tech/i-tested-geminis-auto-browse-feature-in-chrome?utm_medium=RSS"
+          }
+        ]
+      },
+      {
+        "headline": "Box CEO：AI 落地的实施层是持续性的生意",
+        "sources": [
+          {
+            "label": "Follow Builders (X)",
+            "title": "Aaron Levie: Such a huge opportunity in the implementation layer of AI right now. \n\nAlmost ev",
+            "url": "https://x.com/levie/status/2129770794431746428"
+          }
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "start": 0,
+        "title": "每次 1 毛钱找爆款格式，Claude 剪片，百名创作者铺量"
+      },
+      {
+        "start": 182,
+        "title": "慢工做一年的习惯 App，改完新手引导次日留存升到 57%"
+      },
+      {
+        "start": 290,
+        "title": "篮球教练用 Claude Code 做助理教练，六小时球探变几分钟"
+      },
+      {
+        "start": 379,
+        "title": "让 Chrome 自己比价、凑购物车，他在登录页叫停"
+      },
+      {
+        "start": 465,
+        "title": "Box CEO：AI 落地的实施层是持续性的生意"
+      },
+      {
+        "start": 531,
+        "title": "今天可以做的一件事"
+      }
+    ],
+    "duration": 583,
+    "audioUrl": "https://audio.jiabinlu.com/ai-practice-2026-12-07.mp3",
+    "audioBytes": 3496700,
+    "publishedAt": "2026-12-08T07:19:28.060Z"
+  },
+  {
     "date": "2026-12-06",
     "title": "把拖了一年的家务事交给 AI，SEO 流量被分走后的一张 4 万美元展会账单",
     "summary": "拖了一年的五件家务事，她交给了 ChatGPT Dots；SEO 被 AI 搜索分流，试用量减半，他花 4 万美元去美国找客户；swyx：AI 用不起来，先查卡在四个瓶颈中的哪一个；6.4 万行代码重写成 6 千行，前提是有足够多的测试；10 人公司一个月合并 7 万个 PR，上线不经人工审批",
