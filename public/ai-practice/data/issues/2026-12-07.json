@@ -1,0 +1,306 @@
+{
+  "date": "2026-12-07",
+  "title": "每周花 1 毛钱找爆款，一个习惯 App 改完新手引导后次日留存升到 57%",
+  "items": [
+    {
+      "candidateIds": [
+        "c41"
+      ],
+      "category": "content",
+      "kind": "本周演示",
+      "eventDate": "2026-12-07",
+      "headline": "每次 1 毛钱找爆款格式，Claude 剪片，百名创作者铺量",
+      "oneLiner": "Composio 增长负责人 Victor Guo 说，半年里靠短视频创作者加 Claude 工作流，拿到超过 3.5 亿次自然播放、超过 100 万新用户，创作者项目的 CPM 约 1 美元。",
+      "who": "Victor Guo 是 Composio 的增长负责人，他的工作流都通过自家产品 Composio 接入 Claude。他在 Greg Isenberg 的播客里演示了这套做法。",
+      "how": "每周让 Claude 抓取约 30 个粉丝不到 5 万的同领域账号，按「播放量 ÷ 该账号中位数」挑出爆款，给出适合度评分；再用一个 Claude skill 把手机录的口播剪成成片。",
+      "result": "他说半年内带来 3.5 亿次以上自然播放和 100 万以上新用户；100 多位创作者产出 2 万多条视频，CPM 约 1 美元。找爆款每跑一次约 0.1 美元。",
+      "tryThis": "手动列 20 到 30 个自己领域的小账号，把近期视频的播放量交给 AI 算倍数，先找出两三个小号反复跑出高播放的格式。",
+      "caveat": "格式会被抄到过时，速度决定能不能吃到红利。AI 剪出的初版有空白、logo 不对，要靠追加指令和参考视频反复修改。",
+      "body": "Victor Guo 在 Greg Isenberg 的节目)里把爆款看成供需：找**需求高、供给少的格式**。判断方法是看 outlier，粉丝 1000 的账号拿到 100 万播放，功劳在视频本身。他的「outlier finder」每周跑一次：抓取观察名单里每个账号的全部 reels，按账号中位数算倍数，分析为什么火，按产品契合度打 10 分制分数，写进 Google Sheet。之后他本人选格式、写脚本、试拍，再发给创作者放量。每月让 Claude 清理名单、补充新账号。\n\n剪辑环节，他给每种风格写一个 skill，规则写进去：前两秒要有钩子，一个场景只讲一个点，介绍产品时还原真实界面，不编数据。输入一段约一分钟的手机录音，输出四个文件，包括带字幕版、无字幕版和单独的上方画面，方便其他创作者直接套用。\n\n放量靠的是概率：他自己一条视频 90% 能火，一天只拍得出一条；100 个创作者每人 10% 命中，平均能出 10 条爆款。他用「1 美元工程师 vs 百万美元工程师」改编 MrBeast 的格式，新账号在 Instagram 拿到 260 多万播放。个人可以先学找格式和写剪辑规则这两步，铺量需要预算和管理创作者的人力。",
+      "sources": [
+        {
+          "label": "Startup Ideas Podcast (Greg Isenberg)",
+          "title": "How to go viral (without getting lucky)",
+          "url": "https://www.youtube.com/@GregIsenberg/search?query=How%20to%20go%20viral%20(without%20getting%20lucky)"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-07-01"
+    },
+    {
+      "candidateIds": [
+        "c11"
+      ],
+      "category": "app",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-06",
+      "headline": "慢工做一年的习惯 App，改完新手引导次日留存升到 57%",
+      "oneLiner": "Edwin 花一年做出 RuneScape 风格的习惯追踪 App Levla，他说月收入接近 2 万美元；约 80% 代码由 AI 写，Meta 广告素材用 Claude 批量做。",
+      "who": "Edwin 做了近十年产品，此前做过总收入 280 万欧元的交易平台。Levla 是游戏化的习惯追踪 App，角色由他做游戏美术总监的表哥手绘。",
+      "how": "代码约 80% 由 AI 写；广告静态图用 Claude 加自建工具生成，把角色放进不同场景，每两周新增 10 到 20 张，停掉效果最差的。",
+      "result": "他说收入从 6 月的 100 美元涨到接近每月 2 万美元，约 90% 来自年付和终身买断。改版新手引导后，次日留存从 33% 升到 57%，付费墙试用开启率从 6.4% 升到 13.5%。",
+      "tryThis": "如果你的 App 新手引导只是在讲解玩法，可以试着让用户在引导里直接走一遍核心流程，并先设好自己的内容，然后比较改版前后的次日留存。",
+      "caveat": "他每月在 Meta 花 8000 美元广告，首日 ROAS 约 1.6 到 1.7 倍；角色美术和动画绑定耗时和写整个 App 差不多，这部分 AI 替代不了。",
+      "body": "Edwin 在 [Starter Story 访谈](https://www.youtube.com/@starterstory/search?query=How%20I%20Built%20It%3A%20%2420K%2FMonth%20Mobile%20App)里说，习惯追踪赛道已经被验证过，所以他不赶工期：前六个月只做开发，然后去 Finch 和 Habitica 的 subreddit 招到约 50 名测试者，匿名问卷打分 4.5/5，6 月在 Android 上线。iOS 审核拖了 57 天，他说收入仍有七八成来自 Android。\n\n这期最具体的是**新手引导改版**：以前只讲解玩法，现在把打怪、烟花、音效整套流程放进引导，同时让用户设好习惯和待办，次日留存因此从 33% 升到 57%。广告方面他发现，越不精致的静态图越赢，表现最好的一张只写了「the grind is back」。\n\n定价是月付 6 美元、年付 50 美元、终身 100 美元，用软付费墙加 7 天试用，因为硬付费墙会挡住口碑传播。他的 Discord 有 2200 多人，约 10% 说是亲友推荐来的。注意月入 2 万美元是收入，还要扣掉每月 8000 美元的广告费。",
+      "sources": [
+        {
+          "label": "Starter Story Podcast",
+          "title": "How I Built It: $20K/Month Mobile App",
+          "url": "https://www.youtube.com/@starterstory/search?query=How%20I%20Built%20It%3A%20%2420K%2FMonth%20Mobile%20App"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-07-02"
+    },
+    {
+      "candidateIds": [
+        "c6"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-07",
+      "headline": "篮球教练用 Claude Code 做助理教练，六小时球探变几分钟",
+      "oneLiner": "Hoopsalytics 两位联创教练说，过去看对手比赛加拆解要六小时，现在上传几场比赛数据，几分钟就能拿到对位分析和首发建议。",
+      "who": "Bill Dettering 和 Mike Murphy 都是篮球教练，也是 Hoopsalytics 的联合创始人。他们在 Lenny 的 How I AI 节目里演示。",
+      "how": "他们用 Claude Code 做了一个 AI 助理教练，读每场约 120 项数据，生成球探报告、五人阵容建议和球员评估；提示词里写明每项数据看什么、为什么重要。",
+      "result": "Mike 说以前看对手比赛 3 小时、拆解 3 小时，现在上传几场比赛就能让 AI 讲清双方怎么对位。",
+      "tryThis": "把你岗位上一份常看的数据表交给 AI 之前，先给每个指标写一句定义和方向（越高越好还是越低越好），再让它出结论。",
+      "caveat": "没有领域知识就会出错：早期版本把 pace 数值高理解成打得快，实际意思正好相反。",
+      "body": "在 [How I AI 这期](https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches)里，Bill 把提示词称为产品的「秘方」：同一份技术统计，可能得到空泛点评，也可能得到能用的执教判断，差别在于提示词里有没有告诉模型看什么、为什么。系统起初误读了 pace 指标，他们给每项数据加了一句解释才纠正过来。\n\n报告还**用球员已经熟悉的词**来写：Mike 的投篮报告按他训练时常讲的「三个 R」组织，也就是 room、rhythm、range。教练不同意首发建议、或者发现球探报告有误时，会说明理由，再让模型重做。主持人 Claire 的儿子 Henry 也用 Claude 和 Gamma 给自己的教练做了一份报告，打印出来交了上去。\n\n对 PM、运营、分析岗位，这套做法可以直接借用：AI 只负责翻译数据，判断标准由你写进提示词，最后由你拍板。",
+      "sources": [
+        {
+          "label": "Lenny's Newsletter & Podcast",
+          "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-07-03"
+    },
+    {
+      "candidateIds": [
+        "c42"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2026-12-07",
+      "headline": "让 Chrome 自己比价、凑购物车，他在登录页叫停",
+      "oneLiner": "Lifehacker 作者 Khamosh Pathak 用 Chrome 的 Auto Browse 跑了约十几个任务，大多几分钟完成，只需要手动接管两次；最低档订阅每月 4.99 美元。",
+      "who": "科技作者 Khamosh Pathak 用 Gemini 驱动的 Chrome Auto Browse 处理购物、歌单、填表、查机票等日常事务。",
+      "how": "在设置里打开「Let Chrome browse for you」，在 Gemini 侧栏描述任务，先审核它列出的步骤再点 Start Task，它在后台标签页里点击和填表。",
+      "result": "它跨站比价后选了 Target，填好地址、试了优惠码，停在登录页；还按菜谱在 BigBasket 下单页凑齐食材，没有超预算，也完成了 Spotify 歌单迁移到 YouTube。",
+      "tryThis": "先拿低风险的事试一次，比如按预算比几家机票价，或者迁移歌单，并在指令里写明「不要付款、不要提交」。",
+      "caveat": "它能用你所有已登录的账户，存在提示注入风险；Google 也承认它可能未经允许下单，或者没做完就报完成。作者建议不碰医疗和财务。",
+      "body": "Pathak 在 [Lifehacker 的测评](https://lifehacker.com/tech/i-tested-geminis-auto-browse-feature-in-chrome?utm_medium=RSS)里说，Auto Browse 已经向美国和印度的 Google AI 订阅用户开放，包括每月 4.99 美元的 AI Plus。他找优惠时，它打开多个标签比价，把商品加进购物车，算好运费，停在 Target 登录页。它可以调用 Google Password Manager，但他选择到这一步就停，并且明确要求不要购买。\n\n风险控制靠几条习惯：**先看计划再放行；需要登录或验证时由本人操作；关键一步前叫停**。填表测试中，它正确处理了单选、下拉和文本框，没有提交。卡住时可以点 Take over task 手动修一步，再交还给它。\n\n它比人慢，读一个页面常要一两秒。适合不急的杂事，比如比价、凑菜单、做歌单；急着下单或发重要邮件，作者仍然自己来。",
+      "sources": [
+        {
+          "label": "Lifehacker",
+          "title": "I Tested Gemini's 'Auto Browse' Feature in Chrome, and Here's When It's Actually Helpful",
+          "url": "https://lifehacker.com/tech/i-tested-geminis-auto-browse-feature-in-chrome?utm_medium=RSS"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-07-04"
+    },
+    {
+      "candidateIds": [
+        "c20"
+      ],
+      "category": "consulting",
+      "kind": "机会观察",
+      "eventDate": "2026-12-07",
+      "headline": "Box CEO：AI 落地的实施层是持续性的生意",
+      "oneLiner": "Box CEO Aaron Levie 在 X 上说，几乎每家企业都需要人帮它们部署 AI agent、重构流程，而且模型一更新就得重做一遍。",
+      "who": "Aaron Levie 是 Box 的 CEO，他在 X 上发帖谈企业 AI 落地。",
+      "how": "他认为多数组织还把 AI 当聊天工具，而不是自动完成工作的系统；能把技术和流程结合起来的人很少，FDE 和实施公司的机会很大。",
+      "result": "他的依据是模型进步太快：以前做不成的事要定期重试，已经跑通的流程也要按新能力重新实施，所以这不是一次性的项目。",
+      "tryThis": "做 AI 咨询时，可以把「每季度用新模型重测一次客户流程」写进维护合同，把一次性交付变成持续服务。",
+      "caveat": "这是他 2026-12-07 的判断。前提是你对新模型的认识一直不过时，他也指出这一点连企业内部懂行的人都很难做到。",
+      "body": "Levie 在[这条帖子](https://x.com/levie/status/2129770794431746428)里区分了两种落地方式：一种是员工自己用 AI 提高个人效率，另一种是围绕业务结果重新设计流程。他认为两者的实施差别很大，后者需要同时懂技术和流程的人。\n\n他的核心理由是**重复实施**：以前的软件更新慢，基本是线性的；AI 却要求你定期回头重试以前失败的做法，也要把已经能用的流程按新能力重做。对咨询从业者来说，这意味着可以按「诊断 → 实施 → 定期复测」来设计服务，而不只卖一次搭建。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Aaron Levie: Such a huge opportunity in the implementation layer of AI right now. \n\nAlmost ev",
+          "url": "https://x.com/levie/status/2129770794431746428"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-07-05"
+    }
+  ],
+  "action": "照着 Victor Guo 的思路手动做一次「找爆款格式」：在自己工作或副业的领域里列出 20 个粉丝 5 万以下的账号，记下每个账号最近 10 条内容的播放量，交给 Claude 或 ChatGPT，让它算出每条相对该账号中位数的倍数，挑出倍数最高的 5 条，说明它们为什么火，再判断哪一条适合你的受众。整个过程大约一小时。做完你会有一份格式清单，下周可以从中挑一个拍出第一条视频试试。",
+  "readingMinutes": 8,
+  "meta": {
+    "generatedAt": "2026-12-08T03:37:17.625Z",
+    "engine": "cli",
+    "candidateCount": 43,
+    "candidatesBySource": {
+      "Simon Willison": 4,
+      "How I AI (Claire Vo)": 1,
+      "Lenny's Newsletter & Podcast": 2,
+      "Interconnects": 1,
+      "Matt Wolfe": 1,
+      "Theoretically Media": 1,
+      "Starter Story Podcast": 1,
+      "Every (YouTube)": 3,
+      "Rest of World": 1,
+      "Follow Builders (X)": 19,
+      "Latent Space": 1,
+      "The AI Daily Brief": 1,
+      "Y Combinator / Lightcone (YouTube)": 3,
+      "Riley Brown": 1,
+      "Startup Ideas Podcast (Greg Isenberg)": 1,
+      "Lifehacker": 1,
+      "Tom's Guide · AI": 1
+    },
+    "shortlist": [
+      {
+        "id": "c41",
+        "reason": "有逐字稿。Composio 增长负责人 Victor Guo 讲他怎么用 Claude 和 Composio 的工作流找内容形式、剪视频、追踪增长：6 个月拿到 3.5 亿次自然播放、超过 100 万新用户，100 多位创作者、约 1 美元 CPM，做产品的人可以照着做。",
+        "source": "Startup Ideas Podcast (Greg Isenberg)",
+        "title": "How to go viral (without getting lucky)"
+      },
+      {
+        "id": "c11",
+        "reason": "有逐字稿。独立开发者 Edwin 做了一个习惯打卡 App Levla，月收入 2 万美元，讲了想法来源、技术栈和从 0 到 2 万的过程，是带数字的经营复盘。",
+        "source": "Starter Story Podcast",
+        "title": "How I Built It: $20K/Month Mobile App"
+      },
+      {
+        "id": "c6",
+        "reason": "两位篮球教练创办 Hoopsalytics，用 Claude Code 给自己的 PHP/MySQL 产品加了 AI 助理教练，把执教经验写进提示词，生成球探报告和上场阵容建议。三个版本里只有这条是全文（c5、c7 只有简介），所以保留这条。",
+        "source": "Lenny's Newsletter & Podcast",
+        "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice"
+      },
+      {
+        "id": "c2",
+        "reason": "Simon Willison 本人的开发过程：在手机上通过 Claude Code Remote Control 远程让 MacBook 上的 Claude 装好 Cohere Transcribe 2，当天做出一个能实时转写的网页应用，可以照着复现。",
+        "source": "Simon Willison",
+        "title": "A web app for running live transcription through Cohere Transcribe 2"
+      },
+      {
+        "id": "c23",
+        "reason": "VC 合伙人 Nikunj Kothari 自己搭了 Nock：上传融资 BP 或备忘录，就能拿到像真人给的反馈，全部在本地运行。他花两周批量评估输出、让几个模型互相挑错，发给 6 位创始人试用，初步反馈正面。",
+        "source": "Follow Builders (X)",
+        "title": "Nikunj Kothari: I unfortunately don’t have time to help everyone with their pitches, and heard t"
+      },
+      {
+        "id": "c4",
+        "reason": "用 Claude 做 UI 设计时常见的「AI 味」清单，比如全大写小标题、文案里冒出无关的上下文（如到处写「文件都在本地处理」），并附避免方法，能直接用在日常做产品上。",
+        "source": "Simon Willison",
+        "title": "LLM UI Smells & How to Avoid Them"
+      },
+      {
+        "id": "c42",
+        "reason": "AI 生活类。作者亲测 Chrome 里 Gemini 的 Auto Browse：让它替你点按钮、填表、验证优惠码，文章说明它在什么情况下真的有用。",
+        "source": "Lifehacker",
+        "title": "I Tested Gemini's 'Auto Browse' Feature in Chrome, and Here's When It's Actually Helpful"
+      },
+      {
+        "id": "c21",
+        "reason": "AI 认知类。Spawn 创始人谈每月花 300 万美元买 token：他们逐笔追踪每个 token 值不值，更担心的是 token 花少了的机会成本，是有依据的一线判断。",
+        "source": "Follow Builders (X)",
+        "title": "Peter Yang: I asked @jsnnsa at @spawn: \"Are you worried about the ROI of spending $3M / mont"
+      },
+      {
+        "id": "c20",
+        "reason": "AI 认知类。Box CEO Aaron Levie 认为企业落地 AI 智能体的「实施层」机会很大：把 AI 当聊天工具和把它当自动化系统重做业务流程是两回事。对想做 AI 咨询副业的读者有参考价值。",
+        "source": "Follow Builders (X)",
+        "title": "Aaron Levie: Such a huge opportunity in the implementation layer of AI right now. \n\nAlmost ev"
+      },
+      {
+        "id": "c8",
+        "reason": "AI 认知类。一线训练后研究者 Nathan Lambert 认为业界低估了人在打造前沿模型中的作用，也低估了把一大群人组织起来做模型有多难。",
+        "source": "Interconnects",
+        "title": "RSI's human factors"
+      },
+      {
+        "id": "c40",
+        "reason": "Riley Brown 不写代码搭了 Windo，让多个 AI 智能体在同一个私有信息流里发更新、互相评论。只有简介，但写了用过的提示词、接入 Claude 时哪里出了问题，以及 ChatGPT 和 Grok 共用一个信息流的情况。另外视频有 Lovable 赞助，优先级放低。",
+        "source": "Riley Brown",
+        "title": "I Solved the Biggest Problem With AI Agents..."
+      },
+      {
+        "id": "c43",
+        "reason": "AI 生活类。三个孩子的妈妈让 ChatGPT 策划「架子上的小精灵」圣诞恶作剧，摘录里有她怎么提要求（要新意、又不能花太多时间布置），也给了具体点子，属于普通人用 AI 办生活小事。",
+        "source": "Tom's Guide · AI",
+        "title": "I let ChatGPT plan my Elf on the Shelf mischief — these 5 ideas are genius"
+      }
+    ],
+    "droppedForLength": [],
+    "screen": {
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 18429,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1981,
+        "output_tokens_details": {
+          "thinking_tokens": 633
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 18429,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 1981,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 18429,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 18429
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "costUsd": 0.18706
+    },
+    "model": "claude-opus-5-5",
+    "usage": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 37134,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 6755,
+      "output_tokens_details": {
+        "thinking_tokens": 1928
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 37134,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 6755,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 37134,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 37134
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "costUsd": 0.43218
+  }
+}

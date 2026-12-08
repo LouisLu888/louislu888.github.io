@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T21:57:41.741Z",
+  "updatedAt": "2026-12-08T03:37:20.497Z",
   "categories": [
     {
       "id": "perspective",
@@ -13,14 +13,14 @@
       "name": "AI 咨询",
       "en": "AI consulting",
       "desc": "找客户、诊断业务、界定交付、培训、实施与维护",
-      "count": 12
+      "count": 13
     },
     {
       "id": "content",
       "name": "内容创作",
       "en": "AI content creation",
       "desc": "用 AI 辅助研究与制作，积累受众，获得广告、赞助和相关收入",
-      "count": 21
+      "count": 22
     },
     {
       "id": "saas",
@@ -34,24 +34,62 @@
       "name": "AI App",
       "en": "AI app",
       "desc": "消费者体验与分发：获客、商店、付费转化、退款和留存",
-      "count": 34
+      "count": 35
     },
     {
       "id": "productivity",
       "name": "工作提效",
       "en": "AI at work",
       "desc": "真实工作场景里的步骤、输入与产物、人工检查和失败",
-      "count": 72
+      "count": 73
     },
     {
       "id": "life",
       "name": "AI 生活",
       "en": "AI in daily life",
       "desc": "个人和家庭用 AI 办生活里的事：个人助手、清理忘了取消的订阅、打客服电话追回退款、账单、看病、出行",
-      "count": 35
+      "count": 36
     }
   ],
   "days": [
+    {
+      "date": "2026-12-07",
+      "number": 59,
+      "title": "每周花 1 毛钱找爆款，一个习惯 App 改完新手引导后次日留存升到 57%",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 8,
+      "itemCount": 5,
+      "categoryCounts": {
+        "content": 1,
+        "app": 1,
+        "productivity": 1,
+        "life": 1,
+        "consulting": 1
+      },
+      "headlines": [
+        {
+          "category": "content",
+          "headline": "每次 1 毛钱找爆款格式，Claude 剪片，百名创作者铺量"
+        },
+        {
+          "category": "app",
+          "headline": "慢工做一年的习惯 App，改完新手引导次日留存升到 57%"
+        },
+        {
+          "category": "productivity",
+          "headline": "篮球教练用 Claude Code 做助理教练，六小时球探变几分钟"
+        },
+        {
+          "category": "life",
+          "headline": "让 Chrome 自己比价、凑购物车，他在登录页叫停"
+        },
+        {
+          "category": "consulting",
+          "headline": "Box CEO：AI 落地的实施层是持续性的生意"
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "number": 58,

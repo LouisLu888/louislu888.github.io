@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c11"
+      ],
+      "category": "app",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-06",
+      "headline": "慢工做一年的习惯 App，改完新手引导次日留存升到 57%",
+      "oneLiner": "Edwin 花一年做出 RuneScape 风格的习惯追踪 App Levla，他说月收入接近 2 万美元；约 80% 代码由 AI 写，Meta 广告素材用 Claude 批量做。",
+      "who": "Edwin 做了近十年产品，此前做过总收入 280 万欧元的交易平台。Levla 是游戏化的习惯追踪 App，角色由他做游戏美术总监的表哥手绘。",
+      "how": "代码约 80% 由 AI 写；广告静态图用 Claude 加自建工具生成，把角色放进不同场景，每两周新增 10 到 20 张，停掉效果最差的。",
+      "result": "他说收入从 6 月的 100 美元涨到接近每月 2 万美元，约 90% 来自年付和终身买断。改版新手引导后，次日留存从 33% 升到 57%，付费墙试用开启率从 6.4% 升到 13.5%。",
+      "tryThis": "如果你的 App 新手引导只是在讲解玩法，可以试着让用户在引导里直接走一遍核心流程，并先设好自己的内容，然后比较改版前后的次日留存。",
+      "caveat": "他每月在 Meta 花 8000 美元广告，首日 ROAS 约 1.6 到 1.7 倍；角色美术和动画绑定耗时和写整个 App 差不多，这部分 AI 替代不了。",
+      "body": "Edwin 在 [Starter Story 访谈](https://www.youtube.com/@starterstory/search?query=How%20I%20Built%20It%3A%20%2420K%2FMonth%20Mobile%20App)里说，习惯追踪赛道已经被验证过，所以他不赶工期：前六个月只做开发，然后去 Finch 和 Habitica 的 subreddit 招到约 50 名测试者，匿名问卷打分 4.5/5，6 月在 Android 上线。iOS 审核拖了 57 天，他说收入仍有七八成来自 Android。\n\n这期最具体的是**新手引导改版**：以前只讲解玩法，现在把打怪、烟花、音效整套流程放进引导，同时让用户设好习惯和待办，次日留存因此从 33% 升到 57%。广告方面他发现，越不精致的静态图越赢，表现最好的一张只写了「the grind is back」。\n\n定价是月付 6 美元、年付 50 美元、终身 100 美元，用软付费墙加 7 天试用，因为硬付费墙会挡住口碑传播。他的 Discord 有 2200 多人，约 10% 说是亲友推荐来的。注意月入 2 万美元是收入，还要扣掉每月 8000 美元的广告费。",
+      "sources": [
+        {
+          "label": "Starter Story Podcast",
+          "title": "How I Built It: $20K/Month Mobile App",
+          "url": "https://www.youtube.com/@starterstory/search?query=How%20I%20Built%20It%3A%20%2420K%2FMonth%20Mobile%20App"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-07-02",
+      "issueDate": "2026-12-07",
+      "issueNumber": 59
+    },
+    {
+      "candidateIds": [
         "c53"
       ],
       "category": "app",

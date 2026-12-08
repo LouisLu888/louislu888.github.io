@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c41"
+      ],
+      "category": "content",
+      "kind": "本周演示",
+      "eventDate": "2026-12-07",
+      "headline": "每次 1 毛钱找爆款格式，Claude 剪片，百名创作者铺量",
+      "oneLiner": "Composio 增长负责人 Victor Guo 说，半年里靠短视频创作者加 Claude 工作流，拿到超过 3.5 亿次自然播放、超过 100 万新用户，创作者项目的 CPM 约 1 美元。",
+      "who": "Victor Guo 是 Composio 的增长负责人，他的工作流都通过自家产品 Composio 接入 Claude。他在 Greg Isenberg 的播客里演示了这套做法。",
+      "how": "每周让 Claude 抓取约 30 个粉丝不到 5 万的同领域账号，按「播放量 ÷ 该账号中位数」挑出爆款，给出适合度评分；再用一个 Claude skill 把手机录的口播剪成成片。",
+      "result": "他说半年内带来 3.5 亿次以上自然播放和 100 万以上新用户；100 多位创作者产出 2 万多条视频，CPM 约 1 美元。找爆款每跑一次约 0.1 美元。",
+      "tryThis": "手动列 20 到 30 个自己领域的小账号，把近期视频的播放量交给 AI 算倍数，先找出两三个小号反复跑出高播放的格式。",
+      "caveat": "格式会被抄到过时，速度决定能不能吃到红利。AI 剪出的初版有空白、logo 不对，要靠追加指令和参考视频反复修改。",
+      "body": "Victor Guo 在 Greg Isenberg 的节目)里把爆款看成供需：找**需求高、供给少的格式**。判断方法是看 outlier，粉丝 1000 的账号拿到 100 万播放，功劳在视频本身。他的「outlier finder」每周跑一次：抓取观察名单里每个账号的全部 reels，按账号中位数算倍数，分析为什么火，按产品契合度打 10 分制分数，写进 Google Sheet。之后他本人选格式、写脚本、试拍，再发给创作者放量。每月让 Claude 清理名单、补充新账号。\n\n剪辑环节，他给每种风格写一个 skill，规则写进去：前两秒要有钩子，一个场景只讲一个点，介绍产品时还原真实界面，不编数据。输入一段约一分钟的手机录音，输出四个文件，包括带字幕版、无字幕版和单独的上方画面，方便其他创作者直接套用。\n\n放量靠的是概率：他自己一条视频 90% 能火，一天只拍得出一条；100 个创作者每人 10% 命中，平均能出 10 条爆款。他用「1 美元工程师 vs 百万美元工程师」改编 MrBeast 的格式，新账号在 Instagram 拿到 260 多万播放。个人可以先学找格式和写剪辑规则这两步，铺量需要预算和管理创作者的人力。",
+      "sources": [
+        {
+          "label": "Startup Ideas Podcast (Greg Isenberg)",
+          "title": "How to go viral (without getting lucky)",
+          "url": "https://www.youtube.com/@GregIsenberg/search?query=How%20to%20go%20viral%20(without%20getting%20lucky)"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-07-01",
+      "issueDate": "2026-12-07",
+      "issueNumber": 59
+    },
+    {
+      "candidateIds": [
         "c39"
       ],
       "category": "content",

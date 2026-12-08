@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c42"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2026-12-07",
+      "headline": "让 Chrome 自己比价、凑购物车，他在登录页叫停",
+      "oneLiner": "Lifehacker 作者 Khamosh Pathak 用 Chrome 的 Auto Browse 跑了约十几个任务，大多几分钟完成，只需要手动接管两次；最低档订阅每月 4.99 美元。",
+      "who": "科技作者 Khamosh Pathak 用 Gemini 驱动的 Chrome Auto Browse 处理购物、歌单、填表、查机票等日常事务。",
+      "how": "在设置里打开「Let Chrome browse for you」，在 Gemini 侧栏描述任务，先审核它列出的步骤再点 Start Task，它在后台标签页里点击和填表。",
+      "result": "它跨站比价后选了 Target，填好地址、试了优惠码，停在登录页；还按菜谱在 BigBasket 下单页凑齐食材，没有超预算，也完成了 Spotify 歌单迁移到 YouTube。",
+      "tryThis": "先拿低风险的事试一次，比如按预算比几家机票价，或者迁移歌单，并在指令里写明「不要付款、不要提交」。",
+      "caveat": "它能用你所有已登录的账户，存在提示注入风险；Google 也承认它可能未经允许下单，或者没做完就报完成。作者建议不碰医疗和财务。",
+      "body": "Pathak 在 [Lifehacker 的测评](https://lifehacker.com/tech/i-tested-geminis-auto-browse-feature-in-chrome?utm_medium=RSS)里说，Auto Browse 已经向美国和印度的 Google AI 订阅用户开放，包括每月 4.99 美元的 AI Plus。他找优惠时，它打开多个标签比价，把商品加进购物车，算好运费，停在 Target 登录页。它可以调用 Google Password Manager，但他选择到这一步就停，并且明确要求不要购买。\n\n风险控制靠几条习惯：**先看计划再放行；需要登录或验证时由本人操作；关键一步前叫停**。填表测试中，它正确处理了单选、下拉和文本框，没有提交。卡住时可以点 Take over task 手动修一步，再交还给它。\n\n它比人慢，读一个页面常要一两秒。适合不急的杂事，比如比价、凑菜单、做歌单；急着下单或发重要邮件，作者仍然自己来。",
+      "sources": [
+        {
+          "label": "Lifehacker",
+          "title": "I Tested Gemini's 'Auto Browse' Feature in Chrome, and Here's When It's Actually Helpful",
+          "url": "https://lifehacker.com/tech/i-tested-geminis-auto-browse-feature-in-chrome?utm_medium=RSS"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-07-04",
+      "issueDate": "2026-12-07",
+      "issueNumber": 59
+    },
+    {
+      "candidateIds": [
         "c37"
       ],
       "category": "life",

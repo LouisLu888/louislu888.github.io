@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c6"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-07",
+      "headline": "篮球教练用 Claude Code 做助理教练，六小时球探变几分钟",
+      "oneLiner": "Hoopsalytics 两位联创教练说，过去看对手比赛加拆解要六小时，现在上传几场比赛数据，几分钟就能拿到对位分析和首发建议。",
+      "who": "Bill Dettering 和 Mike Murphy 都是篮球教练，也是 Hoopsalytics 的联合创始人。他们在 Lenny 的 How I AI 节目里演示。",
+      "how": "他们用 Claude Code 做了一个 AI 助理教练，读每场约 120 项数据，生成球探报告、五人阵容建议和球员评估；提示词里写明每项数据看什么、为什么重要。",
+      "result": "Mike 说以前看对手比赛 3 小时、拆解 3 小时，现在上传几场比赛就能让 AI 讲清双方怎么对位。",
+      "tryThis": "把你岗位上一份常看的数据表交给 AI 之前，先给每个指标写一句定义和方向（越高越好还是越低越好），再让它出结论。",
+      "caveat": "没有领域知识就会出错：早期版本把 pace 数值高理解成打得快，实际意思正好相反。",
+      "body": "在 [How I AI 这期](https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches)里，Bill 把提示词称为产品的「秘方」：同一份技术统计，可能得到空泛点评，也可能得到能用的执教判断，差别在于提示词里有没有告诉模型看什么、为什么。系统起初误读了 pace 指标，他们给每项数据加了一句解释才纠正过来。\n\n报告还**用球员已经熟悉的词**来写：Mike 的投篮报告按他训练时常讲的「三个 R」组织，也就是 room、rhythm、range。教练不同意首发建议、或者发现球探报告有误时，会说明理由，再让模型重做。主持人 Claire 的儿子 Henry 也用 Claude 和 Gamma 给自己的教练做了一份报告，打印出来交了上去。\n\n对 PM、运营、分析岗位，这套做法可以直接借用：AI 只负责翻译数据，判断标准由你写进提示词，最后由你拍板。",
+      "sources": [
+        {
+          "label": "Lenny's Newsletter & Podcast",
+          "title": "🎙️ How I AI: How two basketball coaches use AI to decide who plays and how to practice",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-07-03",
+      "issueDate": "2026-12-07",
+      "issueNumber": 59
+    },
+    {
+      "candidateIds": [
         "c15",
         "c11"
       ],

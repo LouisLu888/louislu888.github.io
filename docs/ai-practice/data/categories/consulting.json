@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c20"
+      ],
+      "category": "consulting",
+      "kind": "机会观察",
+      "eventDate": "2026-12-07",
+      "headline": "Box CEO：AI 落地的实施层是持续性的生意",
+      "oneLiner": "Box CEO Aaron Levie 在 X 上说，几乎每家企业都需要人帮它们部署 AI agent、重构流程，而且模型一更新就得重做一遍。",
+      "who": "Aaron Levie 是 Box 的 CEO，他在 X 上发帖谈企业 AI 落地。",
+      "how": "他认为多数组织还把 AI 当聊天工具，而不是自动完成工作的系统；能把技术和流程结合起来的人很少，FDE 和实施公司的机会很大。",
+      "result": "他的依据是模型进步太快：以前做不成的事要定期重试，已经跑通的流程也要按新能力重新实施，所以这不是一次性的项目。",
+      "tryThis": "做 AI 咨询时，可以把「每季度用新模型重测一次客户流程」写进维护合同，把一次性交付变成持续服务。",
+      "caveat": "这是他 2026-12-07 的判断。前提是你对新模型的认识一直不过时，他也指出这一点连企业内部懂行的人都很难做到。",
+      "body": "Levie 在[这条帖子](https://x.com/levie/status/2129770794431746428)里区分了两种落地方式：一种是员工自己用 AI 提高个人效率，另一种是围绕业务结果重新设计流程。他认为两者的实施差别很大，后者需要同时懂技术和流程的人。\n\n他的核心理由是**重复实施**：以前的软件更新慢，基本是线性的；AI 却要求你定期回头重试以前失败的做法，也要把已经能用的流程按新能力重做。对咨询从业者来说，这意味着可以按「诊断 → 实施 → 定期复测」来设计服务，而不只卖一次搭建。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Aaron Levie: Such a huge opportunity in the implementation layer of AI right now. \n\nAlmost ev",
+          "url": "https://x.com/levie/status/2129770794431746428"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-07-05",
+      "issueDate": "2026-12-07",
+      "issueNumber": 59
+    },
+    {
+      "candidateIds": [
         "c45"
       ],
       "category": "consulting",
