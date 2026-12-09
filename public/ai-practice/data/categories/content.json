@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c40"
+      ],
+      "category": "content",
+      "kind": "本周演示",
+      "eventDate": "2026-12-08",
+      "headline": "先把配音定下来，再花钱渲染 AI 视频",
+      "oneLiner": "Glif 联合创始人 Fabian Stelzer 演示用 AI 给一家不存在的酒店做旅行视频：先在 Seed Audio 里反复改配音和音效，满意后再花钱用 Seedance 渲染画面，最后用 Claude Code 剪出短广告。",
+      "who": "Riley Brown 在节目里请来 Glif 联合创始人 Fabian Stelzer。节目标题说他花了 100 万美元测试图像和视频模型，这期比较的是他自己日常在用的模型。",
+      "how": "Midjourney 用来找画面风格，GPT Image 用于必须严格按提示词出图的场景，局部修改交给 FLUX 或 Ideogram。视频按音频优先的顺序做：Seed Audio 定配音和声音，Seedance 渲染画面，Claude Code 负责剪辑。",
+      "result": "他把一条单镜头素材剪成了短广告，全程没有打开传统剪辑软件。节目还谈到广告、AI 频道这两类主要用途，以及大概的花费。",
+      "tryThis": "做短视频或广告素材时，先把配音和音乐定下来，再生成画面。会用 Claude Code 的人，可以试着让它按脚本完成剪辑。",
+      "caveat": "渲染贵的模型要反复试才便宜得下来，没有一套稳定的流程很容易烧钱。他用到的模型很多，每个都要单独付费、单独学习。",
+      "body": "这期 [Riley Brown 节目](https://www.youtube.com/watch?v=Gx6o1LyyjQo)最实用的是**音频优先**的顺序。Fabian 说音频是他最大的瓶颈。声音生成便宜，可以多改几轮，视频渲染贵，所以他先在 Seed Audio 里把配音和音效改到满意，再用 Seedance 生成画面。31:52 起讲这套流程，45:05 起演示怎么用 Claude Code 剪辑。\n\n模型分工可以直接参考：**Midjourney 定风格，GPT Image 管准确，FLUX 或 Ideogram 做局部修改**。他还提到 GPT Image 出图有颗粒感，10:08 起比较哪个模型能保持人脸一致。\n\n对做内容的人，这是一套把 AI 用进制作流程本身的方法。可以先用一条产品介绍或账号片头试一遍，记下每一步花了多少钱、改了几轮。35:48 起讲的广告用途和成本，适合在接商单报价前看。",
+      "sources": [
+        {
+          "label": "Riley Brown",
+          "title": "He Spent $1M Testing Video & Image Models (Here’s What Wins)",
+          "url": "https://www.youtube.com/watch?v=Gx6o1LyyjQo"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-08-02",
+      "issueDate": "2026-12-08",
+      "issueNumber": 60
+    },
+    {
+      "candidateIds": [
         "c41"
       ],
       "category": "content",

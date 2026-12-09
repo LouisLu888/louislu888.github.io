@@ -1,33 +1,33 @@
 {
-  "updatedAt": "2026-12-08T03:37:20.497Z",
+  "updatedAt": "2026-12-09T00:51:20.421Z",
   "categories": [
     {
       "id": "perspective",
       "name": "AI 认知",
       "en": "Perspectives on AI",
       "desc": "方法论与世界观：一线的人怎么看 AI 的能力边界和走向，人该怎么和 AI 一起工作",
-      "count": 62
+      "count": 63
     },
     {
       "id": "consulting",
       "name": "AI 咨询",
       "en": "AI consulting",
       "desc": "找客户、诊断业务、界定交付、培训、实施与维护",
-      "count": 13
+      "count": 14
     },
     {
       "id": "content",
       "name": "内容创作",
       "en": "AI content creation",
       "desc": "用 AI 辅助研究与制作，积累受众，获得广告、赞助和相关收入",
-      "count": 22
+      "count": 23
     },
     {
       "id": "saas",
       "name": "Micro SaaS",
       "en": "AI micro SaaS",
       "desc": "窄需求、首批客户、定价、模型成本、续费、利润与维护",
-      "count": 27
+      "count": 28
     },
     {
       "id": "app",
@@ -41,17 +41,60 @@
       "name": "工作提效",
       "en": "AI at work",
       "desc": "真实工作场景里的步骤、输入与产物、人工检查和失败",
-      "count": 73
+      "count": 74
     },
     {
       "id": "life",
       "name": "AI 生活",
       "en": "AI in daily life",
       "desc": "个人和家庭用 AI 办生活里的事：个人助手、清理忘了取消的订阅、打客服电话追回退款、账单、看病、出行",
-      "count": 36
+      "count": 37
     }
   ],
   "days": [
+    {
+      "date": "2026-12-08",
+      "number": 60,
+      "title": "一句话做出手机小组件，先定好声音再花钱渲染视频",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 9,
+      "itemCount": 6,
+      "categoryCounts": {
+        "life": 1,
+        "content": 1,
+        "productivity": 1,
+        "consulting": 1,
+        "saas": 1,
+        "perspective": 1
+      },
+      "headlines": [
+        {
+          "category": "life",
+          "headline": "一句话做手机小组件：做了四个，当天额度用完"
+        },
+        {
+          "category": "content",
+          "headline": "先把配音定下来，再花钱渲染 AI 视频"
+        },
+        {
+          "category": "productivity",
+          "headline": "借 Opus 5.5 把语音转写模型压到 290MB，iPhone 浏览器能跑"
+        },
+        {
+          "category": "consulting",
+          "headline": "把「感觉这个更好」改写成能反复跑的检查"
+        },
+        {
+          "category": "saas",
+          "headline": "只有 20 个客户的爬虫，为什么也值得维护"
+        },
+        {
+          "category": "perspective",
+          "headline": "Box CEO：agent 用得好不好，看公司资料管得好不好"
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "number": 59,

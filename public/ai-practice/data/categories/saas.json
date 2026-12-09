@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c35"
+      ],
+      "category": "saas",
+      "kind": "机会观察",
+      "eventDate": "2026-12-08",
+      "headline": "只有 20 个客户的爬虫，为什么也值得维护",
+      "oneLiner": "Apify CEO Jan Čurn 说，平台 10 月向开发者付款超过 200 万美元，是一年前的四倍。开发者在 Apify Store 上卖按结果计费的爬虫和工具，现在买家里开始出现 AI agent。",
+      "who": "Apify 联合创始人兼 CEO Jan Čurn 在 AI Engineer CODE 上接受 swyx 采访，节目是 Latent Space。",
+      "how": "开发者把爬虫和自动化工具做成 Actor 放到 Apify Store 上卖，大多按结果计费。agent 可以通过 x402、Machine Payments Protocol 这类协议直接付钱调用。",
+      "result": "他说 10 月一个月付给开发者的钱超过 200 万美元，是一年前的四倍。节目在 11:21 演示了一个 agent 付费调用 Luma 活动爬虫。",
+      "tryThis": "熟悉某个网站或数据源的开发者，可以做一个窄需求的爬虫，比如潜在客户名单或者活动列表，上架后按结果收费，看有没有人付钱。",
+      "caveat": "按结果计费的任务事先算不出总价，给 agent 预付多少钱还没有定论。爬虫也要跟着目标网站的改版不断维护。",
+      "body": "这期 [Latent Space](https://latent.space/p/apify/) 讲的是开发者在 Apify 上卖什么。Jan Čurn 说，网页抓取卖得好，主要用途是找潜在客户和接进自动化流程。节目中有一节专门讲**为什么只有 20 个客户的爬虫也值得维护**：数据需求窄，竞争就少，一个人也维护得过来。\n\n新的变化是付钱的一方。agent 也开始自己买工具，比如想拿到 Luma 上的活动列表，agent 会找到一个按结果收费的爬虫并付款。这带来一个定价难题：跑爬虫就是为了知道有多少活动，事先给它多少钱才合适？他还讲了一件事：Apify 的发票编号只有三位数，一度限制了每天最多开 1000 张发票。\n\n对想做 Micro SaaS 的人，这是一个不用自己找流量的起点，平台和 agent 会把买家带过来。最好先从自己工作中真用得到的数据源做起。",
+      "sources": [
+        {
+          "label": "Latent Space",
+          "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+          "url": "https://latent.space/p/apify/"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-08-05",
+      "issueDate": "2026-12-08",
+      "issueNumber": 60
+    },
+    {
+      "candidateIds": [
         "c7"
       ],
       "category": "saas",

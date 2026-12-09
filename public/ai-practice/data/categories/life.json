@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c43"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2026-12-08",
+      "headline": "一句话做手机小组件：做了四个，当天额度用完",
+      "oneLiner": "Lifehacker 作者 David Nield 用 Pixel 的 Create My Widget 做了四个主屏小组件，他用的是 AI Ultra 套餐，做完并修改这四个后当天就没有额度了。",
+      "who": "Lifehacker 作者 David Nield，在 Pixel 手机上试用 Google 11 月 Pixel Drop 推送的 Create My Widget（beta）。",
+      "how": "长按主屏空白处，依次点 Widgets、Create，可以选模板，也可以点 Describe your widget 直接描述想要的功能。修改同样靠提示词，每次改动系统都会把整个小组件重新生成一遍。",
+      "result": "他做了曼联比分、本地周末活动、生日倒计时和狄更斯每日语录四个小组件，大部分能用。活动信息似乎来自 Eventbrite，而 Eventbrite 的 Android App 本身没有小组件。",
+      "tryThis": "有 Pixel 10 或 11、身在美、英、加、澳、印等首批地区的话，先从模板改起，再试自己描述。还没收到推送的，可以按 Google 在 Pixel 子版块的说明加入 beta。",
+      "caveat": "它读不到 Google Health 步数和 Gmail 未读邮件，手动刷新按钮也没起作用。布局、刷新频率和数据源基本没法自己控制，用量有上限。",
+      "body": "David Nield 在 [Lifehacker](https://lifehacker.com/tech/i-tried-androids-new-create-my-widget-feature?utm_medium=RSS) 记录了几个小时的试用过程。用模板时只需要填关键信息：跟踪哪支球队，或者谁的生日、哪天过生日。从零开始做的狄更斯语录小组件，他的提示词写得很细：**每天换一句、一到两行、长方形、标明书名、配一个符合情绪的 emoji、带手动刷新**。生成结果基本符合要求，只有刷新按钮不起作用。\n\n交给它的个人信息很少，只有球队、所在地、生日这类内容。它调用的是其他 App 和 Google 的公开数据，读不到健康数据和邮箱。这样风险低，能做的事也就有限。\n\n普通用户可以拿它代替那些没做小组件的 App，比如活动日历和比分。试用了几个小时，他自己也说还不能保证长期使用时比分和引文不出错，重要的信息最好先对照来源核实一遍。",
+      "sources": [
+        {
+          "label": "Lifehacker",
+          "title": "I Tried Android's New AI Widget Creator, and It's Great (When It Works)",
+          "url": "https://lifehacker.com/tech/i-tried-androids-new-create-my-widget-feature?utm_medium=RSS"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-08-01",
+      "issueDate": "2026-12-08",
+      "issueNumber": 60
+    },
+    {
+      "candidateIds": [
         "c42"
       ],
       "category": "life",

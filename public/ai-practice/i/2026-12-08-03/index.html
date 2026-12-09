@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>借 Opus 5.5 把语音转写模型压到 290MB，iPhone 浏览器能跑｜AI 实干派</title>
+  <meta name="description" content="Robert Wittams 借助 Opus 5.5 把 933MB 的 Cohere Transcript 2 Nano 转成 ONNX 并做 4 bit 量化，模型压到约 290MB。">
+  <link rel="canonical" href="https://www.jiabinlu.com/ai-practice/i/2026-12-08-03/">
+  <meta property="og:site_name" content="AI 实干派">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="借 Opus 5.5 把语音转写模型压到 290MB，iPhone 浏览器能跑｜AI 实干派">
+  <meta property="og:description" content="Robert Wittams 借助 Opus 5.5 把 933MB 的 Cohere Transcript 2 Nano 转成 ONNX 并做 4 bit 量化，模型压到约 290MB。">
+  <meta property="og:url" content="https://www.jiabinlu.com/ai-practice/i/2026-12-08-03/">
+  <meta property="og:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-08.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="借 Opus 5.5 把语音转写模型压到 290MB，iPhone 浏览器能跑｜AI 实干派">
+  <meta name="twitter:description" content="Robert Wittams 借助 Opus 5.5 把 933MB 的 Cohere Transcript 2 Nano 转成 ONNX 并做 4 bit 量化，模型压到约 290MB。">
+  <meta name="twitter:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-08.png">
+  <link rel="icon" href="/ai-practice/logo.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 实干派" href="/ai-practice/feed.xml">
+  <link rel="stylesheet" href="/ai-practice/styles.css">
+  <script src="/vendor/amplitude-min.js" defer></script>
+  <script src="/analytics.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Jiabin Lu</a>
+      <nav class="site-nav" aria-label="站点">
+        <a href="/blog">博客</a>
+        <a href="/ai-practice/" class="active">AI 实干派</a>
+        <a href="/decks/">演讲</a>
+        <a href="/services">咨询</a>
+        <a href="/products">产品</a>
+      </nav>
+    </div>
+  </header>
+  <div class="section-bar">
+    <div class="wrap header-inner">
+      <a class="brand" href="/ai-practice/">
+        <img class="brand-mark" src="/ai-practice/logo.svg" alt="" width="34" height="34">
+        <span>
+          <span class="brand-name">AI 实干派</span>
+          <span class="brand-tag">看真正用 AI 拿到结果的人怎么做</span>
+        </span>
+      </a>
+      <nav class="tabs" aria-label="视图">
+        <a href="/ai-practice/">按日期</a>
+        <a href="/ai-practice/c/">按栏目</a>
+      </nav>
+    </div>
+    <div class="wrap"><nav class="cat-bar" aria-label="栏目"><a class="cat-chip" data-cat="perspective" href="/ai-practice/c/perspective/"><span class="dot"></span>AI 认知<span class="count">63</span></a><a class="cat-chip" data-cat="consulting" href="/ai-practice/c/consulting/"><span class="dot"></span>AI 咨询<span class="count">14</span></a><a class="cat-chip" data-cat="content" href="/ai-practice/c/content/"><span class="dot"></span>内容创作<span class="count">23</span></a><a class="cat-chip" data-cat="saas" href="/ai-practice/c/saas/"><span class="dot"></span>Micro SaaS<span class="count">28</span></a><a class="cat-chip" data-cat="app" href="/ai-practice/c/app/"><span class="dot"></span>AI App<span class="count">35</span></a><a class="cat-chip active" data-cat="productivity" href="/ai-practice/c/productivity/"><span class="dot"></span>工作提效<span class="count">74</span></a><a class="cat-chip" data-cat="life" href="/ai-practice/c/life/"><span class="dot"></span>AI 生活<span class="count">37</span></a></nav></div>
+  </div>
+  <main class="wrap">
+    <article>
+      <div class="eyebrow"><a href="/ai-practice/d/2026-12-08/">AI 实干派 060 · 2026 年 12 月 8 日 · 周二</a></div>
+      <section class="item item-single">
+        <div class="item-meta"><span class="tag" data-cat="productivity">工作提效</span><span>·</span>本周动态<span>·</span>2026-12-08<span>·</span>US</div>
+        <h1>借 Opus 5.5 把语音转写模型压到 290MB，iPhone 浏览器能跑</h1>
+        <p class="summary">Robert Wittams 借助 Opus 5.5 把 933MB 的 Cohere Transcript 2 Nano 转成 ONNX 并做 4 bit 量化，模型压到约 290MB。Simon Willison 在 iPhone 的 Safari 里跑通了实时转写。</p>
+        <dl class="facts"><dt>谁·场景</dt><dd>开发者 Robert Wittams 做模型移植，Simon Willison 测试并记录。前一天 Simon 刚在 Mac 上跑通这个模型的实时转写。</dd><dt>怎么用</dt><dd>Wittams 让 Opus 5.5 协助，把模型移植成 ONNX 格式，量化到 4 bit，然后放进浏览器用 WebAssembly 运行，做成了 Hugging Face Spaces 上的演示 Earshot。</dd><dt>结果</dt><dd>模型从 933MB 缩小到约 290MB。Simon 用手机上的 Mobile Safari 打开演示，模型加载成功，实时转写也能运行，语音数据不用离开设备。</dd><dt>你可以试</dt><dd>手里有因为体积太大没法上线的开源模型，可以让编程 agent 帮你做格式转换和量化，然后到目标设备上实测。</dd><dt>注意</dt><dd>290MB 对手机网页来说仍然是一次不小的下载。量化后的准确率要用自己的音频去测。</dd></dl>
+        <div class="body"><p>Simon Willison <a href="https://simonwillison.net/2026/Dec/8/earshot/">记下了这件事</a>。他原本以为 933MB 的模型放进浏览器太大，结果 Wittams 借助 Opus 5.5 把它转成 ONNX、量化到 4 bit，体积降到约 290MB，在 iPhone 浏览器里也能做实时转写。</p><p>可借鉴的是分工：<strong>格式转换、量化这类工程活儿交给 coding agent，人负责定目标，再到真机上验收。</strong> 以前这类移植要求对模型格式和推理框架很熟，现在有一定基础的开发者也能试。</p><p>适合的场景是不想把录音传到云端的地方，比如会议记录、访谈和医疗笔记。把它接进产品之前，先拿真实口音和背景噪音测一测准确率，再看低端机能不能跑动。</p></div>
+        <div class="sources">原文：<a href="https://simonwillison.net/2026/Dec/8/earshot/" target="_blank" rel="noopener" title="Earshot: speech to text that stays on your device">Simon Willison</a></div>
+      </section>
+      <nav class="pager">
+        <span><a href="/ai-practice/d/2026-12-08/">← 当期全部 6 条</a></span>
+        <span><a href="/ai-practice/c/productivity/">更多「工作提效」→</a></span>
+      </nav>
+    </article>
+  </main>
+  <footer class="wrap site-footer">
+    <form class="subscribe" action="https://buttondown.com/api/emails/embed-subscribe/325louis" method="post" target="_blank">
+  <div class="subscribe-title">订阅 AI 实干派</div>
+  <input type="hidden" name="embed" value="1">
+  <input type="hidden" name="tag" value="ai-practice">
+  <div class="subscribe-row">
+    <input type="email" name="email" placeholder="你的邮箱" required aria-label="邮箱">
+    <button type="submit">订阅</button>
+  </div>
+  <div class="subscribe-freq">
+    <label><input type="radio" name="tag" value="ai-practice-daily" checked> 每天一期</label>
+    <label><input type="radio" name="tag" value="ai-practice-weekly"> 每周精选</label>
+  </div>
+  <p class="subscribe-note">邮件由 Buttondown 发送，可随时退订。订阅后也会收到卢佳斌博客的新文章通知。</p>
+  <p class="subscribe-note">也可以听：<a href="https://podcasts.apple.com/us/podcast/ai-%E5%AE%9E%E5%B9%B2%E6%B4%BE/id6826900340" target="_blank" rel="noopener" data-track-event="CTA Clicked" data-track-cta_id="podcast_apple" data-track-location="subscribe_form">Apple 播客</a> · <a href="/ai-practice/podcast/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="podcast_rss" data-track-location="subscribe_form">播客 RSS</a></p>
+</form>
+    <p>每天从全球一手来源中挑选，由 Claude 按编辑规则成稿。收入和效果按本人披露的口径呈现，不等于审计；每条都附原文链接。<a href="/">卢佳斌</a> 编辑 · <a href="/ai-practice/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="rss" data-track-location="footer">RSS</a></p>
+  </footer>
+</body>
+</html>

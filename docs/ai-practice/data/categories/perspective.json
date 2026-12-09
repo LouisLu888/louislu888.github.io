@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c9"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-08",
+      "headline": "Box CEO：agent 用得好不好，看公司资料管得好不好",
+      "oneLiner": "Aaron Levie 2026 年 12 月 8 日发文说，人做事需要拿到对的资料，agent 对资料的依赖还要高 100 倍，知识管理会从吃力不讨好的活变成决定 AI 能发挥多大作用的关键。",
+      "who": "Box CEO Aaron Levie，2026-12-08 在 X 上发帖。",
+      "how": "他认为，公司怎样整理、管理企业资料，怎样把它们同时接给人和 agent，基本决定了这家公司用 AI 能走多快。",
+      "result": "他的依据是两点对比：以前知识管理项目常因为资料过时而失败，最多帮员工每天少花一小时找资料；agent 读资料是机器速度、规模几乎没有上限，用对资料收益放大，用错资料损失也按比例放大。",
+      "tryThis": "部署 agent 之前，先挑一个团队，看它常用的文档有没有人负责、多久更新一次、过时版本有没有清掉。为企业做 AI 实施的人，可以把整理资料作为第一阶段的交付内容。",
+      "caveat": "他经营的 Box 就做企业内容管理，这个判断和自家生意方向一致。他也说这件事不会自然发生，要持续投入精力和纪律。",
+      "body": "Aaron Levie 在[这条帖子](https://x.com/levie/status/2130181274728046692)里说，知识管理以前是企业 IT 里最吃力不讨好的活：维护成本高，资料很快过时，收益也有限。他认为 agent 改变了这笔账。agent 读资料是机器速度，规模几乎没有上限，读对资料收益放大，读错资料损失也跟着放大。\n\n这对两类读者有用。在公司里推 AI 的人，可以先看手头资料是否新、是否有人负责，再决定把哪个流程交给 agent。想做 AI 咨询的人，**资料梳理、权限设计和持续更新**本身就是可以收费的工作，Levie 也说各种规模的企业都有这个需求。\n\n这是他的判断，不是已经发生的事。他也承认这件事需要真实的纪律和投入，项目落地时要先定好资料由谁维护。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Aaron Levie: Context is everything for agents, and will entirely determine whether companies ",
+          "url": "https://x.com/levie/status/2130181274728046692"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-08-06",
+      "issueDate": "2026-12-08",
+      "issueNumber": 60
+    },
+    {
+      "candidateIds": [
         "c34"
       ],
       "category": "perspective",

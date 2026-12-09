@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c6"
+      ],
+      "category": "consulting",
+      "kind": "本周演示",
+      "eventDate": "2026-12-08",
+      "headline": "把「感觉这个更好」改写成能反复跑的检查",
+      "oneLiner": "Every 的 Mike Taylor 在 Thesis: 2027 上演示，把对 AI 产出的每一次人工修正都改写成通过或不通过的检查，再用这些检查比较不同模型和不同版本的 skill。",
+      "who": "Every 的 Mike Taylor 在 Thesis: 2027 大会上做的演示，例子是比较四份 AI 生成的演示文稿。",
+      "how": "先记录人工反馈，再把每一次修正写成判断通过或不通过的检查，分别交给人、模型或代码去评。然后用同一套检查比较不同模型和不同 skill 版本，并留意系统是否学到了错误的东西。",
+      "result": "凭直觉挑哪个更好，变成了可以重复运行的测试。他还演示了过拟合问题，以及怎样拿现实情况和观众的提问去检验系统。",
+      "tryThis": "给客户交付 AI 工作流时，把客户每一次的修改意见记成一条检查项。以后换模型、改提示词，先跑一遍再交付。",
+      "caveat": "检查项太贴合少数几个例子时，系统会学偏，所以还要拿真实场景去验证。",
+      "body": "[Every 的这段演讲](https://www.youtube.com/watch?v=WyVzilBvNuw)要回答的问题是：觉得一个 AI 回答比另一个好时，怎样把这个直觉变成能反复运行的测试。Mike Taylor 拿四份 AI 做的演示文稿作例子，讲了三种评估：人工评、模型评、代码评。16:01 起讲**把每一次修正变成一条检查**。\n\n这对做 AI 咨询和实施的人有直接用处。验收往往卡在「感觉不太对」，如果把客户的修改意见逐条积累成检查清单，交付范围、维护标准和换模型后的回归测试都有了依据，也可以当作一项单独收费的服务。\n\n17:36 起他用一只「睡着的猫」举例讲过拟合：检查项越写越细，系统可能学会的是讨好检查，而不是把事情做对。24:39 起讲怎样拿现实情况和观众提问去校准。",
+      "sources": [
+        {
+          "label": "Every (YouTube)",
+          "title": "Turn Your AI Vibe Checks Into Evals",
+          "url": "https://www.youtube.com/watch?v=WyVzilBvNuw"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-08-04",
+      "issueDate": "2026-12-08",
+      "issueNumber": 60
+    },
+    {
+      "candidateIds": [
         "c20"
       ],
       "category": "consulting",
