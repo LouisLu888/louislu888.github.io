@@ -1,5 +1,107 @@
 [
   {
+    "date": "2026-12-08",
+    "title": "一句话做出手机小组件，先定好声音再花钱渲染视频",
+    "summary": "一句话做手机小组件：做了四个，当天额度用完；先把配音定下来，再花钱渲染 AI 视频；借 Opus 5.5 把语音转写模型压到 290MB，iPhone 浏览器能跑；把「感觉这个更好」改写成能反复跑的检查；只有 20 个客户的爬虫，为什么也值得维护；Box CEO：agent 用得好不好，看公司资料管得好不好",
+    "link": "https://www.jiabinlu.com/ai-practice/d/2026-12-08/",
+    "items": [
+      {
+        "headline": "一句话做手机小组件：做了四个，当天额度用完",
+        "sources": [
+          {
+            "label": "Lifehacker",
+            "title": "I Tried Android's New AI Widget Creator, and It's Great (When It Works)",
+            "url": "https://lifehacker.com/tech/i-tried-androids-new-create-my-widget-feature?utm_medium=RSS"
+          }
+        ]
+      },
+      {
+        "headline": "先把配音定下来，再花钱渲染 AI 视频",
+        "sources": [
+          {
+            "label": "Riley Brown",
+            "title": "He Spent $1M Testing Video & Image Models (Here’s What Wins)",
+            "url": "https://www.youtube.com/watch?v=Gx6o1LyyjQo"
+          }
+        ]
+      },
+      {
+        "headline": "借 Opus 5.5 把语音转写模型压到 290MB，iPhone 浏览器能跑",
+        "sources": [
+          {
+            "label": "Simon Willison",
+            "title": "Earshot: speech to text that stays on your device",
+            "url": "https://simonwillison.net/2026/Dec/8/earshot/"
+          }
+        ]
+      },
+      {
+        "headline": "把「感觉这个更好」改写成能反复跑的检查",
+        "sources": [
+          {
+            "label": "Every (YouTube)",
+            "title": "Turn Your AI Vibe Checks Into Evals",
+            "url": "https://www.youtube.com/watch?v=WyVzilBvNuw"
+          }
+        ]
+      },
+      {
+        "headline": "只有 20 个客户的爬虫，为什么也值得维护",
+        "sources": [
+          {
+            "label": "Latent Space",
+            "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+            "url": "https://latent.space/p/apify/"
+          }
+        ]
+      },
+      {
+        "headline": "Box CEO：agent 用得好不好，看公司资料管得好不好",
+        "sources": [
+          {
+            "label": "Follow Builders (X)",
+            "title": "Aaron Levie: Context is everything for agents, and will entirely determine whether companies ",
+            "url": "https://x.com/levie/status/2130181274728046692"
+          }
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "start": 0,
+        "title": "一句话做手机小组件：做了四个，当天额度用完"
+      },
+      {
+        "start": 156,
+        "title": "先把配音定下来，再花钱渲染 AI 视频"
+      },
+      {
+        "start": 237,
+        "title": "借 Opus 5.5 把语音转写模型压到 290MB，iPhone 浏览器能跑"
+      },
+      {
+        "start": 319,
+        "title": "把「感觉这个更好」改写成能反复跑的检查"
+      },
+      {
+        "start": 384,
+        "title": "只有 20 个客户的爬虫，为什么也值得维护"
+      },
+      {
+        "start": 472,
+        "title": "Box CEO：agent 用得好不好，看公司资料管得好不好"
+      },
+      {
+        "start": 539,
+        "title": "今天可以做的一件事"
+      }
+    ],
+    "duration": 581,
+    "audioUrl": "https://audio.jiabinlu.com/ai-practice-2026-12-08.mp3",
+    "audioBytes": 3487340,
+    "publishedAt": "2026-12-09T06:08:19.855Z"
+  },
+  {
     "date": "2026-12-07",
     "title": "每周花 1 毛钱找爆款，一个习惯 App 改完新手引导后次日留存升到 57%",
     "summary": "每次 1 毛钱找爆款格式，Claude 剪片，百名创作者铺量；慢工做一年的习惯 App，改完新手引导次日留存升到 57%；篮球教练用 Claude Code 做助理教练，六小时球探变几分钟；让 Chrome 自己比价、凑购物车，他在登录页叫停；Box CEO：AI 落地的实施层是持续性的生意",

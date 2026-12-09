@@ -14,6 +14,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>2026-12-08 · 一句话做出手机小组件，先定好声音再花钱渲染视频</title>
+      <link>https://www.jiabinlu.com/ai-practice/d/2026-12-08/</link>
+      <description>一句话做手机小组件：做了四个，当天额度用完；先把配音定下来，再花钱渲染 AI 视频；借 Opus 5.5 把语音转写模型压到 290MB，iPhone 浏览器能跑；把「感觉这个更好」改写成能反复跑的检查；只有 20 个客户的爬虫，为什么也值得维护；Box CEO：agent 用得好不好，看公司资料管得好不好（本集语音由 AI 合成）</description>
+      <content:encoded><![CDATA[<p><a href="https://www.jiabinlu.com/ai-practice/d/2026-12-08/">图文版</a> · 本集口播稿与语音由 AI 生成合成</p><p>00:00 一句话做手机小组件：做了四个，当天额度用完<br>02:36 先把配音定下来，再花钱渲染 AI 视频<br>03:57 借 Opus 5.5 把语音转写模型压到 290MB，iPhone 浏览器能跑<br>05:19 把「感觉这个更好」改写成能反复跑的检查<br>06:24 只有 20 个客户的爬虫，为什么也值得维护<br>07:52 Box CEO：agent 用得好不好，看公司资料管得好不好<br>08:59 今天可以做的一件事</p><p><b>一句话做手机小组件：做了四个，当天额度用完</b><br><a href="https://lifehacker.com/tech/i-tried-androids-new-create-my-widget-feature?utm_medium=RSS">Lifehacker</a></p><p><b>先把配音定下来，再花钱渲染 AI 视频</b><br><a href="https://www.youtube.com/watch?v=Gx6o1LyyjQo">Riley Brown</a></p><p><b>借 Opus 5.5 把语音转写模型压到 290MB，iPhone 浏览器能跑</b><br><a href="https://simonwillison.net/2026/Dec/8/earshot/">Simon Willison</a></p><p><b>把「感觉这个更好」改写成能反复跑的检查</b><br><a href="https://www.youtube.com/watch?v=WyVzilBvNuw">Every (YouTube)</a></p><p><b>只有 20 个客户的爬虫，为什么也值得维护</b><br><a href="https://latent.space/p/apify/">Latent Space</a></p><p><b>Box CEO：agent 用得好不好，看公司资料管得好不好</b><br><a href="https://x.com/levie/status/2130181274728046692">Follow Builders (X)</a></p>]]></content:encoded>
+      <enclosure url="https://audio.jiabinlu.com/ai-practice-2026-12-08.mp3" length="3487340" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-practice-2026-12-08</guid>
+      <pubDate>Wed, 09 Dec 2026 06:08:19 GMT</pubDate>
+      <itunes:duration>00:09:41</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-07 · 每周花 1 毛钱找爆款，一个习惯 App 改完新手引导后次日留存升到 57%</title>
       <link>https://www.jiabinlu.com/ai-practice/d/2026-12-07/</link>
       <description>每次 1 毛钱找爆款格式，Claude 剪片，百名创作者铺量；慢工做一年的习惯 App，改完新手引导次日留存升到 57%；篮球教练用 Claude Code 做助理教练，六小时球探变几分钟；让 Chrome 自己比价、凑购物车，他在登录页叫停；Box CEO：AI 落地的实施层是持续性的生意（本集语音由 AI 合成）</description>
