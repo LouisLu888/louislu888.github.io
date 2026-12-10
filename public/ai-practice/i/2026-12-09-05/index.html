@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>一条命令，在 Mac 上离线用本地模型分析数据｜AI 实干派</title>
+  <meta name="description" content="Simon Willison 发布 datasette-llama-server 插件，在 Datasette 里用 Qwen 本地模型问数据、做看板，装好模型后可以完全离线运行。">
+  <link rel="canonical" href="https://www.jiabinlu.com/ai-practice/i/2026-12-09-05/">
+  <meta property="og:site_name" content="AI 实干派">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="一条命令，在 Mac 上离线用本地模型分析数据｜AI 实干派">
+  <meta property="og:description" content="Simon Willison 发布 datasette-llama-server 插件，在 Datasette 里用 Qwen 本地模型问数据、做看板，装好模型后可以完全离线运行。">
+  <meta property="og:url" content="https://www.jiabinlu.com/ai-practice/i/2026-12-09-05/">
+  <meta property="og:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-09.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="一条命令，在 Mac 上离线用本地模型分析数据｜AI 实干派">
+  <meta name="twitter:description" content="Simon Willison 发布 datasette-llama-server 插件，在 Datasette 里用 Qwen 本地模型问数据、做看板，装好模型后可以完全离线运行。">
+  <meta name="twitter:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-09.png">
+  <link rel="icon" href="/ai-practice/logo.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 实干派" href="/ai-practice/feed.xml">
+  <link rel="stylesheet" href="/ai-practice/styles.css">
+  <script src="/vendor/amplitude-min.js" defer></script>
+  <script src="/analytics.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Jiabin Lu</a>
+      <nav class="site-nav" aria-label="站点">
+        <a href="/blog">博客</a>
+        <a href="/ai-practice/" class="active">AI 实干派</a>
+        <a href="/decks/">演讲</a>
+        <a href="/services">咨询</a>
+        <a href="/products">产品</a>
+      </nav>
+    </div>
+  </header>
+  <div class="section-bar">
+    <div class="wrap header-inner">
+      <a class="brand" href="/ai-practice/">
+        <img class="brand-mark" src="/ai-practice/logo.svg" alt="" width="34" height="34">
+        <span>
+          <span class="brand-name">AI 实干派</span>
+          <span class="brand-tag">看真正用 AI 拿到结果的人怎么做</span>
+        </span>
+      </a>
+      <nav class="tabs" aria-label="视图">
+        <a href="/ai-practice/">按日期</a>
+        <a href="/ai-practice/c/">按栏目</a>
+      </nav>
+    </div>
+    <div class="wrap"><nav class="cat-bar" aria-label="栏目"><a class="cat-chip" data-cat="perspective" href="/ai-practice/c/perspective/"><span class="dot"></span>AI 认知<span class="count">63</span></a><a class="cat-chip" data-cat="consulting" href="/ai-practice/c/consulting/"><span class="dot"></span>AI 咨询<span class="count">14</span></a><a class="cat-chip" data-cat="content" href="/ai-practice/c/content/"><span class="dot"></span>内容创作<span class="count">23</span></a><a class="cat-chip" data-cat="saas" href="/ai-practice/c/saas/"><span class="dot"></span>Micro SaaS<span class="count">29</span></a><a class="cat-chip" data-cat="app" href="/ai-practice/c/app/"><span class="dot"></span>AI App<span class="count">36</span></a><a class="cat-chip active" data-cat="productivity" href="/ai-practice/c/productivity/"><span class="dot"></span>工作提效<span class="count">77</span></a><a class="cat-chip" data-cat="life" href="/ai-practice/c/life/"><span class="dot"></span>AI 生活<span class="count">37</span></a></nav></div>
+  </div>
+  <main class="wrap">
+    <article>
+      <div class="eyebrow"><a href="/ai-practice/d/2026-12-09/">AI 实干派 061 · 2026 年 12 月 9 日 · 周三</a></div>
+      <section class="item item-single">
+        <div class="item-meta"><span class="tag" data-cat="productivity">工作提效</span><span>·</span>本周演示<span>·</span>2026-12-09<span>·</span>US</div>
+        <h1>一条命令，在 Mac 上离线用本地模型分析数据</h1>
+        <p class="summary">Simon Willison 发布 datasette-llama-server 插件，在 Datasette 里用 Qwen 本地模型问数据、做看板，装好模型后可以完全离线运行。</p>
+        <dl class="facts"><dt>谁·场景</dt><dd>开发者 Simon Willison 在 Advent 系列第 9 天演示自己的新插件。</dd><dt>怎么用</dt><dd>插件用 llama.cpp 的 llama-server 作为子进程提供本地模型，再通过 Datasette Agent 对数据库提问，并用 Datasette Apps 生成定制看板。</dd><dt>结果</dt><dd>他演示了 2.7GB 的 Qwen 3.5 4B 和 58.8GB 的 Qwen 4 35B-A3B 两个模型，完成了数据探索、问答和看板搭建。</dd><dt>你可以试</dt><dd>有 Mac 和 uv 的话，下载他提供的 content.db，运行文中那条 uvx 命令就能复现。之后把示例库换成自己不便上传云端的数据。</dd><dt>注意</dt><dd>大模型需要近 60GB 空间，对内存要求也高。小模型轻便，能力有限。</dd></dl>
+        <div class="body"><p>Simon 在<a href="https://simonwillison.net/2026/Dec/9/running-local-llms/">本人博客</a>给出了完整的启动命令：用 uvx 同时装上 datasette-apps、datasette-llama-server-mac 和 datasette-agent，再打开 content.db。</p><p>这适合处理<strong>不能离开本机的数据</strong>，比如客户名单、财务明细，或者需要在没有网络的环境里做分析。可以先用 4B 小模型验证流程，效果不够再换大模型。</p></div>
+        <div class="sources">原文：<a href="https://simonwillison.net/2026/Dec/9/running-local-llms/" target="_blank" rel="noopener" title="Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)">Simon Willison</a></div>
+      </section>
+      <nav class="pager">
+        <span><a href="/ai-practice/d/2026-12-09/">← 当期全部 5 条</a></span>
+        <span><a href="/ai-practice/c/productivity/">更多「工作提效」→</a></span>
+      </nav>
+    </article>
+  </main>
+  <footer class="wrap site-footer">
+    <form class="subscribe" action="https://buttondown.com/api/emails/embed-subscribe/325louis" method="post" target="_blank">
+  <div class="subscribe-title">订阅 AI 实干派</div>
+  <input type="hidden" name="embed" value="1">
+  <input type="hidden" name="tag" value="ai-practice">
+  <div class="subscribe-row">
+    <input type="email" name="email" placeholder="你的邮箱" required aria-label="邮箱">
+    <button type="submit">订阅</button>
+  </div>
+  <div class="subscribe-freq">
+    <label><input type="radio" name="tag" value="ai-practice-daily" checked> 每天一期</label>
+    <label><input type="radio" name="tag" value="ai-practice-weekly"> 每周精选</label>
+  </div>
+  <p class="subscribe-note">邮件由 Buttondown 发送，可随时退订。订阅后也会收到卢佳斌博客的新文章通知。</p>
+  <p class="subscribe-note">也可以听：<a href="https://podcasts.apple.com/us/podcast/ai-%E5%AE%9E%E5%B9%B2%E6%B4%BE/id6826900340" target="_blank" rel="noopener" data-track-event="CTA Clicked" data-track-cta_id="podcast_apple" data-track-location="subscribe_form">Apple 播客</a> · <a href="/ai-practice/podcast/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="podcast_rss" data-track-location="subscribe_form">播客 RSS</a></p>
+</form>
+    <p>每天从全球一手来源中挑选，由 Claude 按编辑规则成稿。收入和效果按本人披露的口径呈现，不等于审计；每条都附原文链接。<a href="/">卢佳斌</a> 编辑 · <a href="/ai-practice/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="rss" data-track-location="footer">RSS</a></p>
+  </footer>
+</body>
+</html>

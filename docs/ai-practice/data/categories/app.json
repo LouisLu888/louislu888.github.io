@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c18"
+      ],
+      "category": "app",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-09",
+      "headline": "发两万封邮件招达人，AI 会议纪要 App 做到月入 50 万",
+      "oneLiner": "Minutes 联创 Phillip Fernandez 说，两万多封邮件招来不到 200 位达人，其中不到 10 人在一个月里带来 5000 多万次播放。",
+      "who": "Phillip Fernandez 是 AI 会议纪要 App Minutes 的联创兼 CEO，负责增长。公司没有融资，已被 Applause 收购。",
+      "how": "增长靠的是 UGC 短视频，AI 是产品本身。达人每条视频拿 20 美元底薪，再按播放量拿奖金，大约相当于每千次播放 1 美元。50 秒的视频里有 45 秒在演示 App 怎么用。",
+      "result": "他说播放量最高的那个月新增 18 万多次下载，每周新增 MRR 超过 5 万美元。上线六个月月收入约 50 万美元，之后停止增长。",
+      "tryThis": "先拿 1 万美元左右的预算，找 5 个达人试「底薪加播放奖金」。盯 5 秒留存，每次只改爆款脚本里的一个变量。",
+      "caveat": "产品本身要有新鲜感和明确的痛点。只靠分发会遇到天花板：他们没做推送、没测过定价，付费墙一直没改过。",
+      "body": "在 [Sub Club](https://subclub.com/episode/how-this-500k-month-app-makes-ugc-go-viral-on-repeat-phillip-fernandez-minutes) 里，Phillip 说 Minutes 上线两个月没有起色，团队给 UGC 设了 1 万美元止损线，本已准备转向别的 App。后来一位达人拍了条「老板叫我明早 8 点开会，我半睡半醒也能拿到全部笔记」，总播放约 500 万，带来 2 万多次下载。\n\n可复制的有三点。**招人靠体力**：他每天早上刷 TikTok 列出 100 个达人，然后花五六个小时手写邮件。**视频以产品为主**：他不信「先贴近受众、再在评论区转化」的做法，认为产品有价值就该一直出现在画面里。**迭代看数据**：5 秒留存超过一半的视频大概率会爆，下一条只改爆款里约 1% 的内容。\n\n他也提到，看过演示的用户下载后直接进付费墙，这种流程撑了一年半；后来为下载后隔天才回来的用户补上了 onboarding。",
+      "sources": [
+        {
+          "label": "Sub Club (RevenueCat)",
+          "title": "How this $500k/month app makes UGC go viral on repeat — Phillip Fernandez, Minutes",
+          "url": "https://subclub.com/episode/how-this-500k-month-app-makes-ugc-go-viral-on-repeat-phillip-fernandez-minutes"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-09-03",
+      "issueDate": "2026-12-09",
+      "issueNumber": 61
+    },
+    {
+      "candidateIds": [
         "c11"
       ],
       "category": "app",

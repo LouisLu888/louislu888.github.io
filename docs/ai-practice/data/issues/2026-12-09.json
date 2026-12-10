@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-09",
+  "title": "三个人每天花 1700 美元跑九个 AI 部门，去掉注册页后转化从 4% 升到 17%",
+  "items": [
+    {
+      "candidateIds": [
+        "c53"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-09",
+      "headline": "三个人加九个 AI 部门，每天花 1700 美元",
+      "oneLiner": "Kenshi Arasaki 和两位联创用九个 AI agent 部门运营一款女性叙事游戏 App，他说七个月做到 8000 万美元年化营收，这些 agent 每天的成本约 1700 美元。",
+      "who": "Kenshi Arasaki 在温哥华，和两位联创做面向女性的叙事聊天游戏，三人都有计算机背景。他此前做了 13 年女性向游戏。",
+      "how": "九个部门跑在云服务器上，通过 Slack 下达指令。每个部门有 skills、记忆、自我改进循环、可替换的模型和定时任务。另有一个专门的 agent，负责通过访谈写出新部门的 spec。",
+      "result": "他说创意部门每月产出约 3000 条广告，客服已经完全自动化，效果好过他上家公司 15 到 20 人的客服团队。他估算这套系统相当于近 60 名全职员工。",
+      "tryThis": "挑一个重复性强的流程，先给它配一个只存事实、操作日志和教训的 Markdown 记忆库。每次纠错时说清为什么错，记录它第几轮开始能用。",
+      "caveat": "一开始所有产出都要人工逐项审。按 API 付费的成本只有到了一定营收规模才划算，Greg Isenberg 建议起步阶段先用订阅版。",
+      "body": "在 [Startup Ideas Podcast](https://www.youtube.com/@GregIsenberg/search?query=Build%20a%201-Person%20Business%20with%20AI%20Agents) 里，Kenshi 第一次完整讲了他们的结构：客服、产品指标分析、广告创意、对话质检、营销、UGC 达人管理、SEO 与 ASO、LLM 供应商监控，每个部门一个 Slack 频道，每个任务一个 thread。调度程序每 10 秒检查一次 Slack，把任务分给空闲的云端 worker，每个任务开一个 Git worktree 并行执行。服务器用 Render 加 AWS。\n\n最值得抄的是**信任靠反馈一点点挣来**。以广告部门为例，起初创意、脚本、素材、成片他都要审，现在只剩「投不投」由人决定。凡是对外发布或花钱的动作，目前仍然要人批准。他的经验是，反馈要讲为什么错、背后是什么原则，大约第 6 轮产出能用，第 20 轮在窄任务上超过人。记忆存在 Git 里成千上万个 Markdown 文件中，分为必读事实、日志、教训三类，用本地 embedding 模型存进 Postgres 供检索，借鉴了 Garry Tan 的 GBrain。\n\n他认为 AI 放大的是品味和行业积累，所以先想清楚自己比别人强在哪。至于营收，他拿 Sensor Tower 近 30 天净收入做了佐证，换算下来年化毛收入约 7000 万美元。",
+      "sources": [
+        {
+          "label": "Startup Ideas Podcast (Greg Isenberg)",
+          "title": "Build a 1-Person Business with AI Agents",
+          "url": "https://www.youtube.com/@GregIsenberg/search?query=Build%20a%201-Person%20Business%20with%20AI%20Agents"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-09-01"
+    },
+    {
+      "candidateIds": [
+        "c14"
+      ],
+      "category": "saas",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-09",
+      "headline": "去掉注册页之后，AI 母带工具两年没起色的增长开始了",
+      "oneLiner": "Soundboost 创始人说，前 21 个月一共收入 8 万美元，最近 4 个月收入 16.5 万美元，变化起点是让用户不注册就能试用。",
+      "who": "Berkan Cesur 是土耳其的音乐人兼开发者，自己每月发歌，做了一个能用文字指令调整母带处理的 AI 工具。",
+      "how": "他用用户积累下来的提示词训练了自研音频模型。用户上传歌曲后可以打字说「人声干净点、鼓更有冲击力」，几秒钟就能听到修改后的版本。",
+      "result": "他说近 30 天收入约 4.6 万美元，MRR 接近 3.8 万，付费订阅约 3200 人。免注册试听后再付费下载的用户转化率是 17%，先注册的用户只有 4%。",
+      "tryThis": "检查自己的产品：陌生人能否在 10 秒内不注册就看到效果？把付费墙挪到用户看到效果之后、下载或导出之前。",
+      "caveat": "免费工具很费钱。他用三块 RTX 5090 支撑免费分轨，每月约 1000 美元，视频模型每月还要约 6000 美元。",
+      "body": "Berkan 在 [Starter Story](https://www.youtube.com/@starterstory/search?query=How%20I%20Built%20It%3A%20%2445K%2Fmonth%20AI%20Micro-SaaS) 里讲了三步。第一步是**免费工具做入口**：把分轨工具放在一个免注册页面上，页面名就用用户的搜索词「free vocal remover」，在 Google 排到第一或第二，月注册量从 3000 涨到 3 万。这个页面带来的 2.5 万个注册上个月只有 42 人付费，但新付费用户里有三分之一最先用的是它。\n\n第二步是**先让用户惊艳，再收费**，也就是前面那组 17% 对 4% 的转化数据。第三步是**卖第二个产品给同一批人**：9 月上线的音乐视频生成器，第一个完整月有 188 个客户、收入 1.6 万美元，首周近一半收入来自已经付过费的老用户。\n\n他的建议是，卡住的时候不要再问「怎么把产品做得更好」，要问「陌生人怎么在 10 秒内试到它」。前两年他一直在改进注册墙后面的东西，没有人看得到。",
+      "sources": [
+        {
+          "label": "Starter Story Podcast",
+          "title": "How I Built It: $45K/month AI Micro-SaaS",
+          "url": "https://www.youtube.com/@starterstory/search?query=How%20I%20Built%20It%3A%20%2445K%2Fmonth%20AI%20Micro-SaaS"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-09-02"
+    },
+    {
+      "candidateIds": [
+        "c18"
+      ],
+      "category": "app",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-09",
+      "headline": "发两万封邮件招达人，AI 会议纪要 App 做到月入 50 万",
+      "oneLiner": "Minutes 联创 Phillip Fernandez 说，两万多封邮件招来不到 200 位达人，其中不到 10 人在一个月里带来 5000 多万次播放。",
+      "who": "Phillip Fernandez 是 AI 会议纪要 App Minutes 的联创兼 CEO，负责增长。公司没有融资，已被 Applause 收购。",
+      "how": "增长靠的是 UGC 短视频，AI 是产品本身。达人每条视频拿 20 美元底薪，再按播放量拿奖金，大约相当于每千次播放 1 美元。50 秒的视频里有 45 秒在演示 App 怎么用。",
+      "result": "他说播放量最高的那个月新增 18 万多次下载，每周新增 MRR 超过 5 万美元。上线六个月月收入约 50 万美元，之后停止增长。",
+      "tryThis": "先拿 1 万美元左右的预算，找 5 个达人试「底薪加播放奖金」。盯 5 秒留存，每次只改爆款脚本里的一个变量。",
+      "caveat": "产品本身要有新鲜感和明确的痛点。只靠分发会遇到天花板：他们没做推送、没测过定价，付费墙一直没改过。",
+      "body": "在 [Sub Club](https://subclub.com/episode/how-this-500k-month-app-makes-ugc-go-viral-on-repeat-phillip-fernandez-minutes) 里，Phillip 说 Minutes 上线两个月没有起色，团队给 UGC 设了 1 万美元止损线，本已准备转向别的 App。后来一位达人拍了条「老板叫我明早 8 点开会，我半睡半醒也能拿到全部笔记」，总播放约 500 万，带来 2 万多次下载。\n\n可复制的有三点。**招人靠体力**：他每天早上刷 TikTok 列出 100 个达人，然后花五六个小时手写邮件。**视频以产品为主**：他不信「先贴近受众、再在评论区转化」的做法，认为产品有价值就该一直出现在画面里。**迭代看数据**：5 秒留存超过一半的视频大概率会爆，下一条只改爆款里约 1% 的内容。\n\n他也提到，看过演示的用户下载后直接进付费墙，这种流程撑了一年半；后来为下载后隔天才回来的用户补上了 onboarding。",
+      "sources": [
+        {
+          "label": "Sub Club (RevenueCat)",
+          "title": "How this $500k/month app makes UGC go viral on repeat — Phillip Fernandez, Minutes",
+          "url": "https://subclub.com/episode/how-this-500k-month-app-makes-ugc-go-viral-on-repeat-phillip-fernandez-minutes"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-09-03"
+    },
+    {
+      "candidateIds": [
+        "c9"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-09",
+      "headline": "财务负责人用 Claude Code 换掉公司的主表格",
+      "oneLiner": "Metaview 的运营团队和财务负责人用 Claude Code 把全公司的追踪数据从一张主表格搬进可用自然语言查询的数据库，CTO 现场查出周 AI 使用率为 88%。",
+      "who": "Metaview 做面向招聘者的 AI agent。CTO Nick Mayhew 两年前加入时，公司的内部追踪全靠一张只有一个人真正看得懂的主表格。",
+      "how": "运营和财务用 Claude Code 搭建分析数据库，再包一层 MCP，任何人都能用英语直接问实时数据。工程侧另有一个内部 Slack 编程 agent，叫 Rook。",
+      "result": "他在节目里现场查询，周 AI 使用率为 88%，此前不到 20%，还能按团队和工具拆开看。Rook 已跑过 3500 多次会话，合并了 1600 多个 PR，财务负责人也开始提交 PR。",
+      "tryThis": "如果你的团队也靠一张关键表格运转，可以先把它导入数据库，接上 MCP，让同事用自然语言提问，看看谁会反复使用。",
+      "caveat": "Nick 认为 2027 年的重点会变成控制 agent 成本，使用量上去以后要按工具追踪花费。",
+      "body": "在 [How I AI](https://podcasters.spotify.com/pod/show/pen-name/episodes/How-Metaview-hit-90-AI-adoption-company-wide--Nick-Mayhew-CTO--Metaview-e3tpc92) 这期节目里，Nick 演示的数据库是**非工程岗位**自己搭起来的，查询入口也面向所有人。他主张按工具统计 AI 用量，比如 Claude Chat、Claude Code、Cowork 分开算，这比数采购了多少 license 更能看出实际使用情况。\n\n对 PM、运营和财务来说，可以借鉴他的顺序：先把散在表格里的数据整理成可查询的结构，再让 AI 负责问答和看板。他还强调，管理者要亲手搭一次 agent，才能判断哪些工作适合交给它。",
+      "sources": [
+        {
+          "label": "How I AI (Claire Vo)",
+          "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
+          "url": "https://podcasters.spotify.com/pod/show/pen-name/episodes/How-Metaview-hit-90-AI-adoption-company-wide--Nick-Mayhew-CTO--Metaview-e3tpc92"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-09-04"
+    },
+    {
+      "candidateIds": [
+        "c2"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-09",
+      "headline": "一条命令，在 Mac 上离线用本地模型分析数据",
+      "oneLiner": "Simon Willison 发布 datasette-llama-server 插件，在 Datasette 里用 Qwen 本地模型问数据、做看板，装好模型后可以完全离线运行。",
+      "who": "开发者 Simon Willison 在 Advent 系列第 9 天演示自己的新插件。",
+      "how": "插件用 llama.cpp 的 llama-server 作为子进程提供本地模型，再通过 Datasette Agent 对数据库提问，并用 Datasette Apps 生成定制看板。",
+      "result": "他演示了 2.7GB 的 Qwen 3.5 4B 和 58.8GB 的 Qwen 4 35B-A3B 两个模型，完成了数据探索、问答和看板搭建。",
+      "tryThis": "有 Mac 和 uv 的话，下载他提供的 content.db，运行文中那条 uvx 命令就能复现。之后把示例库换成自己不便上传云端的数据。",
+      "caveat": "大模型需要近 60GB 空间，对内存要求也高。小模型轻便，能力有限。",
+      "body": "Simon 在[本人博客](https://simonwillison.net/2026/Dec/9/running-local-llms/)给出了完整的启动命令：用 uvx 同时装上 datasette-apps、datasette-llama-server-mac 和 datasette-agent，再打开 content.db。\n\n这适合处理**不能离开本机的数据**，比如客户名单、财务明细，或者需要在没有网络的环境里做分析。可以先用 4B 小模型验证流程，效果不够再换大模型。",
+      "sources": [
+        {
+          "label": "Simon Willison",
+          "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+          "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-09-05"
+    }
+  ],
+  "action": "打开你的产品、内部工具或一份常用文档，假装自己是第一次来的陌生人，数一数要过几道门才能看到结果。注册、填表、等审批都算。挑一道最可能去掉的门，今天写下拆掉它的方案。如果你在用 AI agent，就新建一个 lessons.md：之后每次纠正它，都写一条「错在哪、为什么错」，每次任务开始前让它先读一遍。",
+  "readingMinutes": 7,
+  "meta": {
+    "generatedAt": "2026-12-10T05:06:29.516Z",
+    "engine": "cli",
+    "candidateCount": 56,
+    "candidatesBySource": {
+      "Simon Willison": 8,
+      "How I AI (Claire Vo)": 1,
+      "Lenny's Newsletter & Podcast": 1,
+      "The Every Podcast (AI & I)": 1,
+      "Matt Wolfe": 2,
+      "Starter Story Podcast": 1,
+      "Starter Story (YouTube)": 2,
+      "Niche Pursuits": 1,
+      "Sub Club (RevenueCat)": 1,
+      "Every (YouTube)": 3,
+      "Follow Builders (X)": 27,
+      "Latent Space": 2,
+      "The AI Daily Brief": 1,
+      "Riley Brown": 1,
+      "Startup Ideas Podcast (Greg Isenberg)": 1,
+      "Lifehacker": 1,
+      "少数派": 2
+    },
+    "shortlist": [
+      {
+        "id": "c53",
+        "reason": "有逐字稿。谁：Kenshi Arasaki，三人团队。怎么用：把 9 个 AI 智能体当成虚拟部门，跑在云服务器上，通过 Slack 接指令，讲了自治机制、记忆和每天的成本。结果：7 个月做到年化收入 8000 万美元。小团队可以照着搭。",
+        "source": "Startup Ideas Podcast (Greg Isenberg)",
+        "title": "Build a 1-Person Business with AI Agents"
+      },
+      {
+        "id": "c14",
+        "reason": "有逐字稿。谁：独立开发者 Berkan。怎么用：做了一个细分领域的 AI 音乐应用 Soundboost，讲了选题、技术栈，以及靠免费工具和 SEO 拉增长。结果：4 个月收入 16.5 万美元，现在每月 4.5 万美元。c16 是同一期节目的简介版，已去重。",
+        "source": "Starter Story Podcast",
+        "title": "How I Built It: $45K/month AI Micro-SaaS"
+      },
+      {
+        "id": "c18",
+        "reason": "有逐字稿。谁：Minutes 应用的 Phillip Fernandez。怎么用：发了 2 万封邮件招创作者，按每条视频 20 美元底价加约 1 美元 CPM 的播放奖励付费，视频里应用要一直在画面上。结果：自力更生，6 个月做到每月 50 万美元，单月播放量超过 5000 万。做法和数字都很具体，能直接照搬。",
+        "source": "Sub Club (RevenueCat)",
+        "title": "How this $500k/month app makes UGC go viral on repeat — Phillip Fernandez, Minutes"
+      },
+      {
+        "id": "c9",
+        "reason": "只有简介，但简介里的具体内容已经够写。谁：Metaview CTO 和运营、财务团队。怎么用：用 Claude Code 把一张总表迁到外面包了一层 MCP 的分析数据库，所有人都能用自然语言查公司实时数据；内部还有一个 Slack 编程智能体 Rook。结果：每周 AI 使用率 88%，Rook 跑了 3500 多次会话、合并了 1600 个 PR。c10 是同一期，已去重。",
+        "source": "How I AI (Claire Vo)",
+        "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)"
+      },
+      {
+        "id": "c2",
+        "reason": "全文。谁：Simon Willison 本人演示。怎么用：在 Datasette 里跑 Qwen 本地模型来分析数据，还搭了一个自定义仪表盘，附完整启动命令，可以完全离线。结果：Mac 上一行命令就能复现。c3、c4 是同一次发布的插件页，已合并。",
+        "source": "Simon Willison",
+        "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)"
+      },
+      {
+        "id": "c39",
+        "reason": "推文。谁：YC 的 Garry Tan。怎么用：对智能体说“skillify”，让它把改进后的做法写进 skill 文件，以后每次都照这个做。结果：普通用户马上就能用的上下文学习技巧，回复有 124 条，讨论热度高。",
+        "source": "Follow Builders (X)",
+        "title": "Garry Tan: My favorite magic word to my agents these days is “skillify”\n\nIf I want the agen"
+      },
+      {
+        "id": "c54",
+        "reason": "全文。谁：Lifehacker 作者亲自试用。怎么用：拿 Nano Banana 3 的图层、透明背景和精确编辑功能，跟 Photoshop 比日常修图任务。结果：写了它能不能替代 Photoshop 的实际体验，普通人修图可以参考。",
+        "source": "Lifehacker",
+        "title": "I Tried Nano Banana's 3 AI Editing Tools to See If Gemini Can Really Replace Photoshop"
+      },
+      {
+        "id": "c52",
+        "reason": "认知类，只有简介，但给出了具体场景。谁：创始人 Suhail Doshi，加上 Google 的 Logan Kilpatrick。怎么用：靠 Gemini 4 Neon 写出了团队之前卡住写不出来的 GPU 代码，还讲了 Google 内部让编程智能体循环跑、从反复写提示词转向“给目标和验收标准”的做法。",
+        "source": "Riley Brown",
+        "title": "Gemini 4 Neon Changed His Company in a Week"
+      },
+      {
+        "id": "c43",
+        "reason": "认知类，推文转述的报道。谁：计算机科学家 Knuth。发生了什么：AI 帮读者大批量找出他书里的错误，有人一封邮件附了 91 处、甚至两百多处，他只好暂停每处 2.56 美元的勘误赏金。很能说明 AI 对知识工作的实际冲击。",
+        "source": "Follow Builders (X)",
+        "title": "Amjad Masad: “Knuth has paid out checks for $2.56 for every error reported in his books. Unco"
+      },
+      {
+        "id": "c28",
+        "reason": "认知类，推文。谁：OpenAI Codex 团队、曾在 Linear 的 Nan Yu。判断：智能体越聪明，软件越该做简单；老牌公司的考验在于敢不敢砍掉老用户喜欢的功能。对做产品的人有启发，但只有一句话，没展开论据。",
+        "source": "Follow Builders (X)",
+        "title": "Nan Yu: as agents get smarter, software should get dumber. the biggest test of incumbent"
+      },
+      {
+        "id": "c17",
+        "reason": "只有简介，带具体数字的经营复盘。谁：Spencer Haws。怎么做：把一个 47 美元的 WordPress 插件 LinkWhisper 做到七位数年收入，讲了验证想法、不做终身买断、熬过 SEO 行业变化和一年的出售流程。结果：以 270 万美元卖掉。和 AI 的关系摘录里看不出来，所以排在最后。",
+        "source": "Niche Pursuits",
+        "title": "How Spencer Haws Turned a $47 WordPress Plugin Into a $2.7 Million Exit"
+      }
+    ],
+    "droppedForLength": [],
+    "screen": {
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 23143,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 2181,
+        "output_tokens_details": {
+          "thinking_tokens": 567
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 23143,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 2181,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 23143,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 23143
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "costUsd": 0.228772
+    },
+    "model": "claude-opus-5-5",
+    "usage": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 41474,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 6377,
+      "output_tokens_details": {
+        "thinking_tokens": 1769
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 41474,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 6377,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 41474,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 41474
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "costUsd": 0.45933999999999997
+  }
+}

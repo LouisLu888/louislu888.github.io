@@ -8,6 +8,87 @@
   "items": [
     {
       "candidateIds": [
+        "c53"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-09",
+      "headline": "三个人加九个 AI 部门，每天花 1700 美元",
+      "oneLiner": "Kenshi Arasaki 和两位联创用九个 AI agent 部门运营一款女性叙事游戏 App，他说七个月做到 8000 万美元年化营收，这些 agent 每天的成本约 1700 美元。",
+      "who": "Kenshi Arasaki 在温哥华，和两位联创做面向女性的叙事聊天游戏，三人都有计算机背景。他此前做了 13 年女性向游戏。",
+      "how": "九个部门跑在云服务器上，通过 Slack 下达指令。每个部门有 skills、记忆、自我改进循环、可替换的模型和定时任务。另有一个专门的 agent，负责通过访谈写出新部门的 spec。",
+      "result": "他说创意部门每月产出约 3000 条广告，客服已经完全自动化，效果好过他上家公司 15 到 20 人的客服团队。他估算这套系统相当于近 60 名全职员工。",
+      "tryThis": "挑一个重复性强的流程，先给它配一个只存事实、操作日志和教训的 Markdown 记忆库。每次纠错时说清为什么错，记录它第几轮开始能用。",
+      "caveat": "一开始所有产出都要人工逐项审。按 API 付费的成本只有到了一定营收规模才划算，Greg Isenberg 建议起步阶段先用订阅版。",
+      "body": "在 [Startup Ideas Podcast](https://www.youtube.com/@GregIsenberg/search?query=Build%20a%201-Person%20Business%20with%20AI%20Agents) 里，Kenshi 第一次完整讲了他们的结构：客服、产品指标分析、广告创意、对话质检、营销、UGC 达人管理、SEO 与 ASO、LLM 供应商监控，每个部门一个 Slack 频道，每个任务一个 thread。调度程序每 10 秒检查一次 Slack，把任务分给空闲的云端 worker，每个任务开一个 Git worktree 并行执行。服务器用 Render 加 AWS。\n\n最值得抄的是**信任靠反馈一点点挣来**。以广告部门为例，起初创意、脚本、素材、成片他都要审，现在只剩「投不投」由人决定。凡是对外发布或花钱的动作，目前仍然要人批准。他的经验是，反馈要讲为什么错、背后是什么原则，大约第 6 轮产出能用，第 20 轮在窄任务上超过人。记忆存在 Git 里成千上万个 Markdown 文件中，分为必读事实、日志、教训三类，用本地 embedding 模型存进 Postgres 供检索，借鉴了 Garry Tan 的 GBrain。\n\n他认为 AI 放大的是品味和行业积累，所以先想清楚自己比别人强在哪。至于营收，他拿 Sensor Tower 近 30 天净收入做了佐证，换算下来年化毛收入约 7000 万美元。",
+      "sources": [
+        {
+          "label": "Startup Ideas Podcast (Greg Isenberg)",
+          "title": "Build a 1-Person Business with AI Agents",
+          "url": "https://www.youtube.com/@GregIsenberg/search?query=Build%20a%201-Person%20Business%20with%20AI%20Agents"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-09-01",
+      "issueDate": "2026-12-09",
+      "issueNumber": 61
+    },
+    {
+      "candidateIds": [
+        "c9"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-09",
+      "headline": "财务负责人用 Claude Code 换掉公司的主表格",
+      "oneLiner": "Metaview 的运营团队和财务负责人用 Claude Code 把全公司的追踪数据从一张主表格搬进可用自然语言查询的数据库，CTO 现场查出周 AI 使用率为 88%。",
+      "who": "Metaview 做面向招聘者的 AI agent。CTO Nick Mayhew 两年前加入时，公司的内部追踪全靠一张只有一个人真正看得懂的主表格。",
+      "how": "运营和财务用 Claude Code 搭建分析数据库，再包一层 MCP，任何人都能用英语直接问实时数据。工程侧另有一个内部 Slack 编程 agent，叫 Rook。",
+      "result": "他在节目里现场查询，周 AI 使用率为 88%，此前不到 20%，还能按团队和工具拆开看。Rook 已跑过 3500 多次会话，合并了 1600 多个 PR，财务负责人也开始提交 PR。",
+      "tryThis": "如果你的团队也靠一张关键表格运转，可以先把它导入数据库，接上 MCP，让同事用自然语言提问，看看谁会反复使用。",
+      "caveat": "Nick 认为 2027 年的重点会变成控制 agent 成本，使用量上去以后要按工具追踪花费。",
+      "body": "在 [How I AI](https://podcasters.spotify.com/pod/show/pen-name/episodes/How-Metaview-hit-90-AI-adoption-company-wide--Nick-Mayhew-CTO--Metaview-e3tpc92) 这期节目里，Nick 演示的数据库是**非工程岗位**自己搭起来的，查询入口也面向所有人。他主张按工具统计 AI 用量，比如 Claude Chat、Claude Code、Cowork 分开算，这比数采购了多少 license 更能看出实际使用情况。\n\n对 PM、运营和财务来说，可以借鉴他的顺序：先把散在表格里的数据整理成可查询的结构，再让 AI 负责问答和看板。他还强调，管理者要亲手搭一次 agent，才能判断哪些工作适合交给它。",
+      "sources": [
+        {
+          "label": "How I AI (Claire Vo)",
+          "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew (CTO, Metaview)",
+          "url": "https://podcasters.spotify.com/pod/show/pen-name/episodes/How-Metaview-hit-90-AI-adoption-company-wide--Nick-Mayhew-CTO--Metaview-e3tpc92"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-09-04",
+      "issueDate": "2026-12-09",
+      "issueNumber": 61
+    },
+    {
+      "candidateIds": [
+        "c2"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-09",
+      "headline": "一条命令，在 Mac 上离线用本地模型分析数据",
+      "oneLiner": "Simon Willison 发布 datasette-llama-server 插件，在 Datasette 里用 Qwen 本地模型问数据、做看板，装好模型后可以完全离线运行。",
+      "who": "开发者 Simon Willison 在 Advent 系列第 9 天演示自己的新插件。",
+      "how": "插件用 llama.cpp 的 llama-server 作为子进程提供本地模型，再通过 Datasette Agent 对数据库提问，并用 Datasette Apps 生成定制看板。",
+      "result": "他演示了 2.7GB 的 Qwen 3.5 4B 和 58.8GB 的 Qwen 4 35B-A3B 两个模型，完成了数据探索、问答和看板搭建。",
+      "tryThis": "有 Mac 和 uv 的话，下载他提供的 content.db，运行文中那条 uvx 命令就能复现。之后把示例库换成自己不便上传云端的数据。",
+      "caveat": "大模型需要近 60GB 空间，对内存要求也高。小模型轻便，能力有限。",
+      "body": "Simon 在[本人博客](https://simonwillison.net/2026/Dec/9/running-local-llms/)给出了完整的启动命令：用 uvx 同时装上 datasette-apps、datasette-llama-server-mac 和 datasette-agent，再打开 content.db。\n\n这适合处理**不能离开本机的数据**，比如客户名单、财务明细，或者需要在没有网络的环境里做分析。可以先用 4B 小模型验证流程，效果不够再换大模型。",
+      "sources": [
+        {
+          "label": "Simon Willison",
+          "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+          "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-09-05",
+      "issueDate": "2026-12-09",
+      "issueNumber": 61
+    },
+    {
+      "candidateIds": [
         "c1"
       ],
       "category": "productivity",

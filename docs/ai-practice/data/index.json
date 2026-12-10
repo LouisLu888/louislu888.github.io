@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T00:51:20.421Z",
+  "updatedAt": "2026-12-10T05:06:32.101Z",
   "categories": [
     {
       "id": "perspective",
@@ -27,21 +27,21 @@
       "name": "Micro SaaS",
       "en": "AI micro SaaS",
       "desc": "窄需求、首批客户、定价、模型成本、续费、利润与维护",
-      "count": 28
+      "count": 29
     },
     {
       "id": "app",
       "name": "AI App",
       "en": "AI app",
       "desc": "消费者体验与分发：获客、商店、付费转化、退款和留存",
-      "count": 35
+      "count": 36
     },
     {
       "id": "productivity",
       "name": "工作提效",
       "en": "AI at work",
       "desc": "真实工作场景里的步骤、输入与产物、人工检查和失败",
-      "count": 74
+      "count": 77
     },
     {
       "id": "life",
@@ -52,6 +52,42 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-09",
+      "number": 61,
+      "title": "三个人每天花 1700 美元跑九个 AI 部门，去掉注册页后转化从 4% 升到 17%",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 7,
+      "itemCount": 5,
+      "categoryCounts": {
+        "productivity": 3,
+        "saas": 1,
+        "app": 1
+      },
+      "headlines": [
+        {
+          "category": "productivity",
+          "headline": "三个人加九个 AI 部门，每天花 1700 美元"
+        },
+        {
+          "category": "saas",
+          "headline": "去掉注册页之后，AI 母带工具两年没起色的增长开始了"
+        },
+        {
+          "category": "app",
+          "headline": "发两万封邮件招达人，AI 会议纪要 App 做到月入 50 万"
+        },
+        {
+          "category": "productivity",
+          "headline": "财务负责人用 Claude Code 换掉公司的主表格"
+        },
+        {
+          "category": "productivity",
+          "headline": "一条命令，在 Mac 上离线用本地模型分析数据"
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "number": 60,
