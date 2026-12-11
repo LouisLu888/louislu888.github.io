@@ -1,5 +1,65 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "健身教练给 ChatGPT 的增肌计划挑错，试车编辑边开车边口述笔记",
+    "summary": "健身教练让 ChatGPT 排增肌计划：哪些对，哪些自相矛盾；试车编辑戴着 Meta 眼镜，边开车边往同一份笔记里加评价；同一个社交难题问三个 AI，立场一样，建议各有不同",
+    "link": "https://www.jiabinlu.com/ai-practice/d/2026-12-11/",
+    "items": [
+      {
+        "headline": "健身教练让 ChatGPT 排增肌计划：哪些对，哪些自相矛盾",
+        "sources": [
+          {
+            "label": "Tom's Guide · AI",
+            "title": "I asked ChatGPT to help me build muscle faster — here’s the advice I like (and dislike) as a personal trainer and 3 prompts to try",
+            "url": "https://www.tomsguide.com/wellness/workouts/i-asked-chatgpt-to-help-me-build-muscle-faster-heres-the-advice-i-like-and-dislike-as-a-personal-trainer-and-3-prompts-to-try"
+          }
+        ]
+      },
+      {
+        "headline": "试车编辑戴着 Meta 眼镜，边开车边往同一份笔记里加评价",
+        "sources": [
+          {
+            "label": "Tom's Guide · AI",
+            "title": "Gemini and Siri were my go-to AI assistants while driving, but I found Meta AI glasses way superior — here’s why",
+            "url": "https://www.tomsguide.com/phones/gemini-and-siri-were-my-go-to-ai-assistants-while-driving-but-i-found-meta-ai-glasses-way-superior-heres-why"
+          }
+        ]
+      },
+      {
+        "headline": "同一个社交难题问三个 AI，立场一样，建议各有不同",
+        "sources": [
+          {
+            "label": "Tom's Guide · AI",
+            "title": "I asked ChatGPT, Claude and Gemini about Nicky Hilton's viral lobster salad drama — only one saw her point",
+            "url": "https://www.tomsguide.com/ai/i-asked-chatgpt-claude-and-gemini-to-weigh-in-on-the-viral-nicky-hilton-lobster-salad-drama-one-surprised-me"
+          }
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "start": 0,
+        "title": "健身教练让 ChatGPT 排增肌计划：哪些对，哪些自相矛盾"
+      },
+      {
+        "start": 203,
+        "title": "试车编辑戴着 Meta 眼镜，边开车边往同一份笔记里加评价"
+      },
+      {
+        "start": 297,
+        "title": "同一个社交难题问三个 AI，立场一样，建议各有不同"
+      },
+      {
+        "start": 392,
+        "title": "今天可以做的一件事"
+      }
+    ],
+    "duration": 444,
+    "audioUrl": "https://audio.jiabinlu.com/ai-practice-2026-12-11.mp3",
+    "audioBytes": 2666684,
+    "publishedAt": "2026-12-11T11:09:50.383Z"
+  },
+  {
     "date": "2026-12-08",
     "title": "一句话做出手机小组件，先定好声音再花钱渲染视频",
     "summary": "一句话做手机小组件：做了四个，当天额度用完；先把配音定下来，再花钱渲染 AI 视频；借 Opus 5.5 把语音转写模型压到 290MB，iPhone 浏览器能跑；把「感觉这个更好」改写成能反复跑的检查；只有 20 个客户的爬虫，为什么也值得维护；Box CEO：agent 用得好不好，看公司资料管得好不好",
