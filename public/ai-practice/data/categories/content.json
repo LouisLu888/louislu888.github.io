@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c6"
+      ],
+      "category": "content",
+      "kind": "本周演示",
+      "eventDate": "2026-12-10",
+      "headline": "AI 预告片全流程：剧本自己写，参考图越少越好",
+      "oneLiner": "Tim Simmons 用 HappyWan、GPT Image 2.5、Gemini 4 做完一支 1984 年风格的 AI 预告片。他发现参考图用 3 到 4 张比 50 张效果好，剧本和剪辑仍由自己完成。",
+      "who": "YouTube 频道 Theoretically Media 的 Tim Simmons，做了 AI 预告片《Terminator: Dragon》，又出了一期完整的制作拆解。这期视频由 HappyWan 赞助。",
+      "how": "他让 Google Antigravity（Gemini 4 Neon）操作 Chrome，读 HappyWan 文档后写提示词；用 GPT Image 2.5 做角色设定图，用 ShotDeck 参考图配合 Nano Banana 做出 35mm 胶片质感；HappyWan 生成 45 秒长镜头；在 Premiere 里剪成 5 到 6 秒的片段；通过 DaVinci Resolve 的 MCP 让 Gemini 4 修正偏色；配乐用两段 Suno 生成拼接。",
+      "result": "两人对话戏效果最好，动作戏和雨中场景容易出错。50 张图的压力测试不如 3 到 4 张参考图。这支片子的 YouTube 广告收入全部捐给 Bruce Lee Foundation。",
+      "tryThis": "做 AI 视频时，每个镜头先只给 3 到 4 张参考图。把自己摸索出的提示词格式整理成可下载的文件，放进 newsletter 换取订阅。",
+      "caveat": "他认为 LLM 写的剧本水平平庸，AI 剪辑也处理不了叙事。用真人形象和现成 IP 有风险，他的做法是把广告收入捐出去。",
+      "body": "Tim Simmons 在[制作拆解视频](https://www.youtube.com/watch?v=wDAAiRA0N_U)里讲了这支预告片的每一步。这次他没用自己常用的工作室工具，改让 Antigravity 直接操作浏览器、读产品文档写提示词。**剧本和选角他坚持自己来**，理由是 LLM 写的剧本只能到平庸水平。\n\n几条可以直接用的经验：HappyWan 号称支持 70 个参考素材，实测 3 到 4 张效果更好；45 秒的长镜头大部分要剪掉，只留 5 到 6 秒；调色能交给 Gemini 加 DaVinci 的 MCP，叙事剪辑还得人来做。\n\n这期也能看出内容生意怎么转起来：**视频本身有厂商赞助，提示词格式做成 skill 文件放在免费 newsletter 里，把观众转成订阅者。**想做 AI 视频内容的人，可以照这个结构，每做一个作品，同时发一期过程拆解。",
+      "sources": [
+        {
+          "label": "Theoretically Media",
+          "title": "How to Make AI Video Look Like a Real Movie (HappyWan Breakdown)",
+          "url": "https://www.youtube.com/watch?v=wDAAiRA0N_U"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-10-02",
+      "issueDate": "2026-12-10",
+      "issueNumber": 62
+    },
+    {
+      "candidateIds": [
         "c40"
       ],
       "category": "content",

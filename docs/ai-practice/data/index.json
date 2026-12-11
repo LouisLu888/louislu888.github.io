@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-10T05:06:32.101Z",
+  "updatedAt": "2026-12-11T07:12:18.517Z",
   "categories": [
     {
       "id": "perspective",
       "name": "AI 认知",
       "en": "Perspectives on AI",
       "desc": "方法论与世界观：一线的人怎么看 AI 的能力边界和走向，人该怎么和 AI 一起工作",
-      "count": 63
+      "count": 64
     },
     {
       "id": "consulting",
@@ -20,7 +20,7 @@
       "name": "内容创作",
       "en": "AI content creation",
       "desc": "用 AI 辅助研究与制作，积累受众，获得广告、赞助和相关收入",
-      "count": 23
+      "count": 24
     },
     {
       "id": "saas",
@@ -34,14 +34,14 @@
       "name": "AI App",
       "en": "AI app",
       "desc": "消费者体验与分发：获客、商店、付费转化、退款和留存",
-      "count": 36
+      "count": 37
     },
     {
       "id": "productivity",
       "name": "工作提效",
       "en": "AI at work",
       "desc": "真实工作场景里的步骤、输入与产物、人工检查和失败",
-      "count": 77
+      "count": 79
     },
     {
       "id": "life",
@@ -52,6 +52,43 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-10",
+      "number": 62,
+      "title": "财务负责人也开始提交代码，AI 预告片里只用了 3 到 4 张参考图",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 8,
+      "itemCount": 5,
+      "categoryCounts": {
+        "productivity": 2,
+        "content": 1,
+        "perspective": 1,
+        "app": 1
+      },
+      "headlines": [
+        {
+          "category": "productivity",
+          "headline": "一张没人看得懂的总表，变成全员能问的数据库"
+        },
+        {
+          "category": "content",
+          "headline": "AI 预告片全流程：剧本自己写，参考图越少越好"
+        },
+        {
+          "category": "perspective",
+          "headline": "别先想做得多好，先用搜索数据找没人接的需求"
+        },
+        {
+          "category": "app",
+          "headline": "有下载没收入时，他先改价格，不先改引导"
+        },
+        {
+          "category": "productivity",
+          "headline": "给 agent 配“门卫”：三个判定模型实测 1135 次调用"
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "number": 61,

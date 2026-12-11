@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 预告片全流程：剧本自己写，参考图越少越好｜AI 实干派</title>
+  <meta name="description" content="Tim Simmons 用 HappyWan、GPT Image 2.5、Gemini 4 做完一支 1984 年风格的 AI 预告片。他发现参考图用 3 到 4 张比 50 张效果好，剧本和剪辑仍由自己完成。">
+  <link rel="canonical" href="https://www.jiabinlu.com/ai-practice/i/2026-12-10-02/">
+  <meta property="og:site_name" content="AI 实干派">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="AI 预告片全流程：剧本自己写，参考图越少越好｜AI 实干派">
+  <meta property="og:description" content="Tim Simmons 用 HappyWan、GPT Image 2.5、Gemini 4 做完一支 1984 年风格的 AI 预告片。他发现参考图用 3 到 4 张比 50 张效果好，剧本和剪辑仍由自己完成。">
+  <meta property="og:url" content="https://www.jiabinlu.com/ai-practice/i/2026-12-10-02/">
+  <meta property="og:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-10.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI 预告片全流程：剧本自己写，参考图越少越好｜AI 实干派">
+  <meta name="twitter:description" content="Tim Simmons 用 HappyWan、GPT Image 2.5、Gemini 4 做完一支 1984 年风格的 AI 预告片。他发现参考图用 3 到 4 张比 50 张效果好，剧本和剪辑仍由自己完成。">
+  <meta name="twitter:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-10.png">
+  <link rel="icon" href="/ai-practice/logo.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 实干派" href="/ai-practice/feed.xml">
+  <link rel="stylesheet" href="/ai-practice/styles.css">
+  <script src="/vendor/amplitude-min.js" defer></script>
+  <script src="/analytics.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Jiabin Lu</a>
+      <nav class="site-nav" aria-label="站点">
+        <a href="/blog">博客</a>
+        <a href="/ai-practice/" class="active">AI 实干派</a>
+        <a href="/decks/">演讲</a>
+        <a href="/services">咨询</a>
+        <a href="/products">产品</a>
+      </nav>
+    </div>
+  </header>
+  <div class="section-bar">
+    <div class="wrap header-inner">
+      <a class="brand" href="/ai-practice/">
+        <img class="brand-mark" src="/ai-practice/logo.svg" alt="" width="34" height="34">
+        <span>
+          <span class="brand-name">AI 实干派</span>
+          <span class="brand-tag">看真正用 AI 拿到结果的人怎么做</span>
+        </span>
+      </a>
+      <nav class="tabs" aria-label="视图">
+        <a href="/ai-practice/">按日期</a>
+        <a href="/ai-practice/c/">按栏目</a>
+      </nav>
+    </div>
+    <div class="wrap"><nav class="cat-bar" aria-label="栏目"><a class="cat-chip" data-cat="perspective" href="/ai-practice/c/perspective/"><span class="dot"></span>AI 认知<span class="count">64</span></a><a class="cat-chip" data-cat="consulting" href="/ai-practice/c/consulting/"><span class="dot"></span>AI 咨询<span class="count">14</span></a><a class="cat-chip active" data-cat="content" href="/ai-practice/c/content/"><span class="dot"></span>内容创作<span class="count">24</span></a><a class="cat-chip" data-cat="saas" href="/ai-practice/c/saas/"><span class="dot"></span>Micro SaaS<span class="count">29</span></a><a class="cat-chip" data-cat="app" href="/ai-practice/c/app/"><span class="dot"></span>AI App<span class="count">37</span></a><a class="cat-chip" data-cat="productivity" href="/ai-practice/c/productivity/"><span class="dot"></span>工作提效<span class="count">79</span></a><a class="cat-chip" data-cat="life" href="/ai-practice/c/life/"><span class="dot"></span>AI 生活<span class="count">37</span></a></nav></div>
+  </div>
+  <main class="wrap">
+    <article>
+      <div class="eyebrow"><a href="/ai-practice/d/2026-12-10/">AI 实干派 062 · 2026 年 12 月 10 日 · 周四</a></div>
+      <section class="item item-single">
+        <div class="item-meta"><span class="tag" data-cat="content">内容创作</span><span>·</span>本周演示<span>·</span>2026-12-10<span>·</span>US</div>
+        <h1>AI 预告片全流程：剧本自己写，参考图越少越好</h1>
+        <p class="summary">Tim Simmons 用 HappyWan、GPT Image 2.5、Gemini 4 做完一支 1984 年风格的 AI 预告片。他发现参考图用 3 到 4 张比 50 张效果好，剧本和剪辑仍由自己完成。</p>
+        <dl class="facts"><dt>谁·场景</dt><dd>YouTube 频道 Theoretically Media 的 Tim Simmons，做了 AI 预告片《Terminator: Dragon》，又出了一期完整的制作拆解。这期视频由 HappyWan 赞助。</dd><dt>怎么用</dt><dd>他让 Google Antigravity（Gemini 4 Neon）操作 Chrome，读 HappyWan 文档后写提示词；用 GPT Image 2.5 做角色设定图，用 ShotDeck 参考图配合 Nano Banana 做出 35mm 胶片质感；HappyWan 生成 45 秒长镜头；在 Premiere 里剪成 5 到 6 秒的片段；通过 DaVinci Resolve 的 MCP 让 Gemini 4 修正偏色；配乐用两段 Suno 生成拼接。</dd><dt>结果</dt><dd>两人对话戏效果最好，动作戏和雨中场景容易出错。50 张图的压力测试不如 3 到 4 张参考图。这支片子的 YouTube 广告收入全部捐给 Bruce Lee Foundation。</dd><dt>你可以试</dt><dd>做 AI 视频时，每个镜头先只给 3 到 4 张参考图。把自己摸索出的提示词格式整理成可下载的文件，放进 newsletter 换取订阅。</dd><dt>注意</dt><dd>他认为 LLM 写的剧本水平平庸，AI 剪辑也处理不了叙事。用真人形象和现成 IP 有风险，他的做法是把广告收入捐出去。</dd></dl>
+        <div class="body"><p>Tim Simmons 在<a href="https://www.youtube.com/watch?v=wDAAiRA0N_U">制作拆解视频</a>里讲了这支预告片的每一步。这次他没用自己常用的工作室工具，改让 Antigravity 直接操作浏览器、读产品文档写提示词。<strong>剧本和选角他坚持自己来</strong>，理由是 LLM 写的剧本只能到平庸水平。</p><p>几条可以直接用的经验：HappyWan 号称支持 70 个参考素材，实测 3 到 4 张效果更好；45 秒的长镜头大部分要剪掉，只留 5 到 6 秒；调色能交给 Gemini 加 DaVinci 的 MCP，叙事剪辑还得人来做。</p><p>这期也能看出内容生意怎么转起来：<strong>视频本身有厂商赞助，提示词格式做成 skill 文件放在免费 newsletter 里，把观众转成订阅者。</strong>想做 AI 视频内容的人，可以照这个结构，每做一个作品，同时发一期过程拆解。</p></div>
+        <div class="sources">原文：<a href="https://www.youtube.com/watch?v=wDAAiRA0N_U" target="_blank" rel="noopener" title="How to Make AI Video Look Like a Real Movie (HappyWan Breakdown)">Theoretically Media</a></div>
+      </section>
+      <nav class="pager">
+        <span><a href="/ai-practice/d/2026-12-10/">← 当期全部 5 条</a></span>
+        <span><a href="/ai-practice/c/content/">更多「内容创作」→</a></span>
+      </nav>
+    </article>
+  </main>
+  <footer class="wrap site-footer">
+    <form class="subscribe" action="https://buttondown.com/api/emails/embed-subscribe/325louis" method="post" target="_blank">
+  <div class="subscribe-title">订阅 AI 实干派</div>
+  <input type="hidden" name="embed" value="1">
+  <input type="hidden" name="tag" value="ai-practice">
+  <div class="subscribe-row">
+    <input type="email" name="email" placeholder="你的邮箱" required aria-label="邮箱">
+    <button type="submit">订阅</button>
+  </div>
+  <div class="subscribe-freq">
+    <label><input type="radio" name="tag" value="ai-practice-daily" checked> 每天一期</label>
+    <label><input type="radio" name="tag" value="ai-practice-weekly"> 每周精选</label>
+  </div>
+  <p class="subscribe-note">邮件由 Buttondown 发送，可随时退订。订阅后也会收到卢佳斌博客的新文章通知。</p>
+  <p class="subscribe-note">也可以听：<a href="https://podcasts.apple.com/us/podcast/ai-%E5%AE%9E%E5%B9%B2%E6%B4%BE/id6826900340" target="_blank" rel="noopener" data-track-event="CTA Clicked" data-track-cta_id="podcast_apple" data-track-location="subscribe_form">Apple 播客</a> · <a href="/ai-practice/podcast/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="podcast_rss" data-track-location="subscribe_form">播客 RSS</a></p>
+</form>
+    <p>每天从全球一手来源中挑选，由 Claude 按编辑规则成稿。收入和效果按本人披露的口径呈现，不等于审计；每条都附原文链接。<a href="/">卢佳斌</a> 编辑 · <a href="/ai-practice/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="rss" data-track-location="footer">RSS</a></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>一张没人看得懂的总表，变成全员能问的数据库｜AI 实干派</title>
+  <meta name="description" content="Metaview 的运营和财务用 Claude Code 把内部总表迁进可用自然语言查询的数据库。他们现场查出的每周 AI 使用率是 88%，内部编程 agent 已合并 1600 个 PR。">
+  <link rel="canonical" href="https://www.jiabinlu.com/ai-practice/i/2026-12-10-01/">
+  <meta property="og:site_name" content="AI 实干派">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="一张没人看得懂的总表，变成全员能问的数据库｜AI 实干派">
+  <meta property="og:description" content="Metaview 的运营和财务用 Claude Code 把内部总表迁进可用自然语言查询的数据库。他们现场查出的每周 AI 使用率是 88%，内部编程 agent 已合并 1600 个 PR。">
+  <meta property="og:url" content="https://www.jiabinlu.com/ai-practice/i/2026-12-10-01/">
+  <meta property="og:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-10.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="一张没人看得懂的总表，变成全员能问的数据库｜AI 实干派">
+  <meta name="twitter:description" content="Metaview 的运营和财务用 Claude Code 把内部总表迁进可用自然语言查询的数据库。他们现场查出的每周 AI 使用率是 88%，内部编程 agent 已合并 1600 个 PR。">
+  <meta name="twitter:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-10.png">
+  <link rel="icon" href="/ai-practice/logo.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 实干派" href="/ai-practice/feed.xml">
+  <link rel="stylesheet" href="/ai-practice/styles.css">
+  <script src="/vendor/amplitude-min.js" defer></script>
+  <script src="/analytics.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Jiabin Lu</a>
+      <nav class="site-nav" aria-label="站点">
+        <a href="/blog">博客</a>
+        <a href="/ai-practice/" class="active">AI 实干派</a>
+        <a href="/decks/">演讲</a>
+        <a href="/services">咨询</a>
+        <a href="/products">产品</a>
+      </nav>
+    </div>
+  </header>
+  <div class="section-bar">
+    <div class="wrap header-inner">
+      <a class="brand" href="/ai-practice/">
+        <img class="brand-mark" src="/ai-practice/logo.svg" alt="" width="34" height="34">
+        <span>
+          <span class="brand-name">AI 实干派</span>
+          <span class="brand-tag">看真正用 AI 拿到结果的人怎么做</span>
+        </span>
+      </a>
+      <nav class="tabs" aria-label="视图">
+        <a href="/ai-practice/">按日期</a>
+        <a href="/ai-practice/c/">按栏目</a>
+      </nav>
+    </div>
+    <div class="wrap"><nav class="cat-bar" aria-label="栏目"><a class="cat-chip" data-cat="perspective" href="/ai-practice/c/perspective/"><span class="dot"></span>AI 认知<span class="count">64</span></a><a class="cat-chip" data-cat="consulting" href="/ai-practice/c/consulting/"><span class="dot"></span>AI 咨询<span class="count">14</span></a><a class="cat-chip" data-cat="content" href="/ai-practice/c/content/"><span class="dot"></span>内容创作<span class="count">24</span></a><a class="cat-chip" data-cat="saas" href="/ai-practice/c/saas/"><span class="dot"></span>Micro SaaS<span class="count">29</span></a><a class="cat-chip" data-cat="app" href="/ai-practice/c/app/"><span class="dot"></span>AI App<span class="count">37</span></a><a class="cat-chip active" data-cat="productivity" href="/ai-practice/c/productivity/"><span class="dot"></span>工作提效<span class="count">79</span></a><a class="cat-chip" data-cat="life" href="/ai-practice/c/life/"><span class="dot"></span>AI 生活<span class="count">37</span></a></nav></div>
+  </div>
+  <main class="wrap">
+    <article>
+      <div class="eyebrow"><a href="/ai-practice/d/2026-12-10/">AI 实干派 062 · 2026 年 12 月 10 日 · 周四</a></div>
+      <section class="item item-single">
+        <div class="item-meta"><span class="tag" data-cat="productivity">工作提效</span><span>·</span>本周演示<span>·</span>2026-12-09<span>·</span>US</div>
+        <h1>一张没人看得懂的总表，变成全员能问的数据库</h1>
+        <p class="summary">Metaview 的运营和财务用 Claude Code 把内部总表迁进可用自然语言查询的数据库。他们现场查出的每周 AI 使用率是 88%，内部编程 agent 已合并 1600 个 PR。</p>
+        <dl class="facts"><dt>谁·场景</dt><dd>Metaview 做面向招聘方的 AI agent，产品成员 Nick Mayhew 在 How I AI 节目里演示公司内部怎么统计和推动 AI 使用。</dd><dt>怎么用</dt><dd>运营团队和财务负责人用 Claude Code 把原来的总表搬进分析数据库，外面包一层 MCP，员工用英文提问就能查实时数据。工程侧另有一个放在 Slack 里的编程 agent Rook。</dd><dt>结果</dt><dd>现场查询显示每周 AI 使用率为 88%，这个数字原来不到 20%。看板按周、团队和工具拆分。Rook 累计 3500 多次会话，合并了 1600 个 PR，财务负责人也开始提交 PR。</dd><dt>你可以试</dt><dd>统计团队 AI 使用情况时，按周记录每人用了哪个工具、做了什么，不要只数买了多少席位。前提是有人能拿到这些数据，并负责维护数据表。</dd><dt>注意</dt><dd>迁移数据需要内部系统的访问权限和专人维护。他认为 2027 年的重点是压低 agent 成本，用得越多，账单越要单独管。</dd></dl>
+        <div class="body"><p>Nick Mayhew 在 <a href="https://podcasters.spotify.com/pod/show/pen-name/episodes/How-Metaview-hit-90-AI-adoption-company-wide--Nick-Mayhew-e3tpc92">How I AI</a> 里说，他约两年前加入 Metaview 时，公司的内部追踪全靠一张总表，而且只有一个人真正看得懂。后来做这件事的不是工程师，是<strong>运营团队和财务负责人</strong>：他们用 Claude Code 把数据搬进分析数据库，再接上 MCP，谁都能用英文提问。节目里他现场查了按部门统计的 AI 使用率，并拆开 Claude Chat、Claude Code、Cowork 各自的用量，连 SDR 团队也单独列了出来。</p><p>可以借鉴的是这个顺序：<strong>先把公司数据变成能问的形式，再按工具和团队看每周实际用量。</strong> 只数许可证看不出谁真在用。按周的看板能看出某个时间点有没有拐点，他提到 10 月到 11 月有一次明显跃升。</p><p>对大厂里负责推动 AI 落地的人来说，可以先在自己团队试一个小版本：一张每周更新的使用表，再加一个能用自然语言查询的入口。是自建 Rook 这样的 agent 还是直接买，节目从 24:48 开始讲。</p></div>
+        <div class="sources">原文：<a href="https://podcasters.spotify.com/pod/show/pen-name/episodes/How-Metaview-hit-90-AI-adoption-company-wide--Nick-Mayhew-e3tpc92" target="_blank" rel="noopener" title="How Metaview hit 90% AI adoption company-wide | Nick Mayhew">How I AI (Claire Vo)</a></div>
+      </section>
+      <nav class="pager">
+        <span><a href="/ai-practice/d/2026-12-10/">← 当期全部 5 条</a></span>
+        <span><a href="/ai-practice/c/productivity/">更多「工作提效」→</a></span>
+      </nav>
+    </article>
+  </main>
+  <footer class="wrap site-footer">
+    <form class="subscribe" action="https://buttondown.com/api/emails/embed-subscribe/325louis" method="post" target="_blank">
+  <div class="subscribe-title">订阅 AI 实干派</div>
+  <input type="hidden" name="embed" value="1">
+  <input type="hidden" name="tag" value="ai-practice">
+  <div class="subscribe-row">
+    <input type="email" name="email" placeholder="你的邮箱" required aria-label="邮箱">
+    <button type="submit">订阅</button>
+  </div>
+  <div class="subscribe-freq">
+    <label><input type="radio" name="tag" value="ai-practice-daily" checked> 每天一期</label>
+    <label><input type="radio" name="tag" value="ai-practice-weekly"> 每周精选</label>
+  </div>
+  <p class="subscribe-note">邮件由 Buttondown 发送，可随时退订。订阅后也会收到卢佳斌博客的新文章通知。</p>
+  <p class="subscribe-note">也可以听：<a href="https://podcasts.apple.com/us/podcast/ai-%E5%AE%9E%E5%B9%B2%E6%B4%BE/id6826900340" target="_blank" rel="noopener" data-track-event="CTA Clicked" data-track-cta_id="podcast_apple" data-track-location="subscribe_form">Apple 播客</a> · <a href="/ai-practice/podcast/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="podcast_rss" data-track-location="subscribe_form">播客 RSS</a></p>
+</form>
+    <p>每天从全球一手来源中挑选，由 Claude 按编辑规则成稿。收入和效果按本人披露的口径呈现，不等于审计；每条都附原文链接。<a href="/">卢佳斌</a> 编辑 · <a href="/ai-practice/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="rss" data-track-location="footer">RSS</a></p>
+  </footer>
+</body>
+</html>

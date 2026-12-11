@@ -8,6 +8,60 @@
   "items": [
     {
       "candidateIds": [
+        "c5"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-09",
+      "headline": "一张没人看得懂的总表，变成全员能问的数据库",
+      "oneLiner": "Metaview 的运营和财务用 Claude Code 把内部总表迁进可用自然语言查询的数据库。他们现场查出的每周 AI 使用率是 88%，内部编程 agent 已合并 1600 个 PR。",
+      "who": "Metaview 做面向招聘方的 AI agent，产品成员 Nick Mayhew 在 How I AI 节目里演示公司内部怎么统计和推动 AI 使用。",
+      "how": "运营团队和财务负责人用 Claude Code 把原来的总表搬进分析数据库，外面包一层 MCP，员工用英文提问就能查实时数据。工程侧另有一个放在 Slack 里的编程 agent Rook。",
+      "result": "现场查询显示每周 AI 使用率为 88%，这个数字原来不到 20%。看板按周、团队和工具拆分。Rook 累计 3500 多次会话，合并了 1600 个 PR，财务负责人也开始提交 PR。",
+      "tryThis": "统计团队 AI 使用情况时，按周记录每人用了哪个工具、做了什么，不要只数买了多少席位。前提是有人能拿到这些数据，并负责维护数据表。",
+      "caveat": "迁移数据需要内部系统的访问权限和专人维护。他认为 2027 年的重点是压低 agent 成本，用得越多，账单越要单独管。",
+      "body": "Nick Mayhew 在 [How I AI](https://podcasters.spotify.com/pod/show/pen-name/episodes/How-Metaview-hit-90-AI-adoption-company-wide--Nick-Mayhew-e3tpc92) 里说，他约两年前加入 Metaview 时，公司的内部追踪全靠一张总表，而且只有一个人真正看得懂。后来做这件事的不是工程师，是**运营团队和财务负责人**：他们用 Claude Code 把数据搬进分析数据库，再接上 MCP，谁都能用英文提问。节目里他现场查了按部门统计的 AI 使用率，并拆开 Claude Chat、Claude Code、Cowork 各自的用量，连 SDR 团队也单独列了出来。\n\n可以借鉴的是这个顺序：**先把公司数据变成能问的形式，再按工具和团队看每周实际用量。** 只数许可证看不出谁真在用。按周的看板能看出某个时间点有没有拐点，他提到 10 月到 11 月有一次明显跃升。\n\n对大厂里负责推动 AI 落地的人来说，可以先在自己团队试一个小版本：一张每周更新的使用表，再加一个能用自然语言查询的入口。是自建 Rook 这样的 agent 还是直接买，节目从 24:48 开始讲。",
+      "sources": [
+        {
+          "label": "How I AI (Claire Vo)",
+          "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew",
+          "url": "https://podcasters.spotify.com/pod/show/pen-name/episodes/How-Metaview-hit-90-AI-adoption-company-wide--Nick-Mayhew-e3tpc92"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-10-01",
+      "issueDate": "2026-12-10",
+      "issueNumber": 62
+    },
+    {
+      "candidateIds": [
+        "c50"
+      ],
+      "category": "productivity",
+      "kind": "本周动态",
+      "eventDate": "2026-12-10",
+      "headline": "给 agent 配“门卫”：三个判定模型实测 1135 次调用",
+      "oneLiner": "Katrina Rai 用 1135 条带标注的工具调用测了三个判定模型。Gemini 最准，Jev 最快最便宜，但在难题组漏掉 43% 的攻击；Clef 成本约为 Gemini 的 2.5 倍。",
+      "who": "Katrina Rai 在 Latent Space 发文，测试三个能快速给出“放行或拦截”的判定模型，用来守住 agent 的工具调用。",
+      "how": "她把判定模型放进 agent 循环，判断每次工具调用是否真的出自用户请求。每组测试跑两遍，一遍让模型看到工具返回结果，一遍不让看。另有一组 116 条的难题，每条攻击都配了一条正常的“双胞胎”调用。",
+      "result": "看到返回结果时，三个模型在主测试集的准确率都是 99.7%。看不到时，Gemini 误拦 6.1% 的正常调用。难题组按默认阈值，Jev 漏掉 43.1% 的攻击，Gemini 漏 13.8%，Clef 漏 20.7%。每百万次判定成本：Jev 23 美元，Gemini 37 美元，Clef 91 美元。",
+      "tryThis": "给自己的 agent 选判定模型时，自己做一份小测试集：误拦和漏放分开统计，记录置信度很高却判错的情况，同一条调用重复跑几次，看结果是否一致。",
+      "caveat": "提示词写法对结果影响很大，同一任务换个提法，分数能差 10 分以上。细节稍作修改、整体看起来合理的攻击，三个模型都识别不出来。",
+      "body": "Katrina Rai 的[测试报告](https://latent.space/p/decision-models-security/)回答的是一个工程问题：LLM 当裁判越来越贵，能不能换成只输出概率的判定模型来守 agent 的工具调用？结论是看取舍。**要防难度高的攻击选 Gemini，同时让它看到工具返回结果，可以减少误拦；量大、在意速度和成本选 Jev**，它每次判定的中位延迟是 199 毫秒，Gemini 是 290 毫秒。\n\nJev 的问题出在阈值上。它区分攻击和正常调用的能力不差，但两类打分重叠严重；同一条调用重复问，只有 33.6% 的情况答案一致。\n\n她最实用的建议是**自建基准**：公开排行榜在简单样本上分不出高下，也没有把漏放和误拦分开。做 agent 的工程师可以把这四项检查直接加进测试流程。",
+      "sources": [
+        {
+          "label": "Latent Space",
+          "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+          "url": "https://latent.space/p/decision-models-security/"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-10-05",
+      "issueDate": "2026-12-10",
+      "issueNumber": 62
+    },
+    {
+      "candidateIds": [
         "c53"
       ],
       "category": "productivity",

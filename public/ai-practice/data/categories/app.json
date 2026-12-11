@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c8"
+      ],
+      "category": "app",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-10",
+      "headline": "有下载没收入时，他先改价格，不先改引导",
+      "oneLiner": "George 说他的三款运动类 App 最近 28 天收入约 11.7 万美元。下载多、收入少的时候，他先测价格，再考虑改新用户引导流程。",
+      "who": "George 做了 Wrestle.ai、一款拳击 App 和一款健身 App，在 Starter Story 的短视频里讲他怎么看转化数据。",
+      "how": "他用达人合作和付费广告拉下载，投放跑起来后先停下来看数据：用下载量对比收入，再和同类 App 比。",
+      "result": "他说三款 App 最近 28 天收入约 11.7 万美元。在他看来，下载多、收入少多半是转化漏斗的问题，App 没讲清楚用户为什么需要它，不是营销没做好。",
+      "tryThis": "把最近一个月的下载数和收入放在一起算，再和同类 App 对比。如果明显偏低，先做一轮价格测试。",
+      "caveat": "这套判断建立在已经有稳定下载的前提上。没有流量时，测价格得不出结论。",
+      "body": "George 在 [Starter Story 短视频](https://www.youtube.com/shorts/Q9PEpB9nOWY)里说：“如果你送几千人去下载，App 却讲不清用户为什么需要它，那不是营销问题，是漏斗问题。”\n\n他排查的顺序很具体：**先和同类 App 比下载和收入的比例，再测价格，最后才动新用户引导。**他说自己“更看好价格测试”，因为用户可能只是对价格反应不好。复杂的引导流程反而经常让用户困惑，拉低转化率。投放这边，他持续换素材形式和切入角度，哪个有效就加大投入。\n\n做付费 App 的人下次想改引导页之前，可以先拿一个价格档位做 A/B 测试，再决定要不要重做引导。",
+      "sources": [
+        {
+          "label": "Starter Story (YouTube)",
+          "title": "Thousands of downloads but no revenue? It's not your marketing...👀",
+          "url": "https://www.youtube.com/shorts/Q9PEpB9nOWY"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-10-04",
+      "issueDate": "2026-12-10",
+      "issueNumber": 62
+    },
+    {
+      "candidateIds": [
         "c18"
       ],
       "category": "app",
