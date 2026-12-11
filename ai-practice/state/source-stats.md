@@ -1,13 +1,13 @@
 # AI 实干派 · 来源命中率
 
-统计范围：61 期（不含样刊）。候选数和初筛数从有记录的 61 期开始累计。
+统计范围：62 期（不含样刊）。候选数和初筛数从有记录的 62 期开始累计。
 
 | 来源 | 栏目 | 候选 | 初筛入选 | 成稿 | 成稿率 | 最近成稿 |
 |---|---|---|---|---|---|---|
 | Follow Builders (X) | productivity | 1668 | 188 | 57 | 3% | 2026-12-08 |
-| Simon Willison | productivity | 180 | 66 | 38 | 21% | 2026-12-09 |
+| Simon Willison | productivity | 181 | 66 | 38 | 21% | 2026-12-09 |
 | Latent Space | perspective | 105 | 31 | 26 | 25% | 2026-12-10 |
-| Tom's Guide · AI | life | 55 | 27 | 17 | 31% | 2026-12-06 |
+| Tom's Guide · AI | life | 58 | 27 | 20 | 34% | 2026-12-11 |
 | Startup Ideas Podcast (Greg Isenberg) | app | 20 | 17 | 17 | 85% | 2026-12-09 |
 | Starter Story Podcast | saas | 18 | 16 | 16 | 89% | 2026-12-09 |
 | Lenny's Newsletter & Podcast | productivity | 46 | 21 | 15 | 33% | 2026-12-07 |
@@ -26,7 +26,7 @@
 | App Masters (Steve P. Young) | app | 18 | 9 | 3 | 17% | 2026-11-24 |
 | Behind the Craft (Peter Yang) | productivity | 9 | 9 | 3 | 33% | 2026-12-06 |
 | Niche Pursuits | saas | 10 | 6 | 3 | 30% | 2026-12-03 |
-| Every (YouTube) | consulting | 108 | 4 | 3 | 3% | 2026-12-08 |
+| Every (YouTube) | consulting | 111 | 4 | 3 | 3% | 2026-12-08 |
 | One Useful Thing (Ethan Mollick) | perspective | 3 | 3 | 3 | 100% | 2026-11-30 |
 | Interconnects | productivity | 12 | 5 | 2 | 17% | 2026-10-31 |
 | Matt Wolfe | content | 67 | 4 | 2 | 3% | 2026-11-08 |

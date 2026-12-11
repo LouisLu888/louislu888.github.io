@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:12:18.517Z",
+  "updatedAt": "2026-12-11T09:16:15.854Z",
   "categories": [
     {
       "id": "perspective",
@@ -41,17 +41,44 @@
       "name": "工作提效",
       "en": "AI at work",
       "desc": "真实工作场景里的步骤、输入与产物、人工检查和失败",
-      "count": 79
+      "count": 80
     },
     {
       "id": "life",
       "name": "AI 生活",
       "en": "AI in daily life",
       "desc": "个人和家庭用 AI 办生活里的事：个人助手、清理忘了取消的订阅、打客服电话追回退款、账单、看病、出行",
-      "count": 37
+      "count": 39
     }
   ],
   "days": [
+    {
+      "date": "2026-12-11",
+      "number": 63,
+      "title": "健身教练给 ChatGPT 的增肌计划挑错，试车编辑边开车边口述笔记",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 6,
+      "itemCount": 3,
+      "categoryCounts": {
+        "life": 2,
+        "productivity": 1
+      },
+      "headlines": [
+        {
+          "category": "life",
+          "headline": "健身教练让 ChatGPT 排增肌计划：哪些对，哪些自相矛盾"
+        },
+        {
+          "category": "productivity",
+          "headline": "试车编辑戴着 Meta 眼镜，边开车边往同一份笔记里加评价"
+        },
+        {
+          "category": "life",
+          "headline": "同一个社交难题问三个 AI，立场一样，建议各有不同"
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "number": 62,

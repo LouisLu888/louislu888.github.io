@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c6"
+      ],
+      "category": "productivity",
+      "kind": "本周动态",
+      "eventDate": "2026-12-10",
+      "headline": "试车编辑戴着 Meta 眼镜，边开车边往同一份笔记里加评价",
+      "oneLiner": "汽车评测编辑 John Velasco 今年开了一万多英里。他说开车时口述试驾感受，Meta AI 能接着往原来的优缺点清单里加，Siri 和 Gemini 时不时会另起一条新笔记。",
+      "who": "Tom's Guide 编辑 John Velasco，以试车为业，今年已开了超过 10,000 英里，平时轮流用 CarPlay 和 Android Auto。",
+      "how": "他通过 Ray-Ban Meta 眼镜唤起 Meta AI，开车时口述试驾印象，比如方向盘发抖、隔音效果，说一句「add this to my pros and cons list」，AI 就接着之前的清单往下记。",
+      "result": "他说到达目的地时，零散的观察已经整理成一份笔记，停车后不用再拼接零碎的语音备忘录。Siri 和 Gemini 不是每次都出错，但另起新笔记的情况多到让他注意到了。",
+      "tryThis": "需要在路上、现场或手不空时记录观察的人，可以固定用一份清单，每次口述时点名「加到某某清单」，回头再看它是否记全。",
+      "caveat": "需要深度调用手机原生 App 和智能家居时，他认为 Gemini 和 Siri 更合适。眼镜不是必需的，手机 App 也能用 Meta AI；他说二手的 Gen 1 眼镜几乎能获得同样的体验。",
+      "body": "John Velasco 在 [Tom's Guide](https://www.tomsguide.com/phones/gemini-and-siri-were-my-go-to-ai-assistants-while-driving-but-i-found-meta-ai-glasses-way-superior-heres-why) 写道，他开车时其实很少跟 AI 助手说话，用的时候主要是问试驾车的问题，以及随手记录试驾感受。他说 Siri 和 Gemini 常常为同一辆车另起新笔记，Meta AI 记得他正在整理哪份清单，一句「add this to my pros and cons list」就能接上。他通过 Ray-Ban Meta 眼镜使用，下车后也能继续口述。\n\n他另外看重的是对话感：可以随时打断提问，回答前有停顿，说话不像机器。对需要双手和双眼都在别处的工作，这能决定他愿不愿意开口。\n\n可借鉴的是**一份持续累积的笔记，加上口述时说清写到哪里**。现场巡检、看房、门店走访、客户拜访后的回程都适用。先拿一个场景试一周，比较停车后要补记的东西少了多少。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "Gemini and Siri were my go-to AI assistants while driving, but I found Meta AI glasses way superior — here’s why",
+          "url": "https://www.tomsguide.com/phones/gemini-and-siri-were-my-go-to-ai-assistants-while-driving-but-i-found-meta-ai-glasses-way-superior-heres-why"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-11-02",
+      "issueDate": "2026-12-11",
+      "issueNumber": 63
+    },
+    {
+      "candidateIds": [
         "c5"
       ],
       "category": "productivity",

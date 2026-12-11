@@ -8,6 +8,60 @@
   "items": [
     {
       "candidateIds": [
+        "c7"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2026-12-09",
+      "headline": "健身教练让 ChatGPT 排增肌计划：哪些对，哪些自相矛盾",
+      "oneLiner": "私人教练 Sam Hopes 把自己的训练计划、器械和伤病交给 ChatGPT，要一份八周增肌方案。大方向她认可，但它说要加重量，给出的计划里却没加；营养部分也没有追问她的情况。",
+      "who": "Tom's Guide 撰稿人、私人教练 Sam Hopes。她训练经验丰富，遇到了平台期，每周练两到三次力量，另外练瑜伽和普拉提，左肩有旧伤。",
+      "how": "她把现有的三组超级组计划，连同目标、器械、时长、频率、经验水平、伤病和身体数据整理成清单交给 ChatGPT。再用 /ELI5 让它讲得更直白，要求输出成清单或表格，不合适的动作让它换。",
+      "result": "ChatGPT 给出每周两次全身训练、第三次可选的八周方案。渐进超负荷、记录训练、适度热量盈余这些原则她认同；她不认同固定重量一个月、只加次数的安排，还指出它建议每周加重，改出来的计划里却没有体现。",
+      "tryThis": "请不起教练的话，可以照她的清单写清目标、器械、时间、频率、经验、伤病和身体数据，再让 AI 追问你还缺哪些信息。",
+      "caveat": "有伤病或刚开始练的人，AI 给的加量节奏和营养目标最好请专业人士过一遍。她只给了体重，ChatGPT 就直接算出蛋白质目标，没有考虑生活方式和饮食习惯。",
+      "body": "私人教练 Sam Hopes 在 [Tom's Guide](https://www.tomsguide.com/wellness/workouts/i-asked-chatgpt-to-help-me-build-muscle-faster-heres-the-advice-i-like-and-dislike-as-a-personal-trainer-and-3-prompts-to-try) 记录了这次测试。她把正在练的计划原样贴给 ChatGPT，比如杠铃前蹲配负重引体向上、RDL 配哑铃借力推举，同时写明目标、器械、每次 60 分钟以内、每周 2 到 3 次、左肩较弱，请它帮自己在两个月内更快增肌。ChatGPT 给出每周两次全身训练的八周方案，还主动问她最想练哪些部位。\n\n她认可的部分：渐进超负荷，记录重量和次数，隔几周拍照而不只看体重秤，练之间留休息日，太累就安排轻松周。她不认可的部分：用 8kg 哑铃推举举例时，ChatGPT 让她一个月不加重量，每周多做一两次。她平时让客户每组练到只剩 2 到 3 次余力，练一两周就加 1 到 2.5kg。更麻烦的是，ChatGPT 嘴上说每周加重，改出来的计划里只加了次数，**建议和计划对不上**。营养部分，它只按 57kg 体重算出每天 90 到 125g 蛋白质（每公斤 1.6 到 2.2g）；她采访过的蛋白质专家 Stuart Phillips 给大多数人的参考是 1.6 到 1.8g。恢复方面，它也没提多走路、拉伸、瑜伽这类低强度活动。\n\n普通人可以借用她的提问方式：**先把信息写全，再要它讲直白、整理成清单，最后逐条核对它的建议有没有落实到计划里。** 发现前后矛盾就追问或者换掉，不要整份照搬。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "I asked ChatGPT to help me build muscle faster — here’s the advice I like (and dislike) as a personal trainer and 3 prompts to try",
+          "url": "https://www.tomsguide.com/wellness/workouts/i-asked-chatgpt-to-help-me-build-muscle-faster-heres-the-advice-i-like-and-dislike-as-a-personal-trainer-and-3-prompts-to-try"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-11-01",
+      "issueDate": "2026-12-11",
+      "issueNumber": 63
+    },
+    {
+      "candidateIds": [
+        "c5"
+      ],
+      "category": "life",
+      "kind": "本周动态",
+      "eventDate": "2026-12-10",
+      "headline": "同一个社交难题问三个 AI，立场一样，建议各有不同",
+      "oneLiner": "撰稿人 Amanda Caswell 平时会让 ChatGPT 帮她改棘手的短信。这次她拿同一个中立的问题问了 ChatGPT、Claude 和 Gemini，三家都站保姆一边，最有用的却是 Gemini 的「当时该怎么做」。",
+      "who": "Tom's Guide 撰稿人 Amanda Caswell。她常在社交场合怀疑自己的判断，用 ChatGPT 改过处理邻居家孩子问题的短信，也问过去不熟的人家里该带什么礼物。",
+      "how": "Nicky Hilton 讲前保姆点龙虾沙拉的事在网上发酵后，她把同一段提示词发给三个模型，不透露自己的立场，请它们说说谁错了、换作它们会怎么处理。",
+      "result": "三家都站在保姆一边，侧重点不同：ChatGPT 强调预算应该事先说清；Claude 一开始没搜到这件事，说它不是真的，被纠正后批评最尖锐；Gemini 建议保姆原则上没错，但点个鸡肉沙拉更稳妥。她觉得 Gemini 的回答最实用。",
+      "tryThis": "遇到拿不准的人际问题时，先别说自己的立场，把同一个问题发给两三个模型，重点看它们给出的具体做法，而不是谁对谁错。",
+      "caveat": "Claude 一开始搜不到这件新闻，还断言事情是假的，涉及近期事件时要先核实它掌握的事实。她也说过，不会把聊天机器人当作礼仪的最终权威。",
+      "body": "Amanda Caswell 在 [Tom's Guide](https://www.tomsguide.com/ai/i-asked-chatgpt-claude-and-gemini-to-weigh-in-on-the-viral-nicky-hilton-lobster-salad-drama-one-surprised-me) 记录了这次对比。她用的提示词很中立：知道这件事吗？谁错了？你会怎么处理？ChatGPT 说既然请客又有预算期待，就该把预算说出来，这一点让她想到自己改短信时也常默认对方懂规矩。Claude 第一次没搜到，补充关键信息后才承认事情是真的，随后说 Hilton「把礼物变成了对方不知情的考试」。Gemini 则说，原则上保姆没错，但策略上点鸡肉沙拉就不会在十年后成为播客里的段子。\n\n她的结论是，问 AI 要第二意见时，她更想知道**怎样不让尴尬的局面变得更糟**，而不是判定谁对。所以用法上，**隐去自己的立场、并排对比几家，挑最能落到行动上的那条建议**。涉及近期新闻时，先确认模型找到了正确的事实。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "I asked ChatGPT, Claude and Gemini about Nicky Hilton's viral lobster salad drama — only one saw her point",
+          "url": "https://www.tomsguide.com/ai/i-asked-chatgpt-claude-and-gemini-to-weigh-in-on-the-viral-nicky-hilton-lobster-salad-drama-one-surprised-me"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-11-03",
+      "issueDate": "2026-12-11",
+      "issueNumber": 63
+    },
+    {
+      "candidateIds": [
         "c43"
       ],
       "category": "life",
