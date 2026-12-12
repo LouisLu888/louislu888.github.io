@@ -1,5 +1,122 @@
 [
   {
+    "date": "2026-12-12",
+    "title": "一句话生成 24 张概念图，一夜删掉近 25 万行代码",
+    "summary": "新模型上线三小时，他一句话拿到 24 张概念图和一个游戏；一夜 70 个子代理，三个代码库删掉近 25 万行；记者拿家里噪音和意式口音测转写，20 分钟播客 5 分钟出稿；让 ChatGPT Dot 盯着快递邮件，提醒她给司机点赞；每周几百封邮件，他只回那封认真手写的；Box CEO：当初给 agent 加的护栏，正在一项项拆掉",
+    "link": "https://www.jiabinlu.com/ai-practice/d/2026-12-12/",
+    "items": [
+      {
+        "headline": "新模型上线三小时，他一句话拿到 24 张概念图和一个游戏",
+        "sources": [
+          {
+            "label": "Startup Ideas Podcast (Greg Isenberg)",
+            "title": "GPT-6.3 Astra: How I’d Make Money With It",
+            "url": "https://www.youtube.com/@GregIsenberg/search?query=GPT-6.3%20Astra%3A%20How%20I%E2%80%99d%20Make%20Money%20With%20It"
+          },
+          {
+            "label": "Follow Builders (X)",
+            "title": "Thibault Sottiaux: GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I",
+            "url": "https://x.com/thsottiaux/status/2131634402371518654"
+          },
+          {
+            "label": "Follow Builders (X)",
+            "title": "Peter Yang: Since everyone is saying how Astra 6.3 is AGI, I asked it to recreate 4 scenes f",
+            "url": "https://x.com/petergyang/status/2131582821026369825"
+          }
+        ]
+      },
+      {
+        "headline": "一夜 70 个子代理，三个代码库删掉近 25 万行",
+        "sources": [
+          {
+            "label": "How I AI (Claire Vo)",
+            "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+            "url": "https://podcasters.spotify.com/pod/show/pen-name/episodes/I-Hated-GPT-6-2--GPT-6-3-Astra-Changed-My-Mind-e3u20bk"
+          }
+        ]
+      },
+      {
+        "headline": "记者拿家里噪音和意式口音测转写，20 分钟播客 5 分钟出稿",
+        "sources": [
+          {
+            "label": "Tom's Guide · AI",
+            "title": "Google's new Gemini models can transcribe 8 hours of audio — I put them to the test",
+            "url": "https://www.tomsguide.com/ai/google-gemini/googles-new-gemini-models-can-transcribe-8-hours-of-audio-i-put-them-to-the-test"
+          }
+        ]
+      },
+      {
+        "headline": "让 ChatGPT Dot 盯着快递邮件，提醒她给司机点赞",
+        "sources": [
+          {
+            "label": "Tom's Guide · AI",
+            "title": "I gave my ChatGPT Dot a new job — helping my Amazon drivers earn $100 this Christmas",
+            "url": "https://www.tomsguide.com/ai/i-gave-my-chatgpt-dot-a-new-job-helping-my-amazon-drivers-earn-usd100-this-christmas"
+          }
+        ]
+      },
+      {
+        "headline": "每周几百封邮件，他只回那封认真手写的",
+        "sources": [
+          {
+            "label": "Interconnects",
+            "title": "Advice for new people in ML",
+            "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml"
+          }
+        ]
+      },
+      {
+        "headline": "Box CEO：当初给 agent 加的护栏，正在一项项拆掉",
+        "sources": [
+          {
+            "label": "Follow Builders (X)",
+            "title": "Aaron Levie: As each quarter goes by, you find yourself removing more and more things that yo",
+            "url": "https://x.com/levie/status/2131605029044044078"
+          },
+          {
+            "label": "Follow Builders (X)",
+            "title": "Nan Yu: At this point, the model is good enough where the most effective way to distribu",
+            "url": "https://x.com/thenanyu/status/2131499527731589212"
+          }
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "start": 0,
+        "title": "新模型上线三小时，他一句话拿到 24 张概念图和一个游戏"
+      },
+      {
+        "start": 163,
+        "title": "一夜 70 个子代理，三个代码库删掉近 25 万行"
+      },
+      {
+        "start": 250,
+        "title": "记者拿家里噪音和意式口音测转写，20 分钟播客 5 分钟出稿"
+      },
+      {
+        "start": 332,
+        "title": "让 ChatGPT Dot 盯着快递邮件，提醒她给司机点赞"
+      },
+      {
+        "start": 407,
+        "title": "每周几百封邮件，他只回那封认真手写的"
+      },
+      {
+        "start": 483,
+        "title": "Box CEO：当初给 agent 加的护栏，正在一项项拆掉"
+      },
+      {
+        "start": 549,
+        "title": "今天可以做的一件事"
+      }
+    ],
+    "duration": 598,
+    "audioUrl": "https://audio.jiabinlu.com/ai-practice-2026-12-12.mp3",
+    "audioBytes": 3587132,
+    "publishedAt": "2026-12-12T11:31:14.774Z"
+  },
+  {
     "date": "2026-12-11",
     "title": "健身教练给 ChatGPT 的增肌计划挑错，试车编辑边开车边口述笔记",
     "summary": "健身教练让 ChatGPT 排增肌计划：哪些对，哪些自相矛盾；试车编辑戴着 Meta 眼镜，边开车边往同一份笔记里加评价；同一个社交难题问三个 AI，立场一样，建议各有不同",
