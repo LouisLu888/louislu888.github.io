@@ -14,7 +14,7 @@ export const zh = {
     hero: {
       name: '卢佳斌 Jiabin Lu',
       location: '旧金山湾区 · San Francisco Bay Area',
-      description: 'GTM Eng Lead @ Amplitude，之前做 OLAP database 与 Engineer manager。',
+      description: '硅谷十年资深工程师和高级经理，SaaS 公司商业增长工程负责人\n探索 AI 时代进化论，从大厂螺丝钉到超级个体，到自己的生意\n写职场发展，AI 思考和赚钱',
       bulletFdeBefore: '正在做 ',
       bulletFdeAfter: ' —— FDE（Forward Deployed Engineer）的学习与最佳实践。',
       bullet1Before: '目前在做 ',

@@ -43,9 +43,11 @@ const Home: React.FC = () => {
         <header className="space-y-4">
           <h1 className="text-3xl font-bold tracking-tight">{t('home.hero.name')}</h1>
           <p className="text-slate-500">{t('home.hero.location')}</p>
-          <p className="text-lg text-slate-700 leading-relaxed">
-            {t('home.hero.description')}
-          </p>
+          <div className="space-y-2 text-lg text-slate-700 leading-relaxed">
+            {t('home.hero.description').split('\n').map((line) => (
+              <p key={line}>{line}</p>
+            ))}
+          </div>
           <ul className="list-disc list-outside pl-5 space-y-1.5 text-lg text-slate-700 leading-relaxed">
             <li>
               {t('home.hero.bulletFdeBefore')}

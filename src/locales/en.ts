@@ -14,7 +14,7 @@ export const en = {
     hero: {
       name: 'Jiabin Lu 卢佳斌',
       location: 'San Francisco Bay Area · 旧金山湾区',
-      description: 'GTM Eng Lead at Amplitude — previously OLAP databases and Engineering Manager.',
+      description: 'Ten years in Silicon Valley as a senior engineer and senior manager; now leading growth engineering at a SaaS company.\nExploring how careers evolve in the AI era: from cog in a big company, to one-person business, to a business of your own.\nWriting about career growth, AI, and making money.',
       bulletFdeBefore: 'Actively working on ',
       bulletFdeAfter: ' — FDE (Forward Deployed Engineer) learning and best practices.',
       bullet1Before: 'Building ',
