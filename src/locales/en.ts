@@ -19,7 +19,6 @@ export const en = {
       bulletFdeAfter: ' — FDE (Forward Deployed Engineer) learning and best practices.',
       bullet1Before: 'Building ',
       bullet1After: ' — tracking how AI is actually landing across GTM roles.',
-      bullet2: 'Writing about the path from Eng to Value Creator to Value Owner.',
       bullet3After: ' — a content creation OS.',
       bullet4After: ' — a space for exploring ideas with curiosity.',
     },

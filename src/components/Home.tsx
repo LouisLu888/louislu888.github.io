@@ -73,7 +73,6 @@ const Home: React.FC = () => {
               </a>
               {t('home.hero.bullet1After')}
             </li>
-            <li>{t('home.hero.bullet2')}</li>
             <li>
               <a
                 href="http://contentseed.jiabinlu.com/"
