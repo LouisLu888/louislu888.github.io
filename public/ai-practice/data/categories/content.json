@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c60"
+      ],
+      "category": "content",
+      "kind": "本周演示",
+      "eventDate": "2026-12-12",
+      "headline": "记者拿家里噪音和意式口音测转写，20 分钟播客 5 分钟出稿",
+      "oneLiner": "科技记者 Amanda Caswell 测试 Gemini Transcribe 1，噪音、多人插话、技术术语都试了。她说 20 分钟的播客 5 分钟内就拿到了完整逐字稿。",
+      "who": "Tom's Guide 的 AI 记者 Amanda Caswell，平时经常采访工程师，需要核对引语和技术术语。",
+      "how": "在 Google AI Studio 上传录音，提示词要求逐字转写，保留口头语和没说完的句子，区分说话人，听不清的标为 inaudible，并且「不要猜，不要改写」。",
+      "result": "在电视、音乐和孩子吵闹的环境里录了两分钟，她说转写全部正确。四人对话中只有一句话被安错了说话人。Kubernetes、RAG 和带小数的价格数字都转对了。",
+      "tryThis": "把她的提示词原样用在下一次采访或会议录音上，重点抽查人名、数字和多人同时说话的片段。",
+      "caveat": "背景噪音加上浓重口音时，准确率会下降。说话人区分最多支持 8 人，而且只适用于 15 分钟以内的录音。她本人也建议重要引语要回去核对原录音。",
+      "body": "Amanda Caswell 在[她的测试文章](https://www.tomsguide.com/ai/google-gemini/googles-new-gemini-models-can-transcribe-8-hours-of-audio-i-put-them-to-the-test)里一共试了五个场景。Google 称新模型单次最多能处理 8 小时音频，支持 93 种语言，并提供逐词时间戳。在她的测试里，两个十来岁男孩抢着说话时，有一句「It starts at five」被安到了另一个孩子头上，这是唯一的错误。朋友的意大利父母说英语时，安静环境下转写准确，加上背景噪音后错误增多。\n\n对做内容的人来说，最有用的是那条提示词。**明确要求「不猜、不改写、听不清就标出来」**，让核对引语时只需要盯住标记的位置，不用再把整段录音重听一遍。她以前从播客里摘引语，要反复暂停、回放、抄写。现在先拿到全文，再回原录音核对需要引用的那几句。\n\nAI Studio 适合在电脑上上传录音，在外面可以用手机上的实时转写。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "Google's new Gemini models can transcribe 8 hours of audio — I put them to the test",
+          "url": "https://www.tomsguide.com/ai/google-gemini/googles-new-gemini-models-can-transcribe-8-hours-of-audio-i-put-them-to-the-test"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-12-03",
+      "issueDate": "2026-12-12",
+      "issueNumber": 64
+    },
+    {
+      "candidateIds": [
         "c6"
       ],
       "category": "content",

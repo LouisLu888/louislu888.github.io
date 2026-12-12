@@ -1,0 +1,349 @@
+{
+  "date": "2026-12-12",
+  "title": "一句话生成 24 张概念图，一夜删掉近 25 万行代码",
+  "items": [
+    {
+      "candidateIds": [
+        "c57",
+        "c14",
+        "c21"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-12",
+      "headline": "新模型上线三小时，他一句话拿到 24 张概念图和一个游戏",
+      "oneLiner": "GPT-6.3 Astra 发布约三小时后，Alex Finn 只说了一句「做个撤离射击游戏」，模型先自己生成 24 张概念图，再照着图写出游戏。他说跑了 100 个任务，只用掉约 2% 的额度。",
+      "who": "开发者 Alex Finn 和主持人 Greg Isenberg，在 Startup Ideas Podcast 上演示 GPT-6.3 Astra 发布当天的试用结果。",
+      "how": "少下命令，多向模型提问。在「帮我做个生意」这类提示词里加上自己的技能和兴趣。改版网站时，把现有页面、欣赏的设计师和自己喜欢的风格都交给模型，并让它同时担任创意总监和产品负责人。",
+      "result": "Greg 说，模型给出的产品建议里约 60% 是他喜欢、之前又没想到的。Alex 说新的 Persistent 模式可以连续工作约 12 小时，直到把任务做完。",
+      "tryThis": "拿手上一个项目，贴上现状和你认可的参考，问模型：「如果你第一次看到它，会怎么改？12 个月的路线图是什么？」然后从回答里挑出有用的部分。",
+      "caveat": "不给背景生成的点子谁都能做，遇到懂行的对手就没有优势。Peter Yang 用同一个模型还原 GTA 6 预告片里的 4 个场景，改了 5 轮后，他的评价是「还行，但我期待更高」。",
+      "body": "在[这期节目](https://www.youtube.com/@GregIsenberg/search?query=GPT-6.3%20Astra%3A%20How%20I%E2%80%99d%20Make%20Money%20With%20It)里，Alex Finn 让 Astra 做一个撤离射击游戏。模型没有直接写代码，而是先生成了 24 张概念图和贴图，还录了演示视频，然后照着这些素材把游戏做出来。他又让模型「做一个千万美元的生意」，模型给出一个柠檬汽水品牌，配了 108 版广告和一个网站。\n\n更值得学的是 Greg 改版 ideabrowser 的做法：**交出现有页面，列出几位欣赏的设计师并说明喜欢他们哪一点，再给模型分配创意总监和产品负责人两个角色。** Alex 的建议是像向 Michael Jordan 请教那样去问模型，比如「怎样让新用户的引导流程十年后还留得住人」，而不是直接命令它「做一个引导流程」。OpenAI Codex 团队的 Thibault Sottiaux 也[分享过一个技巧](https://x.com/thsottiaux/status/2131634402371518654)：直接告诉模型「两分钟内要」或者「可以花 20 分钟，我要精细一点」。\n\n效果并不总是这么好。Peter Yang [还原 GTA 6 预告片场景](https://x.com/petergyang/status/2131582821026369825)，觉得结果一般。两位主持人自己也承认，真正的优势来自背景知识：你懂的那个行业，外人用同一个模型也很难赢你。",
+      "sources": [
+        {
+          "label": "Startup Ideas Podcast (Greg Isenberg)",
+          "title": "GPT-6.3 Astra: How I’d Make Money With It",
+          "url": "https://www.youtube.com/@GregIsenberg/search?query=GPT-6.3%20Astra%3A%20How%20I%E2%80%99d%20Make%20Money%20With%20It"
+        },
+        {
+          "label": "Follow Builders (X)",
+          "title": "Thibault Sottiaux: GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I",
+          "url": "https://x.com/thsottiaux/status/2131634402371518654"
+        },
+        {
+          "label": "Follow Builders (X)",
+          "title": "Peter Yang: Since everyone is saying how Astra 6.3 is AGI, I asked it to recreate 4 scenes f",
+          "url": "https://x.com/petergyang/status/2131582821026369825"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-12-01"
+    },
+    {
+      "candidateIds": [
+        "c4"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-11",
+      "headline": "一夜 70 个子代理，三个代码库删掉近 25 万行",
+      "oneLiner": "Claire Vo 拿到 Codex Persistent 模式的早期权限。72 小时里，她用 70 个子代理连跑 12 小时清理代码，三个代码库一共删掉近 25 万行，最后提交了 9 个 PR。",
+      "who": "ChatPRD 创始人 Claire Vo，在 How I AI 单人节目里复盘用 GPT-6.3 Astra 的 72 小时。",
+      "how": "在 Codex 的 Persistent 模式下让子代理夜间批量清理代码，再做一轮对抗式审查。运行过程中开侧边对话提问，避免主任务的上下文被压缩。另外把 Persistent 模式和 computer use 搭配起来做前端 QA。",
+      "result": "她说三个代码库共删掉近 25 万行代码，产出 9 个 PR。同一时期，模型还帮她做完了结账、谈下一笔供应商折扣、做了股票研究和前端改版。",
+      "tryThis": "先挑一个边界清楚的清理任务，比如删掉没用的代码，交给长时间运行的 agent，并安排一轮对抗式审查，之后再考虑交给它更开放的任务。",
+      "caveat": "她的结论是 Astra「是好工程师，但是糟糕的 PM」，容易陷入隧道视野。做创意内容时，它也有反复出现章鱼、灯塔这类套路化元素的毛病。",
+      "body": "Claire Vo 在[这期节目](https://podcasters.spotify.com/pod/show/pen-name/episodes/I-Hated-GPT-6-2--GPT-6-3-Astra-Changed-My-Mind-e3u20bk)里说，她原本很不喜欢 GPT-6.2，是 Persistent 模式改变了她的看法。最大的一次任务是让 70 个子代理通宵清理一个 monorepo，连续跑了 12 小时，之后经过对抗式审查，拆成 9 个 PR 提交。三个代码库加起来，她删掉了近 25 万行代码。\n\n她总结的分工规则对工程团队有参考价值：**目标明确、可以验收的执行工作交给 Persistent 模式，判断该不该做、优先做什么仍由人负责。** 她在节目里专门讲了什么时候该用这个模式，以及怎样开侧边对话问问题、又不打断主任务。从 31:20 开始是她对「先试什么」的结论。\n\n这套做法的前提是已有一套可以验收的代码库和审查流程。如果模型跑偏，12 小时的运行意味着要审查的改动量也很大。",
+      "sources": [
+        {
+          "label": "How I AI (Claire Vo)",
+          "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+          "url": "https://podcasters.spotify.com/pod/show/pen-name/episodes/I-Hated-GPT-6-2--GPT-6-3-Astra-Changed-My-Mind-e3u20bk"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-12-02"
+    },
+    {
+      "candidateIds": [
+        "c60"
+      ],
+      "category": "content",
+      "kind": "本周演示",
+      "eventDate": "2026-12-12",
+      "headline": "记者拿家里噪音和意式口音测转写，20 分钟播客 5 分钟出稿",
+      "oneLiner": "科技记者 Amanda Caswell 测试 Gemini Transcribe 1，噪音、多人插话、技术术语都试了。她说 20 分钟的播客 5 分钟内就拿到了完整逐字稿。",
+      "who": "Tom's Guide 的 AI 记者 Amanda Caswell，平时经常采访工程师，需要核对引语和技术术语。",
+      "how": "在 Google AI Studio 上传录音，提示词要求逐字转写，保留口头语和没说完的句子，区分说话人，听不清的标为 inaudible，并且「不要猜，不要改写」。",
+      "result": "在电视、音乐和孩子吵闹的环境里录了两分钟，她说转写全部正确。四人对话中只有一句话被安错了说话人。Kubernetes、RAG 和带小数的价格数字都转对了。",
+      "tryThis": "把她的提示词原样用在下一次采访或会议录音上，重点抽查人名、数字和多人同时说话的片段。",
+      "caveat": "背景噪音加上浓重口音时，准确率会下降。说话人区分最多支持 8 人，而且只适用于 15 分钟以内的录音。她本人也建议重要引语要回去核对原录音。",
+      "body": "Amanda Caswell 在[她的测试文章](https://www.tomsguide.com/ai/google-gemini/googles-new-gemini-models-can-transcribe-8-hours-of-audio-i-put-them-to-the-test)里一共试了五个场景。Google 称新模型单次最多能处理 8 小时音频，支持 93 种语言，并提供逐词时间戳。在她的测试里，两个十来岁男孩抢着说话时，有一句「It starts at five」被安到了另一个孩子头上，这是唯一的错误。朋友的意大利父母说英语时，安静环境下转写准确，加上背景噪音后错误增多。\n\n对做内容的人来说，最有用的是那条提示词。**明确要求「不猜、不改写、听不清就标出来」**，让核对引语时只需要盯住标记的位置，不用再把整段录音重听一遍。她以前从播客里摘引语，要反复暂停、回放、抄写。现在先拿到全文，再回原录音核对需要引用的那几句。\n\nAI Studio 适合在电脑上上传录音，在外面可以用手机上的实时转写。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "Google's new Gemini models can transcribe 8 hours of audio — I put them to the test",
+          "url": "https://www.tomsguide.com/ai/google-gemini/googles-new-gemini-models-can-transcribe-8-hours-of-audio-i-put-them-to-the-test"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-12-03"
+    },
+    {
+      "candidateIds": [
+        "c61"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2026-12-08",
+      "headline": "让 ChatGPT Dot 盯着快递邮件，提醒她给司机点赞",
+      "oneLiner": "三个孩子的妈妈 Amanda Caswell 授权 ChatGPT Dot 读她的邮箱：每有一封 Amazon 送达通知，就提醒她去给司机点赞，帮司机争取平台每天发放的 100 美元奖励。",
+      "who": "Amanda Caswell 12 月几乎每天都会收到 Amazon 包裹，常常忘了在 App 里感谢送货司机。",
+      "how": "把收 Amazon 通知的邮箱接入 Dot，给它一个持续到 12 月 31 日的任务：发现送达邮件就发提醒和链接，记录哪些已经提醒过，不许花钱、不许下单，也不许替她提交感谢。",
+      "result": "Amazon 在 12 月 31 日前每天给被感谢最多的 1,250 名美国司机各发 100 美元。她自己一分钱不用花，只需要在收到提醒后点一下。",
+      "tryThis": "如果你订了 ChatGPT Plus，可以照搬她的提示词结构：任务的截止日期、防止重复提醒、禁止花钱、最后一步由本人操作。这四条换到其他提醒类任务上也适用。",
+      "caveat": "Dot 需要读取整个邮箱。Amazon 的活动规则没有说明能否由 AI 代为提交，所以她坚持最后一步手动完成。",
+      "body": "Amanda Caswell 在[文章](https://www.tomsguide.com/ai/i-gave-my-chatgpt-dot-a-new-job-helping-my-amazon-drivers-earn-usd100-this-christmas)里介绍，Dot 和普通对话不一样，它可以长期承担一件重复的事，监控已连接的邮箱，需要时主动找你。参与 Amazon 这次活动只要在搜索栏输入「thank my driver」，感谢就会给到最近一次为你送货的司机。\n\n她的提示词里有一套适合普通人照搬的风险控制：**写明任务什么时候结束，记录已处理的事项，明确禁止花钱，关键动作必须由本人确认。** Dot 的定时活动可以在 ChatGPT 里查看，接入的账户也能在设置里管理。\n\n这件事本身很小，但同样的结构可以用在账单到期、包裹退货期限这类容易忘的提醒上。前提是你愿意让 AI 读取相应的邮箱。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "I gave my ChatGPT Dot a new job — helping my Amazon drivers earn $100 this Christmas",
+          "url": "https://www.tomsguide.com/ai/i-gave-my-chatgpt-dot-a-new-job-helping-my-amazon-drivers-earn-usd100-this-christmas"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-12-04"
+    },
+    {
+      "candidateIds": [
+        "c6"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-11",
+      "headline": "每周几百封邮件，他只回那封认真手写的",
+      "oneLiner": "Nathan Lambert 说，他每周收到几百封邮件，认真手写的大约只有一封，这种邮件他一定会回。被 Pangram 标记为 AI 写的，他直接丢掉。",
+      "who": "研究者、Interconnects 作者 Nathan Lambert，为 NeurIPS 2026 的 New in ML 研讨会准备了这次演讲，并整理成文章。",
+      "how": "他认为工作产出正在变得廉价，理解问题、把成果讲清楚和传播出去变得更重要。冷邮件远没有过时，但要给对方一个回复的理由，最好附上一个想法。",
+      "result": "依据是他自己的收件箱，以及一名博士生发博客介绍研究、在 X 上获得 1000 万次浏览的案例。他还说，写过两篇以上有洞见的博客、或者给开源项目做过实际贡献的求职者非常少。",
+      "tryThis": "下一封陌生邮件自己写，在信里附上一个对收件人有用的具体想法。同时公开做一件小作品，并做好坚持 6 到 12 个月的准备。",
+      "caveat": "他提醒，自己的打法建立在写得快、懂 Twitter 算法、占据的生态位又很少见的基础上，不建议照抄，每个人都得自己摸索。",
+      "body": "Nathan Lambert 在[这篇文章](https://www.interconnects.ai/p/advice-for-new-people-in-ml)里讲的是新人怎样在机器学习领域被看见，对想做副业或转岗的人同样适用。他观察到，AI 让陌生邮件泛滥，有的把关人干脆交给 AI 筛选，他自己则用 Pangram 把 AI 写的邮件全部过滤掉。正因为如此，**认真手写的邮件反而更显眼**。\n\n他给出的路径是：先在一个窄领域深度学习几个月，然后公开做东西，比如博客、代码仓库、开源贡献，再持续传播。他判断 AI 会让人更依赖人际网络，更多机会会来自社群里的引荐，而不是网上投简历。\n\n他把自己的感受和事实分得很开：取得成功的人往往说不清自己到底是怎么成功的，所以他给的建议也不完美，对少数人甚至可能有害。",
+      "sources": [
+        {
+          "label": "Interconnects",
+          "title": "Advice for new people in ML",
+          "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-12-05"
+    },
+    {
+      "candidateIds": [
+        "c17",
+        "c40"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-12",
+      "headline": "Box CEO：当初给 agent 加的护栏，正在一项项拆掉",
+      "oneLiner": "Aaron Levie 说，每过一个季度，团队都会拆掉更多当初为了让 agent 勉强能用而写的规则，转而给它开放更多工具和权限。",
+      "who": "Box CEO Aaron Levie，以及 OpenAI Codex 团队的 Nan Yu（此前在 Linear），两人 12 月 11 日到 12 日在 X 上发帖。",
+      "how": "Levie 认为，过去那些细致的流程和规则，现在反而妨碍 agent 发挥。Nan Yu 认为，分发个人用软件最好的方式，是把一份完整的规格说明发给对方，让对方自己的 Codex 在本机做出来。",
+      "result": "Levie 的依据是 Box 自己做 agent 产品的经验：现在的工作重心变成了沙箱、工具接入和用 eval 逐步改进任务表现。",
+      "tryThis": "回头看看你给 AI 写的长篇提示词和流程，删掉一些步骤限制，只保留目标、数据权限和验收标准，对比一下效果。",
+      "caveat": "Levie 自己也说「还没到那一步」。权限放得越宽，安全、数据访问和算力方面的工作就越多。",
+      "body": "Aaron Levie [在帖子里写道](https://x.com/levie/status/2131605029044044078)，以前连最基础的任务，都得把模型「层层包好」，规定精确的流程。现在模型更能守住方向，也常常能想出比人写的更好的做法。所以 agent 产品经理的工作，从限制 AI 只做某件事，变成了安全地让它做更大的事。他推测，最终可能几乎全部交给模型，人只负责定义领域、设计体验，以及管好安全和权限。\n\nNan Yu [的看法](https://x.com/thenanyu/status/2131499527731589212)更进一步：一个人自用的小软件，不需要发安装包，发一份规格说明就行，用户让自己的 Codex 搭出来，再按需要改几次。对做小工具的人来说，**能交付的东西可能会从成品变成一份写得好的需求文档。**",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Aaron Levie: As each quarter goes by, you find yourself removing more and more things that yo",
+          "url": "https://x.com/levie/status/2131605029044044078"
+        },
+        {
+          "label": "Follow Builders (X)",
+          "title": "Nan Yu: At this point, the model is good enough where the most effective way to distribu",
+          "url": "https://x.com/thenanyu/status/2131499527731589212"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-12-06"
+    }
+  ],
+  "action": "今天挑一个手头的项目，可以是一份文档、一个页面或一段代码，交给你常用的模型。附上现状、两三个你欣赏的参考，以及你喜欢它们的哪一点，然后问它：「如果你第一次看到它，会改哪三处？」再加一句时间要求，例如「可以慢慢来，我要精细一点」。把它的建议逐条标成「采纳」「不采纳」「没想到」，算算有用的占几成。这个比例能帮你判断，这类工作以后值不值得先交给 AI 起头。",
+  "readingMinutes": 10,
+  "meta": {
+    "generatedAt": "2026-12-12T09:36:55.753Z",
+    "engine": "cli",
+    "candidateCount": 62,
+    "candidatesBySource": {
+      "Simon Willison": 3,
+      "How I AI (Claire Vo)": 1,
+      "Lenny's Newsletter & Podcast": 1,
+      "Interconnects": 1,
+      "Matt Wolfe": 2,
+      "Theoretically Media": 1,
+      "Starter Story (YouTube)": 1,
+      "Every (YouTube)": 3,
+      "Follow Builders (X)": 38,
+      "Latent Space": 2,
+      "The AI Daily Brief": 1,
+      "Y Combinator / Lightcone (YouTube)": 1,
+      "Riley Brown": 1,
+      "Startup Ideas Podcast (Greg Isenberg)": 1,
+      "Adam Lyttle": 1,
+      "少数派": 1,
+      "Tom's Guide · AI": 3
+    },
+    "shortlist": [
+      {
+        "id": "c57",
+        "reason": "有逐字稿。Alex Finn 在 GPT-6.3 Astra 发布约 3 小时后上节目，现场演示：让它根据自己生成的 24 张概念图做出一款游戏，又按「做个千万美元生意」的要求做出一个柠檬汽水品牌。还讲了怎么用提问的方式写提示词、用 persistent mode 让它一直做到完工，以及往排斥 AI 的行业里找机会。谁、怎么用、结果三部分都有。",
+        "source": "Startup Ideas Podcast (Greg Isenberg)",
+        "title": "GPT-6.3 Astra: How I’d Make Money With It"
+      },
+      {
+        "id": "c4",
+        "reason": "Claire Vo 本人亲历（只有简介，但结果写得很具体）：72 小时里用 Codex 的 Persistent Mode 跑了 70 个子代理通宵清理代码库，三个仓库共删掉近 25 万行代码，还做了前端自动化测试和记账，也讲了哪些场景她仍会换别的模型。保留这一版，去掉 Lenny 那条重复的 c5。",
+        "source": "How I AI (Claire Vo)",
+        "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind."
+      },
+      {
+        "id": "c10",
+        "reason": "带数字的商业闭环：Jonny 以前从没写过代码，只靠每月 200 美元的 Claude Code 订阅独自重做了焦虑类应用 State Shift，现在月入约 1.5 万美元。谁、怎么用、结果都清楚，适合想做副业的读者。（只有简介）",
+        "source": "Starter Story (YouTube)",
+        "title": "Bro pays $200/month for claude and makes $15k/month from his app 🤯"
+      },
+      {
+        "id": "c61",
+        "reason": "AI 生活类：作者用 ChatGPT 的 Dots 个人助手代她在亚马逊 App 里感谢快递员，帮快递员在圣诞季拿到额外的 100 美元，有具体步骤和结果，普通人可以照着做。",
+        "source": "Tom's Guide · AI",
+        "title": "I gave my ChatGPT Dot a new job — helping my Amazon drivers earn $100 this Christmas"
+      },
+      {
+        "id": "c60",
+        "reason": "一线记者用新的 Gemini Transcribe 处理自己的采访录音：嘈杂环境、多人对话、最长 8 小时音频都试了，看它能不能少改人名和引语。是真实工作流里的提效实测，不是单纯的参数介绍。",
+        "source": "Tom's Guide · AI",
+        "title": "Google's new Gemini models can transcribe 8 hours of audio — I put them to the test"
+      },
+      {
+        "id": "c1",
+        "reason": "Simon Willison 亲自开发：给 Datasette 的 GraphQL 插件接入 Datasette Agent，让 AI 帮忙组装和测试查询，视频里录下了模型如何绕开他自己设计的数据结构问题。是开发者可以照着试的做法。",
+        "source": "Simon Willison",
+        "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)"
+      },
+      {
+        "id": "c21",
+        "reason": "Peter Yang 的实测：让 Astra 对照 GTA 6 预告片，用 threeJS 和 Blender 复刻 4 个场景，设成最高档、给了 5 次修改机会，结论是效果「还行但不如预期」。是有具体设置和结果的真实反馈，能平衡发布当天的一片吹捧。",
+        "source": "Follow Builders (X)",
+        "title": "Peter Yang: Since everyone is saying how Astra 6.3 is AGI, I asked it to recreate 4 scenes f"
+      },
+      {
+        "id": "c14",
+        "reason": "OpenAI Codex 负责人给出的可直接试的提示技巧：在提示里给 Astra 加时间约束（「2 分钟内要」或「可以花 20 分钟做精细点」），能控制它在速度和质量之间怎么取舍。",
+        "source": "Follow Builders (X)",
+        "title": "Thibault Sottiaux: GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I"
+      },
+      {
+        "id": "c17",
+        "reason": "认知类：Box CEO Aaron Levie 的一线判断。模型变强以后，以前用来约束 agent 的流程和规则反而碍事；做 agent 产品的重点转成搭好让它能安全调用的外部系统。对做 AI 产品的人有参考价值。",
+        "source": "Follow Builders (X)",
+        "title": "Aaron Levie: As each quarter goes by, you find yourself removing more and more things that yo"
+      },
+      {
+        "id": "c40",
+        "reason": "认知类：Codex 团队成员 Nan Yu 提出，分发个人用软件最有效的方式，是把完整的需求说明发给对方，让对方的 Codex 在本机直接生成，再按需改几轮。这对独立开发者怎么交付产品是新思路。",
+        "source": "Follow Builders (X)",
+        "title": "Nan Yu: At this point, the model is good enough where the most effective way to distribu"
+      },
+      {
+        "id": "c6",
+        "reason": "认知类：研究者 Nathan Lambert 为 NeurIPS 新人工作坊写的「公开构建」方法，讲刚入行的人怎样靠公开分享被看见、建立影响力，还汇总了多位导师的建议。有依据，也有可执行的步骤。",
+        "source": "Interconnects",
+        "title": "Advice for new people in ML"
+      },
+      {
+        "id": "c59",
+        "reason": "中文作者每月花几千元订阅全球 12 家 AI，做了年终实测和避坑总结，有一定参考价值，可作国内视角补充。但文中声明含推广和返利信息，编辑使用时要注意甄别。",
+        "source": "少数派",
+        "title": "2026 全球主流 AI 大模型实测盘点"
+      }
+    ],
+    "droppedForLength": [],
+    "screen": {
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 24497,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 2814,
+        "output_tokens_details": {
+          "thinking_tokens": 896
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 24497,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 2814,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 24497,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 24497
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "costUsd": 0.25226400000000004
+    },
+    "model": "claude-opus-5-5",
+    "usage": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 36154,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 8935,
+      "output_tokens_details": {
+        "thinking_tokens": 3014
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 36154,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 8935,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 36154,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 36154
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "costUsd": 0.46794
+  }
+}

@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-11T09:16:15.854Z",
+  "updatedAt": "2026-12-12T09:36:58.578Z",
   "categories": [
     {
       "id": "perspective",
       "name": "AI 认知",
       "en": "Perspectives on AI",
       "desc": "方法论与世界观：一线的人怎么看 AI 的能力边界和走向，人该怎么和 AI 一起工作",
-      "count": 64
+      "count": 66
     },
     {
       "id": "consulting",
@@ -20,7 +20,7 @@
       "name": "内容创作",
       "en": "AI content creation",
       "desc": "用 AI 辅助研究与制作，积累受众，获得广告、赞助和相关收入",
-      "count": 24
+      "count": 25
     },
     {
       "id": "saas",
@@ -41,17 +41,58 @@
       "name": "工作提效",
       "en": "AI at work",
       "desc": "真实工作场景里的步骤、输入与产物、人工检查和失败",
-      "count": 80
+      "count": 82
     },
     {
       "id": "life",
       "name": "AI 生活",
       "en": "AI in daily life",
       "desc": "个人和家庭用 AI 办生活里的事：个人助手、清理忘了取消的订阅、打客服电话追回退款、账单、看病、出行",
-      "count": 39
+      "count": 40
     }
   ],
   "days": [
+    {
+      "date": "2026-12-12",
+      "number": 64,
+      "title": "一句话生成 24 张概念图，一夜删掉近 25 万行代码",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 10,
+      "itemCount": 6,
+      "categoryCounts": {
+        "productivity": 2,
+        "content": 1,
+        "life": 1,
+        "perspective": 2
+      },
+      "headlines": [
+        {
+          "category": "productivity",
+          "headline": "新模型上线三小时，他一句话拿到 24 张概念图和一个游戏"
+        },
+        {
+          "category": "productivity",
+          "headline": "一夜 70 个子代理，三个代码库删掉近 25 万行"
+        },
+        {
+          "category": "content",
+          "headline": "记者拿家里噪音和意式口音测转写，20 分钟播客 5 分钟出稿"
+        },
+        {
+          "category": "life",
+          "headline": "让 ChatGPT Dot 盯着快递邮件，提醒她给司机点赞"
+        },
+        {
+          "category": "perspective",
+          "headline": "每周几百封邮件，他只回那封认真手写的"
+        },
+        {
+          "category": "perspective",
+          "headline": "Box CEO：当初给 agent 加的护栏，正在一项项拆掉"
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "number": 63,

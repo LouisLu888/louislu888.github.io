@@ -8,6 +8,66 @@
   "items": [
     {
       "candidateIds": [
+        "c6"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-11",
+      "headline": "每周几百封邮件，他只回那封认真手写的",
+      "oneLiner": "Nathan Lambert 说，他每周收到几百封邮件，认真手写的大约只有一封，这种邮件他一定会回。被 Pangram 标记为 AI 写的，他直接丢掉。",
+      "who": "研究者、Interconnects 作者 Nathan Lambert，为 NeurIPS 2026 的 New in ML 研讨会准备了这次演讲，并整理成文章。",
+      "how": "他认为工作产出正在变得廉价，理解问题、把成果讲清楚和传播出去变得更重要。冷邮件远没有过时，但要给对方一个回复的理由，最好附上一个想法。",
+      "result": "依据是他自己的收件箱，以及一名博士生发博客介绍研究、在 X 上获得 1000 万次浏览的案例。他还说，写过两篇以上有洞见的博客、或者给开源项目做过实际贡献的求职者非常少。",
+      "tryThis": "下一封陌生邮件自己写，在信里附上一个对收件人有用的具体想法。同时公开做一件小作品，并做好坚持 6 到 12 个月的准备。",
+      "caveat": "他提醒，自己的打法建立在写得快、懂 Twitter 算法、占据的生态位又很少见的基础上，不建议照抄，每个人都得自己摸索。",
+      "body": "Nathan Lambert 在[这篇文章](https://www.interconnects.ai/p/advice-for-new-people-in-ml)里讲的是新人怎样在机器学习领域被看见，对想做副业或转岗的人同样适用。他观察到，AI 让陌生邮件泛滥，有的把关人干脆交给 AI 筛选，他自己则用 Pangram 把 AI 写的邮件全部过滤掉。正因为如此，**认真手写的邮件反而更显眼**。\n\n他给出的路径是：先在一个窄领域深度学习几个月，然后公开做东西，比如博客、代码仓库、开源贡献，再持续传播。他判断 AI 会让人更依赖人际网络，更多机会会来自社群里的引荐，而不是网上投简历。\n\n他把自己的感受和事实分得很开：取得成功的人往往说不清自己到底是怎么成功的，所以他给的建议也不完美，对少数人甚至可能有害。",
+      "sources": [
+        {
+          "label": "Interconnects",
+          "title": "Advice for new people in ML",
+          "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-12-05",
+      "issueDate": "2026-12-12",
+      "issueNumber": 64
+    },
+    {
+      "candidateIds": [
+        "c17",
+        "c40"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-12",
+      "headline": "Box CEO：当初给 agent 加的护栏，正在一项项拆掉",
+      "oneLiner": "Aaron Levie 说，每过一个季度，团队都会拆掉更多当初为了让 agent 勉强能用而写的规则，转而给它开放更多工具和权限。",
+      "who": "Box CEO Aaron Levie，以及 OpenAI Codex 团队的 Nan Yu（此前在 Linear），两人 12 月 11 日到 12 日在 X 上发帖。",
+      "how": "Levie 认为，过去那些细致的流程和规则，现在反而妨碍 agent 发挥。Nan Yu 认为，分发个人用软件最好的方式，是把一份完整的规格说明发给对方，让对方自己的 Codex 在本机做出来。",
+      "result": "Levie 的依据是 Box 自己做 agent 产品的经验：现在的工作重心变成了沙箱、工具接入和用 eval 逐步改进任务表现。",
+      "tryThis": "回头看看你给 AI 写的长篇提示词和流程，删掉一些步骤限制，只保留目标、数据权限和验收标准，对比一下效果。",
+      "caveat": "Levie 自己也说「还没到那一步」。权限放得越宽，安全、数据访问和算力方面的工作就越多。",
+      "body": "Aaron Levie [在帖子里写道](https://x.com/levie/status/2131605029044044078)，以前连最基础的任务，都得把模型「层层包好」，规定精确的流程。现在模型更能守住方向，也常常能想出比人写的更好的做法。所以 agent 产品经理的工作，从限制 AI 只做某件事，变成了安全地让它做更大的事。他推测，最终可能几乎全部交给模型，人只负责定义领域、设计体验，以及管好安全和权限。\n\nNan Yu [的看法](https://x.com/thenanyu/status/2131499527731589212)更进一步：一个人自用的小软件，不需要发安装包，发一份规格说明就行，用户让自己的 Codex 搭出来，再按需要改几次。对做小工具的人来说，**能交付的东西可能会从成品变成一份写得好的需求文档。**",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Aaron Levie: As each quarter goes by, you find yourself removing more and more things that yo",
+          "url": "https://x.com/levie/status/2131605029044044078"
+        },
+        {
+          "label": "Follow Builders (X)",
+          "title": "Nan Yu: At this point, the model is good enough where the most effective way to distribu",
+          "url": "https://x.com/thenanyu/status/2131499527731589212"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-12-06",
+      "issueDate": "2026-12-12",
+      "issueNumber": 64
+    },
+    {
+      "candidateIds": [
         "c7"
       ],
       "category": "perspective",

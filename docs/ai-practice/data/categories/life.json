@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c61"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2026-12-08",
+      "headline": "让 ChatGPT Dot 盯着快递邮件，提醒她给司机点赞",
+      "oneLiner": "三个孩子的妈妈 Amanda Caswell 授权 ChatGPT Dot 读她的邮箱：每有一封 Amazon 送达通知，就提醒她去给司机点赞，帮司机争取平台每天发放的 100 美元奖励。",
+      "who": "Amanda Caswell 12 月几乎每天都会收到 Amazon 包裹，常常忘了在 App 里感谢送货司机。",
+      "how": "把收 Amazon 通知的邮箱接入 Dot，给它一个持续到 12 月 31 日的任务：发现送达邮件就发提醒和链接，记录哪些已经提醒过，不许花钱、不许下单，也不许替她提交感谢。",
+      "result": "Amazon 在 12 月 31 日前每天给被感谢最多的 1,250 名美国司机各发 100 美元。她自己一分钱不用花，只需要在收到提醒后点一下。",
+      "tryThis": "如果你订了 ChatGPT Plus，可以照搬她的提示词结构：任务的截止日期、防止重复提醒、禁止花钱、最后一步由本人操作。这四条换到其他提醒类任务上也适用。",
+      "caveat": "Dot 需要读取整个邮箱。Amazon 的活动规则没有说明能否由 AI 代为提交，所以她坚持最后一步手动完成。",
+      "body": "Amanda Caswell 在[文章](https://www.tomsguide.com/ai/i-gave-my-chatgpt-dot-a-new-job-helping-my-amazon-drivers-earn-usd100-this-christmas)里介绍，Dot 和普通对话不一样，它可以长期承担一件重复的事，监控已连接的邮箱，需要时主动找你。参与 Amazon 这次活动只要在搜索栏输入「thank my driver」，感谢就会给到最近一次为你送货的司机。\n\n她的提示词里有一套适合普通人照搬的风险控制：**写明任务什么时候结束，记录已处理的事项，明确禁止花钱，关键动作必须由本人确认。** Dot 的定时活动可以在 ChatGPT 里查看，接入的账户也能在设置里管理。\n\n这件事本身很小，但同样的结构可以用在账单到期、包裹退货期限这类容易忘的提醒上。前提是你愿意让 AI 读取相应的邮箱。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "I gave my ChatGPT Dot a new job — helping my Amazon drivers earn $100 this Christmas",
+          "url": "https://www.tomsguide.com/ai/i-gave-my-chatgpt-dot-a-new-job-helping-my-amazon-drivers-earn-usd100-this-christmas"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-12-04",
+      "issueDate": "2026-12-12",
+      "issueNumber": 64
+    },
+    {
+      "candidateIds": [
         "c7"
       ],
       "category": "life",

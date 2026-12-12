@@ -8,6 +8,72 @@
   "items": [
     {
       "candidateIds": [
+        "c57",
+        "c14",
+        "c21"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-12",
+      "headline": "新模型上线三小时，他一句话拿到 24 张概念图和一个游戏",
+      "oneLiner": "GPT-6.3 Astra 发布约三小时后，Alex Finn 只说了一句「做个撤离射击游戏」，模型先自己生成 24 张概念图，再照着图写出游戏。他说跑了 100 个任务，只用掉约 2% 的额度。",
+      "who": "开发者 Alex Finn 和主持人 Greg Isenberg，在 Startup Ideas Podcast 上演示 GPT-6.3 Astra 发布当天的试用结果。",
+      "how": "少下命令，多向模型提问。在「帮我做个生意」这类提示词里加上自己的技能和兴趣。改版网站时，把现有页面、欣赏的设计师和自己喜欢的风格都交给模型，并让它同时担任创意总监和产品负责人。",
+      "result": "Greg 说，模型给出的产品建议里约 60% 是他喜欢、之前又没想到的。Alex 说新的 Persistent 模式可以连续工作约 12 小时，直到把任务做完。",
+      "tryThis": "拿手上一个项目，贴上现状和你认可的参考，问模型：「如果你第一次看到它，会怎么改？12 个月的路线图是什么？」然后从回答里挑出有用的部分。",
+      "caveat": "不给背景生成的点子谁都能做，遇到懂行的对手就没有优势。Peter Yang 用同一个模型还原 GTA 6 预告片里的 4 个场景，改了 5 轮后，他的评价是「还行，但我期待更高」。",
+      "body": "在[这期节目](https://www.youtube.com/@GregIsenberg/search?query=GPT-6.3%20Astra%3A%20How%20I%E2%80%99d%20Make%20Money%20With%20It)里，Alex Finn 让 Astra 做一个撤离射击游戏。模型没有直接写代码，而是先生成了 24 张概念图和贴图，还录了演示视频，然后照着这些素材把游戏做出来。他又让模型「做一个千万美元的生意」，模型给出一个柠檬汽水品牌，配了 108 版广告和一个网站。\n\n更值得学的是 Greg 改版 ideabrowser 的做法：**交出现有页面，列出几位欣赏的设计师并说明喜欢他们哪一点，再给模型分配创意总监和产品负责人两个角色。** Alex 的建议是像向 Michael Jordan 请教那样去问模型，比如「怎样让新用户的引导流程十年后还留得住人」，而不是直接命令它「做一个引导流程」。OpenAI Codex 团队的 Thibault Sottiaux 也[分享过一个技巧](https://x.com/thsottiaux/status/2131634402371518654)：直接告诉模型「两分钟内要」或者「可以花 20 分钟，我要精细一点」。\n\n效果并不总是这么好。Peter Yang [还原 GTA 6 预告片场景](https://x.com/petergyang/status/2131582821026369825)，觉得结果一般。两位主持人自己也承认，真正的优势来自背景知识：你懂的那个行业，外人用同一个模型也很难赢你。",
+      "sources": [
+        {
+          "label": "Startup Ideas Podcast (Greg Isenberg)",
+          "title": "GPT-6.3 Astra: How I’d Make Money With It",
+          "url": "https://www.youtube.com/@GregIsenberg/search?query=GPT-6.3%20Astra%3A%20How%20I%E2%80%99d%20Make%20Money%20With%20It"
+        },
+        {
+          "label": "Follow Builders (X)",
+          "title": "Thibault Sottiaux: GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I",
+          "url": "https://x.com/thsottiaux/status/2131634402371518654"
+        },
+        {
+          "label": "Follow Builders (X)",
+          "title": "Peter Yang: Since everyone is saying how Astra 6.3 is AGI, I asked it to recreate 4 scenes f",
+          "url": "https://x.com/petergyang/status/2131582821026369825"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-12-01",
+      "issueDate": "2026-12-12",
+      "issueNumber": 64
+    },
+    {
+      "candidateIds": [
+        "c4"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-11",
+      "headline": "一夜 70 个子代理，三个代码库删掉近 25 万行",
+      "oneLiner": "Claire Vo 拿到 Codex Persistent 模式的早期权限。72 小时里，她用 70 个子代理连跑 12 小时清理代码，三个代码库一共删掉近 25 万行，最后提交了 9 个 PR。",
+      "who": "ChatPRD 创始人 Claire Vo，在 How I AI 单人节目里复盘用 GPT-6.3 Astra 的 72 小时。",
+      "how": "在 Codex 的 Persistent 模式下让子代理夜间批量清理代码，再做一轮对抗式审查。运行过程中开侧边对话提问，避免主任务的上下文被压缩。另外把 Persistent 模式和 computer use 搭配起来做前端 QA。",
+      "result": "她说三个代码库共删掉近 25 万行代码，产出 9 个 PR。同一时期，模型还帮她做完了结账、谈下一笔供应商折扣、做了股票研究和前端改版。",
+      "tryThis": "先挑一个边界清楚的清理任务，比如删掉没用的代码，交给长时间运行的 agent，并安排一轮对抗式审查，之后再考虑交给它更开放的任务。",
+      "caveat": "她的结论是 Astra「是好工程师，但是糟糕的 PM」，容易陷入隧道视野。做创意内容时，它也有反复出现章鱼、灯塔这类套路化元素的毛病。",
+      "body": "Claire Vo 在[这期节目](https://podcasters.spotify.com/pod/show/pen-name/episodes/I-Hated-GPT-6-2--GPT-6-3-Astra-Changed-My-Mind-e3u20bk)里说，她原本很不喜欢 GPT-6.2，是 Persistent 模式改变了她的看法。最大的一次任务是让 70 个子代理通宵清理一个 monorepo，连续跑了 12 小时，之后经过对抗式审查，拆成 9 个 PR 提交。三个代码库加起来，她删掉了近 25 万行代码。\n\n她总结的分工规则对工程团队有参考价值：**目标明确、可以验收的执行工作交给 Persistent 模式，判断该不该做、优先做什么仍由人负责。** 她在节目里专门讲了什么时候该用这个模式，以及怎样开侧边对话问问题、又不打断主任务。从 31:20 开始是她对「先试什么」的结论。\n\n这套做法的前提是已有一套可以验收的代码库和审查流程。如果模型跑偏，12 小时的运行意味着要审查的改动量也很大。",
+      "sources": [
+        {
+          "label": "How I AI (Claire Vo)",
+          "title": "I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+          "url": "https://podcasters.spotify.com/pod/show/pen-name/episodes/I-Hated-GPT-6-2--GPT-6-3-Astra-Changed-My-Mind-e3u20bk"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-12-02",
+      "issueDate": "2026-12-12",
+      "issueNumber": 64
+    },
+    {
+      "candidateIds": [
         "c6"
       ],
       "category": "productivity",

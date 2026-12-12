@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>一夜 70 个子代理，三个代码库删掉近 25 万行｜AI 实干派</title>
+  <meta name="description" content="Claire Vo 拿到 Codex Persistent 模式的早期权限。72 小时里，她用 70 个子代理连跑 12 小时清理代码，三个代码库一共删掉近 25 万行，最后提交了 9 个 PR。">
+  <link rel="canonical" href="https://www.jiabinlu.com/ai-practice/i/2026-12-12-02/">
+  <meta property="og:site_name" content="AI 实干派">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="一夜 70 个子代理，三个代码库删掉近 25 万行｜AI 实干派">
+  <meta property="og:description" content="Claire Vo 拿到 Codex Persistent 模式的早期权限。72 小时里，她用 70 个子代理连跑 12 小时清理代码，三个代码库一共删掉近 25 万行，最后提交了 9 个 PR。">
+  <meta property="og:url" content="https://www.jiabinlu.com/ai-practice/i/2026-12-12-02/">
+  <meta property="og:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-12.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="一夜 70 个子代理，三个代码库删掉近 25 万行｜AI 实干派">
+  <meta name="twitter:description" content="Claire Vo 拿到 Codex Persistent 模式的早期权限。72 小时里，她用 70 个子代理连跑 12 小时清理代码，三个代码库一共删掉近 25 万行，最后提交了 9 个 PR。">
+  <meta name="twitter:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-12.png">
+  <link rel="icon" href="/ai-practice/logo.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 实干派" href="/ai-practice/feed.xml">
+  <link rel="stylesheet" href="/ai-practice/styles.css">
+  <script src="/vendor/amplitude-min.js" defer></script>
+  <script src="/analytics.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Jiabin Lu</a>
+      <nav class="site-nav" aria-label="站点">
+        <a href="/blog">博客</a>
+        <a href="/ai-practice/" class="active">AI 实干派</a>
+        <a href="/decks/">演讲</a>
+        <a href="/services">咨询</a>
+        <a href="/products">产品</a>
+      </nav>
+    </div>
+  </header>
+  <div class="section-bar">
+    <div class="wrap header-inner">
+      <a class="brand" href="/ai-practice/">
+        <img class="brand-mark" src="/ai-practice/logo.svg" alt="" width="34" height="34">
+        <span>
+          <span class="brand-name">AI 实干派</span>
+          <span class="brand-tag">看真正用 AI 拿到结果的人怎么做</span>
+        </span>
+      </a>
+      <nav class="tabs" aria-label="视图">
+        <a href="/ai-practice/">按日期</a>
+        <a href="/ai-practice/c/">按栏目</a>
+      </nav>
+    </div>
+    <div class="wrap"><nav class="cat-bar" aria-label="栏目"><a class="cat-chip" data-cat="perspective" href="/ai-practice/c/perspective/"><span class="dot"></span>AI 认知<span class="count">66</span></a><a class="cat-chip" data-cat="consulting" href="/ai-practice/c/consulting/"><span class="dot"></span>AI 咨询<span class="count">14</span></a><a class="cat-chip" data-cat="content" href="/ai-practice/c/content/"><span class="dot"></span>内容创作<span class="count">25</span></a><a class="cat-chip" data-cat="saas" href="/ai-practice/c/saas/"><span class="dot"></span>Micro SaaS<span class="count">29</span></a><a class="cat-chip" data-cat="app" href="/ai-practice/c/app/"><span class="dot"></span>AI App<span class="count">37</span></a><a class="cat-chip active" data-cat="productivity" href="/ai-practice/c/productivity/"><span class="dot"></span>工作提效<span class="count">82</span></a><a class="cat-chip" data-cat="life" href="/ai-practice/c/life/"><span class="dot"></span>AI 生活<span class="count">40</span></a></nav></div>
+  </div>
+  <main class="wrap">
+    <article>
+      <div class="eyebrow"><a href="/ai-practice/d/2026-12-12/">AI 实干派 064 · 2026 年 12 月 12 日 · 周六</a></div>
+      <section class="item item-single">
+        <div class="item-meta"><span class="tag" data-cat="productivity">工作提效</span><span>·</span>本周演示<span>·</span>2026-12-11<span>·</span>US</div>
+        <h1>一夜 70 个子代理，三个代码库删掉近 25 万行</h1>
+        <p class="summary">Claire Vo 拿到 Codex Persistent 模式的早期权限。72 小时里，她用 70 个子代理连跑 12 小时清理代码，三个代码库一共删掉近 25 万行，最后提交了 9 个 PR。</p>
+        <dl class="facts"><dt>谁·场景</dt><dd>ChatPRD 创始人 Claire Vo，在 How I AI 单人节目里复盘用 GPT-6.3 Astra 的 72 小时。</dd><dt>怎么用</dt><dd>在 Codex 的 Persistent 模式下让子代理夜间批量清理代码，再做一轮对抗式审查。运行过程中开侧边对话提问，避免主任务的上下文被压缩。另外把 Persistent 模式和 computer use 搭配起来做前端 QA。</dd><dt>结果</dt><dd>她说三个代码库共删掉近 25 万行代码，产出 9 个 PR。同一时期，模型还帮她做完了结账、谈下一笔供应商折扣、做了股票研究和前端改版。</dd><dt>你可以试</dt><dd>先挑一个边界清楚的清理任务，比如删掉没用的代码，交给长时间运行的 agent，并安排一轮对抗式审查，之后再考虑交给它更开放的任务。</dd><dt>注意</dt><dd>她的结论是 Astra「是好工程师，但是糟糕的 PM」，容易陷入隧道视野。做创意内容时，它也有反复出现章鱼、灯塔这类套路化元素的毛病。</dd></dl>
+        <div class="body"><p>Claire Vo 在<a href="https://podcasters.spotify.com/pod/show/pen-name/episodes/I-Hated-GPT-6-2--GPT-6-3-Astra-Changed-My-Mind-e3u20bk">这期节目</a>里说，她原本很不喜欢 GPT-6.2，是 Persistent 模式改变了她的看法。最大的一次任务是让 70 个子代理通宵清理一个 monorepo，连续跑了 12 小时，之后经过对抗式审查，拆成 9 个 PR 提交。三个代码库加起来，她删掉了近 25 万行代码。</p><p>她总结的分工规则对工程团队有参考价值：<strong>目标明确、可以验收的执行工作交给 Persistent 模式，判断该不该做、优先做什么仍由人负责。</strong> 她在节目里专门讲了什么时候该用这个模式，以及怎样开侧边对话问问题、又不打断主任务。从 31:20 开始是她对「先试什么」的结论。</p><p>这套做法的前提是已有一套可以验收的代码库和审查流程。如果模型跑偏，12 小时的运行意味着要审查的改动量也很大。</p></div>
+        <div class="sources">原文：<a href="https://podcasters.spotify.com/pod/show/pen-name/episodes/I-Hated-GPT-6-2--GPT-6-3-Astra-Changed-My-Mind-e3u20bk" target="_blank" rel="noopener" title="I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.">How I AI (Claire Vo)</a></div>
+      </section>
+      <nav class="pager">
+        <span><a href="/ai-practice/d/2026-12-12/">← 当期全部 6 条</a></span>
+        <span><a href="/ai-practice/c/productivity/">更多「工作提效」→</a></span>
+      </nav>
+    </article>
+  </main>
+  <footer class="wrap site-footer">
+    <form class="subscribe" action="https://buttondown.com/api/emails/embed-subscribe/325louis" method="post" target="_blank">
+  <div class="subscribe-title">订阅 AI 实干派</div>
+  <input type="hidden" name="embed" value="1">
+  <input type="hidden" name="tag" value="ai-practice">
+  <div class="subscribe-row">
+    <input type="email" name="email" placeholder="你的邮箱" required aria-label="邮箱">
+    <button type="submit">订阅</button>
+  </div>
+  <div class="subscribe-freq">
+    <label><input type="radio" name="tag" value="ai-practice-daily" checked> 每天一期</label>
+    <label><input type="radio" name="tag" value="ai-practice-weekly"> 每周精选</label>
+  </div>
+  <p class="subscribe-note">邮件由 Buttondown 发送，可随时退订。订阅后也会收到卢佳斌博客的新文章通知。</p>
+  <p class="subscribe-note">也可以听：<a href="https://podcasts.apple.com/us/podcast/ai-%E5%AE%9E%E5%B9%B2%E6%B4%BE/id6826900340" target="_blank" rel="noopener" data-track-event="CTA Clicked" data-track-cta_id="podcast_apple" data-track-location="subscribe_form">Apple 播客</a> · <a href="/ai-practice/podcast/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="podcast_rss" data-track-location="subscribe_form">播客 RSS</a></p>
+</form>
+    <p>每天从全球一手来源中挑选，由 Claude 按编辑规则成稿。收入和效果按本人披露的口径呈现，不等于审计；每条都附原文链接。<a href="/">卢佳斌</a> 编辑 · <a href="/ai-practice/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="rss" data-track-location="footer">RSS</a></p>
+  </footer>
+</body>
+</html>
