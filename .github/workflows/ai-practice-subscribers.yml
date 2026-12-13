@@ -62,7 +62,9 @@ jobs:
           DATE="${DATE_INPUT:-$(TZ=America/Los_Angeles date +%F)}"
           DOW=$(TZ=America/Los_Angeles date -d "$DATE" +%u)   # 7 = Sunday
           if [ "$MODE" = "auto" ] || [ "$MODE" = "daily" ]; then
-            node send-subscribers.js --mode daily --date "$DATE" $DRY
+            # No --date unless one was given: the script picks the newest unsent
+            # issue, since GitHub often fires this schedule hours late.
+            node send-subscribers.js --mode daily ${DATE_INPUT:+--date "$DATE_INPUT"} $DRY
           fi
           if [ "$MODE" = "weekly" ] || { [ "$MODE" = "auto" ] && [ "$DOW" = "7" ]; }; then
             node send-subscribers.js --mode weekly --date "$DATE" $DRY

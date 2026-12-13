@@ -95,18 +95,49 @@ async function buildWeekly(endDate) {
   return { key: endDate, ...renderWeeklyEmail({ weekLabel: `${start} 至 ${endDate}`, issues, numberOf, catName: ctx.catName, embedded: true }) };
 }
 
+// GitHub fires scheduled runs hours late (8-15h in Dec 2026), so "today" at run
+// time drifts across Pacific midnight: some days were skipped outright and on
+// others the run came before that day's issue existed. Without --date, daily
+// mode therefore sends the newest issue from the last CATCH_UP_DAYS that has
+// not gone out yet. An older unsent issue is left on the site, never sent as a
+// second email in one morning.
+const CATCH_UP_DAYS = 2;
+
+async function newestUnsentDailyDate(sent) {
+  const earliest = addDays(todayPacific(), -CATCH_UP_DAYS);
+  const dates = (await readdir(ISSUES_DIR))
+    .filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f))
+    .map((f) => f.slice(0, 10))
+    .filter((d) => d >= earliest && d <= todayPacific())
+    .sort()
+    .reverse();
+  const newest = dates[0];
+  if (!newest) return null;
+  return sent.daily?.[newest] ? null : newest;
+}
+
 async function main() {
   const mode = arg("--mode");
   if (!TAGS[mode]) throw new Error("--mode daily|weekly is required");
-  const date = arg("--date") || todayPacific();
   const dryRun = process.argv.includes("--dry-run");
+  const sent = existsSync(SENT_PATH) ? JSON.parse(await readFile(SENT_PATH, "utf-8")) : { daily: {}, weekly: {} };
+
+  let date = arg("--date");
+  if (!date && mode === "daily") {
+    date = await newestUnsentDailyDate(sent);
+    if (!date) {
+      console.error(`No unsent daily issue in the last ${CATCH_UP_DAYS} days; nothing to send`);
+      return;
+    }
+    console.error(`Newest unsent daily issue: ${date}`);
+  }
+  date = date || todayPacific();
 
   const email = mode === "daily" ? await buildDaily(date) : await buildWeekly(date);
   if (!email) {
     console.error(`No content for ${mode} ${date}; nothing to send`);
     return;
   }
-  const sent = existsSync(SENT_PATH) ? JSON.parse(await readFile(SENT_PATH, "utf-8")) : { daily: {}, weekly: {} };
   if (sent[mode]?.[email.key]) {
     console.error(`${mode} ${email.key} already sent (${sent[mode][email.key]}); skipping`);
     return;
