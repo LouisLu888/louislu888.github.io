@@ -177,10 +177,13 @@ jobs:
           git pull --rebase origin master
           git push origin HEAD:master
 
-      # Emails the day's issue once it is live. state/sent.json makes reruns
-      # idempotent; the second commit only records that the email went out.
+      # Emails the owner's private copy (Resend, "AI 实干派" sender) once it is live.
+      # Off by default since 2026-12-12: the owner already gets the subscriber
+      # copy through Buttondown (ai-practice-subscribers.yml), so this was a
+      # duplicate. Re-enable by setting the repo variable SEND_OWNER_COPY=true.
+      # state/sent.json makes reruns idempotent.
       - name: Email the issue
-        if: ${{ !inputs.check_only && !inputs.rehearsal && steps.guard.outputs.skip != 'true' }}
+        if: ${{ vars.SEND_OWNER_COPY == 'true' && !inputs.check_only && !inputs.rehearsal && steps.guard.outputs.skip != 'true' }}
         env:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           NEWSLETTER_TO: ${{ secrets.NEWSLETTER_TO }}
