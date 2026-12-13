@@ -1,5 +1,14 @@
 [
   {
+    "id": "fde-ferryman",
+    "title": "工程师的下一份工作：摆渡人",
+    "date": "2026-12-12",
+    "readTime": "14 min",
+    "category": "职场",
+    "excerpt": "我从纯技术组转做了 FDE。看明白一件事：AI 让做出来越来越便宜，值钱的都在客户真正用起来的那一边。",
+    "published": true
+  },
+  {
     "id": "us-tech-conferences",
     "title": "如何高效地在美国参加科技行业大会",
     "date": "2026-11-27",
