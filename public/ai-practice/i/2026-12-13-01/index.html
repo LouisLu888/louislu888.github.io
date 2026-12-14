@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>让 AI 做一条 30 秒视频，它先写了一个 C++ 动画引擎｜AI 实干派</title>
+  <meta name="description" content="Simon Willison 用 GPT-6.3 Astra Ultra 做了一条 30 秒动画。模型先生成 6 张参考图，再写了约 2,450 行代码把图做成视频。">
+  <link rel="canonical" href="https://www.jiabinlu.com/ai-practice/i/2026-12-13-01/">
+  <meta property="og:site_name" content="AI 实干派">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="让 AI 做一条 30 秒视频，它先写了一个 C++ 动画引擎｜AI 实干派">
+  <meta property="og:description" content="Simon Willison 用 GPT-6.3 Astra Ultra 做了一条 30 秒动画。模型先生成 6 张参考图，再写了约 2,450 行代码把图做成视频。">
+  <meta property="og:url" content="https://www.jiabinlu.com/ai-practice/i/2026-12-13-01/">
+  <meta property="og:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-13.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="让 AI 做一条 30 秒视频，它先写了一个 C++ 动画引擎｜AI 实干派">
+  <meta name="twitter:description" content="Simon Willison 用 GPT-6.3 Astra Ultra 做了一条 30 秒动画。模型先生成 6 张参考图，再写了约 2,450 行代码把图做成视频。">
+  <meta name="twitter:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-13.png">
+  <link rel="icon" href="/ai-practice/logo.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 实干派" href="/ai-practice/feed.xml">
+  <link rel="stylesheet" href="/ai-practice/styles.css">
+  <script src="/vendor/amplitude-min.js" defer></script>
+  <script src="/analytics.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Jiabin Lu</a>
+      <nav class="site-nav" aria-label="站点">
+        <a href="/blog">博客</a>
+        <a href="/ai-practice/" class="active">AI 实干派</a>
+        <a href="/decks/">演讲</a>
+        <a href="/services">咨询</a>
+        <a href="/products">产品</a>
+      </nav>
+    </div>
+  </header>
+  <div class="section-bar">
+    <div class="wrap header-inner">
+      <a class="brand" href="/ai-practice/">
+        <img class="brand-mark" src="/ai-practice/logo.svg" alt="" width="34" height="34">
+        <span>
+          <span class="brand-name">AI 实干派</span>
+          <span class="brand-tag">看真正用 AI 拿到结果的人怎么做</span>
+        </span>
+      </a>
+      <nav class="tabs" aria-label="视图">
+        <a href="/ai-practice/">按日期</a>
+        <a href="/ai-practice/c/">按栏目</a>
+      </nav>
+    </div>
+    <div class="wrap"><nav class="cat-bar" aria-label="栏目"><a class="cat-chip" data-cat="perspective" href="/ai-practice/c/perspective/"><span class="dot"></span>AI 认知<span class="count">67</span></a><a class="cat-chip" data-cat="consulting" href="/ai-practice/c/consulting/"><span class="dot"></span>AI 咨询<span class="count">14</span></a><a class="cat-chip" data-cat="content" href="/ai-practice/c/content/"><span class="dot"></span>内容创作<span class="count">25</span></a><a class="cat-chip" data-cat="saas" href="/ai-practice/c/saas/"><span class="dot"></span>Micro SaaS<span class="count">30</span></a><a class="cat-chip" data-cat="app" href="/ai-practice/c/app/"><span class="dot"></span>AI App<span class="count">37</span></a><a class="cat-chip active" data-cat="productivity" href="/ai-practice/c/productivity/"><span class="dot"></span>工作提效<span class="count">83</span></a><a class="cat-chip" data-cat="life" href="/ai-practice/c/life/"><span class="dot"></span>AI 生活<span class="count">41</span></a></nav></div>
+  </div>
+  <main class="wrap">
+    <article>
+      <div class="eyebrow"><a href="/ai-practice/d/2026-12-13/">AI 实干派 065 · 2026 年 12 月 13 日 · 周日</a></div>
+      <section class="item item-single">
+        <div class="item-meta"><span class="tag" data-cat="productivity">工作提效</span><span>·</span>本周演示<span>·</span>2026-12-13<span>·</span>US</div>
+        <h1>让 AI 做一条 30 秒视频，它先写了一个 C++ 动画引擎</h1>
+        <p class="summary">Simon Willison 用 GPT-6.3 Astra Ultra 做了一条 30 秒动画。模型先生成 6 张参考图，再写了约 2,450 行代码把图做成视频。</p>
+        <dl class="facts"><dt>谁·场景</dt><dd>开发者 Simon Willison 在 GPT-6.3 Astra 全面开放后约 48 小时，用 $200/月的 OpenAI 套餐测试它做 2D 视频、改游戏和用 Blender 建模。</dd><dt>怎么用</dt><dd>在 ChatGPT iOS 的 Work 会话里给一句提示，Astra 调用图像工具生成 6 张三联图，然后用 C++ 写动画引擎，Python 负责配音和配乐，Node 负责渲染字幕。</dd><dt>结果</dt><dd>成片 30 秒，代码共 1,635 行 C++、660 行 Python、158 行 JS。改游戏的结果在单独分支上，他还没合并；Blender 做的鹦鹉第一帧效果很好，一播放，脸部动作就和身体对不上。</dd><dt>你可以试</dt><dd>把一个小项目交给 coding agent，让它开一个独立的 worktree 分支自由改，用预览链接验收后再决定是否合并。</dd><dt>注意</dt><dd>他用的是 $200/月套餐，Ultra 模式额度够用是因为 6.3 的用量额度是 6.2 的 3 倍。逼真的 3D 动作仍然容易出问题。</dd></dl>
+        <div class="body"><p>Simon Willison 在<a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/">博客</a>里拆解了一条 AI 视频的做法。OpenAI 今年已经下线 Sora，Astra 走的是另一条路：<strong>先生成静态图，再用代码让画面动起来。</strong> 它生成 6 张三联图，写了 tears.h 模拟眼泪的流体，用 money.h 纯代码画出旋转的硬币，cycling.h 则把鹈鹕腿部抠出来做形变，模拟踩单车。配音用的是 Flite，配乐用 FluidSynth。他要来全部构建脚本，放到了 GitHub。</p><p>还有一个插曲：画面里出现鹈鹕骑车，是因为 ChatGPT 的记忆功能在他不知情时把个人背景塞进了对话。他说自己仍然不喜欢这个功能。另外两个实验都写了提示原文：改游戏时让它「开自己的 worktree 分支，大胆改」；做 Blender 视频时要求它先上网找参考图。他也发现，Astra 做的游戏界面风格很统一，看过几个就能认出来。</p><p>OpenAI Codex 负责人 Thibault Sottiaux 用过<a href="https://x.com/thsottiaux/status/2131944016975696273">类似的提示</a>：从一个推文串里挑 10 个例子，配上音乐剪成视频，并特意要求避开游戏和动画题材。想让 agent 录下自己的操作，可以看 Simon 的 <a href="https://simonwillison.net/2026/Dec/13/shot-scraper-video/">shot-scraper video</a>。它用 YAML 描述网页上的操作步骤并录屏，agent 读一遍 `--help` 就能写出脚本。</p></div>
+        <div class="sources">原文：<a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/" target="_blank" rel="noopener" title="GPT-6.3 Astra is a beast at video creation and 3D modeling">Simon Willison</a><a href="https://x.com/thsottiaux/status/2131944016975696273" target="_blank" rel="noopener" title="Thibault Sottiaux: Asked Astra to pick 10 things from the thread and make an edit.
+
+&quot;Look through h">Follow Builders (X)</a><a href="https://simonwillison.net/2026/Dec/13/shot-scraper-video/" target="_blank" rel="noopener" title="shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)">Simon Willison</a></div>
+      </section>
+      <nav class="pager">
+        <span><a href="/ai-practice/d/2026-12-13/">← 当期全部 4 条</a></span>
+        <span><a href="/ai-practice/c/productivity/">更多「工作提效」→</a></span>
+      </nav>
+    </article>
+  </main>
+  <footer class="wrap site-footer">
+    <form class="subscribe" action="https://buttondown.com/api/emails/embed-subscribe/325louis" method="post" target="_blank">
+  <div class="subscribe-title">订阅 AI 实干派</div>
+  <input type="hidden" name="embed" value="1">
+  <input type="hidden" name="tag" value="ai-practice">
+  <div class="subscribe-row">
+    <input type="email" name="email" placeholder="你的邮箱" required aria-label="邮箱">
+    <button type="submit">订阅</button>
+  </div>
+  <div class="subscribe-freq">
+    <label><input type="radio" name="tag" value="ai-practice-daily" checked> 每天一期</label>
+    <label><input type="radio" name="tag" value="ai-practice-weekly"> 每周精选</label>
+  </div>
+  <p class="subscribe-note">邮件由 Buttondown 发送，可随时退订。订阅后也会收到卢佳斌博客的新文章通知。</p>
+  <p class="subscribe-note">也可以听：<a href="https://podcasts.apple.com/us/podcast/ai-%E5%AE%9E%E5%B9%B2%E6%B4%BE/id6826900340" target="_blank" rel="noopener" data-track-event="CTA Clicked" data-track-cta_id="podcast_apple" data-track-location="subscribe_form">Apple 播客</a> · <a href="/ai-practice/podcast/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="podcast_rss" data-track-location="subscribe_form">播客 RSS</a></p>
+</form>
+    <p>每天从全球一手来源中挑选，由 Claude 按编辑规则成稿。收入和效果按本人披露的口径呈现，不等于审计；每条都附原文链接。<a href="/">卢佳斌</a> 编辑 · <a href="/ai-practice/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="rss" data-track-location="footer">RSS</a></p>
+  </footer>
+</body>
+</html>

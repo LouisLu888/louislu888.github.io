@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c40"
+      ],
+      "category": "life",
+      "kind": "本周动态",
+      "eventDate": "2026-12-12",
+      "headline": "回父母家一小时，Claude 修好了网络和电视",
+      "oneLiner": "Nikunj Kothari 在父母家用一句话让 Claude 排查家里的网络。他说一小时内就找出一根坏网线，网速提高到原来的 3 倍。",
+      "who": "FPV Ventures 合伙人 Nikunj Kothari 离家 18 个月后回到父母家，第一次用最新模型处理家里的设备。",
+      "how": "他只给了一句指令：「Claude 看看网络，参考我 Twitter 收藏里的内容，修好它。」交给 AI 的是家庭网络、两台电视的设置权限，以及他的 Twitter 收藏。",
+      "result": "他说一小时内完成了这些事：找出拖慢网速的坏网线，网速提高到 3 倍；按设备优化网络设置；清理了两台电视上的预装软件；另外写了一个监控摄像头 App，替换装修顾问原来装的那套。",
+      "tryThis": "回家时带一台能连上家庭局域网的电脑，先让 agent 只诊断、不改动，列出网络和设备的问题清单，你确认后再让它动手。",
+      "caveat": "agent 需要在家里的网络内运行，并拿到路由器和设备的修改权限。坏网线找出来以后要有人去换，自己做的监控 App 以后也要自己维护。",
+      "body": "Nikunj Kothari 在 [X 上](https://x.com/nikunj/status/2131728344714772732)记录了这次回家修设备的经过。网络慢的原因是一根坏掉的网线，处理之后网速变成原来的 3 倍。这种问题靠人一项项排查很费时间，agent 能挨个检查设备和链路。电视预装软件的清理，以及为父母重写监控 App，也都在同一个小时里完成。\n\n可以借鉴的是**范围很宽的指令，加上本人在现场**。他给 Claude 的就是一句「看看网络，修好它」，再加上自己平时收藏的参考资料。这种做法适合懂一点技术的子女回家时用；在动路由器设置之前，最好先导出原有配置。\n\n他说下一步要查父母在付的所有订阅，看能不能谈下价格，并称这才是「真正的考验」。那一步会涉及银行流水和给客服打电话，需要交给 AI 的权限比改网络设置更敏感。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Nikunj Kothari: I came home after 18 months, and this was the first time I could unleash all the",
+          "url": "https://x.com/nikunj/status/2131728344714772732"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-13-03",
+      "issueDate": "2026-12-13",
+      "issueNumber": 65
+    },
+    {
+      "candidateIds": [
         "c61"
       ],
       "category": "life",

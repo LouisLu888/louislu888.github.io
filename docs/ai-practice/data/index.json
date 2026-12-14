@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-12T09:36:58.578Z",
+  "updatedAt": "2026-12-14T05:10:14.239Z",
   "categories": [
     {
       "id": "perspective",
       "name": "AI 认知",
       "en": "Perspectives on AI",
       "desc": "方法论与世界观：一线的人怎么看 AI 的能力边界和走向，人该怎么和 AI 一起工作",
-      "count": 66
+      "count": 67
     },
     {
       "id": "consulting",
@@ -27,7 +27,7 @@
       "name": "Micro SaaS",
       "en": "AI micro SaaS",
       "desc": "窄需求、首批客户、定价、模型成本、续费、利润与维护",
-      "count": 29
+      "count": 30
     },
     {
       "id": "app",
@@ -41,17 +41,50 @@
       "name": "工作提效",
       "en": "AI at work",
       "desc": "真实工作场景里的步骤、输入与产物、人工检查和失败",
-      "count": 82
+      "count": 83
     },
     {
       "id": "life",
       "name": "AI 生活",
       "en": "AI in daily life",
       "desc": "个人和家庭用 AI 办生活里的事：个人助手、清理忘了取消的订阅、打客服电话追回退款、账单、看病、出行",
-      "count": 40
+      "count": 41
     }
   ],
   "days": [
+    {
+      "date": "2026-12-13",
+      "number": 65,
+      "title": "AI 为一条短视频写了 C++ 引擎，百万 ARR 的 SaaS 卡在 5% 月流失",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 7,
+      "itemCount": 4,
+      "categoryCounts": {
+        "productivity": 1,
+        "saas": 1,
+        "life": 1,
+        "perspective": 1
+      },
+      "headlines": [
+        {
+          "category": "productivity",
+          "headline": "让 AI 做一条 30 秒视频，它先写了一个 C++ 动画引擎"
+        },
+        {
+          "category": "saas",
+          "headline": "3,000 个付费客户，问题是用完就走"
+        },
+        {
+          "category": "life",
+          "headline": "回父母家一小时，Claude 修好了网络和电视"
+        },
+        {
+          "category": "perspective",
+          "headline": "代码变便宜了，产品判断还是一样难"
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "number": 64,

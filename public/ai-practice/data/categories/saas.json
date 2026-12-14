@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c10"
+      ],
+      "category": "saas",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-13",
+      "headline": "3,000 个付费客户，问题是用完就走",
+      "oneLiner": "Olly Meakings 的 Senja 是自筹资金做起来的，ARR 100 万美元，有 3,000 个付费客户，客户月流失 5% 到 6%，每个月要先补回约两百个客户才谈得上增长。",
+      "who": "Senja 联合创始人 Olly Meakings，产品帮企业收集客户推荐语并展示在网站上，已经做了四年。他上了 Jason Cohen 的 Smart Bear Live，请人现场诊断增长停滞。",
+      "how": "他事先做过两个精简实验：在 Slack 里 @Senja，让它为某个销售线索找合适的案例；Chrome 插件读取 HubSpot 里的客户记录，推荐相关推荐语。两个功能做出来以后都没有推广。",
+      "result": "他说新注册数和流失率都很稳定，平台期早就看得到。创作者客群的流失只比其他客群低 15% 到 20%，定价是 $29 和 $59 一个月。",
+      "tryThis": "把最近的流失原因单独拎出一类：「产品有效，但用完就不需要了」。占比高的话，先去找那些需要长期使用的人。",
+      "caveat": "换客群要从头讲产品，评价工具市场又更拥挤。Olly 现在是单人创始人，刚招了第一个全职营销。",
+      "body": "[这期节目](https://smartbearlive.transistor.fm/18)暴露的问题很典型。Olly 说，很多客户把 Senja 当成一次性活动来用：收够推荐语，网站页面一改版，就手动贴上去，省下每月 $29 或 $59。Jason Cohen 的判断很直接：如果高流失是这个客群本身的特点，那就是**这个市场的问题，产品修不好**。Shopify 每月流失 7% 还能跑下去，是因为新客户源源不断，留下来的客户还会越付越多。Senja 没有这样的扩张收入。\n\n嘉宾给的方向是找「需要一直用」的买家。第一类是销售团队，他们总在找和眼前客户最相关的案例，Olly 已经做好的 Slack 和 HubSpot 功能正好对得上。第二类是 AI 公司，Jason 认为这些公司说的话都差不多，一大面经过验证的真人推荐语能帮它们拉开差别，值 $300 一个月。他还建议通过 API 或 MCP 提供数据，因为这些公司的网站本身多半就是 AI 生成的。\n\nOlly 说，「信任衰退」这个说法是他邮件里回复最多的话题，他们也在做 Stripe 集成，给推荐语加上可核验的标签。另一位嘉宾 Esben Friis-Jensen 曾和三人团队把 Userflow 做到 500 万美元 ARR，他提醒：自筹资金的公司不需要大市场，需要的是付得起钱的客户。",
+      "sources": [
+        {
+          "label": "Smart Bear Live",
+          "title": "E18 w/ Esben Friis-Jensen: $1M ARR, 3,000 Customers, and It Stopped Growing",
+          "url": "https://smartbearlive.transistor.fm/18"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-13-02",
+      "issueDate": "2026-12-13",
+      "issueNumber": 65
+    },
+    {
+      "candidateIds": [
         "c14"
       ],
       "category": "saas",

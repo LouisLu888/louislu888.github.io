@@ -8,6 +8,45 @@
   "items": [
     {
       "candidateIds": [
+        "c2",
+        "c18",
+        "c1"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-13",
+      "headline": "让 AI 做一条 30 秒视频，它先写了一个 C++ 动画引擎",
+      "oneLiner": "Simon Willison 用 GPT-6.3 Astra Ultra 做了一条 30 秒动画。模型先生成 6 张参考图，再写了约 2,450 行代码把图做成视频。",
+      "who": "开发者 Simon Willison 在 GPT-6.3 Astra 全面开放后约 48 小时，用 $200/月的 OpenAI 套餐测试它做 2D 视频、改游戏和用 Blender 建模。",
+      "how": "在 ChatGPT iOS 的 Work 会话里给一句提示，Astra 调用图像工具生成 6 张三联图，然后用 C++ 写动画引擎，Python 负责配音和配乐，Node 负责渲染字幕。",
+      "result": "成片 30 秒，代码共 1,635 行 C++、660 行 Python、158 行 JS。改游戏的结果在单独分支上，他还没合并；Blender 做的鹦鹉第一帧效果很好，一播放，脸部动作就和身体对不上。",
+      "tryThis": "把一个小项目交给 coding agent，让它开一个独立的 worktree 分支自由改，用预览链接验收后再决定是否合并。",
+      "caveat": "他用的是 $200/月套餐，Ultra 模式额度够用是因为 6.3 的用量额度是 6.2 的 3 倍。逼真的 3D 动作仍然容易出问题。",
+      "body": "Simon Willison 在[博客](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)里拆解了一条 AI 视频的做法。OpenAI 今年已经下线 Sora，Astra 走的是另一条路：**先生成静态图，再用代码让画面动起来。** 它生成 6 张三联图，写了 tears.h 模拟眼泪的流体，用 money.h 纯代码画出旋转的硬币，cycling.h 则把鹈鹕腿部抠出来做形变，模拟踩单车。配音用的是 Flite，配乐用 FluidSynth。他要来全部构建脚本，放到了 GitHub。\n\n还有一个插曲：画面里出现鹈鹕骑车，是因为 ChatGPT 的记忆功能在他不知情时把个人背景塞进了对话。他说自己仍然不喜欢这个功能。另外两个实验都写了提示原文：改游戏时让它「开自己的 worktree 分支，大胆改」；做 Blender 视频时要求它先上网找参考图。他也发现，Astra 做的游戏界面风格很统一，看过几个就能认出来。\n\nOpenAI Codex 负责人 Thibault Sottiaux 用过[类似的提示](https://x.com/thsottiaux/status/2131944016975696273)：从一个推文串里挑 10 个例子，配上音乐剪成视频，并特意要求避开游戏和动画题材。想让 agent 录下自己的操作，可以看 Simon 的 [shot-scraper video](https://simonwillison.net/2026/Dec/13/shot-scraper-video/)。它用 YAML 描述网页上的操作步骤并录屏，agent 读一遍 `--help` 就能写出脚本。",
+      "sources": [
+        {
+          "label": "Simon Willison",
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+        },
+        {
+          "label": "Follow Builders (X)",
+          "title": "Thibault Sottiaux: Asked Astra to pick 10 things from the thread and make an edit.\n\n\"Look through h",
+          "url": "https://x.com/thsottiaux/status/2131944016975696273"
+        },
+        {
+          "label": "Simon Willison",
+          "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+          "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-13-01",
+      "issueDate": "2026-12-13",
+      "issueNumber": 65
+    },
+    {
+      "candidateIds": [
         "c57",
         "c14",
         "c21"

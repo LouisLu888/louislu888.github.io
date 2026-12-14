@@ -8,6 +8,45 @@
   "items": [
     {
       "candidateIds": [
+        "c42",
+        "c5",
+        "c36"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-13",
+      "headline": "代码变便宜了，产品判断还是一样难",
+      "oneLiner": "Linear 联合创始人 Karri Saarinen 和产品教练 Jeff Patton 同一天表达了类似的看法：AI 降低了写代码的成本，但没有回答「为什么要做这个」。",
+      "who": "Karri Saarinen 是 Linear 联合创始人，在 Peter Yang 的节目里受访；Jeff Patton 是《User Story Mapping》作者，做了二十多年产品团队教练，在 Lenny 的节目里受访；Box CEO Aaron Levie 在 X 上发帖。",
+      "how": "Karri 认为现在产品开发的瓶颈是人的注意力，不是代码；Patton 认为做好产品的基本功没有变，AI 常常只是让团队更快地做蠢事。",
+      "result": "Karri 的依据是公司内部正被 AI 产出「DDoS」，而好产品来自删掉功能；Patton 的依据是他带过的保险公司、中小企业软件公司等团队。他自己也做了一个故事地图的 Claude 插件。",
+      "tryThis": "衡量 AI 带来的效率时，把指标从「交付了多少」（产出）换成「解决了谁的什么问题」（结果和影响）。",
+      "caveat": "Aaron Levie 在 12 月 12 日给出了另一种看法：凡是写代码或接近代码的工作都会大幅加速，这种杠杆还会扩展到影视、制造和金融。",
+      "body": "Karri Saarinen 在 [Behind the Craft](https://podcasters.spotify.com/pod/show/peter-yang42/episodes/Linears-CEO-on-Why-Software-Factories-Miss-the-Point--Karri-Saarinen-e3u2clb) 里说，他已经厌倦了「软件工厂」的炒作，比如有人炫耀一次交付上千个 PR。他认为 AI 没有让难题变简单：这个东西为什么要做？它解决了谁的问题？他还说 issue tracking 原来的形态已经过时，Linear 现在同时为人和 agent 设计。他也劝大家不要什么软件都自己做。\n\nJeff Patton 在 [Lenny 的节目](https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what)里谈的是 AI 没有改变什么。他区分了产出、结果和影响，批评很多 AI 产品只是「会跳舞的熊」：能做出来就让人惊讶，却没多大用处。他还建议不要再用「As a user, I want…」这种格式写需求。\n\nAaron Levie 在 [X 上](https://x.com/levie/status/2131805294619676965)的看法更乐观：模型会写代码、会操作电脑，就能直接用上过去几十年积累的各类数字工具。两种说法可以同时成立：做出来的速度确实快了，但**判断该不该做的那部分工作反而更值钱**。",
+      "sources": [
+        {
+          "label": "Behind the Craft (Peter Yang)",
+          "title": "Linear's CEO on Why Software Factories Miss the Point | Karri Saarinen",
+          "url": "https://podcasters.spotify.com/pod/show/peter-yang42/episodes/Linears-CEO-on-Why-Software-Factories-Miss-the-Point--Karri-Saarinen-e3u2clb"
+        },
+        {
+          "label": "Lenny's Newsletter & Podcast",
+          "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+          "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what"
+        },
+        {
+          "label": "Follow Builders (X)",
+          "title": "Aaron Levie: The models are definitely getting insane. Anything that is pure code or code adj",
+          "url": "https://x.com/levie/status/2131805294619676965"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-13-04",
+      "issueDate": "2026-12-13",
+      "issueNumber": 65
+    },
+    {
+      "candidateIds": [
         "c6"
       ],
       "category": "perspective",
