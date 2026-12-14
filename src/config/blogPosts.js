@@ -1,4 +1,5 @@
 export const BLOG_POST_FILES = [
+  'startup-chat-run-toward.md',
   'fde-ferryman.md',
   'us-tech-conferences.md',
   'thanksgiving-2026.md',
