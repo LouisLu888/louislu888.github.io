@@ -1,5 +1,84 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "5 个 Mac 小工具月入八千美元，一夜删掉 11.7 万行代码",
+    "summary": "5 个 Mac 小工具只卖买断，他说月收入超过 8000 美元；账上只剩一个月的钱，他第一周就签下 3500 美元客户；睡前交给 Codex，一夜删掉 11.7 万行代码；不到一年，Metaview 把 AI 周活从不到两成拉到近九成",
+    "link": "https://www.jiabinlu.com/ai-practice/d/2026-12-14/",
+    "items": [
+      {
+        "headline": "5 个 Mac 小工具只卖买断，他说月收入超过 8000 美元",
+        "sources": [
+          {
+            "label": "Starter Story Podcast",
+            "title": "I Make $12K/Month From 5 Micro-Apps",
+            "url": "https://www.youtube.com/@starterstory/search?query=I%20Make%20%2412K%2FMonth%20From%205%20Micro-Apps"
+          }
+        ]
+      },
+      {
+        "headline": "账上只剩一个月的钱，他第一周就签下 3500 美元客户",
+        "sources": [
+          {
+            "label": "Startup Ideas Podcast (Greg Isenberg)",
+            "title": "Start 1 Person AI Agency in 2027 ($100k/mo+)",
+            "url": "https://www.youtube.com/@GregIsenberg/search?query=Start%201%20Person%20AI%20Agency%20in%202027%20(%24100k%2Fmo%2B)"
+          }
+        ]
+      },
+      {
+        "headline": "睡前交给 Codex，一夜删掉 11.7 万行代码",
+        "sources": [
+          {
+            "label": "Lenny's Newsletter & Podcast",
+            "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+            "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how"
+          },
+          {
+            "label": "Follow Builders (X)",
+            "title": "Peter Yang: Alright, this time I ran GPT-6.3 Astra Ultra in persistent mode to recreate thes",
+            "url": "https://x.com/petergyang/status/2132254033054498842"
+          }
+        ]
+      },
+      {
+        "headline": "不到一年，Metaview 把 AI 周活从不到两成拉到近九成",
+        "sources": [
+          {
+            "label": "Lenny's Newsletter & Podcast",
+            "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+            "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how"
+          }
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "start": 0,
+        "title": "5 个 Mac 小工具只卖买断，他说月收入超过 8000 美元"
+      },
+      {
+        "start": 171,
+        "title": "账上只剩一个月的钱，他第一周就签下 3500 美元客户"
+      },
+      {
+        "start": 272,
+        "title": "睡前交给 Codex，一夜删掉 11.7 万行代码"
+      },
+      {
+        "start": 378,
+        "title": "不到一年，Metaview 把 AI 周活从不到两成拉到近九成"
+      },
+      {
+        "start": 473,
+        "title": "今天可以做的一件事"
+      }
+    ],
+    "duration": 526,
+    "audioUrl": "https://audio.jiabinlu.com/ai-practice-2026-12-14.mp3",
+    "audioBytes": 3154700,
+    "publishedAt": "2026-12-15T04:16:05.669Z"
+  },
+  {
     "date": "2026-12-12",
     "title": "一句话生成 24 张概念图，一夜删掉近 25 万行代码",
     "summary": "新模型上线三小时，他一句话拿到 24 张概念图和一个游戏；一夜 70 个子代理，三个代码库删掉近 25 万行；记者拿家里噪音和意式口音测转写，20 分钟播客 5 分钟出稿；让 ChatGPT Dot 盯着快递邮件，提醒她给司机点赞；每周几百封邮件，他只回那封认真手写的；Box CEO：当初给 agent 加的护栏，正在一项项拆掉",
