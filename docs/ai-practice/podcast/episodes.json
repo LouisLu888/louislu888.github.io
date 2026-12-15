@@ -1,5 +1,89 @@
 [
   {
+    "date": "2026-12-15",
+    "title": "让 AI 自证“测过了”，以及边说话边操作 Mac 的首日实测",
+    "summary": "同样五道题：哪个 AI 真测了，哪个说过了头；边说话边操作 Mac：Skydive 首日实测有快有糙；Aaron Levie：数字产出提速百倍后，护城河在哪；候选人用 AI 列出 offer 里能谈的每一项",
+    "link": "https://www.jiabinlu.com/ai-practice/d/2026-12-15/",
+    "items": [
+      {
+        "headline": "同样五道题：哪个 AI 真测了，哪个说过了头",
+        "sources": [
+          {
+            "label": "Tom's Guide · AI",
+            "title": "Antigravity vs. GPT-6.3 Astra: I put both new AI builders through 5 real-world tests",
+            "url": "https://www.tomsguide.com/ai/antigravity-vs-gpt-6-3-astra-i-put-both-new-ai-builders-through-5-real-world-tests"
+          }
+        ]
+      },
+      {
+        "headline": "边说话边操作 Mac：Skydive 首日实测有快有糙",
+        "sources": [
+          {
+            "label": "Latent Space",
+            "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+            "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/"
+          },
+          {
+            "label": "Riley Brown",
+            "title": "This is the greatest setup for controlling my computer from my phone.",
+            "url": "https://www.youtube.com/shorts/cAu2g_lMTt4"
+          },
+          {
+            "label": "Follow Builders (X)",
+            "title": "Peter Yang: Just played some more Starcraft 2 matches and Skydive can beat Easy and maybe Me",
+            "url": "https://x.com/petergyang/status/2132709803478905193"
+          }
+        ]
+      },
+      {
+        "headline": "Aaron Levie：数字产出提速百倍后，护城河在哪",
+        "sources": [
+          {
+            "label": "Follow Builders (X)",
+            "title": "Aaron Levie: This post captures a big chunk of what moats will look like in the future. \n\nYou",
+            "url": "https://x.com/levie/status/2132709049334734938"
+          }
+        ]
+      },
+      {
+        "headline": "候选人用 AI 列出 offer 里能谈的每一项",
+        "sources": [
+          {
+            "label": "Follow Builders (X)",
+            "title": "Matt Turck: Observed: in comp negotiations, candidates now clearly ask AI to \"write an email",
+            "url": "https://x.com/mattturck/status/2132569245603045706"
+          }
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "start": 0,
+        "title": "同样五道题：哪个 AI 真测了，哪个说过了头"
+      },
+      {
+        "start": 174,
+        "title": "边说话边操作 Mac：Skydive 首日实测有快有糙"
+      },
+      {
+        "start": 280,
+        "title": "Aaron Levie：数字产出提速百倍后，护城河在哪"
+      },
+      {
+        "start": 349,
+        "title": "候选人用 AI 列出 offer 里能谈的每一项"
+      },
+      {
+        "start": 414,
+        "title": "今天可以做的一件事"
+      }
+    ],
+    "duration": 465,
+    "audioUrl": "https://audio.jiabinlu.com/ai-practice-2026-12-15.mp3",
+    "audioBytes": 2790956,
+    "publishedAt": "2026-12-15T15:42:41.390Z"
+  },
+  {
     "date": "2026-12-14",
     "title": "5 个 Mac 小工具月入八千美元，一夜删掉 11.7 万行代码",
     "summary": "5 个 Mac 小工具只卖买断，他说月收入超过 8000 美元；账上只剩一个月的钱，他第一周就签下 3500 美元客户；睡前交给 Codex，一夜删掉 11.7 万行代码；不到一年，Metaview 把 AI 周活从不到两成拉到近九成",
