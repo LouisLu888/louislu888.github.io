@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c4"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-14",
+      "headline": "不到一年，Metaview 把 AI 周活从不到两成拉到近九成",
+      "oneLiner": "Metaview 的 Nick Mayhew 说，公司 AI 周活跃率不到一年从不到 20% 升到 88%；内部 Slack 编程 agent 已经帮忙合并了 1600 多个 PR。",
+      "who": "Nick Mayhew 是招聘软件公司 Metaview 的产品成员，在 How I AI 节目里演示了公司内部的 AI 系统。",
+      "how": "他认为要看的不是发了多少 AI 账号，而是员工拿 AI 做了什么。所以要按人、部门、产品、工具追踪使用情况。他还认为不用把外围系统做得太复杂，模型一升级，投入的回报会自己叠加。",
+      "result": "运营和财务团队没有 SQL 基础，用 Claude Code 搭了分析数据仓库，替换掉一张全靠某个人维护的总表，再通过 MCP 接上，谁都能直接提问。数据显示英国的 SDR 也在提交代码。Opus 5.5 发布后，使用量明显跳升。剩下 12% 的非活跃者大多在休假。",
+      "tryThis": "如果你负责团队的 AI 推广，先统计每个人每周实际用了什么，而不是看买了多少席位。把那张只有一个人看得懂的关键表格，作为第一个改造对象。",
+      "caveat": "他预计 2027 年企业会先上最强的模型，看到账单后再把简单任务分给便宜模型。Metaview 已经在考虑谁来决定用哪个模型，以及是否让员工给自己设开销上限。",
+      "body": "Nick 在 [How I AI](https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how) 里有一个判断：做财务模型的人本来就懂干净的表结构和唯一数据源，Claude Code 只是给了他们一个新的操作入口。所以 Metaview 让运营和财务自己搭数据仓库，没有等数据团队排期。\n\n内部 Slack agent Rook 跑了 3500 个会话，帮忙合并了 1600 多个 PR，还能自动帮人准备会议。他说做这个内部 agent 等于一次产品培训，学到的东西现在用在 Metaview 卖给客户的招聘 agent 上。\n\n这套做法的前提是公司愿意开放数据和工具权限。他的数字口径是每周至少用一次，不代表每个人都用得很深。至于成本，他认为下一阶段的重点是控制 agent 成本，而不是继续扩大使用面。",
+      "sources": [
+        {
+          "label": "Lenny's Newsletter & Podcast",
+          "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-14-04",
+      "issueDate": "2026-12-14",
+      "issueNumber": 66
+    },
+    {
+      "candidateIds": [
         "c42",
         "c5",
         "c36"

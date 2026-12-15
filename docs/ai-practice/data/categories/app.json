@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c9"
+      ],
+      "category": "app",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-13",
+      "headline": "5 个 Mac 小工具只卖买断，他说月收入超过 8000 美元",
+      "oneLiner": "Asaf 和姐妹经营 5 个 Mac 小工具，他说平均月收入超过 8000 美元，最好的一个月约 1.2 万美元，用户约 4000 人。",
+      "who": "Asaf 做过创业公司 CTO，后来在公司当高级开发。他和自己的姐妹一起经营 5 个 Mac 小 app，主要是 Dock、菜单栏和书签工具。",
+      "how": "先解决自己的痛点，几小时做出原型就发布，再按用户反馈打磨。开发用 Xcode 和 SwiftUI。营销上用 Claude Code 配合 CapCut 快速剪短视频，另外用 Apify 和 n8n 搭了个小自动化，找相关领域的网红。",
+      "result": "他在 Starter Story 展示了 Stripe 后台：平均月收入 8000 美元以上，最好的一个月约 1.2 万美元（收入，不是利润），约 4000 名用户，其中 20% 到 25% 用不止一个 app。第一个 app 在 Gumroad 定价 4.99 美元，发到 Reddit 后第一周来了几百个用户。",
+      "tryThis": "把你工作里每天都会碰到的一个小麻烦做成工具，定个低价（他强调别免费），发到你本来就常逛的社区，收付费用户的反馈。",
+      "caveat": "他说新 app 上线几天就会冒出十来个同类竞品；Mac app 要跟着 macOS 更新持续适配；买断制意味着收入要靠不断拉新用户。",
+      "body": "Asaf 在 [Starter Story 访谈](https://www.youtube.com/@starterstory/search?query=I%20Make%20%2412K%2FMonth%20From%205%20Micro-Apps)里讲了这门生意的来路。上班时他得在公司工作和自己的项目之间来回切，每次都要换一套 Dock，于是花几个小时写了 Dockflow。另一个 app Extra Dock 是从一位开发者手里买下来的，对方在 Reddit 上看到他们，主动找上门。他们的 app 全部一次性买断，他说 Mac 用户很难接受订阅。几个 app 之间互相导流，提高了每个用户带来的收入。\n\n他认为**开发已经是最容易的部分，分发才是关键**。他们在 Instagram、TikTok、YouTube、Facebook 和 Reddit 都开了账号，每个 app 每天发一条短视频，另外每个 app 还有两条技巧类视频，比如从 Windows 换到 Mac 的指南。他说最近几个月用 Claude Code 配合 CapCut，剪辑快了很多。上个月他们开始拿一部分收入投 Meta 广告。\n\n有一处他刻意不用 AI：**用户邮件全部亲自回复**。想照着做的人可以记住这个顺序：先想清楚去哪找用户，再写代码。工具类小产品没有服务器成本，代价是持续做内容。",
+      "sources": [
+        {
+          "label": "Starter Story Podcast",
+          "title": "I Make $12K/Month From 5 Micro-Apps",
+          "url": "https://www.youtube.com/@starterstory/search?query=I%20Make%20%2412K%2FMonth%20From%205%20Micro-Apps"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-14-01",
+      "issueDate": "2026-12-14",
+      "issueNumber": 66
+    },
+    {
+      "candidateIds": [
         "c8"
       ],
       "category": "app",

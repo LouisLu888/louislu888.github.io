@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-14T05:10:14.239Z",
+  "updatedAt": "2026-12-15T04:11:48.193Z",
   "categories": [
     {
       "id": "perspective",
       "name": "AI 认知",
       "en": "Perspectives on AI",
       "desc": "方法论与世界观：一线的人怎么看 AI 的能力边界和走向，人该怎么和 AI 一起工作",
-      "count": 67
+      "count": 68
     },
     {
       "id": "consulting",
       "name": "AI 咨询",
       "en": "AI consulting",
       "desc": "找客户、诊断业务、界定交付、培训、实施与维护",
-      "count": 14
+      "count": 15
     },
     {
       "id": "content",
@@ -34,14 +34,14 @@
       "name": "AI App",
       "en": "AI app",
       "desc": "消费者体验与分发：获客、商店、付费转化、退款和留存",
-      "count": 37
+      "count": 38
     },
     {
       "id": "productivity",
       "name": "工作提效",
       "en": "AI at work",
       "desc": "真实工作场景里的步骤、输入与产物、人工检查和失败",
-      "count": 83
+      "count": 84
     },
     {
       "id": "life",
@@ -52,6 +52,39 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-14",
+      "number": 66,
+      "title": "5 个 Mac 小工具月入八千美元，一夜删掉 11.7 万行代码",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 7,
+      "itemCount": 4,
+      "categoryCounts": {
+        "app": 1,
+        "consulting": 1,
+        "productivity": 1,
+        "perspective": 1
+      },
+      "headlines": [
+        {
+          "category": "app",
+          "headline": "5 个 Mac 小工具只卖买断，他说月收入超过 8000 美元"
+        },
+        {
+          "category": "consulting",
+          "headline": "账上只剩一个月的钱，他第一周就签下 3500 美元客户"
+        },
+        {
+          "category": "productivity",
+          "headline": "睡前交给 Codex，一夜删掉 11.7 万行代码"
+        },
+        {
+          "category": "perspective",
+          "headline": "不到一年，Metaview 把 AI 周活从不到两成拉到近九成"
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "number": 65,

@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c46"
+      ],
+      "category": "consulting",
+      "kind": "机会观察",
+      "eventDate": "2026-12-14",
+      "headline": "账上只剩一个月的钱，他第一周就签下 3500 美元客户",
+      "oneLiner": "Orgo 联创 Nick 说，账上只够撑一个月时，他挨个联系熟人，第二天约到 7 个电话，第一周签下第一个 AI 代理服务客户；单个客户付了 3500 美元。",
+      "who": "Nick Vasilescu 是 Orgo 联创，此前做过 AI 代理服务。他在 Greg Isenberg 的播客里讲，如果从零开始，他会怎么做 AI 服务公司。",
+      "how": "他分四步：从客户的获客漏斗里找出瓶颈；先用 AI 做出解决方案，录屏发给对方（不经邀请先动手）；卖一个 30 天的实施项目，开工付一半、完工付一半；最后在客户业务里部署 agent，按月收托管费。",
+      "result": "他说 2025 年 11 月账上只够撑一个月，第一周就签下客户。一个服务客户付了 3500 美元，同期他的软件只有一笔 39 美元的订阅。Greg 说，从他接触的 AI 服务公司来看，毛利率 70% 到 90% 很常见。",
+      "tryThis": "从你认识的 50 个人里挑一家小公司，去 Facebook Ad Library 查查它竞争对手跑了一年多的广告，或者直接给它重做个网站首页，录一段视频发过去。",
+      "caveat": "他明确劝退这几类：简单的 OpenClaw 安装、AI 接待聊天机器人、泛泛的 Zapier 或 n8n 培训。他说这些现在一键就能装好，收不上价。",
+      "body": "Nick 在 Startup Ideas Podcast) 里讲，一年前他住在 Berkeley 一个十几人合住的 hacker house，账上只够撑一个月。他把认识的人挨个打了一遍电话，第二天约到 7 个通话，第一周就签下客户，付款方式是开工付一半、完工付一半。\n\n他打法的核心是**先替客户把问题解决掉，再谈合作**。比如发现客户的瓶颈在官网，就直接做一版新网站，录屏发给对方；发现对方没投广告，就把竞争对手持续投了 12 个月的广告整理出来。他说以前这种做法要花几周，现在可以交给一批 agent 去准备。拿到信任后，先卖 30 天的实施项目；把这一处瓶颈解决了，再把 agent 铺到客户业务的其他环节，自己当兼职的 AI 负责人按月收费。他举的价位对比是：软件每月 39 美元，交付结果每月 1500 美元。\n\n适合本来就懂某个行业、手上有人脉的人。第一个客户的交付要做扎实，后面靠转介绍和做内容获客。",
+      "sources": [
+        {
+          "label": "Startup Ideas Podcast (Greg Isenberg)",
+          "title": "Start 1 Person AI Agency in 2027 ($100k/mo+)",
+          "url": "https://www.youtube.com/@GregIsenberg/search?query=Start%201%20Person%20AI%20Agency%20in%202027%20(%24100k%2Fmo%2B)"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-14-02",
+      "issueDate": "2026-12-14",
+      "issueNumber": 66
+    },
+    {
+      "candidateIds": [
         "c6"
       ],
       "category": "consulting",
