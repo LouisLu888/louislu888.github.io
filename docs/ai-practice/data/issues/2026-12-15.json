@@ -1,0 +1,253 @@
+{
+  "date": "2026-12-15",
+  "title": "让 AI 自证“测过了”，以及边说话边操作 Mac 的首日实测",
+  "items": [
+    {
+      "candidateIds": [
+        "c44"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-15",
+      "headline": "同样五道题：哪个 AI 真测了，哪个说过了头",
+      "oneLiner": "Tom's Guide 编辑 Amanda Caswell 不写代码，用同样五条提示词测试 Antigravity 和 GPT-6.3 Astra。Antigravity 五轮全胜，GPT-6.3 有一轮声称没改存储格式，实际却改了。",
+      "who": "Tom's Guide 编辑 Amanda Caswell 没有编程经验。她把日常可能想做的五个小项目同时交给 Google Antigravity 和 OpenAI GPT-6.3 Astra。",
+      "how": "每条提示词都写明交付形式和约束，并要求 AI 在真实浏览器里自测、修 bug，最后汇报完成了什么。",
+      "result": "按她的评判，Antigravity 五轮全胜，测试中发现并修复了刷分漏洞和穿墙问题。GPT-6.3 的手机端适配测得更全，但承认没做完视觉测试，最后一轮还新增了 session storage，与它“没改存储格式”的说法对不上。",
+      "tryThis": "挑一个自己要用的小工具，提示词里写三件事：单文件、无需 API key、预置样例数据。再加一句“在浏览器里测试并列出你验证了什么”。",
+      "caveat": "每个模型只测了一轮。她自己也说，这几轮结果不能决定哪个模型整体更好。AI 汇报“已验证”，你还得自己打开看一遍。",
+      "body": "Amanda Caswell 在 [Tom's Guide](https://www.tomsguide.com/ai/antigravity-vs-gpt-6-3-astra-i-put-both-new-ai-builders-through-5-real-world-tests) 用五条提示词对比两个新的 AI 编程工具：预算和订阅追踪 App、带三关和音效的街机小游戏、清理银行 CSV 导出和收据、手机与桌面都能正常显示的菜谱网站、给现有网站加“导出 PDF”和“撤销”功能。她除了看成品好不好看，也看 AI 有没有照指令做、有没有自测、汇报是否属实。\n\n这几条提示词的写法可以直接借用。**写明交付形式**（单个 HTML/JS 文件、无需构建步骤），**写明约束**（不改布局、配色和本地存储格式），**写明验收方式**（在真实浏览器里测 320px 到桌面宽度，修掉文字重叠和横向滚动）。比如银行数据那一条，让 AI 找出重复扣款、订阅涨价和未分类支出，生成 Markdown 报告和一个可搜索的本地看板。\n\n最该记住的是第五轮。GPT-6.3 说存储格式没变，但实际新增了一套 session storage。**AI 的自测报告也需要人工核对**，尤其是“没改动旧东西”这类声明。另外她说两个工具会换着用，免得某一边 token 用得太多。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "Antigravity vs. GPT-6.3 Astra: I put both new AI builders through 5 real-world tests",
+          "url": "https://www.tomsguide.com/ai/antigravity-vs-gpt-6-3-astra-i-put-both-new-ai-builders-through-5-real-world-tests"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-15-01"
+    },
+    {
+      "candidateIds": [
+        "c42",
+        "c43",
+        "c8"
+      ],
+      "category": "productivity",
+      "kind": "本周动态",
+      "eventDate": "2026-12-15",
+      "headline": "边说话边操作 Mac：Skydive 首日实测有快有糙",
+      "oneLiner": "OpenAI 12 月 14 日发布 Skydive，用语音实时操作 Mac。OpenAI 称它的反应速度比旧版 computer use 快 17 到 26 倍；首日实测结果有好有坏。",
+      "who": "OpenAI 在 ChatGPT 和 Codex 桌面端上线 Skydive，暂时只支持 macOS，开放给 EEA、英国和瑞士以外的 ChatGPT Pro 用户，以及所有 Business Premium 用户。Riley Brown、Peter Yang 等人首日就做了实测。",
+      "how": "整个桌面以实时视频流传给模型，语音直接作为音频输入。你话还没说完它就开始动手，中途可以用语音或文字打断它。",
+      "result": "OpenAI 称，反应速度在 Default 档快 17 倍、Fastest 档快 26 倍；在 OSWorld 2.1 上，单个任务从 11 分钟降到约 2 分钟，准确率相近。Peter Yang 让它打星际争霸 2：能赢 Easy，可能赢 Medium，打不过 Hard。",
+      "tryThis": "如果符合使用条件，先拿“翻云控制台、测试本地构建、熟悉陌生软件”这类低风险操作试试。跑通的流程再整理成可复用的 Codex skill。",
+      "caveat": "只支持 Mac，有地区和套餐限制。首日直播测试里它多次会错意，可靠性还没有定论。",
+      "body": "OpenAI 发布的 [Skydive](https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/) 不再走“截图、思考、点击、再截图”的循环，而是持续看桌面视频流，同时听你说话。使用方法：更新桌面 App，点击左下角头像旁的新图标。演示里，一位因伤无法使用键盘的喜剧演员只靠语音在 Premiere 里剪视频。\n\n首日实测结果不一。ThursdAI 直播中，让它赢 GeoGuessr，它打开了 Google；让它标出某人说的“um”，一开始它认错了人，13 分钟后才做对。[Peter Yang](https://x.com/petergyang/status/2132709803478905193) 发现它擅长宏观运营，但细节操作差，他猜可能要更高的套餐开 fast mode 才行。[Riley Brown](https://www.youtube.com/shorts/cAu2g_lMTt4) 搭了一套用手机遥控的方案：Screens 5 把 Mac 画面投到 iPhone，语音经 Tailscale 传回 Mac，再由 Skydive 去点击和输入。\n\n有两个用法可以参考。一是 @nicdunz 的建议：**先用 Skydive 摸索出一套流程，再把它固化成 Codex skill**。二是 @TheTuringPost 提到，看它操作、随时问“你刚才怎么做到的”，可以学到自己原本不知道的软件功能。",
+      "sources": [
+        {
+          "label": "Latent Space",
+          "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+          "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/"
+        },
+        {
+          "label": "Riley Brown",
+          "title": "This is the greatest setup for controlling my computer from my phone.",
+          "url": "https://www.youtube.com/shorts/cAu2g_lMTt4"
+        },
+        {
+          "label": "Follow Builders (X)",
+          "title": "Peter Yang: Just played some more Starcraft 2 matches and Skydive can beat Easy and maybe Me",
+          "url": "https://x.com/petergyang/status/2132709803478905193"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-15-02"
+    },
+    {
+      "candidateIds": [
+        "c9"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-15",
+      "headline": "Aaron Levie：数字产出提速百倍后，护城河在哪",
+      "oneLiner": "Box CEO Aaron Levie 12 月 15 日发帖说，任何数字产出都要按至少提速 100 倍来假设，长期护城河在那些 AI 加速不了的东西上。",
+      "who": "Box CEO Aaron Levie，他的公司在做企业内容加 AI。这是他 12 月 15 日在 X 上的帖子。",
+      "how": "他认为，软件、研究、设计、娱乐等数字产出的速度都会提升至少 100 倍，所以单靠“产出数字内容”守不住护城河。",
+      "result": "他列出的、AI 难以同速加速的东西包括：物理限制、用户之间的网络效应、客户信任、大量数据、监管和 IP 门槛，以及模型拿不到的客户反馈和由此形成的专长。",
+      "tryThis": "做副业或小生意前，把自己的优势分成两栏：AI 能加速的产出，和 AI 很难加速的客户关系、数据、行业资质。重点投入第二栏。",
+      "caveat": "这是他的判断，没有给数据。他自己也说，这些护城河的强度会随时间减弱，只是比其他选项更稳。",
+      "body": "Aaron Levie 在 [X 帖子](https://x.com/levie/status/2132709049334734938)里说：要假设处理或生产任何数字内容的时间和精力，都会被加速至少 100 倍。所以一个组织的护城河，不能再只是它的数字产出。\n\n他认为更持久的护城河是那些因为别的原因无法同速加速的东西：**物理规律的限制、用户网络效应、客户信任、数据积累、对监管和 IP 的深度处理，以及来自客户反馈、模型学不到的专长**。他的原话是，现在 AI 远远加速不了这些领域，以后这些护城河会被削弱一部分，但总体上仍比其他选项保险。关键是想清楚该打磨哪一条。\n\n对想做产品或咨询的人，这个框架可以用来检查选题。如果你的服务只是“帮客户做出某个数字产物”，它的价格会被压低。持续的客户关系、行业数据和合规经验，才是可以慢慢积累起来的东西。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Aaron Levie: This post captures a big chunk of what moats will look like in the future. \n\nYou",
+          "url": "https://x.com/levie/status/2132709049334734938"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-15-03"
+    },
+    {
+      "candidateIds": [
+        "c28"
+      ],
+      "category": "life",
+      "kind": "机会观察",
+      "eventDate": "2026-12-14",
+      "headline": "候选人用 AI 列出 offer 里能谈的每一项",
+      "oneLiner": "FirstMark 投资人 Matt Turck 观察到，候选人谈薪时会让 AI 写一封邮件，列出 offer 里该要的每一项，条款和薪资要价因此都在上涨。",
+      "who": "FirstMark Capital 投资人 Matt Turck，他从雇主一侧观察薪酬谈判。",
+      "how": "候选人给 AI 的指令大意是：“写一封邮件，列出我在这份 offer 里应该争取的每一项。”",
+      "result": "他说，这让谈判中的条款和金额都出现了膨胀。他半开玩笑地抱怨，资本不能再随便占不知情劳动者的便宜了。",
+      "tryThis": "拿到 offer 后，把 offer 内容发给 AI，让它列出所有可谈的项目，比如签字费、股权、归属、远程、假期等，然后自己挑出最重要的两三项去谈。",
+      "caveat": "清单列全了不代表每项都该提。要价太多可能让对方觉得你不懂取舍。哪些项最重要、底线在哪，要你自己决定，并本人出面去谈。",
+      "body": "Matt Turck 在 [X 帖子](https://x.com/mattturck/status/2132569245603045706)里说，薪酬谈判中已经能明显看出候选人在用 AI：他们让 AI“写一封邮件，列出 offer 里我应该要求的所有东西”，结果条款和金额都跟着水涨船高。\n\n他是站在雇主一侧抱怨的，但这恰好说明这个做法有用。过去很多人不知道 offer 里还有哪些条款可以谈，现在一个提示词就能拿到完整清单。对大厂员工来说，跳槽或内部调级时都能用上。\n\n**做法建议：让 AI 先列全，再帮你排序。** 提供岗位、职级、所在城市和你最在意的事，让它按“对你的价值”和“对方容易让步的程度”两个维度排序，最后只把前几项写进回信。语气和措辞自己改一遍，避免一看就是模板。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Matt Turck: Observed: in comp negotiations, candidates now clearly ask AI to \"write an email",
+          "url": "https://x.com/mattturck/status/2132569245603045706"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-15-04"
+    }
+  ],
+  "action": "从 Tom's Guide 的五条提示词里挑一条最贴近你需求的，比如银行流水那条：先导出一个月的账单 CSV，删掉卡号和姓名，交给你常用的 AI 编程工具，要求它找出重复扣款和订阅涨价，生成报告和本地看板，最后列出它“验证了什么”。拿到结果后，至少挑三笔它标出的扣款，自己去账单里核对。这样你能知道它的结论有几成可信，也可能顺手发现一笔该取消的订阅。",
+  "readingMinutes": 7,
+  "meta": {
+    "generatedAt": "2026-12-15T11:32:48.719Z",
+    "engine": "cli",
+    "candidateCount": 44,
+    "candidatesBySource": {
+      "Ali Abdaal": 1,
+      "Creator Science (Jay Clouse)": 1,
+      "Every (YouTube)": 3,
+      "Follow Builders (X)": 36,
+      "Latent Space": 1,
+      "Riley Brown": 1,
+      "Tom's Guide · AI": 1
+    },
+    "shortlist": [
+      {
+        "id": "c43",
+        "reason": "谁：Riley Brown 本人。怎么用：用 Screens 5、Tailscale 转发语音，再交给 ChatGPT Skydive，在手机上遥控 Mac 点击和打字。结果：一套搭好能用的方案。简介本身就把每个环节写清了，个人可以照着试。",
+        "source": "Riley Brown",
+        "title": "This is the greatest setup for controlling my computer from my phone."
+      },
+      {
+        "id": "c42",
+        "reason": "谁：Latent Space 的 swyx，一线 AI 工程媒体。怎么用：全文解释 Skydive 怎么从「截图→操作→再截图」的循环，变成实时视频流加语音输入。结果：电脑操作快了 10–26 倍。今天 Skydive 相关内容很多，这篇最接近一手，留这一条代表这件事。",
+        "source": "Latent Space",
+        "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use"
+      },
+      {
+        "id": "c9",
+        "reason": "AI 认知类。谁：Box CEO Aaron Levie。判断：数字产出会提速至少 100 倍，所以未来的护城河要靠没法同样加速的东西，比如物理限制、网络效应。对做产品和创业的人有参考价值。",
+        "source": "Follow Builders (X)",
+        "title": "Aaron Levie: This post captures a big chunk of what moats will look like in the future. \n\nYou"
+      },
+      {
+        "id": "c28",
+        "reason": "AI 生活/职场类。谁：FirstMark 的 VC Matt Turck，在一线观察到的现象。怎么用：求职者让 AI 列出 offer 里该要的每一项，写成邮件去谈薪。结果：条款和薪资都被抬高了。大厂员工可以直接借鉴。",
+        "source": "Follow Builders (X)",
+        "title": "Matt Turck: Observed: in comp negotiations, candidates now clearly ask AI to \"write an email"
+      },
+      {
+        "id": "c8",
+        "reason": "谁：Peter Yang 本人。怎么用：让 Skydive 打星际争霸 2。结果：能赢简单难度，中等可能赢，困难必输；擅长宏观运营，不擅长微操。是带结论的亲手测试，可以和 c42 搭配，说明这个能力的边界。不过帖子很短，优先级低。",
+        "source": "Follow Builders (X)",
+        "title": "Peter Yang: Just played some more Starcraft 2 matches and Skydive can beat Easy and maybe Me"
+      },
+      {
+        "id": "c33",
+        "reason": "谁：设计工作室 ustwo。怎么用：用 Google Labs 的 Pillowfort 做出游戏 Hoard，并接进自己原有的工作流。结果：游戏已上线，可以玩也可以改。算真实团队案例，但材料出自官方帖子、细节少，所以排在后面。",
+        "source": "Follow Builders (X)",
+        "title": "Google Labs: One of our favorite aspects of building Pillowfort was getting to partner with r"
+      },
+      {
+        "id": "c44",
+        "reason": "谁：Tom's Guide 记者 Amanda Caswell，自己不会写代码。怎么用：给 Antigravity 和 GPT-6.3 Astra 同样五个真实项目，从做 app 到调试。结果：全文应该有逐项对比。偏测评，摘录还没看到结果，作为备选。",
+        "source": "Tom's Guide · AI",
+        "title": "Antigravity vs. GPT-6.3 Astra: I put both new AI builders through 5 real-world tests"
+      }
+    ],
+    "droppedForLength": [],
+    "screen": {
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 16417,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1561,
+        "output_tokens_details": {
+          "thinking_tokens": 642
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 16417,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 1561,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 16417,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 16417
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "costUsd": 0.16256400000000001
+    },
+    "model": "claude-opus-5-5",
+    "usage": {
+      "input_tokens": 4,
+      "cache_creation_input_tokens": 21949,
+      "cache_read_input_tokens": 16321,
+      "output_tokens": 9844,
+      "output_tokens_details": {
+        "thinking_tokens": 1633
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 21949,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 4120,
+          "cache_read_input_tokens": 16321,
+          "cache_creation_input_tokens": 5628,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 5628
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "costUsd": 0.3757522
+  }
+}

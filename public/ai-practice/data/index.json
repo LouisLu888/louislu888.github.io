@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-15T04:11:48.193Z",
+  "updatedAt": "2026-12-15T11:32:52.365Z",
   "categories": [
     {
       "id": "perspective",
       "name": "AI 认知",
       "en": "Perspectives on AI",
       "desc": "方法论与世界观：一线的人怎么看 AI 的能力边界和走向，人该怎么和 AI 一起工作",
-      "count": 68
+      "count": 69
     },
     {
       "id": "consulting",
@@ -41,17 +41,49 @@
       "name": "工作提效",
       "en": "AI at work",
       "desc": "真实工作场景里的步骤、输入与产物、人工检查和失败",
-      "count": 84
+      "count": 86
     },
     {
       "id": "life",
       "name": "AI 生活",
       "en": "AI in daily life",
       "desc": "个人和家庭用 AI 办生活里的事：个人助手、清理忘了取消的订阅、打客服电话追回退款、账单、看病、出行",
-      "count": 41
+      "count": 42
     }
   ],
   "days": [
+    {
+      "date": "2026-12-15",
+      "number": 67,
+      "title": "让 AI 自证“测过了”，以及边说话边操作 Mac 的首日实测",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 7,
+      "itemCount": 4,
+      "categoryCounts": {
+        "productivity": 2,
+        "perspective": 1,
+        "life": 1
+      },
+      "headlines": [
+        {
+          "category": "productivity",
+          "headline": "同样五道题：哪个 AI 真测了，哪个说过了头"
+        },
+        {
+          "category": "productivity",
+          "headline": "边说话边操作 Mac：Skydive 首日实测有快有糙"
+        },
+        {
+          "category": "perspective",
+          "headline": "Aaron Levie：数字产出提速百倍后，护城河在哪"
+        },
+        {
+          "category": "life",
+          "headline": "候选人用 AI 列出 offer 里能谈的每一项"
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "number": 66,

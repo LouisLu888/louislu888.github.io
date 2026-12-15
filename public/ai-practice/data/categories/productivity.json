@@ -8,6 +8,72 @@
   "items": [
     {
       "candidateIds": [
+        "c44"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-15",
+      "headline": "同样五道题：哪个 AI 真测了，哪个说过了头",
+      "oneLiner": "Tom's Guide 编辑 Amanda Caswell 不写代码，用同样五条提示词测试 Antigravity 和 GPT-6.3 Astra。Antigravity 五轮全胜，GPT-6.3 有一轮声称没改存储格式，实际却改了。",
+      "who": "Tom's Guide 编辑 Amanda Caswell 没有编程经验。她把日常可能想做的五个小项目同时交给 Google Antigravity 和 OpenAI GPT-6.3 Astra。",
+      "how": "每条提示词都写明交付形式和约束，并要求 AI 在真实浏览器里自测、修 bug，最后汇报完成了什么。",
+      "result": "按她的评判，Antigravity 五轮全胜，测试中发现并修复了刷分漏洞和穿墙问题。GPT-6.3 的手机端适配测得更全，但承认没做完视觉测试，最后一轮还新增了 session storage，与它“没改存储格式”的说法对不上。",
+      "tryThis": "挑一个自己要用的小工具，提示词里写三件事：单文件、无需 API key、预置样例数据。再加一句“在浏览器里测试并列出你验证了什么”。",
+      "caveat": "每个模型只测了一轮。她自己也说，这几轮结果不能决定哪个模型整体更好。AI 汇报“已验证”，你还得自己打开看一遍。",
+      "body": "Amanda Caswell 在 [Tom's Guide](https://www.tomsguide.com/ai/antigravity-vs-gpt-6-3-astra-i-put-both-new-ai-builders-through-5-real-world-tests) 用五条提示词对比两个新的 AI 编程工具：预算和订阅追踪 App、带三关和音效的街机小游戏、清理银行 CSV 导出和收据、手机与桌面都能正常显示的菜谱网站、给现有网站加“导出 PDF”和“撤销”功能。她除了看成品好不好看，也看 AI 有没有照指令做、有没有自测、汇报是否属实。\n\n这几条提示词的写法可以直接借用。**写明交付形式**（单个 HTML/JS 文件、无需构建步骤），**写明约束**（不改布局、配色和本地存储格式），**写明验收方式**（在真实浏览器里测 320px 到桌面宽度，修掉文字重叠和横向滚动）。比如银行数据那一条，让 AI 找出重复扣款、订阅涨价和未分类支出，生成 Markdown 报告和一个可搜索的本地看板。\n\n最该记住的是第五轮。GPT-6.3 说存储格式没变，但实际新增了一套 session storage。**AI 的自测报告也需要人工核对**，尤其是“没改动旧东西”这类声明。另外她说两个工具会换着用，免得某一边 token 用得太多。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "Antigravity vs. GPT-6.3 Astra: I put both new AI builders through 5 real-world tests",
+          "url": "https://www.tomsguide.com/ai/antigravity-vs-gpt-6-3-astra-i-put-both-new-ai-builders-through-5-real-world-tests"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-15-01",
+      "issueDate": "2026-12-15",
+      "issueNumber": 67
+    },
+    {
+      "candidateIds": [
+        "c42",
+        "c43",
+        "c8"
+      ],
+      "category": "productivity",
+      "kind": "本周动态",
+      "eventDate": "2026-12-15",
+      "headline": "边说话边操作 Mac：Skydive 首日实测有快有糙",
+      "oneLiner": "OpenAI 12 月 14 日发布 Skydive，用语音实时操作 Mac。OpenAI 称它的反应速度比旧版 computer use 快 17 到 26 倍；首日实测结果有好有坏。",
+      "who": "OpenAI 在 ChatGPT 和 Codex 桌面端上线 Skydive，暂时只支持 macOS，开放给 EEA、英国和瑞士以外的 ChatGPT Pro 用户，以及所有 Business Premium 用户。Riley Brown、Peter Yang 等人首日就做了实测。",
+      "how": "整个桌面以实时视频流传给模型，语音直接作为音频输入。你话还没说完它就开始动手，中途可以用语音或文字打断它。",
+      "result": "OpenAI 称，反应速度在 Default 档快 17 倍、Fastest 档快 26 倍；在 OSWorld 2.1 上，单个任务从 11 分钟降到约 2 分钟，准确率相近。Peter Yang 让它打星际争霸 2：能赢 Easy，可能赢 Medium，打不过 Hard。",
+      "tryThis": "如果符合使用条件，先拿“翻云控制台、测试本地构建、熟悉陌生软件”这类低风险操作试试。跑通的流程再整理成可复用的 Codex skill。",
+      "caveat": "只支持 Mac，有地区和套餐限制。首日直播测试里它多次会错意，可靠性还没有定论。",
+      "body": "OpenAI 发布的 [Skydive](https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/) 不再走“截图、思考、点击、再截图”的循环，而是持续看桌面视频流，同时听你说话。使用方法：更新桌面 App，点击左下角头像旁的新图标。演示里，一位因伤无法使用键盘的喜剧演员只靠语音在 Premiere 里剪视频。\n\n首日实测结果不一。ThursdAI 直播中，让它赢 GeoGuessr，它打开了 Google；让它标出某人说的“um”，一开始它认错了人，13 分钟后才做对。[Peter Yang](https://x.com/petergyang/status/2132709803478905193) 发现它擅长宏观运营，但细节操作差，他猜可能要更高的套餐开 fast mode 才行。[Riley Brown](https://www.youtube.com/shorts/cAu2g_lMTt4) 搭了一套用手机遥控的方案：Screens 5 把 Mac 画面投到 iPhone，语音经 Tailscale 传回 Mac，再由 Skydive 去点击和输入。\n\n有两个用法可以参考。一是 @nicdunz 的建议：**先用 Skydive 摸索出一套流程，再把它固化成 Codex skill**。二是 @TheTuringPost 提到，看它操作、随时问“你刚才怎么做到的”，可以学到自己原本不知道的软件功能。",
+      "sources": [
+        {
+          "label": "Latent Space",
+          "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+          "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/"
+        },
+        {
+          "label": "Riley Brown",
+          "title": "This is the greatest setup for controlling my computer from my phone.",
+          "url": "https://www.youtube.com/shorts/cAu2g_lMTt4"
+        },
+        {
+          "label": "Follow Builders (X)",
+          "title": "Peter Yang: Just played some more Starcraft 2 matches and Skydive can beat Easy and maybe Me",
+          "url": "https://x.com/petergyang/status/2132709803478905193"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-15-02",
+      "issueDate": "2026-12-15",
+      "issueNumber": 67
+    },
+    {
+      "candidateIds": [
         "c4",
         "c29"
       ],

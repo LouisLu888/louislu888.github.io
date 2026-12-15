@@ -1,13 +1,13 @@
 # AI 实干派 · 来源命中率
 
-统计范围：65 期（不含样刊）。候选数和初筛数从有记录的 65 期开始累计。
+统计范围：66 期（不含样刊）。候选数和初筛数从有记录的 66 期开始累计。
 
 | 来源 | 栏目 | 候选 | 初筛入选 | 成稿 | 成稿率 | 最近成稿 |
 |---|---|---|---|---|---|---|
-| Follow Builders (X) | productivity | 1762 | 202 | 63 | 4% | 2026-12-14 |
+| Follow Builders (X) | productivity | 1798 | 206 | 66 | 4% | 2026-12-15 |
 | Simon Willison | productivity | 191 | 71 | 39 | 20% | 2026-12-13 |
-| Latent Space | perspective | 107 | 31 | 26 | 24% | 2026-12-10 |
-| Tom's Guide · AI | life | 63 | 29 | 22 | 35% | 2026-12-12 |
+| Latent Space | perspective | 108 | 32 | 27 | 25% | 2026-12-15 |
+| Tom's Guide · AI | life | 64 | 30 | 23 | 36% | 2026-12-15 |
 | Startup Ideas Podcast (Greg Isenberg) | app | 22 | 19 | 19 | 86% | 2026-12-14 |
 | Lenny's Newsletter & Podcast | productivity | 50 | 23 | 18 | 36% | 2026-12-14 |
 | Starter Story Podcast | saas | 19 | 17 | 17 | 89% | 2026-12-14 |
@@ -17,7 +17,7 @@
 | Smart Bear Live | saas | 9 | 9 | 9 | 100% | 2026-12-13 |
 | 少数派 | life | 24 | 9 | 8 | 33% | 2026-11-30 |
 | Starter Story (YouTube) | saas | 85 | 53 | 7 | 8% | 2026-12-10 |
-| Riley Brown | productivity | 40 | 20 | 6 | 15% | 2026-12-08 |
+| Riley Brown | productivity | 41 | 21 | 7 | 17% | 2026-12-15 |
 | The Every Podcast (AI & I) | productivity | 10 | 7 | 6 | 60% | 2026-12-04 |
 | Theoretically Media | content | 21 | 6 | 6 | 29% | 2026-12-10 |
 | Behind the Craft (Peter Yang) | productivity | 10 | 10 | 4 | 40% | 2026-12-13 |
@@ -27,7 +27,7 @@
 | App Masters (Steve P. Young) | app | 19 | 9 | 3 | 16% | 2026-11-24 |
 | Interconnects | productivity | 14 | 6 | 3 | 21% | 2026-12-12 |
 | Niche Pursuits | saas | 10 | 6 | 3 | 30% | 2026-12-03 |
-| Every (YouTube) | consulting | 120 | 5 | 3 | 3% | 2026-12-08 |
+| Every (YouTube) | consulting | 123 | 5 | 3 | 2% | 2026-12-08 |
 | One Useful Thing (Ethan Mollick) | perspective | 3 | 3 | 3 | 100% | 2026-11-30 |
 | Matt Wolfe | content | 72 | 4 | 2 | 3% | 2026-11-08 |
 | 鸭哥 yage.ai | productivity | 3 | 2 | 2 | 67% | 2026-11-20 |
@@ -39,13 +39,13 @@
 | NYT Personal Tech | life | 5 | 4 | 0 | 0% | - |
 | Rest of World | - | 26 | 3 | 0 | 0% | - |
 | No Priors | perspective | 10 | 3 | 0 | 0% | - |
-| Creator Science (Jay Clouse) | content | 11 | 2 | 0 | 0% | - |
+| Creator Science (Jay Clouse) | content | 12 | 2 | 0 | 0% | - |
 | Dwarkesh Podcast | perspective | 8 | 2 | 0 | 0% | - |
 | Ras Mic | productivity | 10 | 1 | 0 | 0% | - |
 | Training Data (Sequoia) | perspective | 6 | 1 | 0 | 0% | - |
 | Consulting Success Podcast | consulting | 3 | 1 | 0 | 0% | - |
 | Lenny's Newsletter | （已移除） | 3 | 1 | 0 | 0% | - |
-| Ali Abdaal | content | 49 | 0 | 0 | 0% | - |
+| Ali Abdaal | content | 50 | 0 | 0 | 0% | - |
 | Liam Ottley / Morningside AI | consulting | 10 | 0 | 0 | 0% | - |
 | Minus One (South Park Commons) | perspective | 5 | 0 | 0 | 0% | - |
 | Lex Fridman Podcast | perspective | 4 | 0 | 0 | 0% | - |

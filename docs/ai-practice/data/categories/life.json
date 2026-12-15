@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c28"
+      ],
+      "category": "life",
+      "kind": "机会观察",
+      "eventDate": "2026-12-14",
+      "headline": "候选人用 AI 列出 offer 里能谈的每一项",
+      "oneLiner": "FirstMark 投资人 Matt Turck 观察到，候选人谈薪时会让 AI 写一封邮件，列出 offer 里该要的每一项，条款和薪资要价因此都在上涨。",
+      "who": "FirstMark Capital 投资人 Matt Turck，他从雇主一侧观察薪酬谈判。",
+      "how": "候选人给 AI 的指令大意是：“写一封邮件，列出我在这份 offer 里应该争取的每一项。”",
+      "result": "他说，这让谈判中的条款和金额都出现了膨胀。他半开玩笑地抱怨，资本不能再随便占不知情劳动者的便宜了。",
+      "tryThis": "拿到 offer 后，把 offer 内容发给 AI，让它列出所有可谈的项目，比如签字费、股权、归属、远程、假期等，然后自己挑出最重要的两三项去谈。",
+      "caveat": "清单列全了不代表每项都该提。要价太多可能让对方觉得你不懂取舍。哪些项最重要、底线在哪，要你自己决定，并本人出面去谈。",
+      "body": "Matt Turck 在 [X 帖子](https://x.com/mattturck/status/2132569245603045706)里说，薪酬谈判中已经能明显看出候选人在用 AI：他们让 AI“写一封邮件，列出 offer 里我应该要求的所有东西”，结果条款和金额都跟着水涨船高。\n\n他是站在雇主一侧抱怨的，但这恰好说明这个做法有用。过去很多人不知道 offer 里还有哪些条款可以谈，现在一个提示词就能拿到完整清单。对大厂员工来说，跳槽或内部调级时都能用上。\n\n**做法建议：让 AI 先列全，再帮你排序。** 提供岗位、职级、所在城市和你最在意的事，让它按“对你的价值”和“对方容易让步的程度”两个维度排序，最后只把前几项写进回信。语气和措辞自己改一遍，避免一看就是模板。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Matt Turck: Observed: in comp negotiations, candidates now clearly ask AI to \"write an email",
+          "url": "https://x.com/mattturck/status/2132569245603045706"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-15-04",
+      "issueDate": "2026-12-15",
+      "issueNumber": 67
+    },
+    {
+      "candidateIds": [
         "c40"
       ],
       "category": "life",
