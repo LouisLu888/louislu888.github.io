@@ -50,6 +50,18 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
+      <title>2026-12-09 · 三个人每天花 1700 美元跑九个 AI 部门，去掉注册页后转化从 4% 升到 17%</title>
+      <link>https://www.jiabinlu.com/ai-practice/d/2026-12-09/</link>
+      <description>三个人加九个 AI 部门，每天花 1700 美元；去掉注册页之后，AI 母带工具两年没起色的增长开始了；发两万封邮件招达人，AI 会议纪要 App 做到月入 50 万；财务负责人用 Claude Code 换掉公司的主表格；一条命令，在 Mac 上离线用本地模型分析数据（本集语音由 AI 合成）</description>
+      <content:encoded><![CDATA[<p><a href="https://www.jiabinlu.com/ai-practice/d/2026-12-09/">图文版</a> · 本集口播稿与语音由 AI 生成合成</p><p>00:00 三个人加九个 AI 部门，每天花 1700 美元<br>03:11 去掉注册页之后，AI 母带工具两年没起色的增长开始了<br>04:56 发两万封邮件招达人，AI 会议纪要 App 做到月入 50 万<br>06:28 财务负责人用 Claude Code 换掉公司的主表格<br>07:48 一条命令，在 Mac 上离线用本地模型分析数据<br>09:00 今天可以做的一件事</p><p><b>三个人加九个 AI 部门，每天花 1700 美元</b><br><a href="https://www.youtube.com/@GregIsenberg/search?query=Build%20a%201-Person%20Business%20with%20AI%20Agents">Startup Ideas Podcast (Greg Isenberg)</a></p><p><b>去掉注册页之后，AI 母带工具两年没起色的增长开始了</b><br><a href="https://www.youtube.com/@starterstory/search?query=How%20I%20Built%20It%3A%20%2445K%2Fmonth%20AI%20Micro-SaaS">Starter Story Podcast</a></p><p><b>发两万封邮件招达人，AI 会议纪要 App 做到月入 50 万</b><br><a href="https://subclub.com/episode/how-this-500k-month-app-makes-ugc-go-viral-on-repeat-phillip-fernandez-minutes">Sub Club (RevenueCat)</a></p><p><b>财务负责人用 Claude Code 换掉公司的主表格</b><br><a href="https://podcasters.spotify.com/pod/show/pen-name/episodes/How-Metaview-hit-90-AI-adoption-company-wide--Nick-Mayhew-CTO--Metaview-e3tpc92">How I AI (Claire Vo)</a></p><p><b>一条命令，在 Mac 上离线用本地模型分析数据</b><br><a href="https://simonwillison.net/2026/Dec/9/running-local-llms/">Simon Willison</a></p>]]></content:encoded>
+      <enclosure url="https://audio.jiabinlu.com/ai-practice-2026-12-09.mp3" length="3515852" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-practice-2026-12-09</guid>
+      <pubDate>Tue, 15 Dec 2026 04:20:30 GMT</pubDate>
+      <itunes:duration>00:09:46</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-08 · 一句话做出手机小组件，先定好声音再花钱渲染视频</title>
       <link>https://www.jiabinlu.com/ai-practice/d/2026-12-08/</link>
       <description>一句话做手机小组件：做了四个，当天额度用完；先把配音定下来，再花钱渲染 AI 视频；借 Opus 5.5 把语音转写模型压到 290MB，iPhone 浏览器能跑；把「感觉这个更好」改写成能反复跑的检查；只有 20 个客户的爬虫，为什么也值得维护；Box CEO：agent 用得好不好，看公司资料管得好不好（本集语音由 AI 合成）</description>
