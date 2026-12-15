@@ -26,6 +26,18 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
+      <title>2026-12-13 · AI 为一条短视频写了 C++ 引擎，百万 ARR 的 SaaS 卡在 5% 月流失</title>
+      <link>https://www.jiabinlu.com/ai-practice/d/2026-12-13/</link>
+      <description>让 AI 做一条 30 秒视频，它先写了一个 C++ 动画引擎；3,000 个付费客户，问题是用完就走；回父母家一小时，Claude 修好了网络和电视；代码变便宜了，产品判断还是一样难（本集语音由 AI 合成）</description>
+      <content:encoded><![CDATA[<p><a href="https://www.jiabinlu.com/ai-practice/d/2026-12-13/">图文版</a> · 本集口播稿与语音由 AI 生成合成</p><p>00:00 让 AI 做一条 30 秒视频，它先写了一个 C++ 动画引擎<br>03:05 3,000 个付费客户，问题是用完就走<br>05:17 回父母家一小时，Claude 修好了网络和电视<br>06:41 代码变便宜了，产品判断还是一样难<br>08:15 今天可以做的一件事</p><p><b>让 AI 做一条 30 秒视频，它先写了一个 C++ 动画引擎</b><br><a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/">Simon Willison</a> · <a href="https://x.com/thsottiaux/status/2131944016975696273">Follow Builders (X)</a> · <a href="https://simonwillison.net/2026/Dec/13/shot-scraper-video/">Simon Willison</a></p><p><b>3,000 个付费客户，问题是用完就走</b><br><a href="https://smartbearlive.transistor.fm/18">Smart Bear Live</a></p><p><b>回父母家一小时，Claude 修好了网络和电视</b><br><a href="https://x.com/nikunj/status/2131728344714772732">Follow Builders (X)</a></p><p><b>代码变便宜了，产品判断还是一样难</b><br><a href="https://podcasters.spotify.com/pod/show/peter-yang42/episodes/Linears-CEO-on-Why-Software-Factories-Miss-the-Point--Karri-Saarinen-e3u2clb">Behind the Craft (Peter Yang)</a> · <a href="https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what">Lenny's Newsletter &amp; Podcast</a> · <a href="https://x.com/levie/status/2131805294619676965">Follow Builders (X)</a></p>]]></content:encoded>
+      <enclosure url="https://audio.jiabinlu.com/ai-practice-2026-12-13.mp3" length="3255500" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-practice-2026-12-13</guid>
+      <pubDate>Tue, 15 Dec 2026 04:28:31 GMT</pubDate>
+      <itunes:duration>00:09:02</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-12 · 一句话生成 24 张概念图，一夜删掉近 25 万行代码</title>
       <link>https://www.jiabinlu.com/ai-practice/d/2026-12-12/</link>
       <description>新模型上线三小时，他一句话拿到 24 张概念图和一个游戏；一夜 70 个子代理，三个代码库删掉近 25 万行；记者拿家里噪音和意式口音测转写，20 分钟播客 5 分钟出稿；让 ChatGPT Dot 盯着快递邮件，提醒她给司机点赞；每周几百封邮件，他只回那封认真手写的；Box CEO：当初给 agent 加的护栏，正在一项项拆掉（本集语音由 AI 合成）</description>

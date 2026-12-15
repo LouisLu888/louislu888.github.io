@@ -79,6 +79,100 @@
     "publishedAt": "2026-12-15T04:16:05.669Z"
   },
   {
+    "date": "2026-12-13",
+    "title": "AI 为一条短视频写了 C++ 引擎，百万 ARR 的 SaaS 卡在 5% 月流失",
+    "summary": "让 AI 做一条 30 秒视频，它先写了一个 C++ 动画引擎；3,000 个付费客户，问题是用完就走；回父母家一小时，Claude 修好了网络和电视；代码变便宜了，产品判断还是一样难",
+    "link": "https://www.jiabinlu.com/ai-practice/d/2026-12-13/",
+    "items": [
+      {
+        "headline": "让 AI 做一条 30 秒视频，它先写了一个 C++ 动画引擎",
+        "sources": [
+          {
+            "label": "Simon Willison",
+            "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+            "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+          },
+          {
+            "label": "Follow Builders (X)",
+            "title": "Thibault Sottiaux: Asked Astra to pick 10 things from the thread and make an edit.\n\n\"Look through h",
+            "url": "https://x.com/thsottiaux/status/2131944016975696273"
+          },
+          {
+            "label": "Simon Willison",
+            "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+            "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+          }
+        ]
+      },
+      {
+        "headline": "3,000 个付费客户，问题是用完就走",
+        "sources": [
+          {
+            "label": "Smart Bear Live",
+            "title": "E18 w/ Esben Friis-Jensen: $1M ARR, 3,000 Customers, and It Stopped Growing",
+            "url": "https://smartbearlive.transistor.fm/18"
+          }
+        ]
+      },
+      {
+        "headline": "回父母家一小时，Claude 修好了网络和电视",
+        "sources": [
+          {
+            "label": "Follow Builders (X)",
+            "title": "Nikunj Kothari: I came home after 18 months, and this was the first time I could unleash all the",
+            "url": "https://x.com/nikunj/status/2131728344714772732"
+          }
+        ]
+      },
+      {
+        "headline": "代码变便宜了，产品判断还是一样难",
+        "sources": [
+          {
+            "label": "Behind the Craft (Peter Yang)",
+            "title": "Linear's CEO on Why Software Factories Miss the Point | Karri Saarinen",
+            "url": "https://podcasters.spotify.com/pod/show/peter-yang42/episodes/Linears-CEO-on-Why-Software-Factories-Miss-the-Point--Karri-Saarinen-e3u2clb"
+          },
+          {
+            "label": "Lenny's Newsletter & Podcast",
+            "title": "A grounding conversation on what AI is not changing | Jeff Patton",
+            "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what"
+          },
+          {
+            "label": "Follow Builders (X)",
+            "title": "Aaron Levie: The models are definitely getting insane. Anything that is pure code or code adj",
+            "url": "https://x.com/levie/status/2131805294619676965"
+          }
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "start": 0,
+        "title": "让 AI 做一条 30 秒视频，它先写了一个 C++ 动画引擎"
+      },
+      {
+        "start": 185,
+        "title": "3,000 个付费客户，问题是用完就走"
+      },
+      {
+        "start": 317,
+        "title": "回父母家一小时，Claude 修好了网络和电视"
+      },
+      {
+        "start": 401,
+        "title": "代码变便宜了，产品判断还是一样难"
+      },
+      {
+        "start": 495,
+        "title": "今天可以做的一件事"
+      }
+    ],
+    "duration": 542,
+    "audioUrl": "https://audio.jiabinlu.com/ai-practice-2026-12-13.mp3",
+    "audioBytes": 3255500,
+    "publishedAt": "2026-12-15T04:28:31.370Z"
+  },
+  {
     "date": "2026-12-12",
     "title": "一句话生成 24 张概念图，一夜删掉近 25 万行代码",
     "summary": "新模型上线三小时，他一句话拿到 24 张概念图和一个游戏；一夜 70 个子代理，三个代码库删掉近 25 万行；记者拿家里噪音和意式口音测转写，20 分钟播客 5 分钟出稿；让 ChatGPT Dot 盯着快递邮件，提醒她给司机点赞；每周几百封邮件，他只回那封认真手写的；Box CEO：当初给 agent 加的护栏，正在一项项拆掉",
