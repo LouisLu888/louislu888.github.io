@@ -256,6 +256,94 @@
     "publishedAt": "2026-12-11T11:09:50.383Z"
   },
   {
+    "date": "2026-12-10",
+    "title": "财务负责人也开始提交代码，AI 预告片里只用了 3 到 4 张参考图",
+    "summary": "一张没人看得懂的总表，变成全员能问的数据库；AI 预告片全流程：剧本自己写，参考图越少越好；别先想做得多好，先用搜索数据找没人接的需求；有下载没收入时，他先改价格，不先改引导；给 agent 配“门卫”：三个判定模型实测 1135 次调用",
+    "link": "https://www.jiabinlu.com/ai-practice/d/2026-12-10/",
+    "items": [
+      {
+        "headline": "一张没人看得懂的总表，变成全员能问的数据库",
+        "sources": [
+          {
+            "label": "How I AI (Claire Vo)",
+            "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew",
+            "url": "https://podcasters.spotify.com/pod/show/pen-name/episodes/How-Metaview-hit-90-AI-adoption-company-wide--Nick-Mayhew-e3tpc92"
+          }
+        ]
+      },
+      {
+        "headline": "AI 预告片全流程：剧本自己写，参考图越少越好",
+        "sources": [
+          {
+            "label": "Theoretically Media",
+            "title": "How to Make AI Video Look Like a Real Movie (HappyWan Breakdown)",
+            "url": "https://www.youtube.com/watch?v=wDAAiRA0N_U"
+          }
+        ]
+      },
+      {
+        "headline": "别先想做得多好，先用搜索数据找没人接的需求",
+        "sources": [
+          {
+            "label": "陈然 ranchen.org",
+            "title": "我对做一个“好”的产品没有任何执念",
+            "url": "https://ranchen.org/content/20261210-ranchen-article-no-obsession-with-good-products"
+          }
+        ]
+      },
+      {
+        "headline": "有下载没收入时，他先改价格，不先改引导",
+        "sources": [
+          {
+            "label": "Starter Story (YouTube)",
+            "title": "Thousands of downloads but no revenue? It's not your marketing...👀",
+            "url": "https://www.youtube.com/shorts/Q9PEpB9nOWY"
+          }
+        ]
+      },
+      {
+        "headline": "给 agent 配“门卫”：三个判定模型实测 1135 次调用",
+        "sources": [
+          {
+            "label": "Latent Space",
+            "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+            "url": "https://latent.space/p/decision-models-security/"
+          }
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "start": 0,
+        "title": "一张没人看得懂的总表，变成全员能问的数据库"
+      },
+      {
+        "start": 146,
+        "title": "AI 预告片全流程：剧本自己写，参考图越少越好"
+      },
+      {
+        "start": 244,
+        "title": "别先想做得多好，先用搜索数据找没人接的需求"
+      },
+      {
+        "start": 358,
+        "title": "有下载没收入时，他先改价格，不先改引导"
+      },
+      {
+        "start": 440,
+        "title": "给 agent 配“门卫”：三个判定模型实测 1135 次调用"
+      },
+      {
+        "start": 560,
+        "title": "今天可以做的一件事"
+      }
+    ],
+    "duration": 608,
+    "audioUrl": "https://audio.jiabinlu.com/ai-practice-2026-12-10.mp3",
+    "audioBytes": 3651068,
+    "publishedAt": "2026-12-15T04:24:56.558Z"
+  },
+  {
     "date": "2026-12-09",
     "title": "三个人每天花 1700 美元跑九个 AI 部门，去掉注册页后转化从 4% 升到 17%",
     "summary": "三个人加九个 AI 部门，每天花 1700 美元；去掉注册页之后，AI 母带工具两年没起色的增长开始了；发两万封邮件招达人，AI 会议纪要 App 做到月入 50 万；财务负责人用 Claude Code 换掉公司的主表格；一条命令，在 Mac 上离线用本地模型分析数据",

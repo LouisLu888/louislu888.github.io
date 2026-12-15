@@ -50,6 +50,18 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
+      <title>2026-12-10 · 财务负责人也开始提交代码，AI 预告片里只用了 3 到 4 张参考图</title>
+      <link>https://www.jiabinlu.com/ai-practice/d/2026-12-10/</link>
+      <description>一张没人看得懂的总表，变成全员能问的数据库；AI 预告片全流程：剧本自己写，参考图越少越好；别先想做得多好，先用搜索数据找没人接的需求；有下载没收入时，他先改价格，不先改引导；给 agent 配“门卫”：三个判定模型实测 1135 次调用（本集语音由 AI 合成）</description>
+      <content:encoded><![CDATA[<p><a href="https://www.jiabinlu.com/ai-practice/d/2026-12-10/">图文版</a> · 本集口播稿与语音由 AI 生成合成</p><p>00:00 一张没人看得懂的总表，变成全员能问的数据库<br>02:26 AI 预告片全流程：剧本自己写，参考图越少越好<br>04:04 别先想做得多好，先用搜索数据找没人接的需求<br>05:58 有下载没收入时，他先改价格，不先改引导<br>07:20 给 agent 配“门卫”：三个判定模型实测 1135 次调用<br>09:20 今天可以做的一件事</p><p><b>一张没人看得懂的总表，变成全员能问的数据库</b><br><a href="https://podcasters.spotify.com/pod/show/pen-name/episodes/How-Metaview-hit-90-AI-adoption-company-wide--Nick-Mayhew-e3tpc92">How I AI (Claire Vo)</a></p><p><b>AI 预告片全流程：剧本自己写，参考图越少越好</b><br><a href="https://www.youtube.com/watch?v=wDAAiRA0N_U">Theoretically Media</a></p><p><b>别先想做得多好，先用搜索数据找没人接的需求</b><br><a href="https://ranchen.org/content/20261210-ranchen-article-no-obsession-with-good-products">陈然 ranchen.org</a></p><p><b>有下载没收入时，他先改价格，不先改引导</b><br><a href="https://www.youtube.com/shorts/Q9PEpB9nOWY">Starter Story (YouTube)</a></p><p><b>给 agent 配“门卫”：三个判定模型实测 1135 次调用</b><br><a href="https://latent.space/p/decision-models-security/">Latent Space</a></p>]]></content:encoded>
+      <enclosure url="https://audio.jiabinlu.com/ai-practice-2026-12-10.mp3" length="3651068" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-practice-2026-12-10</guid>
+      <pubDate>Tue, 15 Dec 2026 04:24:56 GMT</pubDate>
+      <itunes:duration>00:10:08</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-09 · 三个人每天花 1700 美元跑九个 AI 部门，去掉注册页后转化从 4% 升到 17%</title>
       <link>https://www.jiabinlu.com/ai-practice/d/2026-12-09/</link>
       <description>三个人加九个 AI 部门，每天花 1700 美元；去掉注册页之后，AI 母带工具两年没起色的增长开始了；发两万封邮件招达人，AI 会议纪要 App 做到月入 50 万；财务负责人用 Claude Code 换掉公司的主表格；一条命令，在 Mac 上离线用本地模型分析数据（本集语音由 AI 合成）</description>
