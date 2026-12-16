@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-16",
+  "title": "动口不动手指挥 AI 用电脑，Pro 套餐一周约五小时该留给什么场景",
+  "items": [
+    {
+      "candidateIds": [
+        "c49"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-16",
+      "headline": "动口指挥 AI 操作电脑，但一周只够用五小时",
+      "oneLiner": "Dan Shipper 在节目里现场演示 OpenAI 的 Skydive：全程靠语音，让它打开 Greg Isenberg 的 Twitter、挑一条值得聊的推文，再新建 Google Doc 写好一份推介稿；他说 Pro 套餐每周大约只有 5 小时额度，所以他只在做饭这类腾不出手的时候用。",
+      "who": "Every 创始人 Dan Shipper 上 Greg Isenberg 的 Startup Ideas Podcast 演示 Skydive。他说团队已经内部测了大约两周，有几位同事特别喜欢用。",
+      "how": "Skydive 是能实时语音对话、边听边操作电脑的 agent。人始终在旁边盯着，看到方向不对可以随时开口改，不用像以前的 computer use 那样先把要求写全再放它自己去跑。",
+      "result": "现场只靠说话，就从打开 Twitter、挑推文一路做到一份完整的 Google Doc 推介稿。Dan 说它操作电脑比人用鼠标键盘还快，团队里一位设计师还用它打过 Hearthstone。",
+      "tryThis": "如果你已经订了 OpenAI Pro，先挑一件做饭或坐在沙发上时想顺手推进的小事，比如整理资料、起草文档，用语音盯着它做完，记下哪里需要开口纠正。",
+      "caveat": "Dan 说按现在的价格不适合一直开着，Pro 套餐每周大约 5 小时，用完就到上限。他平时打字和语音输入仍然主要用自家的 Monologue，因为实时模式快到要换一种用电脑的方式才跟得上。",
+      "body": "Every 创始人 Dan Shipper 在 [Startup Ideas Podcast](https://www.youtube.com/@GregIsenberg/search?query=ChatGPT's%20Skydive%20Just%20Changed%20How%20I'll%20Use%20My%20Computer) 上现场演示了 OpenAI 的 Skydive。他对着电脑说：打开 Greg 的 Twitter，找一条适合在节目里聊的推文，再按 Greg 平时发的内容新建一个 Google Doc，写写 Greg 和他的听众为什么会想用 Skydive。几句话之后屏幕上就有了一份推介稿，开头还接上了 Greg 常讲的“先找到客户，当天就为他们做东西”。他说它在能力上和以前的 computer use 没有本质区别，差别在速度和准确度：**人一直在旁边看，随时可以用语音改方向。**\n\n这里最实用的是他对场景的取舍。Pro 套餐每周大约 5 小时，他不拿它做日常深度工作，只用在**手不方便但还想干活**的时候：一边做晚饭一边让它推进任务，或者坐在办公室沙发上，膝盖上放个本子，远远看着显示器指挥它。可以照这个思路，从自己的一周里找出这类空档，把能看着屏幕验收的小任务放进去。\n\n对做产品的人，他俩聊到两个方向。Dan 认为 agent 看得懂界面，所以 app 可以做得更复杂、设置项更多，人只需要看结果。Greg 认为 Amazon 封 Muse、银行拦 AI agent 这样的地方，反而给 AI 原生的竞品留出了空间。这两个都是他们 12 月 16 日的判断。Dan 的建议是先别急着变现，趁假期多试，**先把它能做什么、不能做什么摸清楚**。",
+      "sources": [
+        {
+          "label": "Startup Ideas Podcast (Greg Isenberg)",
+          "title": "ChatGPT's Skydive Just Changed How I'll Use My Computer",
+          "url": "https://www.youtube.com/@GregIsenberg/search?query=ChatGPT's%20Skydive%20Just%20Changed%20How%20I'll%20Use%20My%20Computer"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-16-01"
+    }
+  ],
+  "action": "从这周的待办里挑一件你能“看着屏幕验收”的小任务，比如把一条讨论整理成文档，或者从网页里收集几条信息。如果你有能边说边操作电脑的 agent，就趁做饭或离开键盘的时候，用语音指挥它做完。没有的话，用你手上的语音输入工具口述要求，交给 AI 去执行。做完记三件事：中途开口纠正了几次，最后成品你又改了多少，总共花了多久。这几条记录能帮你判断，有限的额度值不值得花在这类任务上。",
+  "readingMinutes": 3,
+  "meta": {
+    "generatedAt": "2026-12-16T08:34:37.700Z",
+    "engine": "cli",
+    "candidateCount": 54,
+    "candidatesBySource": {
+      "Simon Willison": 6,
+      "Lenny's Newsletter & Podcast": 2,
+      "Interconnects": 1,
+      "Matt Wolfe": 1,
+      "Starter Story (YouTube)": 1,
+      "Every (YouTube)": 2,
+      "Follow Builders (X)": 30,
+      "Latent Space": 2,
+      "The AI Daily Brief": 1,
+      "Y Combinator / Lightcone (YouTube)": 2,
+      "Startup Ideas Podcast (Greg Isenberg)": 1,
+      "App Masters (Steve P. Young)": 1,
+      "Lifehacker": 1,
+      "少数派": 1,
+      "Tom's Guide · AI": 2
+    },
+    "shortlist": [
+      {
+        "id": "c49",
+        "reason": "有逐字稿。Dan Shipper 在 Greg Isenberg 的节目里现场演示 Skydive：全程用语音让 agent 操作电脑，在 Twitter 上找值得聊的推文，再写一份 Google Doc。节目还谈到费用、适合哪些场景，以及开发者怎么做给 agent 用的产品。谁在用、怎么用、结果如何都有。",
+        "source": "Startup Ideas Podcast (Greg Isenberg)",
+        "title": "ChatGPT's Skydive Just Changed How I'll Use My Computer"
+      }
+    ],
+    "droppedForLength": [],
+    "screen": {
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 22449,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1283,
+        "output_tokens_details": {
+          "thinking_tokens": 674
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 22449,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 1283,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 22449,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 22449
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "costUsd": 0.20526
+    },
+    "model": "claude-opus-5-5",
+    "usage": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 12801,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 2055,
+      "output_tokens_details": {
+        "thinking_tokens": 420
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 12801,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 2055,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 12801,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 12801
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "costUsd": 0.143516
+  }
+}

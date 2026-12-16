@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:32:52.365Z",
+  "updatedAt": "2026-12-16T08:34:40.226Z",
   "categories": [
     {
       "id": "perspective",
@@ -41,7 +41,7 @@
       "name": "工作提效",
       "en": "AI at work",
       "desc": "真实工作场景里的步骤、输入与产物、人工检查和失败",
-      "count": 86
+      "count": 87
     },
     {
       "id": "life",
@@ -52,6 +52,24 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-16",
+      "number": 68,
+      "title": "动口不动手指挥 AI 用电脑，Pro 套餐一周约五小时该留给什么场景",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 3,
+      "itemCount": 1,
+      "categoryCounts": {
+        "productivity": 1
+      },
+      "headlines": [
+        {
+          "category": "productivity",
+          "headline": "动口指挥 AI 操作电脑，但一周只够用五小时"
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "number": 67,

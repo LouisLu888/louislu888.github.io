@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c49"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-16",
+      "headline": "动口指挥 AI 操作电脑，但一周只够用五小时",
+      "oneLiner": "Dan Shipper 在节目里现场演示 OpenAI 的 Skydive：全程靠语音，让它打开 Greg Isenberg 的 Twitter、挑一条值得聊的推文，再新建 Google Doc 写好一份推介稿；他说 Pro 套餐每周大约只有 5 小时额度，所以他只在做饭这类腾不出手的时候用。",
+      "who": "Every 创始人 Dan Shipper 上 Greg Isenberg 的 Startup Ideas Podcast 演示 Skydive。他说团队已经内部测了大约两周，有几位同事特别喜欢用。",
+      "how": "Skydive 是能实时语音对话、边听边操作电脑的 agent。人始终在旁边盯着，看到方向不对可以随时开口改，不用像以前的 computer use 那样先把要求写全再放它自己去跑。",
+      "result": "现场只靠说话，就从打开 Twitter、挑推文一路做到一份完整的 Google Doc 推介稿。Dan 说它操作电脑比人用鼠标键盘还快，团队里一位设计师还用它打过 Hearthstone。",
+      "tryThis": "如果你已经订了 OpenAI Pro，先挑一件做饭或坐在沙发上时想顺手推进的小事，比如整理资料、起草文档，用语音盯着它做完，记下哪里需要开口纠正。",
+      "caveat": "Dan 说按现在的价格不适合一直开着，Pro 套餐每周大约 5 小时，用完就到上限。他平时打字和语音输入仍然主要用自家的 Monologue，因为实时模式快到要换一种用电脑的方式才跟得上。",
+      "body": "Every 创始人 Dan Shipper 在 [Startup Ideas Podcast](https://www.youtube.com/@GregIsenberg/search?query=ChatGPT's%20Skydive%20Just%20Changed%20How%20I'll%20Use%20My%20Computer) 上现场演示了 OpenAI 的 Skydive。他对着电脑说：打开 Greg 的 Twitter，找一条适合在节目里聊的推文，再按 Greg 平时发的内容新建一个 Google Doc，写写 Greg 和他的听众为什么会想用 Skydive。几句话之后屏幕上就有了一份推介稿，开头还接上了 Greg 常讲的“先找到客户，当天就为他们做东西”。他说它在能力上和以前的 computer use 没有本质区别，差别在速度和准确度：**人一直在旁边看，随时可以用语音改方向。**\n\n这里最实用的是他对场景的取舍。Pro 套餐每周大约 5 小时，他不拿它做日常深度工作，只用在**手不方便但还想干活**的时候：一边做晚饭一边让它推进任务，或者坐在办公室沙发上，膝盖上放个本子，远远看着显示器指挥它。可以照这个思路，从自己的一周里找出这类空档，把能看着屏幕验收的小任务放进去。\n\n对做产品的人，他俩聊到两个方向。Dan 认为 agent 看得懂界面，所以 app 可以做得更复杂、设置项更多，人只需要看结果。Greg 认为 Amazon 封 Muse、银行拦 AI agent 这样的地方，反而给 AI 原生的竞品留出了空间。这两个都是他们 12 月 16 日的判断。Dan 的建议是先别急着变现，趁假期多试，**先把它能做什么、不能做什么摸清楚**。",
+      "sources": [
+        {
+          "label": "Startup Ideas Podcast (Greg Isenberg)",
+          "title": "ChatGPT's Skydive Just Changed How I'll Use My Computer",
+          "url": "https://www.youtube.com/@GregIsenberg/search?query=ChatGPT's%20Skydive%20Just%20Changed%20How%20I'll%20Use%20My%20Computer"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-16-01",
+      "issueDate": "2026-12-16",
+      "issueNumber": 68
+    },
+    {
+      "candidateIds": [
         "c44"
       ],
       "category": "productivity",
