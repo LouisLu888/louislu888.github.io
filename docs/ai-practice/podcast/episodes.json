@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-16",
+    "title": "动口不动手指挥 AI 用电脑，Pro 套餐一周约五小时该留给什么场景",
+    "summary": "动口指挥 AI 操作电脑，但一周只够用五小时",
+    "link": "https://www.jiabinlu.com/ai-practice/d/2026-12-16/",
+    "items": [
+      {
+        "headline": "动口指挥 AI 操作电脑，但一周只够用五小时",
+        "sources": [
+          {
+            "label": "Startup Ideas Podcast (Greg Isenberg)",
+            "title": "ChatGPT's Skydive Just Changed How I'll Use My Computer",
+            "url": "https://www.youtube.com/@GregIsenberg/search?query=ChatGPT's%20Skydive%20Just%20Changed%20How%20I'll%20Use%20My%20Computer"
+          }
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "start": 0,
+        "title": "动口指挥 AI 操作电脑，但一周只够用五小时"
+      },
+      {
+        "start": 192,
+        "title": "今天可以做的一件事"
+      }
+    ],
+    "duration": 246,
+    "audioUrl": "https://audio.jiabinlu.com/ai-practice-2026-12-16.mp3",
+    "audioBytes": 1475084,
+    "publishedAt": "2026-12-16T09:38:34.185Z"
+  },
+  {
     "date": "2026-12-15",
     "title": "让 AI 自证“测过了”，以及边说话边操作 Mac 的首日实测",
     "summary": "同样五道题：哪个 AI 真测了，哪个说过了头；边说话边操作 Mac：Skydive 首日实测有快有糙；Aaron Levie：数字产出提速百倍后，护城河在哪；候选人用 AI 列出 offer 里能谈的每一项",
