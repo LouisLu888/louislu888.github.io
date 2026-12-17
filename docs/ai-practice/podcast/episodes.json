@@ -1,5 +1,98 @@
 [
   {
+    "date": "2026-12-17",
+    "title": "夫妻淘宝店把账交给 AI，一个 Agent 维护的目录站上月收入 1800 美元",
+    "summary": "夫妻副业淘宝店用 AI 记账，每月报账从两小时缩到五分钟；一个 Agent 自己选题、建站、发邮件，上月收入 1800 美元；10 个 TikTok 创作者，把 AI 开店工具从 4 万做到 15 万月收入；让 Claude Duet 接管邮箱和待办：两天用掉 97 美元额度；Anthropic 工程师开始把活留给下一代模型",
+    "link": "https://www.jiabinlu.com/ai-practice/d/2026-12-17/",
+    "items": [
+      {
+        "headline": "夫妻副业淘宝店用 AI 记账，每月报账从两小时缩到五分钟",
+        "sources": [
+          {
+            "label": "少数派",
+            "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
+            "url": "https://sspai.com/post/120090"
+          }
+        ]
+      },
+      {
+        "headline": "一个 Agent 自己选题、建站、发邮件，上月收入 1800 美元",
+        "sources": [
+          {
+            "label": "Startup Ideas Podcast (Greg Isenberg)",
+            "title": "Making $$$ with AI Agents + MicroSaaS",
+            "url": "https://www.youtube.com/@GregIsenberg/search?query=Making%20%24%24%24%20with%20AI%20Agents%20%2B%20MicroSaaS"
+          }
+        ]
+      },
+      {
+        "headline": "10 个 TikTok 创作者，把 AI 开店工具从 4 万做到 15 万月收入",
+        "sources": [
+          {
+            "label": "Starter Story Podcast",
+            "title": "My SaaS Makes $150K MRR: Here's My Exact Playbook",
+            "url": "https://www.youtube.com/@starterstory/search?query=My%20SaaS%20Makes%20%24150K%20MRR%3A%20Here's%20My%20Exact%20Playbook"
+          }
+        ]
+      },
+      {
+        "headline": "让 Claude Duet 接管邮箱和待办：两天用掉 97 美元额度",
+        "sources": [
+          {
+            "label": "Lifehacker",
+            "title": "I Tried Claude's New AI Agent, and It's Surprisingly Useful (but Pricey)",
+            "url": "https://lifehacker.com/tech/i-tried-claude-duet-and-its-surprisingly-useful-but-pricey?utm_medium=RSS"
+          },
+          {
+            "label": "Lifehacker",
+            "title": "I Used Claude to Build the iPhone Widgets I've Always Wanted",
+            "url": "https://lifehacker.com/tech/i-used-claude-to-build-the-iphone-widgets-ive-always-wanted?utm_medium=RSS"
+          }
+        ]
+      },
+      {
+        "headline": "Anthropic 工程师开始把活留给下一代模型",
+        "sources": [
+          {
+            "label": "Follow Builders (X)",
+            "title": "Boris Cherny: As models have gotten smarter, a new thing I have noticed is people on the team ",
+            "url": "https://x.com/bcherny/status/2133385146942529738"
+          }
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "start": 0,
+        "title": "夫妻副业淘宝店用 AI 记账，每月报账从两小时缩到五分钟"
+      },
+      {
+        "start": 178,
+        "title": "一个 Agent 自己选题、建站、发邮件，上月收入 1800 美元"
+      },
+      {
+        "start": 283,
+        "title": "10 个 TikTok 创作者，把 AI 开店工具从 4 万做到 15 万月收入"
+      },
+      {
+        "start": 369,
+        "title": "让 Claude Duet 接管邮箱和待办：两天用掉 97 美元额度"
+      },
+      {
+        "start": 459,
+        "title": "Anthropic 工程师开始把活留给下一代模型"
+      },
+      {
+        "start": 527,
+        "title": "今天可以做的一件事"
+      }
+    ],
+    "duration": 571,
+    "audioUrl": "https://audio.jiabinlu.com/ai-practice-2026-12-17.mp3",
+    "audioBytes": 3428012,
+    "publishedAt": "2026-12-17T22:45:51.830Z"
+  },
+  {
     "date": "2026-12-16",
     "title": "动口不动手指挥 AI 用电脑，Pro 套餐一周约五小时该留给什么场景",
     "summary": "动口指挥 AI 操作电脑，但一周只够用五小时",
