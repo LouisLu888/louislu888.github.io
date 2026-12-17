@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c21"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-17",
+      "headline": "Anthropic 工程师开始把活留给下一代模型",
+      "oneLiner": "Boris Cherny 观察到，团队成员会把今天难做的功能推迟一两个月，等更强的模型来做，他称之为「技术信用」。",
+      "who": "Anthropic 的 Boris Cherny，2026 年 12 月 17 日在 X 上发帖，获 5000 多个赞。",
+      "how": "他认为，模型进步太快，人的时间机会成本在上升：一小时用来交付现有能力能做的东西，往往比一小时在下一代模型能轻松解决的问题上慢慢推进更值。",
+      "result": "依据是他在自己团队里看到的变化：有人不再今天硬做某个功能，而是等一两个月后的新模型。",
+      "tryThis": "给待办分类：今天模型能自主完成的马上做；模型明显做不好、又不紧急的，记下来，每次新模型发布后再试一次。",
+      "caveat": "他自己给了不那么体面的解释：工程师变懒了，越来越不愿做模型不能自主完成的工作。推迟的前提是这件事真的等得起。",
+      "body": "Boris Cherny 在 [X 上](https://x.com/bcherny/status/2133385146942529738)把这个现象叫 **Tech Credit**，和技术债相反：技术债是现在省事、以后付出代价，技术信用是现在先不做，等工具变强后低成本做完。\n\n他的理由是 product overhang 很大，现有模型能做而还没做出来的东西太多，人的时间更该花在这些事上。他也写了反方解读：工程师可能只是变懒了，对模型不能自主完成的工作越来越抗拒。\n\n这对大厂员工和副业者都有参考价值：排优先级时多问一句「三个月后的模型能不能轻松做完」。如果能，又不影响眼下的交付，就先放进清单。客户和截止日期不会等模型，这条判断只适用于内部、不紧急的工作。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Boris Cherny: As models have gotten smarter, a new thing I have noticed is people on the team ",
+          "url": "https://x.com/bcherny/status/2133385146942529738"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-17-05",
+      "issueDate": "2026-12-17",
+      "issueNumber": 69
+    },
+    {
+      "candidateIds": [
         "c9"
       ],
       "category": "perspective",

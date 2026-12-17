@@ -8,6 +8,39 @@
   "items": [
     {
       "candidateIds": [
+        "c58",
+        "c57"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2026-12-16",
+      "headline": "让 Claude Duet 接管邮箱和待办：两天用掉 97 美元额度",
+      "oneLiner": "Lifehacker 作者 Khamosh Pathak 试用 Claude Duet 两天，用量折合 97.20 美元，好在有赠送额度；Agent 自动做的稿件看板和他的记账表对得上。",
+      "who": "自由撰稿人 Khamosh Pathak，订阅 20 美元的 Claude Pro，接入了 Gmail、Google Calendar 和 Todoist。",
+      "how": "他让 Duet 主动读邮件和待办，起草回复和选题，后台用 Computer Use 分析番茄钟记录，搭稿件追踪看板，整理旅行信息；另用 Claude 做了约 10 个手机小组件。",
+      "result": "看板数据和他的会计表格一致，之后每天自动更新；按编辑以往反馈起草了两个选题。印度航空公司的航班追踪和找约稿机会两项没做好。",
+      "tryThis": "先只连日历和待办，让它建一个你本来手工维护的追踪表，和原表对账一周再决定是否扩大权限。",
+      "caveat": "1 月 8 日赠送额度结束后，Duet 和普通 Claude 共用额度，用完就停；做 10 个小组件就用掉了五小时额度的 55%。",
+      "body": "Pathak 在 [Lifehacker](https://lifehacker.com/tech/i-tried-claude-duet-and-its-surprisingly-useful-but-pricey?utm_medium=RSS) 记录了试用过程。最有用的是**自由职业稿件看板**：从 Gmail 和 Todoist 汇总他给各家客户交过的稿件，改过一次提示词后，结果和他记账用的表格一致。晨间简报主动推送两天都没出现，要手动要才有。\n\n他的风险控制值得照抄：不在 Claude 的远程浏览器里登录网站，只走官方连接器；不给它病历、财务和身份证件；可以让它研究购物，但不让它下单；所有外发内容先自己审。提示注入是主要风险，恶意邮件可能藏着指令。\n\n他在[另一篇](https://lifehacker.com/tech/i-used-claude-to-build-the-iphone-widgets-ive-always-wanted?utm_medium=RSS)里用 Claude 做了手冲咖啡计算器、空闲时段日历等小组件，同样提醒别让组件显示工作邮件这类敏感信息。",
+      "sources": [
+        {
+          "label": "Lifehacker",
+          "title": "I Tried Claude's New AI Agent, and It's Surprisingly Useful (but Pricey)",
+          "url": "https://lifehacker.com/tech/i-tried-claude-duet-and-its-surprisingly-useful-but-pricey?utm_medium=RSS"
+        },
+        {
+          "label": "Lifehacker",
+          "title": "I Used Claude to Build the iPhone Widgets I've Always Wanted",
+          "url": "https://lifehacker.com/tech/i-used-claude-to-build-the-iphone-widgets-ive-always-wanted?utm_medium=RSS"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-17-04",
+      "issueDate": "2026-12-17",
+      "issueNumber": 69
+    },
+    {
+      "candidateIds": [
         "c28"
       ],
       "category": "life",

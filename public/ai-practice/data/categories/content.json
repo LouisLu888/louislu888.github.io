@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c54"
+      ],
+      "category": "content",
+      "kind": "本周演示",
+      "eventDate": "2026-12-16",
+      "headline": "一个 Agent 自己选题、建站、发邮件，上月收入 1800 美元",
+      "oneLiner": "Alex Finn 让 GrokBot 自主运营 agentusecases.ai 目录站，他说上月收入 1800 美元，newsletter 约 6000 订阅，自己总共只花了约 25 分钟。",
+      "who": "做 AI 内容的创作者 Alex Finn，在 Greg Isenberg 的节目里录屏演示。",
+      "how": "他把自己的兴趣、受众、技能告诉 Agent，问它最适合做什么小生意；Agent 提议做 AI Agent 用例目录，建站部署到 Vercel，再靠一组定时 routine 每天抓取 Reddit、X 上的用例，做 SEO 并发 newsletter。",
+      "result": "他说上月收入 1800 美元，来自底部广告和导流到自己的产品；Google 自然流量 7.8K；25 分钟里 20 分钟花在设置 routine 上。",
+      "tryThis": "选一个你熟悉、内容持续更新的主题，先只设两个 routine：每日内容质检、发送前审核，跑两周看数据。",
+      "caveat": "他本来就有 AI 受众和自家产品可导流；Agent 自己决定上线改动，出错由你担。",
+      "body": "在 [Startup Ideas Podcast](https://www.youtube.com/@GregIsenberg/search?query=Making%20%24%24%24%20with%20AI%20Agents%20%2B%20MicroSaaS) 里，Alex Finn 演示了 GrokBot 怎么维护这个目录站。几个关键 routine：**早间健康检查**清理垃圾条目；**发送前审核**确认 newsletter 没有低质内容；**每日改进**读 Vercel 后台数据提建议，修 bug、提交 PR；**两周一次挽回邮件**问不打开邮件的人还要不要订阅。Agent 发现访客多来自亚洲，就把上千条用例全部翻译成中文。它还自己 A/B 测试邮件标题，建议清理 85 个退信地址。\n\n他的方法是**反向提问**：一半以上的 prompt 用提问，例如「最好的做法是什么」「有没有更大胆的版本」。他判断，目录站这类生意会随模型变强而变好，小到大公司不屑抄。\n\n要分清的是，他提到的 1.8 万美元是主持人按每个订阅者 3 美元估的名单价值，不是收入。同期节目里 Diogo Almeida 认为，后台自主运行的 Agent 是否可靠，要过一段时间才看得清。",
+      "sources": [
+        {
+          "label": "Startup Ideas Podcast (Greg Isenberg)",
+          "title": "Making $$$ with AI Agents + MicroSaaS",
+          "url": "https://www.youtube.com/@GregIsenberg/search?query=Making%20%24%24%24%20with%20AI%20Agents%20%2B%20MicroSaaS"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-17-02",
+      "issueDate": "2026-12-17",
+      "issueNumber": 69
+    },
+    {
+      "candidateIds": [
         "c60"
       ],
       "category": "content",
