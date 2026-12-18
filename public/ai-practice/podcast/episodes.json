@@ -1,5 +1,98 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "19 个公开榜单有 12 个被判有缺陷，三条提示词剪出 150 万播放",
+    "summary": "选模型别只看榜单：19 个公开基准 12 个被判有缺陷；三条提示词剪出一条 150 万播放的短视频；代码交给 agent 写以后，人工审查成了最慢的一环；摔跤 App 一年只旺四个月，他把同一套做给了拳击；让 Gemini 出方案，在家复刻洛克菲勒中心圣诞树",
+    "link": "https://www.jiabinlu.com/ai-practice/d/2026-12-18/",
+    "items": [
+      {
+        "headline": "选模型别只看榜单：19 个公开基准 12 个被判有缺陷",
+        "sources": [
+          {
+            "label": "Hamel Husain",
+            "title": "Lies, Damned Lies, and AI Benchmarks",
+            "url": "https://hamel.dev/blog/posts/benchmarks/"
+          },
+          {
+            "label": "Follow Builders (X)",
+            "title": "Dan Shipper: new from the @every frontier team! \n\nGPT-6.3 Astra Persistent is goated for copy",
+            "url": "https://x.com/danshipper/status/2133657300233748901"
+          }
+        ]
+      },
+      {
+        "headline": "三条提示词剪出一条 150 万播放的短视频",
+        "sources": [
+          {
+            "label": "Riley Brown",
+            "title": "GPT-6.3 Astra FINALLY Solved Video Editing...",
+            "url": "https://www.youtube.com/watch?v=uKhoC9S5zMs"
+          }
+        ]
+      },
+      {
+        "headline": "代码交给 agent 写以后，人工审查成了最慢的一环",
+        "sources": [
+          {
+            "label": "Latent Space",
+            "title": "Top 5 AI Software Development Trends of 2026",
+            "url": "https://latent.space/p/top-5-ai-dev-trends-2026/"
+          }
+        ]
+      },
+      {
+        "headline": "摔跤 App 一年只旺四个月，他把同一套做给了拳击",
+        "sources": [
+          {
+            "label": "Starter Story (YouTube)",
+            "title": "His advice after scaling 3 apps to $120k/month 😱",
+            "url": "https://www.youtube.com/shorts/3jhSiLcKVM0"
+          }
+        ]
+      },
+      {
+        "headline": "让 Gemini 出方案，在家复刻洛克菲勒中心圣诞树",
+        "sources": [
+          {
+            "label": "Tom's Guide · AI",
+            "title": "I asked AI to help me recreate the Rockefeller Center tree at home — here’s how it went",
+            "url": "https://www.tomsguide.com/ai/i-asked-ai-to-help-me-recreate-the-rockefeller-center-tree-at-home-heres-how-it-went"
+          }
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "start": 0,
+        "title": "选模型别只看榜单：19 个公开基准 12 个被判有缺陷"
+      },
+      {
+        "start": 180,
+        "title": "三条提示词剪出一条 150 万播放的短视频"
+      },
+      {
+        "start": 258,
+        "title": "代码交给 agent 写以后，人工审查成了最慢的一环"
+      },
+      {
+        "start": 371,
+        "title": "摔跤 App 一年只旺四个月，他把同一套做给了拳击"
+      },
+      {
+        "start": 428,
+        "title": "让 Gemini 出方案，在家复刻洛克菲勒中心圣诞树"
+      },
+      {
+        "start": 498,
+        "title": "今天可以做的一件事"
+      }
+    ],
+    "duration": 540,
+    "audioUrl": "https://audio.jiabinlu.com/ai-practice-2026-12-18.mp3",
+    "audioBytes": 3240956,
+    "publishedAt": "2026-12-18T22:45:37.370Z"
+  },
+  {
     "date": "2026-12-17",
     "title": "夫妻淘宝店把账交给 AI，一个 Agent 维护的目录站上月收入 1800 美元",
     "summary": "夫妻副业淘宝店用 AI 记账，每月报账从两小时缩到五分钟；一个 Agent 自己选题、建站、发邮件，上月收入 1800 美元；10 个 TikTok 创作者，把 AI 开店工具从 4 万做到 15 万月收入；让 Claude Duet 接管邮箱和待办：两天用掉 97 美元额度；Anthropic 工程师开始把活留给下一代模型",
