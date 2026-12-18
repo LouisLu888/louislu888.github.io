@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c61"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2026-12-18",
+      "headline": "让 Gemini 出方案，在家复刻洛克菲勒中心圣诞树",
+      "oneLiner": "Tom's Guide 作者 Becky Murray 让 Gemini 根据自家假树的照片调整灯串方案，最后买了 5,000 颗灯，在家复刻洛克菲勒中心圣诞树。",
+      "who": "住在英国的 Becky Murray 和伴侣想在家复刻纽约洛克菲勒中心的圣诞树。家里养了两只雪纳瑞，只能用假树。",
+      "how": "她先问 Gemini 能不能在家复刻，得到一份「洛克菲勒配方」，再上传自家树的照片，让它按这棵树调整灯的规格，并生成购物清单。",
+      "result": "Gemini 建议买 5,000 颗灯，并教了上下走向的缠灯手法。她说 Gemini 理解了任务，给的指示也到位。",
+      "tryThis": "做家居或节日布置时，拍一张现场照片给 AI，让它按实际尺寸出用量和购物清单，再自己比价。",
+      "caveat": "比价、逛本地店、缠灯这些都得自己动手，缠灯又费时又琐碎。同款树顶装饰在英国没买到。",
+      "body": "Becky Murray 在 [Tom's Guide](https://www.tomsguide.com/ai/i-asked-ai-to-help-me-recreate-the-rockefeller-center-tree-at-home-heres-how-it-went) 记录了这次尝试。她交给 Gemini 的只有一句提问和一张树的照片，不涉及账户或隐私数据。Gemini 给出树型、灯的数量和缠法，**根据照片调整了灯的规格**，还附了购买链接。\n\n她没有直接照链接下单，而是**自己比价，也先去本地商店看过**。最费工夫的是缠灯：要沿树上下走线，不是一圈圈绕，这部分交给了伴侣。为了看清位置，灯一直开着装。复刻版的树顶装饰在英国买不到，只好换成普通星星。这个做法适合需要把整体效果拆成具体用量和步骤的家居项目。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "I asked AI to help me recreate the Rockefeller Center tree at home — here’s how it went",
+          "url": "https://www.tomsguide.com/ai/i-asked-ai-to-help-me-recreate-the-rockefeller-center-tree-at-home-heres-how-it-went"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-18-05",
+      "issueDate": "2026-12-18",
+      "issueNumber": 70
+    },
+    {
+      "candidateIds": [
         "c58",
         "c57"
       ],

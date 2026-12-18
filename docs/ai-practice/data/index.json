@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-17T14:44:23.275Z",
+  "updatedAt": "2026-12-18T14:44:44.131Z",
   "categories": [
     {
       "id": "perspective",
       "name": "AI 认知",
       "en": "Perspectives on AI",
       "desc": "方法论与世界观：一线的人怎么看 AI 的能力边界和走向，人该怎么和 AI 一起工作",
-      "count": 70
+      "count": 72
     },
     {
       "id": "consulting",
@@ -20,7 +20,7 @@
       "name": "内容创作",
       "en": "AI content creation",
       "desc": "用 AI 辅助研究与制作，积累受众，获得广告、赞助和相关收入",
-      "count": 26
+      "count": 27
     },
     {
       "id": "saas",
@@ -34,7 +34,7 @@
       "name": "AI App",
       "en": "AI app",
       "desc": "消费者体验与分发：获客、商店、付费转化、退款和留存",
-      "count": 39
+      "count": 40
     },
     {
       "id": "productivity",
@@ -48,10 +48,47 @@
       "name": "AI 生活",
       "en": "AI in daily life",
       "desc": "个人和家庭用 AI 办生活里的事：个人助手、清理忘了取消的订阅、打客服电话追回退款、账单、看病、出行",
-      "count": 43
+      "count": 44
     }
   ],
   "days": [
+    {
+      "date": "2026-12-18",
+      "number": 70,
+      "title": "19 个公开榜单有 12 个被判有缺陷，三条提示词剪出 150 万播放",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 7,
+      "itemCount": 5,
+      "categoryCounts": {
+        "perspective": 2,
+        "content": 1,
+        "app": 1,
+        "life": 1
+      },
+      "headlines": [
+        {
+          "category": "perspective",
+          "headline": "选模型别只看榜单：19 个公开基准 12 个被判有缺陷"
+        },
+        {
+          "category": "content",
+          "headline": "三条提示词剪出一条 150 万播放的短视频"
+        },
+        {
+          "category": "perspective",
+          "headline": "代码交给 agent 写以后，人工审查成了最慢的一环"
+        },
+        {
+          "category": "app",
+          "headline": "摔跤 App 一年只旺四个月，他把同一套做给了拳击"
+        },
+        {
+          "category": "life",
+          "headline": "让 Gemini 出方案，在家复刻洛克菲勒中心圣诞树"
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "number": 69,

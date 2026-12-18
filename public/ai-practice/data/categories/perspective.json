@@ -8,6 +8,66 @@
   "items": [
     {
       "candidateIds": [
+        "c59",
+        "c31"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-17",
+      "headline": "选模型别只看榜单：19 个公开基准 12 个被判有缺陷",
+      "oneLiner": "Hamel Husain 引用 Epoch AI 的审查结果：19 个热门基准里有 12 个被判有缺陷。他建议选模型前先读几条运行记录，再用自己的任务做评测。",
+      "who": "Hamel Husain 长期帮企业做 AI 评测（evals）。他在很多会上看到，有人拿自己并不了解的榜单分数决定买哪个模型、怎么分预算。",
+      "how": "他认为公开基准只适合大致缩小候选范围，真正决定用哪个模型，要靠在自己任务上的评测。核查一个基准，最快的办法是读它的运行记录（traces）。",
+      "result": "Epoch AI 审查过 19 个基准，SWE-bench Verified、OSWorld 2.1 等 12 个被判有缺陷。Eugene Yan 发现，在 Terminal-Bench 4 上补充题目里没写明的要求后，同一个模型的分数从 63% 升到 89%。Hamel 说，做好查看工具后，找出一个基准的实质问题只用了几分钟到一小时。",
+      "tryThis": "下次有人拿榜单推荐模型，先下载这个基准公开的 traces，优先看失败案例和多次运行分数波动大的题。",
+      "caveat": "自建评测要花时间准备样本和评分标准。用公开基准做初筛仍然可以。",
+      "body": "Hamel Husain 在[博客](https://hamel.dev/blog/posts/benchmarks/)里总结了这几个月研究公开基准的发现：评分器把正确答案判错、题目缺少必要说明、环境配置出错，这类问题反复出现。Eugene Yan 用同一个 agent 和同一个评判模型把 LiveMCPBench 跑了 23 次，分数在 58% 到 77% 之间摆动。Hamel 还提到，出题方会出售数据和服务，单道题能卖到 1 万美元，所以他对第三方榜单会多留一分怀疑。\n\n他给的**读 traces 顺序**可以直接拿来用：通过率超过 75% 的基准先看失败案例；先看多次运行分数差异大的题；检查轮数、耗时、工具调用次数异常的记录；找评分器检查了题目里没写的规则的题；再让 AI 扫一遍，看有没有钻评分漏洞或泄露答案的迹象。很多基准作者公开了 traces，不用自己重跑。\n\n自建评测的规模可以很小。Dan Shipper [发帖](https://x.com/danshipper/status/2133657300233748901)介绍，Every 团队用 12 篇真实稿件、每个模型跑三次来比较校对效果，结果 Astra 6.3 Persistent 找出的有用修改比另外两个配置多 36%。**用真实样本、多跑几次、只数有用的结果**，这样比看一个总分更能说明问题。",
+      "sources": [
+        {
+          "label": "Hamel Husain",
+          "title": "Lies, Damned Lies, and AI Benchmarks",
+          "url": "https://hamel.dev/blog/posts/benchmarks/"
+        },
+        {
+          "label": "Follow Builders (X)",
+          "title": "Dan Shipper: new from the @every frontier team! \n\nGPT-6.3 Astra Persistent is goated for copy",
+          "url": "https://x.com/danshipper/status/2133657300233748901"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-18-01",
+      "issueDate": "2026-12-18",
+      "issueNumber": 70
+    },
+    {
+      "candidateIds": [
+        "c55"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-17",
+      "headline": "代码交给 agent 写以后，人工审查成了最慢的一环",
+      "oneLiner": "LinearB 分析了 810 万个 PR：agent 写的 PR 在第 75 百分位要等 17.6 小时才有人审，30 天内合并率只有 32.7%，人写的是 84.4%。",
+      "who": "Latent Space 作者 Richard MacManus 回顾 2026 年 AI 软件开发的五个趋势，引用了多家公司和研究机构的数据。",
+      "how": "他的判断是，agent 接下了大部分写代码的活，瓶颈转到了人工审查和预算控制上。",
+      "result": "Faros AI 的数据显示，团队从低 AI 采用走到高采用后，代码审查时长中位数上升 441.5%，事故与 PR 之比上升 242.7%。Uber 在 4 月就用光了全年 AI 编码预算，6 月起每个编码工具每人每月限额 1,500 美元。",
+      "tryThis": "给团队引入 coding agent 时，把审查人力和每人 token 预算一起写进计划，不要只看产出了多少 PR。",
+      "caveat": "怎么解决审查瓶颈还有争议：有人主张用确定性检查取代逐行审查，也有人坚持工程师必须先读懂代码再批准。",
+      "body": "[这篇年终回顾](https://latent.space/p/top-5-ai-dev-trends-2026/)给了一组数字：Ramp 的编码 agent 贡献了约 75% 的已合并 PR，Uber 有超过 70% 的 PR 来自 agent。审查却跟不上，agent 写的 PR 等人接手的时间是人写 PR 的 5.3 倍。\n\n应对办法分两派。Aviator CEO Ankit Jain 主张用自定义 linter、类型检查和测试取代逐行审查。Notion 的 Geoffrey Litt 则用 /explain-diff skill、简短的理解小测，确保工程师读懂 agent 写的代码再批准。\n\n成本这边，Jellyfish 统计的工程师每周 AI 支出中位数从 37 美元涨到 115 美元。咨询公司 Tenex 说，他们现在会**想清楚什么时候才用最大的模型**。对带团队的人来说，产能、审查、预算三件事要一起规划。",
+      "sources": [
+        {
+          "label": "Latent Space",
+          "title": "Top 5 AI Software Development Trends of 2026",
+          "url": "https://latent.space/p/top-5-ai-dev-trends-2026/"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-18-03",
+      "issueDate": "2026-12-18",
+      "issueNumber": 70
+    },
+    {
+      "candidateIds": [
         "c21"
       ],
       "category": "perspective",

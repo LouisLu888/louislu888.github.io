@@ -12,6 +12,33 @@
       ],
       "category": "app",
       "kind": "经营复盘",
+      "eventDate": "2026-12-17",
+      "headline": "摔跤 App 一年只旺四个月，他把同一套做给了拳击",
+      "oneLiner": "George 一年前靠摔跤 App Wrestle.ai 月入 1.7 万美元，现在他的三个 App 最近 28 天合计收入 11.7 万美元。",
+      "who": "George 做了一款面向摔跤运动员的 App Wrestle.ai，后来又做了拳击和健身两款。",
+      "how": "摔跤赛季只有 11 月到次年 2 月。他没有因此认定市场到顶，而是把同一个产品概念搬到拳击，再扩到健身。",
+      "result": "他说，一年前 Wrestle.ai 月收入约 1.7 万美元，现在三个 App 最近 28 天合计 11.7 万美元。",
+      "tryThis": "如果你的小产品已经在一个细分人群里跑通，列出训练方式或痛点相近的人群，看核心功能能否原样复用。",
+      "caveat": "换一个运动项目，需要重新找用户渠道、重新做内容。季节性需求在淡季收入会明显下滑。",
+      "body": "Starter Story 的[短视频](https://www.youtube.com/shorts/3jhSiLcKVM0)讲了 George 的经历。Wrestle.ai 服务的人群很窄，赛季也只有 11 月到次年 2 月。一年前它的月收入约 1.7 万美元。他没有去找新点子，而是把**同一个概念复制到相邻的运动**：拳击，然后是健身。他说三个 App 最近 28 天合计收入 11.7 万美元。\n\n他的原话是：「地球上有 80 亿人，几乎任何细分市场都够大。」可借鉴的是扩张顺序：先在一个窄人群里验证付费，再找需求结构相似的人群，复用产品框架，同时也能对冲单一赛季的淡旺季。适合已经有一个能收钱的小产品、正在想下一步做什么的人。",
+      "sources": [
+        {
+          "label": "Starter Story (YouTube)",
+          "title": "His advice after scaling 3 apps to $120k/month 😱",
+          "url": "https://www.youtube.com/shorts/3jhSiLcKVM0"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-18-04",
+      "issueDate": "2026-12-18",
+      "issueNumber": 70
+    },
+    {
+      "candidateIds": [
+        "c11"
+      ],
+      "category": "app",
+      "kind": "经营复盘",
       "eventDate": "2026-12-16",
       "headline": "10 个 TikTok 创作者，把 AI 开店工具从 4 万做到 15 万月收入",
       "oneLiner": "Dropmagic 创始人 Loic 说，一年里 MRR 从 4 万涨到 15 万美元，靠 10 名创作者组成的 UGC 矩阵，占获客六成以上。",

@@ -1,0 +1,298 @@
+{
+  "date": "2026-12-18",
+  "title": "19 个公开榜单有 12 个被判有缺陷，三条提示词剪出 150 万播放",
+  "items": [
+    {
+      "candidateIds": [
+        "c59",
+        "c31"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-17",
+      "headline": "选模型别只看榜单：19 个公开基准 12 个被判有缺陷",
+      "oneLiner": "Hamel Husain 引用 Epoch AI 的审查结果：19 个热门基准里有 12 个被判有缺陷。他建议选模型前先读几条运行记录，再用自己的任务做评测。",
+      "who": "Hamel Husain 长期帮企业做 AI 评测（evals）。他在很多会上看到，有人拿自己并不了解的榜单分数决定买哪个模型、怎么分预算。",
+      "how": "他认为公开基准只适合大致缩小候选范围，真正决定用哪个模型，要靠在自己任务上的评测。核查一个基准，最快的办法是读它的运行记录（traces）。",
+      "result": "Epoch AI 审查过 19 个基准，SWE-bench Verified、OSWorld 2.1 等 12 个被判有缺陷。Eugene Yan 发现，在 Terminal-Bench 4 上补充题目里没写明的要求后，同一个模型的分数从 63% 升到 89%。Hamel 说，做好查看工具后，找出一个基准的实质问题只用了几分钟到一小时。",
+      "tryThis": "下次有人拿榜单推荐模型，先下载这个基准公开的 traces，优先看失败案例和多次运行分数波动大的题。",
+      "caveat": "自建评测要花时间准备样本和评分标准。用公开基准做初筛仍然可以。",
+      "body": "Hamel Husain 在[博客](https://hamel.dev/blog/posts/benchmarks/)里总结了这几个月研究公开基准的发现：评分器把正确答案判错、题目缺少必要说明、环境配置出错，这类问题反复出现。Eugene Yan 用同一个 agent 和同一个评判模型把 LiveMCPBench 跑了 23 次，分数在 58% 到 77% 之间摆动。Hamel 还提到，出题方会出售数据和服务，单道题能卖到 1 万美元，所以他对第三方榜单会多留一分怀疑。\n\n他给的**读 traces 顺序**可以直接拿来用：通过率超过 75% 的基准先看失败案例；先看多次运行分数差异大的题；检查轮数、耗时、工具调用次数异常的记录；找评分器检查了题目里没写的规则的题；再让 AI 扫一遍，看有没有钻评分漏洞或泄露答案的迹象。很多基准作者公开了 traces，不用自己重跑。\n\n自建评测的规模可以很小。Dan Shipper [发帖](https://x.com/danshipper/status/2133657300233748901)介绍，Every 团队用 12 篇真实稿件、每个模型跑三次来比较校对效果，结果 Astra 6.3 Persistent 找出的有用修改比另外两个配置多 36%。**用真实样本、多跑几次、只数有用的结果**，这样比看一个总分更能说明问题。",
+      "sources": [
+        {
+          "label": "Hamel Husain",
+          "title": "Lies, Damned Lies, and AI Benchmarks",
+          "url": "https://hamel.dev/blog/posts/benchmarks/"
+        },
+        {
+          "label": "Follow Builders (X)",
+          "title": "Dan Shipper: new from the @every frontier team! \n\nGPT-6.3 Astra Persistent is goated for copy",
+          "url": "https://x.com/danshipper/status/2133657300233748901"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-18-01"
+    },
+    {
+      "candidateIds": [
+        "c57"
+      ],
+      "category": "content",
+      "kind": "本周演示",
+      "eventDate": "2026-12-17",
+      "headline": "三条提示词剪出一条 150 万播放的短视频",
+      "oneLiner": "Riley Brown 说，他用 Codex 加 GPT-6.3 Astra，三条提示词剪完一条视频，在 Instagram 和 TikTok 上累计播放超过 150 万。",
+      "who": "创作者 Riley Brown 在 YouTube 上演示自己剪短视频的完整流程，平时用的工具整理在他自己的网站 v2.video 上。",
+      "how": "他把自己表现最好的旧视频做成模板，用参考视频教 Astra 学剪辑风格，让 Codex 能调用音乐、音效和素材库，再让 Astra 回看自己剪出的成片、修正错误。",
+      "result": "他说这条视频只用了三条提示词，两个平台累计播放超过 150 万。",
+      "tryThis": "挑一条自己数据最好的旧视频，写清它的节奏、字幕、转场规则，当作下一条视频的剪辑说明交给 AI。",
+      "caveat": "三条提示词之前，模板、素材库和分段录制都已经准备好。需要 ChatGPT 订阅，3D 场景还要用到 Blender 和 RunPod 的算力。",
+      "body": "Riley Brown 在[这期视频](https://www.youtube.com/watch?v=uKhoC9S5zMs)里拆解了一条三条提示词剪出的短视频。他说这条视频在 Instagram 和 TikTok 上累计播放超过 150 万。流程分几层：用 Tella **分段录制**；把**表现最好的旧视频当模板**；给 Codex 开放音乐、音效和素材库；用参考视频让 Astra 学某种剪辑风格；最后**让 Astra 回看自己的剪辑结果并修错**。需要 3D 场景时，他用 Blender 加 RunPod 渲染。他还会在 T3 Code 里把 Astra、Claude、Gemini 搭配起来用。\n\n这套做法里最容易借鉴的是「旧爆款变模板」和「让模型自查」。剪辑风格一旦写成文字规则，再配上一个能回看成片的检查步骤，每条新视频就不用从零开始指挥。\n\n「三条提示词」的前提是素材、模板和工具权限都已经备齐。刚起步的创作者可以先做一个模板，从 06:26 和 11:32 两段看起。",
+      "sources": [
+        {
+          "label": "Riley Brown",
+          "title": "GPT-6.3 Astra FINALLY Solved Video Editing...",
+          "url": "https://www.youtube.com/watch?v=uKhoC9S5zMs"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-18-02"
+    },
+    {
+      "candidateIds": [
+        "c55"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-17",
+      "headline": "代码交给 agent 写以后，人工审查成了最慢的一环",
+      "oneLiner": "LinearB 分析了 810 万个 PR：agent 写的 PR 在第 75 百分位要等 17.6 小时才有人审，30 天内合并率只有 32.7%，人写的是 84.4%。",
+      "who": "Latent Space 作者 Richard MacManus 回顾 2026 年 AI 软件开发的五个趋势，引用了多家公司和研究机构的数据。",
+      "how": "他的判断是，agent 接下了大部分写代码的活，瓶颈转到了人工审查和预算控制上。",
+      "result": "Faros AI 的数据显示，团队从低 AI 采用走到高采用后，代码审查时长中位数上升 441.5%，事故与 PR 之比上升 242.7%。Uber 在 4 月就用光了全年 AI 编码预算，6 月起每个编码工具每人每月限额 1,500 美元。",
+      "tryThis": "给团队引入 coding agent 时，把审查人力和每人 token 预算一起写进计划，不要只看产出了多少 PR。",
+      "caveat": "怎么解决审查瓶颈还有争议：有人主张用确定性检查取代逐行审查，也有人坚持工程师必须先读懂代码再批准。",
+      "body": "[这篇年终回顾](https://latent.space/p/top-5-ai-dev-trends-2026/)给了一组数字：Ramp 的编码 agent 贡献了约 75% 的已合并 PR，Uber 有超过 70% 的 PR 来自 agent。审查却跟不上，agent 写的 PR 等人接手的时间是人写 PR 的 5.3 倍。\n\n应对办法分两派。Aviator CEO Ankit Jain 主张用自定义 linter、类型检查和测试取代逐行审查。Notion 的 Geoffrey Litt 则用 /explain-diff skill、简短的理解小测，确保工程师读懂 agent 写的代码再批准。\n\n成本这边，Jellyfish 统计的工程师每周 AI 支出中位数从 37 美元涨到 115 美元。咨询公司 Tenex 说，他们现在会**想清楚什么时候才用最大的模型**。对带团队的人来说，产能、审查、预算三件事要一起规划。",
+      "sources": [
+        {
+          "label": "Latent Space",
+          "title": "Top 5 AI Software Development Trends of 2026",
+          "url": "https://latent.space/p/top-5-ai-dev-trends-2026/"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-18-03"
+    },
+    {
+      "candidateIds": [
+        "c11"
+      ],
+      "category": "app",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-17",
+      "headline": "摔跤 App 一年只旺四个月，他把同一套做给了拳击",
+      "oneLiner": "George 一年前靠摔跤 App Wrestle.ai 月入 1.7 万美元，现在他的三个 App 最近 28 天合计收入 11.7 万美元。",
+      "who": "George 做了一款面向摔跤运动员的 App Wrestle.ai，后来又做了拳击和健身两款。",
+      "how": "摔跤赛季只有 11 月到次年 2 月。他没有因此认定市场到顶，而是把同一个产品概念搬到拳击，再扩到健身。",
+      "result": "他说，一年前 Wrestle.ai 月收入约 1.7 万美元，现在三个 App 最近 28 天合计 11.7 万美元。",
+      "tryThis": "如果你的小产品已经在一个细分人群里跑通，列出训练方式或痛点相近的人群，看核心功能能否原样复用。",
+      "caveat": "换一个运动项目，需要重新找用户渠道、重新做内容。季节性需求在淡季收入会明显下滑。",
+      "body": "Starter Story 的[短视频](https://www.youtube.com/shorts/3jhSiLcKVM0)讲了 George 的经历。Wrestle.ai 服务的人群很窄，赛季也只有 11 月到次年 2 月。一年前它的月收入约 1.7 万美元。他没有去找新点子，而是把**同一个概念复制到相邻的运动**：拳击，然后是健身。他说三个 App 最近 28 天合计收入 11.7 万美元。\n\n他的原话是：「地球上有 80 亿人，几乎任何细分市场都够大。」可借鉴的是扩张顺序：先在一个窄人群里验证付费，再找需求结构相似的人群，复用产品框架，同时也能对冲单一赛季的淡旺季。适合已经有一个能收钱的小产品、正在想下一步做什么的人。",
+      "sources": [
+        {
+          "label": "Starter Story (YouTube)",
+          "title": "His advice after scaling 3 apps to $120k/month 😱",
+          "url": "https://www.youtube.com/shorts/3jhSiLcKVM0"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-18-04"
+    },
+    {
+      "candidateIds": [
+        "c61"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2026-12-18",
+      "headline": "让 Gemini 出方案，在家复刻洛克菲勒中心圣诞树",
+      "oneLiner": "Tom's Guide 作者 Becky Murray 让 Gemini 根据自家假树的照片调整灯串方案，最后买了 5,000 颗灯，在家复刻洛克菲勒中心圣诞树。",
+      "who": "住在英国的 Becky Murray 和伴侣想在家复刻纽约洛克菲勒中心的圣诞树。家里养了两只雪纳瑞，只能用假树。",
+      "how": "她先问 Gemini 能不能在家复刻，得到一份「洛克菲勒配方」，再上传自家树的照片，让它按这棵树调整灯的规格，并生成购物清单。",
+      "result": "Gemini 建议买 5,000 颗灯，并教了上下走向的缠灯手法。她说 Gemini 理解了任务，给的指示也到位。",
+      "tryThis": "做家居或节日布置时，拍一张现场照片给 AI，让它按实际尺寸出用量和购物清单，再自己比价。",
+      "caveat": "比价、逛本地店、缠灯这些都得自己动手，缠灯又费时又琐碎。同款树顶装饰在英国没买到。",
+      "body": "Becky Murray 在 [Tom's Guide](https://www.tomsguide.com/ai/i-asked-ai-to-help-me-recreate-the-rockefeller-center-tree-at-home-heres-how-it-went) 记录了这次尝试。她交给 Gemini 的只有一句提问和一张树的照片，不涉及账户或隐私数据。Gemini 给出树型、灯的数量和缠法，**根据照片调整了灯的规格**，还附了购买链接。\n\n她没有直接照链接下单，而是**自己比价，也先去本地商店看过**。最费工夫的是缠灯：要沿树上下走线，不是一圈圈绕，这部分交给了伴侣。为了看清位置，灯一直开着装。复刻版的树顶装饰在英国买不到，只好换成普通星星。这个做法适合需要把整体效果拆成具体用量和步骤的家居项目。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "I asked AI to help me recreate the Rockefeller Center tree at home — here’s how it went",
+          "url": "https://www.tomsguide.com/ai/i-asked-ai-to-help-me-recreate-the-rockefeller-center-tree-at-home-heres-how-it-went"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-18-05"
+    }
+  ],
+  "action": "从手头工作里挑一个你正在用 AI 做的具体任务，比如改稿、写周报或整理会议纪要。找 5 到 10 份真实样本，用你在考虑的两个模型各跑三次，只数「我会直接采纳的修改或结论」有几条。花一小时左右，你就有了一份属于自己任务的小评测。以后再看到新模型冲上榜首，先拿这批样本测一遍，再决定换不换。",
+  "readingMinutes": 7,
+  "meta": {
+    "generatedAt": "2026-12-18T14:44:40.364Z",
+    "engine": "cli",
+    "candidateCount": 62,
+    "candidatesBySource": {
+      "Simon Willison": 7,
+      "Ali Abdaal": 2,
+      "Matt Wolfe": 1,
+      "Starter Story (YouTube)": 1,
+      "Every (YouTube)": 3,
+      "Follow Builders (X)": 38,
+      "Minus One (South Park Commons)": 1,
+      "Latent Space": 2,
+      "The AI Daily Brief": 1,
+      "Riley Brown": 1,
+      "Adam Lyttle": 1,
+      "Hamel Husain": 1,
+      "Lifehacker": 1,
+      "Tom's Guide · AI": 1,
+      "NYT Personal Tech": 1
+    },
+    "shortlist": [
+      {
+        "id": "c57",
+        "reason": "谁：创作者 Riley Brown 本人。怎么用：用 Codex 和 GPT-6.3 Astra 剪视频，拿自己的旧视频当模板，让模型看自己剪出来的片子再改错。结果：三条提示词剪出的视频在 Instagram 和 TikTok 上播放超过 150 万。简介只有章节目录，但已写清工作流和结果。",
+        "source": "Riley Brown",
+        "title": "GPT-6.3 Astra FINALLY Solved Video Editing..."
+      },
+      {
+        "id": "c11",
+        "reason": "谁：独立开发者 George。怎么用：把摔跤 AI 应用 Wrestle.ai 的模式照搬到拳击和健身，做成 3 个垂直应用。结果：一年里从月入 1.7 万美元做到最近 28 天收入 11.7 万美元。有收入数字和可照搬的扩张思路，但简介里没写 AI 具体怎么用。",
+        "source": "Starter Story (YouTube)",
+        "title": "His advice after scaling 3 apps to $120k/month 😱"
+      },
+      {
+        "id": "c31",
+        "reason": "谁：Every 前沿团队（Jannik Jung 做的实验）。怎么用：拿 GPT-6.3 Astra Persistent 和另外两个版本对比做文稿校对，每个模型跑 12 篇稿子、各跑三遍。结果：多找出 36% 有用的修改。可直接用在内容工作流里，有方法也有数字。",
+        "source": "Follow Builders (X)",
+        "title": "Dan Shipper: new from the @every frontier team! \n\nGPT-6.3 Astra Persistent is goated for copy"
+      },
+      {
+        "id": "c49",
+        "reason": "谁：AI 创作者 Kevin Ngo（作品播放量 900 万以上），在 Peter Yang 的 Newsletter 发客座文章。怎么用：公开做塔防游戏、魂类 3D 动作游戏、用代码画的恐龙短片的具体步骤和提示词。结果：可照着做的创作方法。只有推文摘录，正文要看链接。",
+        "source": "Follow Builders (X)",
+        "title": "Peter Yang: Very few people are as creative at making games and videos with AI as @kevin_t_n"
+      },
+      {
+        "id": "c59",
+        "reason": "AI 认知类。谁：一线评测实践者 Hamel Husain。内容：调查了几个月公开基准，指出很多工程师和管理者靠 Artificial Analysis 这类拼合分数选模型，而这些基准有严重缺陷。有依据，能帮读者不被排行榜带着走。",
+        "source": "Hamel Husain",
+        "title": "Lies, Damned Lies, and AI Benchmarks"
+      },
+      {
+        "id": "c4",
+        "reason": "谁：Simon Willison 本人。怎么用：用 GPT-6.3 Astra 加大量提示词，vibe coding 出一个地理空间小工具，回答「英国 Brecon Beacons 山脉能不能塞进大峡谷」。结果：做出了能用的工具和演示视频。是个人拿 AI 动手做东西的轻量案例。",
+        "source": "Simon Willison",
+        "title": "UK mountains in the Grand Canyon"
+      },
+      {
+        "id": "c61",
+        "reason": "AI 生活类。谁：Tom's Guide 作者 Becky Murray 和伴侣。怎么用：让 Gemini 帮忙在家复刻洛克菲勒中心的圣诞树（只用灯不用挂饰）。全文应有过程和最终效果，是普通人用 AI 办生活里的事。",
+        "source": "Tom's Guide · AI",
+        "title": "I asked AI to help me recreate the Rockefeller Center tree at home — here’s how it went"
+      },
+      {
+        "id": "c52",
+        "reason": "AI 认知类。谁：Box 创始人 Aaron Levie。判断：数据/ERP 迁移、老代码现代化这类项目，现在动手比一年前动手更快完成，因为模型在这类活上强了约 10 倍。所以做项目规划时要把项目周期内的几代模型升级算进去，对大厂读者排项目有直接参考价值。",
+        "source": "Follow Builders (X)",
+        "title": "Aaron Levie: It’s crazy that this actually works. Hard to figure out exactly the equilibrium,"
+      },
+      {
+        "id": "c48",
+        "reason": "谁：VC 兼播客主持人 Matt Turck。怎么用：用 Gradium 的全双工语音模型，让 AI 替他做 MAD Podcast 的 2026 年终回顾，带对话互动。结果：他自己说做得比他本人好。是内容创作者亲测 AI 替代自己部分工作的例子，细节要看链接。",
+        "source": "Follow Builders (X)",
+        "title": "Matt Turck: lol so that was bound to happen \n\nAI has now disrupted my little podcast \n\nHere "
+      },
+      {
+        "id": "c55",
+        "reason": "AI 认知类。Latent Space 长文梳理 2026 年 AI 开发怎么变：Claude Code、Codex 这类工具接手了写代码的杂活，工程师的重心转到规划、代码审查和评测；还出现了一个人同时指挥多个 agent 的「软件工厂」。适合给读者讲开发者工作方式在怎么变。",
+        "source": "Latent Space",
+        "title": "Top 5 AI Software Development Trends of 2026"
+      }
+    ],
+    "droppedForLength": [],
+    "screen": {
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 24465,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 2305,
+        "output_tokens_details": {
+          "thinking_tokens": 869
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 24465,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 2305,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 24465,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 24465
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "costUsd": 0.24182800000000002
+    },
+    "model": "claude-opus-5-5",
+    "usage": {
+      "input_tokens": 4,
+      "cache_creation_input_tokens": 25296,
+      "cache_read_input_tokens": 18826,
+      "output_tokens": 11724,
+      "output_tokens_details": {
+        "thinking_tokens": 2572
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 25296,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 4589,
+          "cache_read_input_tokens": 18826,
+          "cache_creation_input_tokens": 6470,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 6470
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "costUsd": 0.4406292
+  }
+}

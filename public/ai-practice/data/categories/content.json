@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c57"
+      ],
+      "category": "content",
+      "kind": "本周演示",
+      "eventDate": "2026-12-17",
+      "headline": "三条提示词剪出一条 150 万播放的短视频",
+      "oneLiner": "Riley Brown 说，他用 Codex 加 GPT-6.3 Astra，三条提示词剪完一条视频，在 Instagram 和 TikTok 上累计播放超过 150 万。",
+      "who": "创作者 Riley Brown 在 YouTube 上演示自己剪短视频的完整流程，平时用的工具整理在他自己的网站 v2.video 上。",
+      "how": "他把自己表现最好的旧视频做成模板，用参考视频教 Astra 学剪辑风格，让 Codex 能调用音乐、音效和素材库，再让 Astra 回看自己剪出的成片、修正错误。",
+      "result": "他说这条视频只用了三条提示词，两个平台累计播放超过 150 万。",
+      "tryThis": "挑一条自己数据最好的旧视频，写清它的节奏、字幕、转场规则，当作下一条视频的剪辑说明交给 AI。",
+      "caveat": "三条提示词之前，模板、素材库和分段录制都已经准备好。需要 ChatGPT 订阅，3D 场景还要用到 Blender 和 RunPod 的算力。",
+      "body": "Riley Brown 在[这期视频](https://www.youtube.com/watch?v=uKhoC9S5zMs)里拆解了一条三条提示词剪出的短视频。他说这条视频在 Instagram 和 TikTok 上累计播放超过 150 万。流程分几层：用 Tella **分段录制**；把**表现最好的旧视频当模板**；给 Codex 开放音乐、音效和素材库；用参考视频让 Astra 学某种剪辑风格；最后**让 Astra 回看自己的剪辑结果并修错**。需要 3D 场景时，他用 Blender 加 RunPod 渲染。他还会在 T3 Code 里把 Astra、Claude、Gemini 搭配起来用。\n\n这套做法里最容易借鉴的是「旧爆款变模板」和「让模型自查」。剪辑风格一旦写成文字规则，再配上一个能回看成片的检查步骤，每条新视频就不用从零开始指挥。\n\n「三条提示词」的前提是素材、模板和工具权限都已经备齐。刚起步的创作者可以先做一个模板，从 06:26 和 11:32 两段看起。",
+      "sources": [
+        {
+          "label": "Riley Brown",
+          "title": "GPT-6.3 Astra FINALLY Solved Video Editing...",
+          "url": "https://www.youtube.com/watch?v=uKhoC9S5zMs"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-18-02",
+      "issueDate": "2026-12-18",
+      "issueNumber": 70
+    },
+    {
+      "candidateIds": [
         "c54"
       ],
       "category": "content",
