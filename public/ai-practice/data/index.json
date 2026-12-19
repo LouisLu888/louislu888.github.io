@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T14:44:44.131Z",
+  "updatedAt": "2026-12-19T14:44:44.661Z",
   "categories": [
     {
       "id": "perspective",
@@ -20,7 +20,7 @@
       "name": "内容创作",
       "en": "AI content creation",
       "desc": "用 AI 辅助研究与制作，积累受众，获得广告、赞助和相关收入",
-      "count": 27
+      "count": 28
     },
     {
       "id": "saas",
@@ -41,17 +41,49 @@
       "name": "工作提效",
       "en": "AI at work",
       "desc": "真实工作场景里的步骤、输入与产物、人工检查和失败",
-      "count": 88
+      "count": 90
     },
     {
       "id": "life",
       "name": "AI 生活",
       "en": "AI in daily life",
       "desc": "个人和家庭用 AI 办生活里的事：个人助手、清理忘了取消的订阅、打客服电话追回退款、账单、看病、出行",
-      "count": 44
+      "count": 45
     }
   ],
   "days": [
+    {
+      "date": "2026-12-19",
+      "number": 71,
+      "title": "花六美分抓取 11 个品牌的广告，48 小时做完一部 AI 短片",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 7,
+      "itemCount": 4,
+      "categoryCounts": {
+        "productivity": 2,
+        "content": 1,
+        "life": 1
+      },
+      "headlines": [
+        {
+          "category": "productivity",
+          "headline": "一个 Grok Bot 搭出 20 个营销分身，每周复盘自己"
+        },
+        {
+          "category": "content",
+          "headline": "周五拿到权限，周一交片：AI 科幻恐怖短片全流程"
+        },
+        {
+          "category": "life",
+          "headline": "同一句提示词，五个 AI 做出的圣诞贺卡差在哪"
+        },
+        {
+          "category": "productivity",
+          "headline": "布还没挂上，艺术家先用 Claude Code 预演它怎么动"
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "number": 70,

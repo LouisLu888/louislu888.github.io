@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c52"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2026-12-19",
+      "headline": "同一句提示词，五个 AI 做出的圣诞贺卡差在哪",
+      "oneLiner": "Tom's Guide 的 David Crookes 用同一段提示词，在 ChatGPT、Gemini、Adobe Firefly、Canva 和 Meta 上各做一张卡通圣诞贺卡。他愿意寄出其中四张，Meta 那张被他评为最像 AI 图。",
+      "who": "科技媒体作者 David Crookes 想给家里爱玩游戏的人做一张个性化贺卡。",
+      "how": "五个工具用同一段提示词：雪景卡通风格，圣诞老人在工坊里打游戏，精灵们在赶工包礼物，图里写上「Merry Christmas」，底部再配一句俏皮话。",
+      "result": "Gemini 画面最热闹，钟上的时间是 12 月 24 日。Firefly 的精灵最像在赶工，最贴合提示词。Canva 慢一些，约一分钟出图，配的那句话最好。Meta 的图过饱和、光影不一致。",
+      "tryThis": "把提示词里的爱好换成收卡人真正喜欢的事，在两三个工具里各跑一次，挑一张再加进家人照片。",
+      "caveat": "AI 写的俏皮话大多不好笑，他最后的建议是干脆不加。卡通风格比写实风格更不容易出现手部变形、文字乱码这类问题。",
+      "body": "[这篇测评](https://www.tomsguide.com/ai/i-made-the-same-christmas-card-with-five-ai-image-generators-heres-how-they-turned-out)的方法普通人可以直接照做：写一段描述清楚的提示词，同时在几个工具里生成，再挑一张最好的。作者特意选了卡通风格，因为写实风格更容易出现过饱和、手指变形和文字乱码。\n\n逐个看结果：ChatGPT 的画面细节讨喜，比如显示器背后的雪人，但配的那句话说不通。Gemini 用的是 Nano Banana 3，场景最丰富。Firefly 底层调用的是 Nano Banana 2.1，构图和 Gemini 很像。Canva 的 Cora AI 他选了 Premium 模式，没有套模板，那句话写得最好，但「Merry Christmas」字样不够醒目。\n\n**实用做法是一个场景、多个版本**：给每位亲友换成对方的爱好，再加上照片。这件事只需要一段提示词和几分钟。贺卡上的字要自己检查，AI 的幽默感可能撑不起整张卡。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "I made the same Christmas card with five AI image generators. Here’s how they turned out",
+          "url": "https://www.tomsguide.com/ai/i-made-the-same-christmas-card-with-five-ai-image-generators-heres-how-they-turned-out"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-19-03",
+      "issueDate": "2026-12-19",
+      "issueNumber": 71
+    },
+    {
+      "candidateIds": [
         "c61"
       ],
       "category": "life",

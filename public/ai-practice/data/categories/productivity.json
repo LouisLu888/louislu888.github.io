@@ -8,6 +8,60 @@
   "items": [
     {
       "candidateIds": [
+        "c50"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-18",
+      "headline": "一个 Grok Bot 搭出 20 个营销分身，每周复盘自己",
+      "oneLiner": "营销人 James Dickerson 用一个工具接口给 Grok Bot 接上营销 API，几分钟建出约 20 个专职子 agent；现场抓取 11 个 DTC 品牌的在投 Meta 广告，他说花了约 6 美分。",
+      "who": "「The Boring Marketer」James Dickerson 长期给公司搭 AI 增长流程。他在 Greg Isenberg 的播客里演示自己的做法，并说明自己和所用工具 Treg 没有利益关系。",
+      "how": "先用 OAuth 把 Treg（一个 key 接入抓取、SEO、联系人信息补全、广告、社媒发布等 API）连到 Grok Bot，再让 Grok Bot 自己搭团队。之后在 Obsidian 里建一个「公司大脑」，每周把素材和数据交给评审 agent 总结规律，再把结论写回 skill。",
+      "result": "他说几分钟内建出约 20 个子 agent，包括竞品抓取、广告投放、外联名单和 SEO/AEO 专员。现场抓取 11 个品牌的广告约花 6 美分。他估计每周复盘能带来 2% 到 3% 的提升，时间长了会累积。",
+      "tryThis": "把上周发过的 10 到 15 条内容和各自的数据放进同一个文件，让 AI 找出表现好的共性，只把站得住的一两条写进下周的提示词或 skill。",
+      "caveat": "演示中 Grok Bot 一开始没有自动调用子 agent，需要再派活。让多个 agent 在群聊里协作，主持人发现很耗 token。工具和开源 skill 人人都能用，拉开差距的只有自己的数据和复盘。",
+      "body": "在 [Startup Ideas Podcast 这期节目](https://www.youtube.com/@GregIsenberg/search?query=Grok%20Bot%20is%20scary%20good%20at%20marketing)里，James Dickerson 把整套搭法演示了一遍。他给 Grok Bot 发了 Treg 的网址，点一次授权就接好了，没有配置 MCP，也没有手动复制 API key。接着他提出需求：要能做广告、盯社媒、自动优化网站 SEO。Grok Bot 随即建出抓取、广告、外联名单、SEO 等一组专员。找邮箱时，它会依次查 Hunter、Apollo 等多个来源，直到找到为止。\n\n他认为增长圈最缺的是**评测循环**：给 agent 一个已经知道好答案的任务，改一处就重测一次，分数涨了才保留这次改动。具体到每周：收集素材和数据，交给评审 agent 判断规律是否显著，记进「大脑」，再改进 skill。他还把整套系统做成团队共用的 MCP，同事都基于同一份数据和 skill 工作。他也测过模型，发现 Sol、Opus、Gemini 各自擅长不同的营销任务。\n\n适合已经在持续投放或发内容、手上有数据的人。没有数据积累，这个循环就转不起来。他还提醒，大家都批量产出同样的内容时，可以反向投入线下活动，或者花一周做一件明显更好的作品。",
+      "sources": [
+        {
+          "label": "Startup Ideas Podcast (Greg Isenberg)",
+          "title": "Grok Bot is scary good at marketing",
+          "url": "https://www.youtube.com/@GregIsenberg/search?query=Grok%20Bot%20is%20scary%20good%20at%20marketing"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-19-01",
+      "issueDate": "2026-12-19",
+      "issueNumber": 71
+    },
+    {
+      "candidateIds": [
+        "c43"
+      ],
+      "category": "productivity",
+      "kind": "本周动态",
+      "eventDate": "2026-12-18",
+      "headline": "布还没挂上，艺术家先用 Claude Code 预演它怎么动",
+      "oneLiner": "装置艺术家 Boris Acket 为系列作品 EINDER 的新一期，用 Claude Code 做了一个 3D 模拟，在布料真正挂起来之前先看它会怎么飘动。",
+      "who": "荷兰艺术家 Boris Acket 的 EINDER 系列讲的是控制与放手之间的拉扯，作品以悬挂的布料为主。这个案例由 Claude 官方账号发布。",
+      "how": "他用 Claude Code 写了一个 3D 模拟程序，在电脑上先画出布料可能的运动方式。",
+      "result": "他能在实体布置之前反复预览布料的动态效果。",
+      "tryThis": "如果你的工作要先做实物或样品，比如展陈、包装、活动布置，可以让 Claude Code 写一个简单的 3D 或物理模拟，先比较几种方案。",
+      "caveat": "模拟只是草图，真实布料的材质、风向和灯光仍然要到现场才能确认。",
+      "body": "Claude 官方账号[发帖介绍](https://x.com/claudeai/status/2133949120301912506)了这个案例：Boris Acket 在新一期 EINDER 动手悬挂布料之前，先用 Claude Code 搭了一个 3D 模拟，用来构思布料会怎样运动。\n\n这个做法适用于不写代码的职业。以前要请技术人员才能做的预演工具，现在创作者可以自己描述需求，让 AI 写出来。只要实物试错的成本高，比如布展、舞台、橱窗、活动场地，都可以**先在屏幕上快速比较几版方案，再动手做实物**。模拟结果只用来缩小选择范围，最终效果仍然要到现场验证。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Claude: EINDER is Boris Acket’s ongoing series about the pull between control and surren",
+          "url": "https://x.com/claudeai/status/2133949120301912506"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-19-04",
+      "issueDate": "2026-12-19",
+      "issueNumber": 71
+    },
+    {
+      "candidateIds": [
         "c59"
       ],
       "category": "productivity",

@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c10"
+      ],
+      "category": "content",
+      "kind": "本周演示",
+      "eventDate": "2026-12-18",
+      "headline": "周五拿到权限，周一交片：AI 科幻恐怖短片全流程",
+      "oneLiner": "Theoretically Media 用 Meta Muse Video 2 在 48 小时内做完科幻恐怖短片《CENSUS》，后被 Meta 发布博客收录；API 价格按他的说法是每秒 0.08 美元。",
+      "who": "AI 视频频道 Theoretically Media 的作者拿到 Muse Video 2 的早期权限，周五开始，周一截止。",
+      "how": "这个模型没有界面，只能调用 API。他写了一个命令行工具做桥接，第一幕用 Google Antigravity 走文生视频，第二幕用 Codex 走图生视频和参考图生视频。Codex 里还做了一个镜头追踪器，生成的片段可以直接拖进 Premiere。",
+      "result": "成片上传为 4K。他总结的经验是：先生成 15 秒片段再做延长，效果好过直接生成 30 秒或 45 秒；原生 720p 是出片快的原因之一。",
+      "tryThis": "想用 AI 拍短片，先给每个角色做一张定妆图，给主要场景生成一段 360° 环绕视频，后面所有镜头都参考它们，人物和场景前后才对得上。",
+      "caveat": "原生只有 720p，要经过两次放大才能到 4K。片中有多处画面错误靠后期修补，配音、配乐也都需要另外处理。他的结论是它暂时还比不上 Seedance。",
+      "body": "作者在[这期拆解视频](https://www.youtube.com/watch?v=MAkBpsgcjeY)里复盘了整部短片的制作。保持连贯靠两招：主要角色 Joe 和 Mrs. Miller 各做一张定妆图，厨房场景先生成一段 360° 环绕视频把布景固定下来。\n\n后期占了不少工作量。他把 Premiere 的 XML 导入 DaVinci Resolve，通过 MCP 调用 GPT-6.3 Astra 抹掉一块凭空出现的写字板，修好餐馆里一个画面异常的群演，还让它做了手机界面和仿 YouTube 页面的图形。声音这块，第一幕旁白用 ElevenLabs 的 speech-to-speech 处理；第二幕对白先用免费的 Adobe Podcast Enhance 清理，再加房间混响。配乐用 Suno 生成后，过一遍免费混响插件 Valhalla Supermassive。画面先从 720p 放大到 1080p，再到 4K：特写用 Topaz Starlight 2.7，其余镜头用 Proteus。\n\n对做内容的人，这期视频说明 **AI 生成只是素材环节**，剪辑、修图、音频和放大都还要靠熟练的后期能力。他还把不同视频模型比作不同的摄影机，按镜头需要来选。",
+      "sources": [
+        {
+          "label": "Theoretically Media",
+          "title": "Meta Muse Video 2 Is Basically Sora 3 (AI Film Breakdown)",
+          "url": "https://www.youtube.com/watch?v=MAkBpsgcjeY"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-19-02",
+      "issueDate": "2026-12-19",
+      "issueNumber": 71
+    },
+    {
+      "candidateIds": [
         "c57"
       ],
       "category": "content",

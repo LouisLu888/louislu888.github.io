@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-19",
+  "title": "花六美分抓取 11 个品牌的广告，48 小时做完一部 AI 短片",
+  "items": [
+    {
+      "candidateIds": [
+        "c50"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-18",
+      "headline": "一个 Grok Bot 搭出 20 个营销分身，每周复盘自己",
+      "oneLiner": "营销人 James Dickerson 用一个工具接口给 Grok Bot 接上营销 API，几分钟建出约 20 个专职子 agent；现场抓取 11 个 DTC 品牌的在投 Meta 广告，他说花了约 6 美分。",
+      "who": "「The Boring Marketer」James Dickerson 长期给公司搭 AI 增长流程。他在 Greg Isenberg 的播客里演示自己的做法，并说明自己和所用工具 Treg 没有利益关系。",
+      "how": "先用 OAuth 把 Treg（一个 key 接入抓取、SEO、联系人信息补全、广告、社媒发布等 API）连到 Grok Bot，再让 Grok Bot 自己搭团队。之后在 Obsidian 里建一个「公司大脑」，每周把素材和数据交给评审 agent 总结规律，再把结论写回 skill。",
+      "result": "他说几分钟内建出约 20 个子 agent，包括竞品抓取、广告投放、外联名单和 SEO/AEO 专员。现场抓取 11 个品牌的广告约花 6 美分。他估计每周复盘能带来 2% 到 3% 的提升，时间长了会累积。",
+      "tryThis": "把上周发过的 10 到 15 条内容和各自的数据放进同一个文件，让 AI 找出表现好的共性，只把站得住的一两条写进下周的提示词或 skill。",
+      "caveat": "演示中 Grok Bot 一开始没有自动调用子 agent，需要再派活。让多个 agent 在群聊里协作，主持人发现很耗 token。工具和开源 skill 人人都能用，拉开差距的只有自己的数据和复盘。",
+      "body": "在 [Startup Ideas Podcast 这期节目](https://www.youtube.com/@GregIsenberg/search?query=Grok%20Bot%20is%20scary%20good%20at%20marketing)里，James Dickerson 把整套搭法演示了一遍。他给 Grok Bot 发了 Treg 的网址，点一次授权就接好了，没有配置 MCP，也没有手动复制 API key。接着他提出需求：要能做广告、盯社媒、自动优化网站 SEO。Grok Bot 随即建出抓取、广告、外联名单、SEO 等一组专员。找邮箱时，它会依次查 Hunter、Apollo 等多个来源，直到找到为止。\n\n他认为增长圈最缺的是**评测循环**：给 agent 一个已经知道好答案的任务，改一处就重测一次，分数涨了才保留这次改动。具体到每周：收集素材和数据，交给评审 agent 判断规律是否显著，记进「大脑」，再改进 skill。他还把整套系统做成团队共用的 MCP，同事都基于同一份数据和 skill 工作。他也测过模型，发现 Sol、Opus、Gemini 各自擅长不同的营销任务。\n\n适合已经在持续投放或发内容、手上有数据的人。没有数据积累，这个循环就转不起来。他还提醒，大家都批量产出同样的内容时，可以反向投入线下活动，或者花一周做一件明显更好的作品。",
+      "sources": [
+        {
+          "label": "Startup Ideas Podcast (Greg Isenberg)",
+          "title": "Grok Bot is scary good at marketing",
+          "url": "https://www.youtube.com/@GregIsenberg/search?query=Grok%20Bot%20is%20scary%20good%20at%20marketing"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-19-01"
+    },
+    {
+      "candidateIds": [
+        "c10"
+      ],
+      "category": "content",
+      "kind": "本周演示",
+      "eventDate": "2026-12-18",
+      "headline": "周五拿到权限，周一交片：AI 科幻恐怖短片全流程",
+      "oneLiner": "Theoretically Media 用 Meta Muse Video 2 在 48 小时内做完科幻恐怖短片《CENSUS》，后被 Meta 发布博客收录；API 价格按他的说法是每秒 0.08 美元。",
+      "who": "AI 视频频道 Theoretically Media 的作者拿到 Muse Video 2 的早期权限，周五开始，周一截止。",
+      "how": "这个模型没有界面，只能调用 API。他写了一个命令行工具做桥接，第一幕用 Google Antigravity 走文生视频，第二幕用 Codex 走图生视频和参考图生视频。Codex 里还做了一个镜头追踪器，生成的片段可以直接拖进 Premiere。",
+      "result": "成片上传为 4K。他总结的经验是：先生成 15 秒片段再做延长，效果好过直接生成 30 秒或 45 秒；原生 720p 是出片快的原因之一。",
+      "tryThis": "想用 AI 拍短片，先给每个角色做一张定妆图，给主要场景生成一段 360° 环绕视频，后面所有镜头都参考它们，人物和场景前后才对得上。",
+      "caveat": "原生只有 720p，要经过两次放大才能到 4K。片中有多处画面错误靠后期修补，配音、配乐也都需要另外处理。他的结论是它暂时还比不上 Seedance。",
+      "body": "作者在[这期拆解视频](https://www.youtube.com/watch?v=MAkBpsgcjeY)里复盘了整部短片的制作。保持连贯靠两招：主要角色 Joe 和 Mrs. Miller 各做一张定妆图，厨房场景先生成一段 360° 环绕视频把布景固定下来。\n\n后期占了不少工作量。他把 Premiere 的 XML 导入 DaVinci Resolve，通过 MCP 调用 GPT-6.3 Astra 抹掉一块凭空出现的写字板，修好餐馆里一个画面异常的群演，还让它做了手机界面和仿 YouTube 页面的图形。声音这块，第一幕旁白用 ElevenLabs 的 speech-to-speech 处理；第二幕对白先用免费的 Adobe Podcast Enhance 清理，再加房间混响。配乐用 Suno 生成后，过一遍免费混响插件 Valhalla Supermassive。画面先从 720p 放大到 1080p，再到 4K：特写用 Topaz Starlight 2.7，其余镜头用 Proteus。\n\n对做内容的人，这期视频说明 **AI 生成只是素材环节**，剪辑、修图、音频和放大都还要靠熟练的后期能力。他还把不同视频模型比作不同的摄影机，按镜头需要来选。",
+      "sources": [
+        {
+          "label": "Theoretically Media",
+          "title": "Meta Muse Video 2 Is Basically Sora 3 (AI Film Breakdown)",
+          "url": "https://www.youtube.com/watch?v=MAkBpsgcjeY"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-19-02"
+    },
+    {
+      "candidateIds": [
+        "c52"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2026-12-19",
+      "headline": "同一句提示词，五个 AI 做出的圣诞贺卡差在哪",
+      "oneLiner": "Tom's Guide 的 David Crookes 用同一段提示词，在 ChatGPT、Gemini、Adobe Firefly、Canva 和 Meta 上各做一张卡通圣诞贺卡。他愿意寄出其中四张，Meta 那张被他评为最像 AI 图。",
+      "who": "科技媒体作者 David Crookes 想给家里爱玩游戏的人做一张个性化贺卡。",
+      "how": "五个工具用同一段提示词：雪景卡通风格，圣诞老人在工坊里打游戏，精灵们在赶工包礼物，图里写上「Merry Christmas」，底部再配一句俏皮话。",
+      "result": "Gemini 画面最热闹，钟上的时间是 12 月 24 日。Firefly 的精灵最像在赶工，最贴合提示词。Canva 慢一些，约一分钟出图，配的那句话最好。Meta 的图过饱和、光影不一致。",
+      "tryThis": "把提示词里的爱好换成收卡人真正喜欢的事，在两三个工具里各跑一次，挑一张再加进家人照片。",
+      "caveat": "AI 写的俏皮话大多不好笑，他最后的建议是干脆不加。卡通风格比写实风格更不容易出现手部变形、文字乱码这类问题。",
+      "body": "[这篇测评](https://www.tomsguide.com/ai/i-made-the-same-christmas-card-with-five-ai-image-generators-heres-how-they-turned-out)的方法普通人可以直接照做：写一段描述清楚的提示词，同时在几个工具里生成，再挑一张最好的。作者特意选了卡通风格，因为写实风格更容易出现过饱和、手指变形和文字乱码。\n\n逐个看结果：ChatGPT 的画面细节讨喜，比如显示器背后的雪人，但配的那句话说不通。Gemini 用的是 Nano Banana 3，场景最丰富。Firefly 底层调用的是 Nano Banana 2.1，构图和 Gemini 很像。Canva 的 Cora AI 他选了 Premium 模式，没有套模板，那句话写得最好，但「Merry Christmas」字样不够醒目。\n\n**实用做法是一个场景、多个版本**：给每位亲友换成对方的爱好，再加上照片。这件事只需要一段提示词和几分钟。贺卡上的字要自己检查，AI 的幽默感可能撑不起整张卡。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "I made the same Christmas card with five AI image generators. Here’s how they turned out",
+          "url": "https://www.tomsguide.com/ai/i-made-the-same-christmas-card-with-five-ai-image-generators-heres-how-they-turned-out"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-19-03"
+    },
+    {
+      "candidateIds": [
+        "c43"
+      ],
+      "category": "productivity",
+      "kind": "本周动态",
+      "eventDate": "2026-12-18",
+      "headline": "布还没挂上，艺术家先用 Claude Code 预演它怎么动",
+      "oneLiner": "装置艺术家 Boris Acket 为系列作品 EINDER 的新一期，用 Claude Code 做了一个 3D 模拟，在布料真正挂起来之前先看它会怎么飘动。",
+      "who": "荷兰艺术家 Boris Acket 的 EINDER 系列讲的是控制与放手之间的拉扯，作品以悬挂的布料为主。这个案例由 Claude 官方账号发布。",
+      "how": "他用 Claude Code 写了一个 3D 模拟程序，在电脑上先画出布料可能的运动方式。",
+      "result": "他能在实体布置之前反复预览布料的动态效果。",
+      "tryThis": "如果你的工作要先做实物或样品，比如展陈、包装、活动布置，可以让 Claude Code 写一个简单的 3D 或物理模拟，先比较几种方案。",
+      "caveat": "模拟只是草图，真实布料的材质、风向和灯光仍然要到现场才能确认。",
+      "body": "Claude 官方账号[发帖介绍](https://x.com/claudeai/status/2133949120301912506)了这个案例：Boris Acket 在新一期 EINDER 动手悬挂布料之前，先用 Claude Code 搭了一个 3D 模拟，用来构思布料会怎样运动。\n\n这个做法适用于不写代码的职业。以前要请技术人员才能做的预演工具，现在创作者可以自己描述需求，让 AI 写出来。只要实物试错的成本高，比如布展、舞台、橱窗、活动场地，都可以**先在屏幕上快速比较几版方案，再动手做实物**。模拟结果只用来缩小选择范围，最终效果仍然要到现场验证。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Claude: EINDER is Boris Acket’s ongoing series about the pull between control and surren",
+          "url": "https://x.com/claudeai/status/2133949120301912506"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-19-04"
+    }
+  ],
+  "action": "找一件你每周都在重复的产出，比如一条社媒内容、一封周报或一组广告文案。把上周的几份产出和各自的数据（阅读量、回复、点击）放进同一个文档，交给 AI 问三个问题：表现最好和最差的差别在哪？哪条规律样本够多、站得住？下周应该改哪一处？只挑一条规则写进你的提示词模板，下周用同样的方法再检查一次。坚持几周，这份文档就是你自己的「公司大脑」。",
+  "readingMinutes": 7,
+  "meta": {
+    "generatedAt": "2026-12-19T14:44:40.149Z",
+    "engine": "cli",
+    "candidateCount": 52,
+    "candidatesBySource": {
+      "Simon Willison": 5,
+      "Interconnects": 1,
+      "Ali Abdaal": 1,
+      "Matt Wolfe": 2,
+      "Theoretically Media": 1,
+      "Starter Story (YouTube)": 1,
+      "Liam Ottley / Morningside AI": 1,
+      "Every (YouTube)": 3,
+      "Follow Builders (X)": 29,
+      "Latent Space": 3,
+      "The AI Daily Brief": 1,
+      "Y Combinator / Lightcone (YouTube)": 1,
+      "Startup Ideas Podcast (Greg Isenberg)": 1,
+      "App Masters (Steve P. Young)": 1,
+      "Tom's Guide · AI": 1
+    },
+    "shortlist": [
+      {
+        "id": "c50",
+        "reason": "有逐字稿。营销人 James Dickerson 现场演示：用 Treg 给 Grok Bot 一把钥匙接通营销和销售接口，开出约 20 个专门的子代理。从 11 个电商品牌抓 Meta 广告只花了约 6 美分。还讲了按效果反馈改进的循环、记录每周有效做法的「公司大脑」，以及不同营销任务用哪个模型更好的实测。谁、怎么用、结果三项都有。",
+        "source": "Startup Ideas Podcast (Greg Isenberg)",
+        "title": "Grok Bot is scary good at marketing"
+      },
+      {
+        "id": "c10",
+        "reason": "只有简介，但简介本身已经写清了工作流：创作者用 Meta Muse Video 2 在 48 小时内做完一部 4K 科幻恐怖短片。从调用接口到出 4K 的全流程、提示词写法、为什么 15 秒片段加续接比直接生成 30 秒好、后期怎么修 AI 出的错都有提到，作品还被 Meta 官方博客收录。",
+        "source": "Theoretically Media",
+        "title": "Meta Muse Video 2 Is Basically Sora 3 (AI Film Breakdown)"
+      },
+      {
+        "id": "c51",
+        "reason": "只有简介，但做法和背景具体：RocketShip HQ 创始人 Shamanth Rao 讲团队怎么用 AI 每周批量产出数百条高质量视频广告，以及什么样的素材真正带来投放效果。他本人有把月投放从 3 万美元做到 150 万美元的经历。适合做 App 增长和投放的人。",
+        "source": "App Masters (Steve P. Young)",
+        "title": "What a Mobile Growth Expert Looks for in an AI Video Ad"
+      },
+      {
+        "id": "c47",
+        "reason": "Atlassian CEO 访谈，是同一件事几个版本里最接近一手的。简介里有具体内容：内部用 Story Factory 承担内容生产，复刻了一个像素级一致的 Loom，Jira 把需求和团队决策接到 Claude Code、Codex 和 Cursor。还有创始人对「无人工厂」说法的判断。只有简介，算认知加大公司案例。",
+        "source": "Latent Space",
+        "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes"
+      },
+      {
+        "id": "c43",
+        "reason": "艺术家 Boris Acket 用 Claude Code 做了一个 3D 模拟，在装置的布料挂上去之前先预演它怎么动。非程序员用 AI 编程解决创作里的实际问题，谁、怎么用、结果都清楚。",
+        "source": "Follow Builders (X)",
+        "title": "Claude: EINDER is Boris Acket’s ongoing series about the pull between control and surren"
+      },
+      {
+        "id": "c11",
+        "reason": "开发者 Filip 业余做产品 7 年，前 5 个项目收入为零。后来先验证需求再写代码，做到每月 4 万美元经常性收入的 SaaS。有带数字的经营转折和可以照着学的验证思路。只有简介，细节有限。",
+        "source": "Starter Story (YouTube)",
+        "title": "Bro wasted months on MVPs nobody wanted before building a $40k MRR SaaS 🤯"
+      },
+      {
+        "id": "c1",
+        "reason": "Simon Willison 自己开发 Datasette 插件的连载：粘贴网址导入 CSV/JSON，或者搜索政府公开数据门户后一键导入，可以直接在浏览器里的 Datasette Lite 试用。是个人开发者持续做小工具的一手记录，读者也能自己上手。",
+        "source": "Simon Willison",
+        "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)"
+      },
+      {
+        "id": "c25",
+        "reason": "前 Dropbox CTO 讲他 10 岁的儿子开多个 AI 账号，搭了一个「P=NP Relay」去挑战难题。是普通家庭里孩子用 AI 放大野心的真实故事，带出对下一代怎么用 AI 的思考。",
+        "source": "Follow Builders (X)",
+        "title": "Aditya Agarwal: My 10-year old decided to solve P=NP last week (this is not a joke).\n\nThis is ob"
+      },
+      {
+        "id": "c28",
+        "reason": "AI 认知类：长期做 AI 教程和访谈的 Peter Yang 判断，2027 年白领岗位替代会很明显，多数公司的白领工作 AI 能从头做到尾，或者只需要十分之一的人手。和大厂读者的职业焦虑直接相关。",
+        "source": "Follow Builders (X)",
+        "title": "Peter Yang: I am very optimistic about AI but job displacement is going to be very real in 2"
+      },
+      {
+        "id": "c6",
+        "reason": "AI 认知类：一线研究者 Nathan Lambert 拆解 Anthropic 新出的 AI 研究防护措施（限制哪些研究知识公开），论证这会提高 AI 风险。是有依据的行业判断，不过摘录较短。",
+        "source": "Interconnects",
+        "title": "Anthropic’s guardrails against open science will rapidly increase AI risk"
+      },
+      {
+        "id": "c36",
+        "reason": "Vercel CEO 公布：AI 安全审查上线 6 周修了 11 万多个漏洞，其中 2.7 万个是严重或高危，重点是让漏洞在发布前就被拦下。有具体数字，个人开发者也能直接用上。",
+        "source": "Follow Builders (X)",
+        "title": "Guillermo Rauch: In its first 6 weeks, Vercel Security Review has fixed 110,000+ vulnerabilities."
+      },
+      {
+        "id": "c52",
+        "reason": "AI 生活类：作者用五个 AI 生图工具做同一张圣诞贺卡，比较各自的效果，是普通人节日里马上能照着做的事。偏测评，优先级最低。",
+        "source": "Tom's Guide · AI",
+        "title": "I made the same Christmas card with five AI image generators. Here’s how they turned out"
+      }
+    ],
+    "droppedForLength": [],
+    "screen": {
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 19753,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 2606,
+        "output_tokens_details": {
+          "thinking_tokens": 846
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 19753,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 2606,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 19753,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 19753
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "costUsd": 0.210152
+    },
+    "model": "claude-opus-5-5",
+    "usage": {
+      "input_tokens": 4,
+      "cache_creation_input_tokens": 40448,
+      "cache_read_input_tokens": 26093,
+      "output_tokens": 10223,
+      "output_tokens_details": {
+        "thinking_tokens": 1902
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 40448,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 4181,
+          "cache_read_input_tokens": 26093,
+          "cache_creation_input_tokens": 14355,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 14355
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "costUsd": 0.5332786
+  }
+}
