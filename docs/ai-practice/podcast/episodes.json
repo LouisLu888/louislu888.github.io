@@ -1,5 +1,103 @@
 [
   {
+    "date": "2026-12-20",
+    "title": "在画面上留言就能剪视频，Box CEO 说企业正缺能落地 Agent 的人",
+    "summary": "不开 Premiere，在画面上留言让 AI 剪下一版；每天 400 多条通知，Duet 先挑出该看的几条；Box CEO：企业落地 Agent 的瓶颈是缺实施的人；把 Agent 接进旧流程能翻倍，从零设计才可能到十倍；Simon Willison 用 MacWhisper 和 Claude Code 做视频文字稿页",
+    "link": "https://www.jiabinlu.com/ai-practice/d/2026-12-20/",
+    "items": [
+      {
+        "headline": "不开 Premiere，在画面上留言让 AI 剪下一版",
+        "sources": [
+          {
+            "label": "Riley Brown",
+            "title": "AI Is About to Go Insane (6 Predictions for 2027)",
+            "url": "https://www.youtube.com/watch?v=Uw8L2R6Mrbo"
+          },
+          {
+            "label": "Follow Builders (X)",
+            "title": "Ryo Lu: you can now walk into my screensaver\n\n日月潭 is now an open world multiplayer game ",
+            "url": "https://x.com/ryolu_/status/2134499713105920390"
+          }
+        ]
+      },
+      {
+        "headline": "每天 400 多条通知，Duet 先挑出该看的几条",
+        "sources": [
+          {
+            "label": "Behind the Craft (Peter Yang)",
+            "title": "I Lead Claude Duet. Here Are My 10 Favorite Use Cases | Karan Ahuja",
+            "url": "https://podcasters.spotify.com/pod/show/peter-yang42/episodes/I-Lead-Claude-Duet--Here-Are-My-10-Favorite-Use-Cases--Karan-Ahuja-e3ug302"
+          }
+        ]
+      },
+      {
+        "headline": "Box CEO：企业落地 Agent 的瓶颈是缺实施的人",
+        "sources": [
+          {
+            "label": "Follow Builders (X)",
+            "title": "Aaron Levie: The market is for sure under-appreciating how much talent will be necessary to g",
+            "url": "https://x.com/levie/status/2134193749857042681"
+          }
+        ]
+      },
+      {
+        "headline": "把 Agent 接进旧流程能翻倍，从零设计才可能到十倍",
+        "sources": [
+          {
+            "label": "Follow Builders (X)",
+            "title": "Aaron Levie: It’s pretty wild seeing the delta between how an AI-pilled team or startup can a",
+            "url": "https://x.com/levie/status/2134492217263935788"
+          },
+          {
+            "label": "Simon Willison",
+            "title": "Quoting Maciej Cegłowski",
+            "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+          }
+        ]
+      },
+      {
+        "headline": "Simon Willison 用 MacWhisper 和 Claude Code 做视频文字稿页",
+        "sources": [
+          {
+            "label": "Simon Willison",
+            "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+            "url": "https://simonwillison.net/2026/Dec/19/datasette-io/"
+          }
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "start": 0,
+        "title": "不开 Premiere，在画面上留言让 AI 剪下一版"
+      },
+      {
+        "start": 148,
+        "title": "每天 400 多条通知，Duet 先挑出该看的几条"
+      },
+      {
+        "start": 218,
+        "title": "Box CEO：企业落地 Agent 的瓶颈是缺实施的人"
+      },
+      {
+        "start": 290,
+        "title": "把 Agent 接进旧流程能翻倍，从零设计才可能到十倍"
+      },
+      {
+        "start": 369,
+        "title": "Simon Willison 用 MacWhisper 和 Claude Code 做视频文字稿页"
+      },
+      {
+        "start": 428,
+        "title": "今天可以做的一件事"
+      }
+    ],
+    "duration": 473,
+    "audioUrl": "https://audio.jiabinlu.com/ai-practice-2026-12-20.mp3",
+    "audioBytes": 2839916,
+    "publishedAt": "2026-12-20T22:45:02.506Z"
+  },
+  {
     "date": "2026-12-19",
     "title": "花六美分抓取 11 个品牌的广告，48 小时做完一部 AI 短片",
     "summary": "一个 Grok Bot 搭出 20 个营销分身，每周复盘自己；周五拿到权限，周一交片：AI 科幻恐怖短片全流程；同一句提示词，五个 AI 做出的圣诞贺卡差在哪；布还没挂上，艺术家先用 Claude Code 预演它怎么动",

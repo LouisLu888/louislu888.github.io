@@ -14,6 +14,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>2026-12-20 · 在画面上留言就能剪视频，Box CEO 说企业正缺能落地 Agent 的人</title>
+      <link>https://www.jiabinlu.com/ai-practice/d/2026-12-20/</link>
+      <description>不开 Premiere，在画面上留言让 AI 剪下一版；每天 400 多条通知，Duet 先挑出该看的几条；Box CEO：企业落地 Agent 的瓶颈是缺实施的人；把 Agent 接进旧流程能翻倍，从零设计才可能到十倍；Simon Willison 用 MacWhisper 和 Claude Code 做视频文字稿页（本集语音由 AI 合成）</description>
+      <content:encoded><![CDATA[<p><a href="https://www.jiabinlu.com/ai-practice/d/2026-12-20/">图文版</a> · 本集口播稿与语音由 AI 生成合成</p><p>00:00 不开 Premiere，在画面上留言让 AI 剪下一版<br>02:28 每天 400 多条通知，Duet 先挑出该看的几条<br>03:38 Box CEO：企业落地 Agent 的瓶颈是缺实施的人<br>04:50 把 Agent 接进旧流程能翻倍，从零设计才可能到十倍<br>06:09 Simon Willison 用 MacWhisper 和 Claude Code 做视频文字稿页<br>07:08 今天可以做的一件事</p><p><b>不开 Premiere，在画面上留言让 AI 剪下一版</b><br><a href="https://www.youtube.com/watch?v=Uw8L2R6Mrbo">Riley Brown</a> · <a href="https://x.com/ryolu_/status/2134499713105920390">Follow Builders (X)</a></p><p><b>每天 400 多条通知，Duet 先挑出该看的几条</b><br><a href="https://podcasters.spotify.com/pod/show/peter-yang42/episodes/I-Lead-Claude-Duet--Here-Are-My-10-Favorite-Use-Cases--Karan-Ahuja-e3ug302">Behind the Craft (Peter Yang)</a></p><p><b>Box CEO：企业落地 Agent 的瓶颈是缺实施的人</b><br><a href="https://x.com/levie/status/2134193749857042681">Follow Builders (X)</a></p><p><b>把 Agent 接进旧流程能翻倍，从零设计才可能到十倍</b><br><a href="https://x.com/levie/status/2134492217263935788">Follow Builders (X)</a> · <a href="https://simonwillison.net/2026/Dec/19/maciej-ceglowski/">Simon Willison</a></p><p><b>Simon Willison 用 MacWhisper 和 Claude Code 做视频文字稿页</b><br><a href="https://simonwillison.net/2026/Dec/19/datasette-io/">Simon Willison</a></p>]]></content:encoded>
+      <enclosure url="https://audio.jiabinlu.com/ai-practice-2026-12-20.mp3" length="2839916" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-practice-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 22:45:02 GMT</pubDate>
+      <itunes:duration>00:07:53</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-19 · 花六美分抓取 11 个品牌的广告，48 小时做完一部 AI 短片</title>
       <link>https://www.jiabinlu.com/ai-practice/d/2026-12-19/</link>
       <description>一个 Grok Bot 搭出 20 个营销分身，每周复盘自己；周五拿到权限，周一交片：AI 科幻恐怖短片全流程；同一句提示词，五个 AI 做出的圣诞贺卡差在哪；布还没挂上，艺术家先用 Claude Code 预演它怎么动（本集语音由 AI 合成）</description>
