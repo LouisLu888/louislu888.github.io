@@ -15,9 +15,9 @@ const SITE_URL = 'https://www.jiabinlu.com';
 const PAGES = [
   {
     route: 'services',
-    title: 'AI 落地与商业咨询 · 沐风 Jiabin Lu',
+    title: 'AI 落地与商业咨询 · 硅谷风哥 Jiabin Lu',
     description:
-      '面向小老板和小团队的 AI 落地与商业咨询：判断 AI 该不该做、从哪个环节切进去、怎么做才不白花钱。前 Amazon、Apple 工程师，现做 Amplitude GTM 的 AI 转型。',
+      '面向中小企业老板和团队的 AI 落地与商业咨询：免费 30 分钟诊断，帮你看清 AI 该不该做、从哪个环节切进去、怎么做才不白花钱。前 Amazon、Apple 工程师，现在领导 Amplitude 的 GTM 转型和 AI 落地。',
     image: `${SITE_URL}/profile.jpg`,
   },
 ];
