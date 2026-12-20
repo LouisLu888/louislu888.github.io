@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c35"
+      ],
+      "category": "consulting",
+      "kind": "机会观察",
+      "eventDate": "2026-12-19",
+      "headline": "Box CEO：企业落地 Agent 的瓶颈是缺实施的人",
+      "oneLiner": "Box CEO Aaron Levie 说，他几乎每次和企业交流都会碰到同一个问题：缺少既懂技术、又能推动组织变革的人来落地 Agent。他认为这是 FDE（驻场工程师）的时代。",
+      "who": "Box CEO Aaron Levie，2026 年 12 月 19 日发帖，依据是他和企业客户的交流。",
+      "how": "他认为企业跟不上的环节有：采用最新做法、用 AI 重做工作流、搭建和维护评测、引入多 Agent、处理网络安全、做模型后训练。",
+      "result": "他说这个问题几乎出现在他的每一次企业对话里。帖子获得 1600 多个赞、近 300 条回复。",
+      "tryThis": "如果你懂某个行业的流程，又会搭 Agent，可以把“流程改造＋评测维护”包装成一个服务，先找熟悉的团队做一个小项目。",
+      "caveat": "他列的能力门槛高：要懂技术和它的走向，还要懂流程和变革管理。只会写提示词，接不住这类项目。",
+      "body": "Aaron Levie 在[这条帖子](https://x.com/levie/status/2134193749857042681)里说，市场明显低估了企业落地 Agent 需要多少人才。在编码以外，Agent 要进入真实工作流，离不开技术很强、非常认同 AI、又能推动组织改变的人。他列了企业普遍卡住的地方：**跟上最新做法、用 AI 重做工作流、搭建和维护评测、引入多 Agent、处理网络安全、做模型后训练。**他的判断是，现在正是 FDE（forward deployed engineer，驻场工程师）的时代，无论是创业做这件事，还是个人学会这套本事，都是机会。\n\n对想做 AI 咨询的人来说，这张清单可以直接拿来界定服务范围。**评测维护**尤其适合做成持续收费的项目：模型一更新，客户就需要有人重新测试、调整流程。比较稳妥的起点是自己熟悉的行业，先替一个团队改造一条流程，交付时附上一套评测，记录上线后的效果，再拿这个案例去找下一个客户。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Aaron Levie: The market is for sure under-appreciating how much talent will be necessary to g",
+          "url": "https://x.com/levie/status/2134193749857042681"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-20-03",
+      "issueDate": "2026-12-20",
+      "issueNumber": 72
+    },
+    {
+      "candidateIds": [
         "c46"
       ],
       "category": "consulting",

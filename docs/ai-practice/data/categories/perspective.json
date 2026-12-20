@@ -8,6 +8,39 @@
   "items": [
     {
       "candidateIds": [
+        "c12",
+        "c2"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-20",
+      "headline": "把 Agent 接进旧流程能翻倍，从零设计才可能到十倍",
+      "oneLiner": "Aaron Levie 认为，几年前会用 AI 的团队比普通团队效率高 10% 到 20%，如今差距接近 10 到 20 倍，根源在于工作流是从零围绕 Agent 设计，还是嫁接在旧流程上。",
+      "who": "Box CEO Aaron Levie，2026 年 12 月 20 日在 X 上发帖。",
+      "how": "他认为把 Agent 嫁接到跨部门的旧流程上，人和步骤都不变，产出大概能提升 2 倍。从零设计、以 Agent 为中心，才可能做到 10 倍，并跟着模型进步一起变好。",
+      "result": "依据是他观察到的创业公司和大企业之间的差别。跨部门的流程没有一个团队能从头管到尾，瓶颈也不会因为模型变强而消失。",
+      "tryThis": "挑一条你负责的流程，从结果倒推：如果今天从零设计，哪些步骤让 Agent 做，每一段由谁负责？然后和现在的做法对比。",
+      "caveat": "10 到 20 倍是他的估计，不是测量结果。大企业受合规和跨部门协作限制，往往没法推倒重来。",
+      "body": "Aaron Levie 在[这条帖子](https://x.com/levie/status/2134492217263935788)里说，AI 只是一个聊天工具时，团队之间差别不大；Agent 能在后台成批干活之后，差距就拉开了。他估计，两三年前最会用 AI 的团队比普通团队效率高 10% 到 20%，现在接近 10 到 20 倍。\n\n他的解释是：**从零设计流程，一开始就能决定每一段由谁负责（或者不需要人），尽量自动化；把 Agent 嫁接进旧流程，原来的人和步骤都还在，只是每一步各自变快。**后一种做法大概能提升 2 倍。更关键的是，旧流程的瓶颈不会随模型变强而消失；AI 原生的流程则能吃到模型进步的大部分好处，比如电脑操作能力一提升，整条流程都会跟着变好。\n\n这对大厂员工的启发是，在自己能完整负责的范围里试着重新设计流程，比在跨部门的长链条里逐个环节提速更容易见效。Simon Willison [转引](https://simonwillison.net/2026/Dec/19/maciej-ceglowski/)的 Maciej Cegłowski 观察到另一种分化：用 AI 写过代码、处理过数据的人几乎都认为它是变革性的，只在文字上接触过它的人更容易觉得它被高估了。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Aaron Levie: It’s pretty wild seeing the delta between how an AI-pilled team or startup can a",
+          "url": "https://x.com/levie/status/2134492217263935788"
+        },
+        {
+          "label": "Simon Willison",
+          "title": "Quoting Maciej Cegłowski",
+          "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-20-04",
+      "issueDate": "2026-12-20",
+      "issueNumber": 72
+    },
+    {
+      "candidateIds": [
         "c59",
         "c31"
       ],

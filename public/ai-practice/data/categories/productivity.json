@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c37"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-20",
+      "headline": "每天 400 多条通知，Duet 先挑出该看的几条",
+      "oneLiner": "Anthropic 的 Claude Duet 产品负责人 Karan Ahuja 演示了自己的 10 种用法，包括把每天 400 多条邮件和通知筛成最优先的几条、把语音随想变成可运行的原型。",
+      "who": "Karan Ahuja，Anthropic 主动式工作 Agent Claude Duet 的产品负责人，在 Peter Yang 的节目里演示自家产品。",
+      "how": "让 Duet 给每天的邮件和通知排优先级，把语音笔记做成原型，再让它去找用户访谈对象并约时间。",
+      "result": "他说 Duet 帮他把每天 400 多条邮件和通知压缩到最优先的几条。节目里还讲了一位餐厅老板通过 Duet 管理 12 家餐厅。",
+      "tryThis": "先挑一件规则清楚的杂事试一试，比如找访谈对象、约访谈时间。先让 Agent 给出候选名单，你确认后再发邀请。",
+      "caveat": "主动式 Agent 要读你的邮件、日历和消息才能工作。提醒太多反而添乱，他专门讲了怎么让它主动又不烦人。",
+      "body": "在 [Behind the Craft](https://podcasters.spotify.com/pod/show/peter-yang42/episodes/I-Lead-Claude-Duet--Here-Are-My-10-Favorite-Use-Cases--Karan-Ahuja-e3ug302) 这期节目里，Karan Ahuja 演示了他在 Anthropic 内部常用的 Duet 频道。几个例子有具体场景：**把一段脑内想法倒出来，变成能运行的原型**（03:49 起）；**每天 400 多条邮件和通知，只留最优先的几条**（09:35）；**让 Duet 去找用户访谈对象并约好时间**（12:31）。节目还讲了一位餐厅老板通过 Duet 打理 12 家店（21:15），以及他在家里用它处理育儿、健康和出行的事。\n\n对 PM 来说，最值得听的是 23:49 那段：团队用一套评测来决定 Agent 什么时候该主动提醒，让它主动但不烦人。自己搭类似的提醒流程时，也可以先定下标准：哪些事必须打扰我，哪些放进每日汇总，然后隔几天回头核对它漏掉了什么、多报了什么。\n\n节目最后讲了 Duet 和 Claude Projects、Claude Code 怎么分工（30:37）。已经在用 Claude 的人，可以从这一段判断哪些事交给常驻的 Agent，哪些仍然放在项目或代码里做。",
+      "sources": [
+        {
+          "label": "Behind the Craft (Peter Yang)",
+          "title": "I Lead Claude Duet. Here Are My 10 Favorite Use Cases | Karan Ahuja",
+          "url": "https://podcasters.spotify.com/pod/show/peter-yang42/episodes/I-Lead-Claude-Duet--Here-Are-My-10-Favorite-Use-Cases--Karan-Ahuja-e3ug302"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-20-02",
+      "issueDate": "2026-12-20",
+      "issueNumber": 72
+    },
+    {
+      "candidateIds": [
         "c50"
       ],
       "category": "productivity",

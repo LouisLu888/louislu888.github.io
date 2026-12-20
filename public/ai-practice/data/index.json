@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-19T14:44:44.661Z",
+  "updatedAt": "2026-12-20T14:43:48.377Z",
   "categories": [
     {
       "id": "perspective",
       "name": "AI 认知",
       "en": "Perspectives on AI",
       "desc": "方法论与世界观：一线的人怎么看 AI 的能力边界和走向，人该怎么和 AI 一起工作",
-      "count": 72
+      "count": 73
     },
     {
       "id": "consulting",
       "name": "AI 咨询",
       "en": "AI consulting",
       "desc": "找客户、诊断业务、界定交付、培训、实施与维护",
-      "count": 15
+      "count": 16
     },
     {
       "id": "content",
       "name": "内容创作",
       "en": "AI content creation",
       "desc": "用 AI 辅助研究与制作，积累受众，获得广告、赞助和相关收入",
-      "count": 28
+      "count": 30
     },
     {
       "id": "saas",
@@ -41,7 +41,7 @@
       "name": "工作提效",
       "en": "AI at work",
       "desc": "真实工作场景里的步骤、输入与产物、人工检查和失败",
-      "count": 90
+      "count": 91
     },
     {
       "id": "life",
@@ -52,6 +52,43 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-20",
+      "number": 72,
+      "title": "在画面上留言就能剪视频，Box CEO 说企业正缺能落地 Agent 的人",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 8,
+      "itemCount": 5,
+      "categoryCounts": {
+        "content": 2,
+        "productivity": 1,
+        "consulting": 1,
+        "perspective": 1
+      },
+      "headlines": [
+        {
+          "category": "content",
+          "headline": "不开 Premiere，在画面上留言让 AI 剪下一版"
+        },
+        {
+          "category": "productivity",
+          "headline": "每天 400 多条通知，Duet 先挑出该看的几条"
+        },
+        {
+          "category": "consulting",
+          "headline": "Box CEO：企业落地 Agent 的瓶颈是缺实施的人"
+        },
+        {
+          "category": "perspective",
+          "headline": "把 Agent 接进旧流程能翻倍，从零设计才可能到十倍"
+        },
+        {
+          "category": "content",
+          "headline": "Simon Willison 用 MacWhisper 和 Claude Code 做视频文字稿页"
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "number": 71,
