@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect } from 'react';
-import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import { LanguageProvider } from './contexts/LanguageContext';
 import Navigation from './components/Navigation';
 import { trackPageView } from './utils/analytics';
@@ -9,7 +9,8 @@ const BlogList = lazy(() => import('./components/BlogList'));
 const BlogPost = lazy(() => import('./components/BlogPost'));
 const Books = lazy(() => import('./components/Books'));
 const Services = lazy(() => import('./components/Services'));
-const Products = lazy(() => import('./components/Products'));
+// Products page hidden until a more mature product is ready; /products redirects home.
+// const Products = lazy(() => import('./components/Products'));
 
 // One page view per route change. The delay lets lazy pages mount and set document.title first.
 function PageViewTracker() {
@@ -35,7 +36,7 @@ function App() {
               <Route path="/blog/:id" element={<BlogPost />} />
               <Route path="/books" element={<Books />} />
               <Route path="/services" element={<Services />} />
-              <Route path="/products" element={<Products />} />
+              <Route path="/products" element={<Navigate to="/" replace />} />
             </Routes>
           </Suspense>
         </div>

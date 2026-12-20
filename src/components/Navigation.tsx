@@ -69,9 +69,10 @@ const Navigation: React.FC = () => {
                         <Link to="/services" data-track-event="Booking CTA Clicked" data-track-location="nav" className={linkClass('/services')}>
                           {t('nav.services')}
                         </Link>
-                        <Link to="/products" className={linkClass('/products')}>
+                        {/* Products hidden until a more mature product is ready */}
+                        {/* <Link to="/products" className={linkClass('/products')}>
                           {t('nav.products')}
-                        </Link>
+                        </Link> */}
                         {/* <Link to="/books" className={linkClass('/books')}>
                           {t('nav.books')}
                         </Link> */}
@@ -135,9 +136,9 @@ const Navigation: React.FC = () => {
                   <Link to="/services" data-track-event="Booking CTA Clicked" data-track-location="nav_mobile" className={`block py-2 ${linkClass('/services')}`}>
                     {t('nav.services')}
                   </Link>
-                  <Link to="/products" className={`block py-2 ${linkClass('/products')}`}>
+                  {/* <Link to="/products" className={`block py-2 ${linkClass('/products')}`}>
                     {t('nav.products')}
-                  </Link>
+                  </Link> */}
                   {/* <Link to="/books" className={`block py-2 ${linkClass('/books')}`}>
                     {t('nav.books')}
                   </Link> */}
