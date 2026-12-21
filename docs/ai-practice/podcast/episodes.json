@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-21",
+    "title": "一个 UI 组件库 45 天卖了约 9.5 万美元，近百万浏览的帖子却没多带来订单",
+    "summary": "21 岁独立开发者用 AI 做组件库，45 天卖出 9.5 万美元",
+    "link": "https://www.jiabinlu.com/ai-practice/d/2026-12-21/",
+    "items": [
+      {
+        "headline": "21 岁独立开发者用 AI 做组件库，45 天卖出 9.5 万美元",
+        "sources": [
+          {
+            "label": "Starter Story Podcast",
+            "title": "I Built A Website That Made $95K in 45 Days",
+            "url": "https://www.youtube.com/@starterstory/search?query=I%20Built%20A%20Website%20That%20Made%20%2495K%20in%2045%20Days"
+          }
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "start": 0,
+        "title": "21 岁独立开发者用 AI 做组件库，45 天卖出 9.5 万美元"
+      },
+      {
+        "start": 236,
+        "title": "今天可以做的一件事"
+      }
+    ],
+    "duration": 281,
+    "audioUrl": "https://audio.jiabinlu.com/ai-practice-2026-12-21.mp3",
+    "audioBytes": 1687772,
+    "publishedAt": "2026-12-21T22:44:16.200Z"
+  },
+  {
     "date": "2026-12-20",
     "title": "在画面上留言就能剪视频，Box CEO 说企业正缺能落地 Agent 的人",
     "summary": "不开 Premiere，在画面上留言让 AI 剪下一版；每天 400 多条通知，Duet 先挑出该看的几条；Box CEO：企业落地 Agent 的瓶颈是缺实施的人；把 Agent 接进旧流程能翻倍，从零设计才可能到十倍；Simon Willison 用 MacWhisper 和 Claude Code 做视频文字稿页",
