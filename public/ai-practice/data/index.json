@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:43:48.377Z",
+  "updatedAt": "2026-12-21T14:43:33.321Z",
   "categories": [
     {
       "id": "perspective",
@@ -27,7 +27,7 @@
       "name": "Micro SaaS",
       "en": "AI micro SaaS",
       "desc": "窄需求、首批客户、定价、模型成本、续费、利润与维护",
-      "count": 30
+      "count": 31
     },
     {
       "id": "app",
@@ -52,6 +52,24 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-21",
+      "number": 73,
+      "title": "一个 UI 组件库 45 天卖了约 9.5 万美元，近百万浏览的帖子却没多带来订单",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 3,
+      "itemCount": 1,
+      "categoryCounts": {
+        "saas": 1
+      },
+      "headlines": [
+        {
+          "category": "saas",
+          "headline": "21 岁独立开发者用 AI 做组件库，45 天卖出 9.5 万美元"
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "number": 72,

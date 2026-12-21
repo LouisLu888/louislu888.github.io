@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-21",
+  "title": "一个 UI 组件库 45 天卖了约 9.5 万美元，近百万浏览的帖子却没多带来订单",
+  "items": [
+    {
+      "candidateIds": [
+        "c5"
+      ],
+      "category": "saas",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-20",
+      "headline": "21 岁独立开发者用 AI 做组件库，45 天卖出 9.5 万美元",
+      "oneLiner": "瑞士开发者 Elia 9 月初开始做 UI 组件库 UI Arc，他说约 95% 的组件由 AI 按他的设计系统生成。靠 X 发帖和 600 人的等候名单冷启动，约一个半月总收入约 9.5 万美元，其中年付订阅约 1.4 万美元 ARR。",
+      "who": "Elia，21 岁，瑞士人，15 岁读 IT 学徒，17 岁起把设计当爱好，给本地公司做网站，后来在一家小型 venture studio 做 solution engineer。他自己做产品时总觉得界面难看、和别人长得一样，于是先给自己做了一套组件库。",
+      "how": "他先花约一周定下设计系统，之后让 agent 按这套风格逐个生成组件：要么打字描述脑中的样子，要么给参考截图让 AI 用他的风格重做，再迭代几轮，基本不再打开 Figma。产品上加了一个 MCP server，把他的设计规则和 skills 交给用户的 AI agent。技术栈是 Next.js 跑在 Cloudflare 上，加上 GitHub、Claude Code 和用来排期 X 帖子的 Typefully。",
+      "result": "他展示的后台：上线日单日最高约 6500 美元，现在每天 500 到 1500 美元；总收入约 9.5 万美元，73 个年付订阅者，约 1.4 万美元 ARR。他估算利润率在 90% 到 95%，由他一人运营。",
+      "tryThis": "如果你有一套自己反复用的规则、模板或审美标准，先把它整理成 AI 能读的规则文件，用到自己的项目里。再在社交平台发成果，评论区挂等候名单链接，跑一两周看能攒多少人。",
+      "caveat": "80% 到 90% 的买家选 250 美元终身版，所以大部分收入是一次性的，持续收入只有约 1.4 万美元 ARR，增长要靠不断有新客户。他从 17 岁就做设计，买家付钱买的是这套设计规则，没有设计功底的人照搬组件生成流程，做不出同样的产品。",
+      "body": "Elia 在 [Starter Story 节目](https://www.youtube.com/@starterstory/search?query=I%20Built%20A%20Website%20That%20Made%20%2495K%20in%2045%20Days)里复盘了 UI Arc。这是一个类似 shadcn、更重设计和动效的组件库。部分组件和 MCP server 在 GitHub 上开源免费，更完整的组件卖年付 150 美元或终身 250 美元。他说做法并不复杂：**先花一周做设计系统，再让 AI 按这套系统批量生成组件**，约 95% 的组件都是这样来的。有人会问，用户自己用 AI 也能做，为什么要买？他的回答是买家省了时间，他写在 skills 里的大量设计规则，没有设计背景的人很难复刻。\n\n获客上他只用 X，不投广告。上线前，他每天发约五条组件录屏，链接放在评论区，一两周攒到约 600 人的等候名单，期间给名单发邮件。上线当天，他发了一支用 Claude 做的发布视频，同时群发邮件。他还开源了大约一半组件，GitHub 拿到约 1300 星。现在他每天发两到三条，通常一条一万到一万五千浏览。他说有条只有一句话加链接的帖子拿到近百万浏览，当天销量却和平时差不多。他的结论是**帖子不需要爆，需要碰到对的人**。\n\n可借鉴的是顺序：先给自己做，用公开发帖和等候名单验证需求，再做成产品。适合已经有某种专业判断、能写成规则交给 AI 执行的人。",
+      "sources": [
+        {
+          "label": "Starter Story Podcast",
+          "title": "I Built A Website That Made $95K in 45 Days",
+          "url": "https://www.youtube.com/@starterstory/search?query=I%20Built%20A%20Website%20That%20Made%20%2495K%20in%2045%20Days"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-21-01"
+    }
+  ],
+  "action": "找一件你经常用 AI 做、但总要手动纠正的事，比如写周报、做 PPT 配色、整理会议纪要。把你每次纠正的点写成一份 10 条以内的规则文件，下次直接喂给 AI，对比修改次数是否减少。如果效果明显，把前后对比截图发到你常用的平台，评论区留一个收集意向的表单链接，一周后看有多少人留下联系方式。",
+  "readingMinutes": 3,
+  "meta": {
+    "generatedAt": "2026-12-21T14:43:30.321Z",
+    "engine": "cli",
+    "candidateCount": 35,
+    "candidatesBySource": {
+      "Simon Willison": 1,
+      "Ali Abdaal": 3,
+      "Starter Story Podcast": 1,
+      "Starter Story (YouTube)": 2,
+      "Smart Bear Live": 1,
+      "Every (YouTube)": 3,
+      "Rest of World": 1,
+      "Follow Builders (X)": 19,
+      "Lex Fridman Podcast": 1,
+      "Adam Lyttle": 1,
+      "少数派": 1,
+      "Tom's Guide · AI": 1
+    },
+    "shortlist": [
+      {
+        "id": "c5",
+        "reason": "有逐字稿的一手创业复盘：Elia 用 AI 辅助设计做出 UI Arc 网站，45 天收入约 9.5 万美元。内容覆盖想法验证、开发、技术栈和营销打法，谁、怎么做、结果都齐。c6 是同一期节目的简介版，已去重。",
+        "source": "Starter Story Podcast",
+        "title": "I Built A Website That Made $95K in 45 Days"
+      }
+    ],
+    "droppedForLength": [],
+    "screen": {
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 15563,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 565,
+        "output_tokens_details": {
+          "thinking_tokens": 383
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 15563,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 565,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 15563,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 15563
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "costUsd": 0.135812
+    },
+    "model": "claude-opus-5-5",
+    "usage": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 11581,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 2216,
+      "output_tokens_details": {
+        "thinking_tokens": 540
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 11581,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 2216,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 11581,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 11581
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "costUsd": 0.136976
+  }
+}
