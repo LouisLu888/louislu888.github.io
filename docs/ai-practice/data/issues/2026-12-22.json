@@ -1,0 +1,315 @@
+{
+  "date": "2026-12-22",
+  "title": "百万播放换来 1,588 美元，一夜多跑通 268 个测试",
+  "items": [
+    {
+      "candidateIds": [
+        "c12"
+      ],
+      "category": "content",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-21",
+      "headline": "一年做了 888 首 AI 歌，百万播放只换来 1,588 美元",
+      "oneLiner": "陈然用 Suno 做歌、DistroKid 发行，一年发了 888 首；他公开的账是约 108 万次播放，结算约 1,588 美元，最后卡在推广上。",
+      "who": "陈然，2024 年 4 月开始用 Suno 写歌，2024 年底开始当副业认真做，之前完全不懂音乐行业。",
+      "how": "Suno 负责写歌。曲风怎么选、怎么发片、版权识别怎么开，这些行业知识他都去问 AI。之后用 DistroKid 一键分发到几十个平台，发行时勾选 Content ID 这类声音识别。",
+      "result": "他说截至今年 10 月共 1,085,715 次播放。其中约 74 万次来自 Facebook 和 Instagram 视频的背景音乐，带来 151 美元；Spotify、Apple Music、YouTube 合计 21 万次，带来 1,061 美元。停手后每月仍有八九十美元进账。",
+      "tryThis": "想试的话，先拿一首歌把 Suno → DistroKid 的流程走完，勾上声音识别，看两三个月后回来的数据，再决定要不要批量做。",
+      "caveat": "按他的数据，Spotify 每千次播放约 2.2 美元。数据要两三个月才回来，很难据此调整。他试过 SEO 式推广，没有效果。",
+      "body": "陈然在[本人文章](https://ranchen.org/content/20261221-ranchen-article-ai-music-one-million-plays)里公开了一年的账：开了好几个音乐人身份（唱信仰、独立女性、美国老兵、搞钱），发了 107 张专辑和单曲，共 888 首。DistroKid 一共结算约 1,588 美元，Suno 和 DistroKid 的费用还没扣。播放最多的一首是信仰歌曲《Faith Over Fear》，单曲 18 万次。他最喜欢的科技从业者系列有 143 首，一共只放了两万次，赚了 90 美元。\n\n这笔账里最实用的一条是**声音识别带来的被动收入**。发行时勾上识别选项，别人视频里用到你的歌，就能分到收益。他在 Facebook 和 Instagram 上的 74 万次播放，有 42 万次是这样被识别出来的。另外，百万播放里有三分之二发生在他停手之后。\n\n他的结论是：**生产能力已经远远超过获客能力**。一个人一年做 888 首歌不难，难的是让人听到。他觉得唯一可能跑通的推广方式，是靠短视频做出爆款。想用 AI 批量做内容的人，可以先想清楚分发渠道在哪，再决定做多少。",
+      "sources": [
+        {
+          "label": "陈然 ranchen.org",
+          "title": "AI 音乐全网播放破百万后的一点点感悟",
+          "url": "https://ranchen.org/content/20261221-ranchen-article-ai-music-one-million-plays"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-22-01"
+    },
+    {
+      "candidateIds": [
+        "c6"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-21",
+      "headline": "给 Opus 设好时限和验收标准，一夜多跑通 268 个测试",
+      "oneLiner": "Claire 用 Opus 5.6 和 Sonnet 5.6 做了一周真实工作：Opus 一夜把通过的测试从 967 个推到 1,235 个；价格只有一半的 Sonnet 把 5 个样例页扩成了 74 个外联页面。",
+      "who": "How I AI 主持人 Claire 的单人节目。她把两个新模型用在自己的产品开发、账单问题、视频剪辑和节日小游戏上。",
+      "how": "夜间任务交给 Opus，开 high effort，事先给出硬性时限、花费上限和验收证据，例如开一个测试通过的 PR，并写明还有哪些没做完。Sonnet 动手前要先盘点现有组件、调研结果和旧版本。",
+      "result": "她说 Opus 做出了 Shopfloor 和管理本地 Claude、Codex 会话的 Homeroom，但也曾不打招呼重写了 27 门课程，还在 5 个项目上失败。Sonnet 处理修 bug、数据分析、剪视频这类重复性工作，表现出人意料地好。medium effort 一直表现更差。",
+      "tryThis": "挑一个边界清楚的开发任务，写好三条约束（几小时内停、最多花多少钱、交付什么证据）后让模型跑一夜，第二天按证据验收。",
+      "caveat": "不给参考时，模型的审美很不稳定，需要设计系统或参考作品。一次生成的游戏她认为只是原型。",
+      "body": "Claire 在 [How I AI 这期节目](https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review)里总结：模型写代码越来越强，是因为代码好验证；产品判断和视觉品味难验证，所以光说一句「做好看点」已经不管用了。\n\n她对两个模型的管法不一样。**Opus 要收窄范围、设检查点**，夜间长任务一定要配三件东西：时间上限、花费上限、证据标准。有了这些约束，Opus 能把长时间自主运行管好；没有约束，就可能出现一口气改掉 27 门课程这种事。**Sonnet 要先盘点再动手**，看清已有的组件、调研和旧版本再写。她打算把很多日常任务从 Opus 换到 Sonnet。\n\n设计方面，**给参考比从零提示好用**。Opus 改版 ChatPRD 效果不错，因为有现成的设计系统可以照着做。她的分工仍然是多模型：Gemini 4 Neon 做产品思考和架构，GPT-6.3 Astra 做 3D、视频和音频，两个 Claude 模型负责写代码和具体执行。",
+      "sources": [
+        {
+          "label": "Lenny's Newsletter & Podcast",
+          "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-22-02"
+    },
+    {
+      "candidateIds": [
+        "c8"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-21",
+      "headline": "睡前一句提示，醒来拿到一篇用 245GB 数据写成的论文",
+      "oneLiner": "Ethan Mollick 睡前给 Opus 5.6 一句话，第二天早上它已经下载约 245GB 英国公司数据并写完论文；他认为现在决定项目能不能做完的，是专业判断，不再是工作量。",
+      "who": "研究和教授创业学的 Ethan Mollick，2026-12-21 在 One Useful Thing 写下他最近一周用新模型做的项目。",
+      "how": "他认为，越来越多时候，半成品和完整项目的差距来自专业判断，而不是投入多少劳动。AI 自己做的选择越来越多，人要做的是指挥和把关。",
+      "result": "他让 Opus 研究「押注创始人还是押注生意」。AI 自己决定用英国公开记录，把 870 万名所有者和 1,110 万家公司对上，写好分析代码。之后他让 GPT-6.3 Astra 当审稿人，再让 Claude 回应，几轮下来改掉了错误。他还用一段口述让 AI 做了课程工具，服务 200 多名学生。",
+      "tryThis": "先拿自己最懂的领域试长任务。你能看出结果哪里不对，才能发挥这种分工的价值。",
+      "caveat": "AI 做出的完整教务系统看起来能用，但出于监管和校规，他没有拿它管学生记录。这门课还没开始上，效果要等上完才知道。",
+      "body": "Mollick 在[本人文章](https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep)里列了一周的项目。有娱乐性质的：Opus 用纯代码做了一部 49 分钟的 Call of Cthulhu 电影，共 87,000 行代码，「不露脸」「怪物像刮在胶片上」都是 AI 自己定的。也有三个半小时做出来的可玩游戏 Times Table。工作上就是上面那篇论文和课程工具。\n\n课程工具的取舍值得借鉴。Claude 先做了一个完整的学习管理系统替代品，他判断学生记录不该交给 vibe coding 出来的系统，于是让它**另做一个只管项目辅导的站点，敏感信息留在 Canvas**。这个站点每周和每个学生聊项目、扮演客户陪学生练习、给草稿提反馈（但不代写）；课前读完每班 72 人交的作业，帮他找出需要加强的主题。\n\n他也提出一个新问题：AI 写的论文会大量涌现，学术界怎么吸收？对读者来说，结论是**专长的价值上升了**：你懂行，才能告诉 AI 哪些选择不对。",
+      "sources": [
+        {
+          "label": "One Useful Thing (Ethan Mollick)",
+          "title": "Machines I Built in My Sleep",
+          "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-22-03"
+    },
+    {
+      "candidateIds": [
+        "c67"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2026-12-21",
+      "headline": "让免费 Gemini 操作 Mac：45 首歌单用了 26 分钟",
+      "oneLiner": "Lifehacker 作者 Khamosh Pathak 试了 Gemini 免费的 Computer Use：建一个 45 首歌的 Spotify 歌单用了 26 分钟，中途卡住两次；ChatGPT 付费版做同样的事用 19 分钟，不用人管。",
+      "who": "科技作者 Khamosh Pathak，用新注册的免费 Google 账号，在 Apple Silicon Mac 上测了六项左右的日常琐事。",
+      "how": "在 Gemini Mac 版里授予辅助功能和屏幕录制权限，打开 Computer use 和文件按需备份，然后在 Task 模式里输入 @Computer use 描述任务。Gemini 在虚拟显示器里操作，不占用你的屏幕。",
+      "result": "他说歌单最终建成了；20 张 CleanShot 截图被压缩到新文件夹，原图没动；一个四步快捷指令（开勿扰、打开写作和番茄钟 App、计时 30 分钟）能直接用。",
+      "tryThis": "需要 macOS Sequoia 或更新版本。先拿建歌单、批量处理文件、搭快捷指令这类出错代价低的事试，App 授权一律选「Allow once」。",
+      "caveat": "速度慢，长任务会中断，需要人提醒才继续。免费版只能用 Helium 模型。文件备份只保留 24 小时，也不保证每次都有。",
+      "body": "Pathak 在 [Lifehacker 的测评](https://lifehacker.com/tech/gemini-can-now-control-your-mac-for-free?utm_medium=RSS)里写，这个功能比浏览器助手能做的事多：可以开 App、点菜单、打字，在 App 之间搬信息。可以随时点 Take Control 接手，再交还给它。缺点是慢，因为它靠反复截图来判断下一步；建歌单时还会莫名其妙开始放歌。\n\n**交出去的权限要先想清楚。** 它能用你已经登录的账户，包括可能看到两步验证码；截图里屏幕上的东西都会被拍进去；它也可能被网页或文档里的恶意指令诱导（prompt injection）。他的做法是：在设置里把 Passwords 这类 App 加入屏蔽名单，在 Gemini 历史设置里关掉用对话训练模型，但这不能完全排除人工审核。\n\n他目前只把它用在歌单、快捷指令和文件整理上，**不让它碰邮箱、密码管理器和装重要文件的文件夹**。普通人可以按同样的边界开始用。",
+      "sources": [
+        {
+          "label": "Lifehacker",
+          "title": "I Tested Gemini's Free 'Computer Use' Feature, and Here's What I'd Use It For",
+          "url": "https://lifehacker.com/tech/gemini-can-now-control-your-mac-for-free?utm_medium=RSS"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-22-04"
+    },
+    {
+      "candidateIds": [
+        "c63",
+        "c30"
+      ],
+      "category": "consulting",
+      "kind": "机会观察",
+      "eventDate": "2026-12-21",
+      "headline": "不写代码的营销人，把自己的 AI 工具发到 GitHub 上获客",
+      "oneLiner": "Louise de Sadeleer 用 Claude 做的视频切片工具和调色滤镜，都让 Claude 发布成了 GitHub repo；Greg Isenberg 和 Peter Yang 都看到，免费开源工具正成为卖服务的获客渠道。",
+      "who": "自称非技术人员的 Louise de Sadeleer 在 Greg Isenberg 的播客里，演示营销和销售人员怎么用 GitHub、怎么发布自己的东西。",
+      "how": "用别人的 repo：把链接贴给 Claude，问它该怎么用。发布自己的：告诉 Claude「把这个发布成 repo」，让它排除隐私信息、写 README、做封面图。",
+      "result": "她发布过切片工具、调色滤镜，以及一个按天气推荐穿搭的衣橱 App 模板。Peter Yang 说，单人团队靠纯软件做成生意比以前更难，他看到更多人把软件开源，拿来引流卖服务。",
+      "tryThis": "挑一个自己用顺了的 AI 工作流（一个 skill 或一段脚本），让 Claude 整理成 repo，写清要求和依赖，发到你的同行圈子里，看谁来问。",
+      "caveat": "安装别人的代码有 prompt injection 风险，可能需要你交出 API key 或密码；有些 repo 必须付费订阅某个模型才能用。",
+      "body": "在 [Startup Ideas Podcast 这期节目](https://www.youtube.com/@GregIsenberg/search?query=GitHub%20for%20Marketers%20Clearly%20Explained)里，Louise 给出了一套**挑 repo 的检查清单**：看 stars；看 issues 里是不是全是「坏了」「修一下」，借此判断有没有人维护；看要求里写的系统和依赖（Homebrew、Node、Python、视频类的还要 FFmpeg）；看是否需要付费订阅；看许可证，MIT 最常见。有新版本时，先等几天再更新。\n\n对想做 AI 咨询或接项目的人，Greg 提到的商业路径更有参考价值：**开源工具拿下载量，再向上卖托管、咨询或其他工具**。他还建议围绕 X 上的热门话题做免费工具来获得分发。Peter Yang 在 [X 上的帖子](https://x.com/petergyang/status/2135178547841114533)也说，他看到越来越多人这样用开源做获客，并公开征集靠纯软件赚钱的反例。\n\n营销和销售离客户近，知道该做什么工具，这是 Louise 的论点。主页和 README 要认真包装，因为招聘方和投资人会去看热门 repo。",
+      "sources": [
+        {
+          "label": "Startup Ideas Podcast (Greg Isenberg)",
+          "title": "GitHub for Marketers Clearly Explained",
+          "url": "https://www.youtube.com/@GregIsenberg/search?query=GitHub%20for%20Marketers%20Clearly%20Explained"
+        },
+        {
+          "label": "Follow Builders (X)",
+          "title": "Peter Yang: I love that everyone can spin up personal apps now and ship amazing open source ",
+          "url": "https://x.com/petergyang/status/2135178547841114533"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-22-05"
+    }
+  ],
+  "action": "从手头挑一件边界清楚、出错代价低的任务，比如整理一批文件、修一个已知 bug、补一页文档。照着 Claire 的写法交给 AI 前先写三行：最多跑多久、最多花多少钱、做完要交什么证据。跑完按这三行验收，再记下你实际花在检查和修改上的时间。这样跑三次，你就知道哪类任务可以放心让它通宵跑。",
+  "readingMinutes": 9,
+  "meta": {
+    "generatedAt": "2026-12-22T14:44:24.525Z",
+    "engine": "cli",
+    "candidateCount": 69,
+    "candidatesBySource": {
+      "Simon Willison": 3,
+      "How I AI (Claire Vo)": 1,
+      "Lenny's Newsletter & Podcast": 3,
+      "One Useful Thing (Ethan Mollick)": 1,
+      "Matt Wolfe": 3,
+      "陈然 ranchen.org": 1,
+      "Creator Science (Jay Clouse)": 1,
+      "Starter Story (YouTube)": 1,
+      "Every (YouTube)": 3,
+      "Follow Builders (X)": 39,
+      "No Priors": 1,
+      "Latent Space": 3,
+      "The AI Daily Brief": 1,
+      "Riley Brown": 1,
+      "Startup Ideas Podcast (Greg Isenberg)": 1,
+      "Ras Mic": 1,
+      "App Masters (Steve P. Young)": 1,
+      "Lifehacker": 2,
+      "少数派": 1,
+      "Tom's Guide · AI": 1
+    },
+    "shortlist": [
+      {
+        "id": "c12",
+        "reason": "谁：陈然本人；怎么用：从 2024 年 4 月起用 Suno 写歌，再通过 DistroKid 发到各平台；结果：全网 108 万次播放，收入约 1,588 美元，还附了各平台明细和每月收益曲线。属于一手、带数字的副业复盘。",
+        "source": "陈然 ranchen.org",
+        "title": "AI 音乐全网播放破百万后的一点点感悟"
+      },
+      {
+        "id": "c6",
+        "reason": "谁：Claire Vo；怎么用：花一周把 Opus/Sonnet 5.6 用在真实业务和副业里，包括一次做出一个 Devin 克隆、通宵自动搭建平台、处理账单问题、剪视频；结果：哪些成了、哪些翻车、提示词怎么修、Sonnet 为什么成了她日常主力。三个版本里只有这条是全文，另两条（c4、c7）不选。",
+        "source": "Lenny's Newsletter & Podcast",
+        "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste"
+      },
+      {
+        "id": "c59",
+        "reason": "谁：YC 合伙人 Jared Friedman；怎么用：YC 内部用编码智能体给创始人做了销售 CRM 等工具；结果：代码库九个月内从不到 100 万行涨到 400 万行，批次内的公司常常三个月里从 0 做到 200 万美元 ARR。是一手的组织转型案例，比只有简介的 c60 好。",
+        "source": "Latent Space",
+        "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator"
+      },
+      {
+        "id": "c8",
+        "reason": "谁：Ethan Mollick；怎么用：亲手做实验，比如拍一段在台面上空打字的视频，让 GPT-6.3 Astra 认出打的内容并配上动画字幕；结果：第一次就认对了，他再由此讲这类能力意味着什么。是亲测加有依据的判断。",
+        "source": "One Useful Thing (Ethan Mollick)",
+        "title": "Machines I Built in My Sleep"
+      },
+      {
+        "id": "c63",
+        "reason": "谁：Greg Isenberg 和 Louise de Sadeleer；怎么用：教市场和销售岗看懂 GitHub 仓库页面，把仓库交给 Claude，检查质量和安全，再发布自己的仓库来拉客户；结果：一套个人可以照着做的流程。有逐字稿。",
+        "source": "Startup Ideas Podcast (Greg Isenberg)",
+        "title": "GitHub for Marketers Clearly Explained"
+      },
+      {
+        "id": "c46",
+        "reason": "谁：Anthropic 的 Alex Albert；怎么用：一段能拿到高质量结果的长任务提示词，要点是给参考图、告诉模型时间不限、要求它一丝不苟地反复迭代，再开最高推理强度让它跑一整夜；结果：一次生成的赛车模拟（参考 c44、c45）。读者可以直接照着试。",
+        "source": "Follow Builders (X)",
+        "title": "Alex Albert: This prompt works bc it covers a few main tips for getting high quality outputs:"
+      },
+      {
+        "id": "c67",
+        "reason": "谁：Lifehacker 作者 Khamosh Pathak；怎么用：在 Mac 上实测 Gemini 免费的电脑操控功能，它能自己开应用、点菜单、打字；结果：作者说清了自己会拿它干哪些事。属于普通人用 AI 办日常事务（AI 生活类），而且免费，门槛低。",
+        "source": "Lifehacker",
+        "title": "I Tested Gemini's Free 'Computer Use' Feature, and Here's What I'd Use It For"
+      },
+      {
+        "id": "c42",
+        "reason": "谁：Thariq（前 Claude Code 团队，现在在 OpenAI）；判断：以前最后 20% 最费功夫也最有回报，现在智能体会自作主张补完最后一段，很难分清哪些是自己的意图、哪些是模型加的。是一线构建者有依据的观点（认知类 1/3）。",
+        "source": "Follow Builders (X)",
+        "title": "Thariq: this is something i struggle with a lot\n\nit used to be that the first 80% was ea"
+      },
+      {
+        "id": "c30",
+        "reason": "谁：Peter Yang；判断：现在单人或自筹资金的小团队很难靠纯软件做成生意，越来越多人把软件开源，当作获客渠道去卖服务。直接对应读者的副业和创业问题（认知类 2/3）。",
+        "source": "Follow Builders (X)",
+        "title": "Peter Yang: I love that everyone can spin up personal apps now and ship amazing open source "
+      },
+      {
+        "id": "c21",
+        "reason": "谁：Box CEO Aaron Levie；判断：AI 在代码和类似代码的任务上强得多，所以凡是长得像编程的工作会最先、最快被自动化。能帮大厂员工判断自己岗位的走向（认知类 3/3）。",
+        "source": "Follow Builders (X)",
+        "title": "Aaron Levie: A big update this year is that coding actually is going to become most things. N"
+      },
+      {
+        "id": "c34",
+        "reason": "谁：Peter Yang；怎么用：按用途分别选模型，写代码和长任务用 Opus 5.6，3D、动效、设计和电脑操控用 Astra-6.3，写作和多模态用 Neon/Gemini，每条都讲了理由；结果：一份个人可以直接参考的选型表。",
+        "source": "Follow Builders (X)",
+        "title": "Peter Yang: Here are my favorite AI models for each use case and why I made my picks:\n\n→ Opu"
+      },
+      {
+        "id": "c14",
+        "reason": "谁：法国创始人 Loic，做 AI 电商建站和投放的 SaaS；结果：月收入从 4 万美元做到 15 万美元，起因是 YouTube 达人推广这个主渠道变得太贵，他只好从零重建营销。有数字和转折，但只有简介，排在最后。",
+        "source": "Starter Story (YouTube)",
+        "title": "Bro's growth engine died, so he rebuilt it from zero and now makes $150K/month 😱"
+      }
+    ],
+    "droppedForLength": [],
+    "screen": {
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 28515,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 2432,
+        "output_tokens_details": {
+          "thinking_tokens": 418
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 28515,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 2432,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 28515,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 28515
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "costUsd": 0.276768
+    },
+    "model": "claude-opus-5-5",
+    "usage": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 35611,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 8170,
+      "output_tokens_details": {
+        "thinking_tokens": 2912
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 35611,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 8170,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 35611,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 35611
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "costUsd": 0.448296
+  }
+}

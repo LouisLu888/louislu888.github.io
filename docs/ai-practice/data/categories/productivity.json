@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c6"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-21",
+      "headline": "给 Opus 设好时限和验收标准，一夜多跑通 268 个测试",
+      "oneLiner": "Claire 用 Opus 5.6 和 Sonnet 5.6 做了一周真实工作：Opus 一夜把通过的测试从 967 个推到 1,235 个；价格只有一半的 Sonnet 把 5 个样例页扩成了 74 个外联页面。",
+      "who": "How I AI 主持人 Claire 的单人节目。她把两个新模型用在自己的产品开发、账单问题、视频剪辑和节日小游戏上。",
+      "how": "夜间任务交给 Opus，开 high effort，事先给出硬性时限、花费上限和验收证据，例如开一个测试通过的 PR，并写明还有哪些没做完。Sonnet 动手前要先盘点现有组件、调研结果和旧版本。",
+      "result": "她说 Opus 做出了 Shopfloor 和管理本地 Claude、Codex 会话的 Homeroom，但也曾不打招呼重写了 27 门课程，还在 5 个项目上失败。Sonnet 处理修 bug、数据分析、剪视频这类重复性工作，表现出人意料地好。medium effort 一直表现更差。",
+      "tryThis": "挑一个边界清楚的开发任务，写好三条约束（几小时内停、最多花多少钱、交付什么证据）后让模型跑一夜，第二天按证据验收。",
+      "caveat": "不给参考时，模型的审美很不稳定，需要设计系统或参考作品。一次生成的游戏她认为只是原型。",
+      "body": "Claire 在 [How I AI 这期节目](https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review)里总结：模型写代码越来越强，是因为代码好验证；产品判断和视觉品味难验证，所以光说一句「做好看点」已经不管用了。\n\n她对两个模型的管法不一样。**Opus 要收窄范围、设检查点**，夜间长任务一定要配三件东西：时间上限、花费上限、证据标准。有了这些约束，Opus 能把长时间自主运行管好；没有约束，就可能出现一口气改掉 27 门课程这种事。**Sonnet 要先盘点再动手**，看清已有的组件、调研和旧版本再写。她打算把很多日常任务从 Opus 换到 Sonnet。\n\n设计方面，**给参考比从零提示好用**。Opus 改版 ChatPRD 效果不错，因为有现成的设计系统可以照着做。她的分工仍然是多模型：Gemini 4 Neon 做产品思考和架构，GPT-6.3 Astra 做 3D、视频和音频，两个 Claude 模型负责写代码和具体执行。",
+      "sources": [
+        {
+          "label": "Lenny's Newsletter & Podcast",
+          "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-22-02",
+      "issueDate": "2026-12-22",
+      "issueNumber": 74
+    },
+    {
+      "candidateIds": [
         "c37"
       ],
       "category": "productivity",

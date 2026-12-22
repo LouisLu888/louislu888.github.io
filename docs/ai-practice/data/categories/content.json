@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c12"
+      ],
+      "category": "content",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-21",
+      "headline": "一年做了 888 首 AI 歌，百万播放只换来 1,588 美元",
+      "oneLiner": "陈然用 Suno 做歌、DistroKid 发行，一年发了 888 首；他公开的账是约 108 万次播放，结算约 1,588 美元，最后卡在推广上。",
+      "who": "陈然，2024 年 4 月开始用 Suno 写歌，2024 年底开始当副业认真做，之前完全不懂音乐行业。",
+      "how": "Suno 负责写歌。曲风怎么选、怎么发片、版权识别怎么开，这些行业知识他都去问 AI。之后用 DistroKid 一键分发到几十个平台，发行时勾选 Content ID 这类声音识别。",
+      "result": "他说截至今年 10 月共 1,085,715 次播放。其中约 74 万次来自 Facebook 和 Instagram 视频的背景音乐，带来 151 美元；Spotify、Apple Music、YouTube 合计 21 万次，带来 1,061 美元。停手后每月仍有八九十美元进账。",
+      "tryThis": "想试的话，先拿一首歌把 Suno → DistroKid 的流程走完，勾上声音识别，看两三个月后回来的数据，再决定要不要批量做。",
+      "caveat": "按他的数据，Spotify 每千次播放约 2.2 美元。数据要两三个月才回来，很难据此调整。他试过 SEO 式推广，没有效果。",
+      "body": "陈然在[本人文章](https://ranchen.org/content/20261221-ranchen-article-ai-music-one-million-plays)里公开了一年的账：开了好几个音乐人身份（唱信仰、独立女性、美国老兵、搞钱），发了 107 张专辑和单曲，共 888 首。DistroKid 一共结算约 1,588 美元，Suno 和 DistroKid 的费用还没扣。播放最多的一首是信仰歌曲《Faith Over Fear》，单曲 18 万次。他最喜欢的科技从业者系列有 143 首，一共只放了两万次，赚了 90 美元。\n\n这笔账里最实用的一条是**声音识别带来的被动收入**。发行时勾上识别选项，别人视频里用到你的歌，就能分到收益。他在 Facebook 和 Instagram 上的 74 万次播放，有 42 万次是这样被识别出来的。另外，百万播放里有三分之二发生在他停手之后。\n\n他的结论是：**生产能力已经远远超过获客能力**。一个人一年做 888 首歌不难，难的是让人听到。他觉得唯一可能跑通的推广方式，是靠短视频做出爆款。想用 AI 批量做内容的人，可以先想清楚分发渠道在哪，再决定做多少。",
+      "sources": [
+        {
+          "label": "陈然 ranchen.org",
+          "title": "AI 音乐全网播放破百万后的一点点感悟",
+          "url": "https://ranchen.org/content/20261221-ranchen-article-ai-music-one-million-plays"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-22-01",
+      "issueDate": "2026-12-22",
+      "issueNumber": 74
+    },
+    {
+      "candidateIds": [
         "c39",
         "c10"
       ],

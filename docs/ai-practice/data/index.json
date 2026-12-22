@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-21T14:43:33.321Z",
+  "updatedAt": "2026-12-22T14:44:27.297Z",
   "categories": [
     {
       "id": "perspective",
       "name": "AI 认知",
       "en": "Perspectives on AI",
       "desc": "方法论与世界观：一线的人怎么看 AI 的能力边界和走向，人该怎么和 AI 一起工作",
-      "count": 73
+      "count": 74
     },
     {
       "id": "consulting",
       "name": "AI 咨询",
       "en": "AI consulting",
       "desc": "找客户、诊断业务、界定交付、培训、实施与维护",
-      "count": 16
+      "count": 17
     },
     {
       "id": "content",
       "name": "内容创作",
       "en": "AI content creation",
       "desc": "用 AI 辅助研究与制作，积累受众，获得广告、赞助和相关收入",
-      "count": 30
+      "count": 31
     },
     {
       "id": "saas",
@@ -41,17 +41,55 @@
       "name": "工作提效",
       "en": "AI at work",
       "desc": "真实工作场景里的步骤、输入与产物、人工检查和失败",
-      "count": 91
+      "count": 92
     },
     {
       "id": "life",
       "name": "AI 生活",
       "en": "AI in daily life",
       "desc": "个人和家庭用 AI 办生活里的事：个人助手、清理忘了取消的订阅、打客服电话追回退款、账单、看病、出行",
-      "count": 45
+      "count": 46
     }
   ],
   "days": [
+    {
+      "date": "2026-12-22",
+      "number": 74,
+      "title": "百万播放换来 1,588 美元，一夜多跑通 268 个测试",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 9,
+      "itemCount": 5,
+      "categoryCounts": {
+        "content": 1,
+        "productivity": 1,
+        "perspective": 1,
+        "life": 1,
+        "consulting": 1
+      },
+      "headlines": [
+        {
+          "category": "content",
+          "headline": "一年做了 888 首 AI 歌，百万播放只换来 1,588 美元"
+        },
+        {
+          "category": "productivity",
+          "headline": "给 Opus 设好时限和验收标准，一夜多跑通 268 个测试"
+        },
+        {
+          "category": "perspective",
+          "headline": "睡前一句提示，醒来拿到一篇用 245GB 数据写成的论文"
+        },
+        {
+          "category": "life",
+          "headline": "让免费 Gemini 操作 Mac：45 首歌单用了 26 分钟"
+        },
+        {
+          "category": "consulting",
+          "headline": "不写代码的营销人，把自己的 AI 工具发到 GitHub 上获客"
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "number": 73,

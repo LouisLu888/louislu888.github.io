@@ -8,6 +8,39 @@
   "items": [
     {
       "candidateIds": [
+        "c63",
+        "c30"
+      ],
+      "category": "consulting",
+      "kind": "机会观察",
+      "eventDate": "2026-12-21",
+      "headline": "不写代码的营销人，把自己的 AI 工具发到 GitHub 上获客",
+      "oneLiner": "Louise de Sadeleer 用 Claude 做的视频切片工具和调色滤镜，都让 Claude 发布成了 GitHub repo；Greg Isenberg 和 Peter Yang 都看到，免费开源工具正成为卖服务的获客渠道。",
+      "who": "自称非技术人员的 Louise de Sadeleer 在 Greg Isenberg 的播客里，演示营销和销售人员怎么用 GitHub、怎么发布自己的东西。",
+      "how": "用别人的 repo：把链接贴给 Claude，问它该怎么用。发布自己的：告诉 Claude「把这个发布成 repo」，让它排除隐私信息、写 README、做封面图。",
+      "result": "她发布过切片工具、调色滤镜，以及一个按天气推荐穿搭的衣橱 App 模板。Peter Yang 说，单人团队靠纯软件做成生意比以前更难，他看到更多人把软件开源，拿来引流卖服务。",
+      "tryThis": "挑一个自己用顺了的 AI 工作流（一个 skill 或一段脚本），让 Claude 整理成 repo，写清要求和依赖，发到你的同行圈子里，看谁来问。",
+      "caveat": "安装别人的代码有 prompt injection 风险，可能需要你交出 API key 或密码；有些 repo 必须付费订阅某个模型才能用。",
+      "body": "在 [Startup Ideas Podcast 这期节目](https://www.youtube.com/@GregIsenberg/search?query=GitHub%20for%20Marketers%20Clearly%20Explained)里，Louise 给出了一套**挑 repo 的检查清单**：看 stars；看 issues 里是不是全是「坏了」「修一下」，借此判断有没有人维护；看要求里写的系统和依赖（Homebrew、Node、Python、视频类的还要 FFmpeg）；看是否需要付费订阅；看许可证，MIT 最常见。有新版本时，先等几天再更新。\n\n对想做 AI 咨询或接项目的人，Greg 提到的商业路径更有参考价值：**开源工具拿下载量，再向上卖托管、咨询或其他工具**。他还建议围绕 X 上的热门话题做免费工具来获得分发。Peter Yang 在 [X 上的帖子](https://x.com/petergyang/status/2135178547841114533)也说，他看到越来越多人这样用开源做获客，并公开征集靠纯软件赚钱的反例。\n\n营销和销售离客户近，知道该做什么工具，这是 Louise 的论点。主页和 README 要认真包装，因为招聘方和投资人会去看热门 repo。",
+      "sources": [
+        {
+          "label": "Startup Ideas Podcast (Greg Isenberg)",
+          "title": "GitHub for Marketers Clearly Explained",
+          "url": "https://www.youtube.com/@GregIsenberg/search?query=GitHub%20for%20Marketers%20Clearly%20Explained"
+        },
+        {
+          "label": "Follow Builders (X)",
+          "title": "Peter Yang: I love that everyone can spin up personal apps now and ship amazing open source ",
+          "url": "https://x.com/petergyang/status/2135178547841114533"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-22-05",
+      "issueDate": "2026-12-22",
+      "issueNumber": 74
+    },
+    {
+      "candidateIds": [
         "c35"
       ],
       "category": "consulting",

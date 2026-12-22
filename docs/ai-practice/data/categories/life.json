@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c67"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2026-12-21",
+      "headline": "让免费 Gemini 操作 Mac：45 首歌单用了 26 分钟",
+      "oneLiner": "Lifehacker 作者 Khamosh Pathak 试了 Gemini 免费的 Computer Use：建一个 45 首歌的 Spotify 歌单用了 26 分钟，中途卡住两次；ChatGPT 付费版做同样的事用 19 分钟，不用人管。",
+      "who": "科技作者 Khamosh Pathak，用新注册的免费 Google 账号，在 Apple Silicon Mac 上测了六项左右的日常琐事。",
+      "how": "在 Gemini Mac 版里授予辅助功能和屏幕录制权限，打开 Computer use 和文件按需备份，然后在 Task 模式里输入 @Computer use 描述任务。Gemini 在虚拟显示器里操作，不占用你的屏幕。",
+      "result": "他说歌单最终建成了；20 张 CleanShot 截图被压缩到新文件夹，原图没动；一个四步快捷指令（开勿扰、打开写作和番茄钟 App、计时 30 分钟）能直接用。",
+      "tryThis": "需要 macOS Sequoia 或更新版本。先拿建歌单、批量处理文件、搭快捷指令这类出错代价低的事试，App 授权一律选「Allow once」。",
+      "caveat": "速度慢，长任务会中断，需要人提醒才继续。免费版只能用 Helium 模型。文件备份只保留 24 小时，也不保证每次都有。",
+      "body": "Pathak 在 [Lifehacker 的测评](https://lifehacker.com/tech/gemini-can-now-control-your-mac-for-free?utm_medium=RSS)里写，这个功能比浏览器助手能做的事多：可以开 App、点菜单、打字，在 App 之间搬信息。可以随时点 Take Control 接手，再交还给它。缺点是慢，因为它靠反复截图来判断下一步；建歌单时还会莫名其妙开始放歌。\n\n**交出去的权限要先想清楚。** 它能用你已经登录的账户，包括可能看到两步验证码；截图里屏幕上的东西都会被拍进去；它也可能被网页或文档里的恶意指令诱导（prompt injection）。他的做法是：在设置里把 Passwords 这类 App 加入屏蔽名单，在 Gemini 历史设置里关掉用对话训练模型，但这不能完全排除人工审核。\n\n他目前只把它用在歌单、快捷指令和文件整理上，**不让它碰邮箱、密码管理器和装重要文件的文件夹**。普通人可以按同样的边界开始用。",
+      "sources": [
+        {
+          "label": "Lifehacker",
+          "title": "I Tested Gemini's Free 'Computer Use' Feature, and Here's What I'd Use It For",
+          "url": "https://lifehacker.com/tech/gemini-can-now-control-your-mac-for-free?utm_medium=RSS"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-22-04",
+      "issueDate": "2026-12-22",
+      "issueNumber": 74
+    },
+    {
+      "candidateIds": [
         "c52"
       ],
       "category": "life",
