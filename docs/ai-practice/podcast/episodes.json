@@ -1,5 +1,93 @@
 [
   {
+    "date": "2026-12-23",
+    "title": "戒瘾 App 每周上线上百条 AI 广告，一个工程师用 Claude 重做了 IRS App",
+    "summary": "戒瘾 App 十个月做到年化百万美元，广告全交给 AI 做；一名工程师加 Claude，三个月重做 IRS 手机 App；让 ChatGPT Dot 盯了几天价格，三件礼物省下约 95 美元；几个小时，把高祖的印地语回忆录做成译本、短片和家谱；861 次模拟攻击零升级：给智能体放权前先看隔离",
+    "link": "https://www.jiabinlu.com/ai-practice/d/2026-12-23/",
+    "items": [
+      {
+        "headline": "戒瘾 App 十个月做到年化百万美元，广告全交给 AI 做",
+        "sources": [
+          {
+            "label": "Sub Club (RevenueCat)",
+            "title": "Why this $1M app wants to go free — Koby Conrad, Sunflower",
+            "url": "https://share.transistor.fm/s/d5ffe7d6"
+          }
+        ]
+      },
+      {
+        "headline": "一名工程师加 Claude，三个月重做 IRS 手机 App",
+        "sources": [
+          {
+            "label": "The Every Podcast (AI & I)",
+            "title": "How Sahil Lavingia Built an IRS App With Claude",
+            "url": "https://www.youtube.com/@EveryInc/search?query=How%20Sahil%20Lavingia%20Built%20an%20IRS%20App%20With%20Claude"
+          }
+        ]
+      },
+      {
+        "headline": "让 ChatGPT Dot 盯了几天价格，三件礼物省下约 95 美元",
+        "sources": [
+          {
+            "label": "Tom's Guide · AI",
+            "title": "Holiday gift for a spouse? I asked ChatGPT Dot to watch for the lowest prices",
+            "url": "https://www.tomsguide.com/ai/chatgpt/holiday-gift-for-a-spouse-i-asked-chatgpt-dot-to-watch-for-the-lowest-prices"
+          }
+        ]
+      },
+      {
+        "headline": "几个小时，把高祖的印地语回忆录做成译本、短片和家谱",
+        "sources": [
+          {
+            "label": "Follow Builders (X)",
+            "title": "Nikunj Kothari: Fun family project - https://t.co/FSy6AjRhnr\n\nMeet my great great great grandfat",
+            "url": "https://x.com/nikunj/status/2135398419107889281"
+          }
+        ]
+      },
+      {
+        "headline": "861 次模拟攻击零升级：给智能体放权前先看隔离",
+        "sources": [
+          {
+            "label": "Follow Builders (X)",
+            "title": "Amjad Masad: This is wild: Anthropic gave its internal agents root access to their VMs, inclu",
+            "url": "https://x.com/amasad/status/2135570305913651466"
+          }
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "start": 0,
+        "title": "戒瘾 App 十个月做到年化百万美元，广告全交给 AI 做"
+      },
+      {
+        "start": 175,
+        "title": "一名工程师加 Claude，三个月重做 IRS 手机 App"
+      },
+      {
+        "start": 271,
+        "title": "让 ChatGPT Dot 盯了几天价格，三件礼物省下约 95 美元"
+      },
+      {
+        "start": 360,
+        "title": "几个小时，把高祖的印地语回忆录做成译本、短片和家谱"
+      },
+      {
+        "start": 433,
+        "title": "861 次模拟攻击零升级：给智能体放权前先看隔离"
+      },
+      {
+        "start": 528,
+        "title": "今天可以做的一件事"
+      }
+    ],
+    "duration": 575,
+    "audioUrl": "https://audio.jiabinlu.com/ai-practice-2026-12-23.mp3",
+    "audioBytes": 3448748,
+    "publishedAt": "2026-12-23T22:45:36.916Z"
+  },
+  {
     "date": "2026-12-22",
     "title": "百万播放换来 1,588 美元，一夜多跑通 268 个测试",
     "summary": "一年做了 888 首 AI 歌，百万播放只换来 1,588 美元；给 Opus 设好时限和验收标准，一夜多跑通 268 个测试；睡前一句提示，醒来拿到一篇用 245GB 数据写成的论文；让免费 Gemini 操作 Mac：45 首歌单用了 26 分钟；不写代码的营销人，把自己的 AI 工具发到 GitHub 上获客",
