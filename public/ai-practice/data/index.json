@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-22T14:44:27.297Z",
+  "updatedAt": "2026-12-23T14:45:17.767Z",
   "categories": [
     {
       "id": "perspective",
       "name": "AI 认知",
       "en": "Perspectives on AI",
       "desc": "方法论与世界观：一线的人怎么看 AI 的能力边界和走向，人该怎么和 AI 一起工作",
-      "count": 74
+      "count": 75
     },
     {
       "id": "consulting",
@@ -34,24 +34,61 @@
       "name": "AI App",
       "en": "AI app",
       "desc": "消费者体验与分发：获客、商店、付费转化、退款和留存",
-      "count": 40
+      "count": 41
     },
     {
       "id": "productivity",
       "name": "工作提效",
       "en": "AI at work",
       "desc": "真实工作场景里的步骤、输入与产物、人工检查和失败",
-      "count": 92
+      "count": 93
     },
     {
       "id": "life",
       "name": "AI 生活",
       "en": "AI in daily life",
       "desc": "个人和家庭用 AI 办生活里的事：个人助手、清理忘了取消的订阅、打客服电话追回退款、账单、看病、出行",
-      "count": 46
+      "count": 48
     }
   ],
   "days": [
+    {
+      "date": "2026-12-23",
+      "number": 75,
+      "title": "戒瘾 App 每周上线上百条 AI 广告，一个工程师用 Claude 重做了 IRS App",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 9,
+      "itemCount": 5,
+      "categoryCounts": {
+        "app": 1,
+        "productivity": 1,
+        "life": 2,
+        "perspective": 1
+      },
+      "headlines": [
+        {
+          "category": "app",
+          "headline": "戒瘾 App 十个月做到年化百万美元，广告全交给 AI 做"
+        },
+        {
+          "category": "productivity",
+          "headline": "一名工程师加 Claude，三个月重做 IRS 手机 App"
+        },
+        {
+          "category": "life",
+          "headline": "让 ChatGPT Dot 盯了几天价格，三件礼物省下约 95 美元"
+        },
+        {
+          "category": "life",
+          "headline": "几个小时，把高祖的印地语回忆录做成译本、短片和家谱"
+        },
+        {
+          "category": "perspective",
+          "headline": "861 次模拟攻击零升级：给智能体放权前先看隔离"
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "number": 74,

@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c15"
+      ],
+      "category": "app",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-23",
+      "headline": "戒瘾 App 十个月做到年化百万美元，广告全交给 AI 做",
+      "oneLiner": "Sunflower 创始人 Koby Conrad 说，App 十个月做到年化 100 万美元收入。他们每周投 100 到 200 条广告，现在全部由 AI 生成，Meta 广告账户也交给一个 Grok 机器人在管。",
+      "who": "Koby Conrad，戒瘾记录 App Sunflower 的创始人兼 CEO，之前在 Rupa Health 负责增长。这期是 RevenueCat 的 Sub Club 播客。",
+      "how": "付费广告不再请真人拍，改用 AI 做黏土动画、定格动画、火柴人这类一看就不是真人的短片。每周集中做一批，先放进实验广告系列筛出效果好的，再挪进放量系列。Meta 账户由一个 Grok 机器人通过 API 和 MCP 操作。",
+      "result": "他说 App 十个月做到年化 100 万美元收入，上线约六个月月活到 10 万。付费墙前后做了 100 多次实验。月付 8.95 美元、年付 35 美元，八成收入来自年付。",
+      "tryThis": "如果已经在投广告，可以拿一个小预算试试「明显是 AI」的风格化素材，按每次安装带来的收入来比较，别只看点击。",
+      "caveat": "实验里赢了的方案，全量上线后可能失效：广告系统会跟着定价和试用期去找另一类用户。用户群对价格敏感时，提价测试的结论尤其要多等一段时间再下。",
+      "body": "Koby Conrad 在 [Sub Club 节目](https://share.transistor.fm/s/d5ffe7d6)里拆开讲了 Sunflower 的增长。App 刚上线时完全免费，约六个月涨到 10 万月活。第一版付费墙可以跳过，付了钱也不解锁任何功能，等于一个打赏罐。后来改成硬付费墙，去掉跳过按钮，他说这是一个大拐点。年付设成默认选项，再告诉用户「试用结束前会提醒你」，缓解了用户对自动扣费的担心。\n\n广告这块，他们原来请真人创作者拍，现在**全部换成 AI 生成**。他的理由是，真人只能演一个人，AI 可以做黏土动画、骷髅、水果小剧场，不同风格能打到不同人群。效果最好的一条，是一只会说话的冰毒烟斗。他们的规矩是**不做 AI 假扮真人的 UGC**，用他的话说，「别骗人，只管让人觉得好玩」。\n\n还有一个教训。30 天试用在实验里按单次安装收入赢了 7 天试用，全量上线后广告开始找来更不愿付费的用户，优势就没了。自然流量那边，他们把戒瘾博主 Eric Zink 请进团队，发工资加股权，不按条付费。Koby 说 Eric 每天发 20 到 30 条内容，每月带来约 1 亿次自然曝光。",
+      "sources": [
+        {
+          "label": "Sub Club (RevenueCat)",
+          "title": "Why this $1M app wants to go free — Koby Conrad, Sunflower",
+          "url": "https://share.transistor.fm/s/d5ffe7d6"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-23-01",
+      "issueDate": "2026-12-23",
+      "issueNumber": 75
+    },
+    {
+      "candidateIds": [
         "c11"
       ],
       "category": "app",

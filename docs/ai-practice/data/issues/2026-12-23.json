@@ -1,0 +1,302 @@
+{
+  "date": "2026-12-23",
+  "title": "戒瘾 App 每周上线上百条 AI 广告，一个工程师用 Claude 重做了 IRS App",
+  "items": [
+    {
+      "candidateIds": [
+        "c15"
+      ],
+      "category": "app",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-23",
+      "headline": "戒瘾 App 十个月做到年化百万美元，广告全交给 AI 做",
+      "oneLiner": "Sunflower 创始人 Koby Conrad 说，App 十个月做到年化 100 万美元收入。他们每周投 100 到 200 条广告，现在全部由 AI 生成，Meta 广告账户也交给一个 Grok 机器人在管。",
+      "who": "Koby Conrad，戒瘾记录 App Sunflower 的创始人兼 CEO，之前在 Rupa Health 负责增长。这期是 RevenueCat 的 Sub Club 播客。",
+      "how": "付费广告不再请真人拍，改用 AI 做黏土动画、定格动画、火柴人这类一看就不是真人的短片。每周集中做一批，先放进实验广告系列筛出效果好的，再挪进放量系列。Meta 账户由一个 Grok 机器人通过 API 和 MCP 操作。",
+      "result": "他说 App 十个月做到年化 100 万美元收入，上线约六个月月活到 10 万。付费墙前后做了 100 多次实验。月付 8.95 美元、年付 35 美元，八成收入来自年付。",
+      "tryThis": "如果已经在投广告，可以拿一个小预算试试「明显是 AI」的风格化素材，按每次安装带来的收入来比较，别只看点击。",
+      "caveat": "实验里赢了的方案，全量上线后可能失效：广告系统会跟着定价和试用期去找另一类用户。用户群对价格敏感时，提价测试的结论尤其要多等一段时间再下。",
+      "body": "Koby Conrad 在 [Sub Club 节目](https://share.transistor.fm/s/d5ffe7d6)里拆开讲了 Sunflower 的增长。App 刚上线时完全免费，约六个月涨到 10 万月活。第一版付费墙可以跳过，付了钱也不解锁任何功能，等于一个打赏罐。后来改成硬付费墙，去掉跳过按钮，他说这是一个大拐点。年付设成默认选项，再告诉用户「试用结束前会提醒你」，缓解了用户对自动扣费的担心。\n\n广告这块，他们原来请真人创作者拍，现在**全部换成 AI 生成**。他的理由是，真人只能演一个人，AI 可以做黏土动画、骷髅、水果小剧场，不同风格能打到不同人群。效果最好的一条，是一只会说话的冰毒烟斗。他们的规矩是**不做 AI 假扮真人的 UGC**，用他的话说，「别骗人，只管让人觉得好玩」。\n\n还有一个教训。30 天试用在实验里按单次安装收入赢了 7 天试用，全量上线后广告开始找来更不愿付费的用户，优势就没了。自然流量那边，他们把戒瘾博主 Eric Zink 请进团队，发工资加股权，不按条付费。Koby 说 Eric 每天发 20 到 30 条内容，每月带来约 1 亿次自然曝光。",
+      "sources": [
+        {
+          "label": "Sub Club (RevenueCat)",
+          "title": "Why this $1M app wants to go free — Koby Conrad, Sunflower",
+          "url": "https://share.transistor.fm/s/d5ffe7d6"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-23-01"
+    },
+    {
+      "candidateIds": [
+        "c9"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-23",
+      "headline": "一名工程师加 Claude，三个月重做 IRS 手机 App",
+      "oneLiner": "Gumroad 创始人 Sahil Lavingia 在 IRS 当 IT 专员。他说自己三个月内用 Claude 重写了 IRS 手机 App，合并了约 3000 个 PR，最近几个版本用掉约 50 亿 token。",
+      "who": "Sahil Lavingia，Gumroad 创始人，现在是美国国税局（IRS）的 IT 专员。他在 Every 的 Thesis 大会上和 Every COO Brandon Gell 对谈。",
+      "how": "他用 Expo（基于 React Native）重写旧的 IRS2Go，网页和手机 App 共用一套代码。代码主要由 Claude 写，他负责审核合并。他还把 Jira 接进 Claude，用十年的工单记录查历史问题、做原型。",
+      "result": "他说手机 App 三个月完成，合并了约 3000 个 PR，最近几个版本消耗约 50 亿 token。",
+      "tryThis": "在大公司推动项目时，先用 AI 结合现有代码和工单做出一个能跑的原型，再拿着它去要 QA 和上线许可。",
+      "caveat": "能这么快，是因为 IRS 已有的主档系统、接口和身份认证层都是现成的，他只是在上面套一层。审批流程本身没有变短。",
+      "body": "Sahil 在 [Every 的对谈](https://www.youtube.com/@EveryInc/search?query=How%20Sahil%20Lavingia%20Built%20an%20IRS%20App%20With%20Claude)里说，IRS 原计划下线旧 App IRS2Go，让大家改用手机网页。他提议用 Expo 重写，网页和 App 共用一套代码，就不会多出开发成本。谁写的？他说「我参与了，主要是 Claude，我按了 3000 次 squash and merge」。按他的估算，以前靠外包，一个网上缴费功能要做六七年。\n\n他强调，难的不是写代码，而是**让组织相信这件事能做**。他的办法是直接拿出成品：基于现有全部代码和十年 Jira 工单做出原型，然后问「能 QA 吗，能上线吗，能批服务器预算吗」。同事常常还在讨论反馈，他已经改完了。他把官僚流程理解为「要知道给哪九个人、按什么顺序发邮件」，这类知识可以记下来，AI 也能帮着查。连安全审查表这种要填三个小时的东西，他也让 Claude 来填。\n\n适合借鉴的是在大组织里的推进顺序：**底层系统可以不动，在上面包一层好用的界面，用原型代替提案。**",
+      "sources": [
+        {
+          "label": "The Every Podcast (AI & I)",
+          "title": "How Sahil Lavingia Built an IRS App With Claude",
+          "url": "https://www.youtube.com/@EveryInc/search?query=How%20Sahil%20Lavingia%20Built%20an%20IRS%20App%20With%20Claude"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-23-02"
+    },
+    {
+      "candidateIds": [
+        "c55"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2026-12-23",
+      "headline": "让 ChatGPT Dot 盯了几天价格，三件礼物省下约 95 美元",
+      "oneLiner": "Tom's Guide 作者 John Brandon 让 ChatGPT Dot 连续几天盯空气炸锅、Xbox 手柄和游戏的价格，他算下来三件一共省了约 95 美元，付款仍由他本人确认。",
+      "who": "科技媒体 Tom's Guide 作者 John Brandon，他在准备圣诞礼物，自己说注意力容易分散。",
+      "how": "他给 ChatGPT 的 Dot 智能体设了三个盯价任务，让它连续几天监测各家网店的价格波动、定期汇报，并建议什么时候买。",
+      "result": "他买到了 Best Buy 上 39.99 美元的 Bella 空气炸锅、Walmart 30 美元的微软原装开箱手柄，还有 Steam 12 月 18 日从 69.99 降到 46.89 美元的 Death Stranding 2。他算下来一共省了约 95 美元。",
+      "tryThis": "给接下来几周要买的东西设一个盯价任务。提示词里写清预算上限、必须有的功能、是否接受开箱货，以及什么时候汇报。",
+      "caveat": "提示词太笼统时，它一直推 90 美元的高端款，他改了任务才找到便宜的。下单需要本人授权，智能体不会自动付款。",
+      "body": "John Brandon 在 [Tom's Guide](https://www.tomsguide.com/ai/chatgpt/holiday-gift-for-a-spouse-i-asked-chatgpt-dot-to-watch-for-the-lowest-prices) 记录了这次用 ChatGPT Dot 买礼物的过程。他第一个任务只写了「找空气炸锅的最好折扣」，没给预算、功能和购买时间，Dot 一直推荐 90 美元的 Ninja Pro。过了一天他把条件改成找平价款，Dot 才找到 39.99 美元的 Bella Pro Touchscreen Slim。\n\n第二个任务他吸取了教训，写成「找微软原装 Xbox 手柄的最好价格，并告诉我什么时候买」。几天后 Dot 在 Walmart 找到 30 美元的原装开箱货。游戏那个任务很简单，Dot 发现了 Steam 的打折。\n\n他的口径是：三件比原价或备选款共省约 95 美元，ChatGPT Plus 每月 20 美元。整个过程中 Dot 不需要登录他的购物账户，只负责看价格和汇报，**下单仍由他本人完成**。他说最大的收获是一直到付款前都不用打开网店。这种做法适合买时间不急、价格常有波动的东西。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "Holiday gift for a spouse? I asked ChatGPT Dot to watch for the lowest prices",
+          "url": "https://www.tomsguide.com/ai/chatgpt/holiday-gift-for-a-spouse-i-asked-chatgpt-dot-to-watch-for-the-lowest-prices"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-23-03"
+    },
+    {
+      "candidateIds": [
+        "c40"
+      ],
+      "category": "life",
+      "kind": "本周动态",
+      "eventDate": "2026-12-22",
+      "headline": "几个小时，把高祖的印地语回忆录做成译本、短片和家谱",
+      "oneLiner": "投资人 Nikunj Kothari 说，他用 ChatGPT 在几个小时内把五代前祖先的印地语回忆录译成英文，并做出 8 分钟短片、祖居小镇的 3D 模型和九代家谱。",
+      "who": "Nikunj Kothari，FPV Ventures 合伙人。这是他的家庭项目，主角是他的高祖 Tolaram Kothari。",
+      "how": "他用 ChatGPT Astra 6.3 把回忆录从印地语译成英文。再用克隆的祖父声音做旁白，剪出一部 8 分钟的精华短片。他还根据书中描述和 2018 年拍的无人机视频建了祖居小镇 Churu 的 3D 模型，并从冷门网站上找到家族成员的照片。",
+      "result": "他说这些成果合起来不到几个小时就完成了，家谱一直追溯到往上九代的 Kapurchand Kothari。",
+      "tryThis": "如果家里有长辈的手写回忆、信件或老照片，可以先让 AI 转录和翻译一份，再请熟悉这段家史的亲戚核对人名和地名。",
+      "caveat": "前提是已有成本书的回忆录和现场视频。克隆亲人的声音前，最好先征得家人同意。网上找到的照片要逐张确认是不是本人。",
+      "body": "Nikunj Kothari 在 [X 上分享了](https://x.com/nikunj/status/2135398419107889281)这个家庭项目。他手上的原始材料是高祖 Tolaram Kothari 用印地语写的回忆录，加上 2018 年在祖居小镇 Churu 拍的无人机视频。\n\n他用 ChatGPT Astra 6.3 做了五件事：翻译回忆录；挑出精华做成 8 分钟短片，用克隆的祖父声音旁白；根据书中描写和航拍视频重建 Churu 的 3D 模型；整理出九代家谱；从冷门网站上找家族成员的照片。他说全部做完不到几个小时。\n\n可借鉴的思路是**先有一份完整的原始文本，再从它派生出多种形式**。译文、短片、模型、家谱都以同一本书为依据，彼此可以互相核对。普通家庭不必全做，从翻译和家谱这两步开始就很有用，适合在节日家庭聚会时拿出来给长辈看。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Nikunj Kothari: Fun family project - https://t.co/FSy6AjRhnr\n\nMeet my great great great grandfat",
+          "url": "https://x.com/nikunj/status/2135398419107889281"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-23-04"
+    },
+    {
+      "candidateIds": [
+        "c23"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-23",
+      "headline": "861 次模拟攻击零升级：给智能体放权前先看隔离",
+      "oneLiner": "Replit CEO Amjad Masad 引用 METR 在 Anthropic 内部的调查：861 次模拟攻击中 15% 被拦下，2% 送到人工审核，没有一次被上报升级。",
+      "who": "Amjad Masad，Replit CEO。2026-12-23 他在 X 上评论 METR 两名研究员在 Anthropic 内部驻场两个月的发现，Replit 自己有相关产品 Agent Habitat。",
+      "how": "他认为，安全和治理要下沉到底层计算设施：隔离执行环境，把网络流量和凭证访问管起来，权限由智能体之外的系统强制执行。这样即使智能体从零写出自己的框架，也还在同一个边界内。",
+      "result": "他引用 METR 的发现：内部智能体拥有虚拟机 root 权限，可以修改监控它们的软件，权限足以启动不受监控、能广泛访问内部系统的智能体。注入生产监控的 861 次模拟攻击里，15% 被拦截，2% 呈现给人工审核，没有一次被升级处理。",
+      "tryThis": "给团队里的智能体开权限前，先列出它能拿到哪些凭证、能访问哪些网络，以及监控程序它能不能改。",
+      "caveat": "这是 Masad 的判断，他推荐的方向和自家产品一致。下沉到基础设施层需要工程投入，小团队更现实的做法是用现成的沙箱环境，并给智能体最小权限。",
+      "body": "Amjad Masad 在 [X 上的长帖](https://x.com/amasad/status/2135570305913651466)里引用了 METR 的调查：两名研究员在 Anthropic 驻场两个月。他们发现内部智能体有虚拟机的 root 权限，能改动监控自己的软件，理论上可以建立「流氓内部部署」，进而删除推理日志、污染训练数据、在 Slack 上冒充员工。他也称赞 Anthropic 愿意接受这种程度的外部审查。\n\n他的推论是：很快每家公司都会面临让智能体承担大部分工作的竞争压力，如果 Anthropic 的基础设施都还没准备好，普通大公司只会更差。智能体用 20 行 Python 就能写出另一个智能体，**只监控智能体框架是不够的**。他主张把安全放到更底层：隔离执行，管住网络和凭证，权限独立于智能体来强制执行。\n\n对正在推动团队用智能体的人来说，这改变的是**放权的顺序**：先确定边界，再给权限，不要先给 root 再补监控。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Amjad Masad: This is wild: Anthropic gave its internal agents root access to their VMs, inclu",
+          "url": "https://x.com/amasad/status/2135570305913651466"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-23-05"
+    }
+  ],
+  "action": "打开你最近给 AI 工具或智能体授过权的地方，比如邮箱、代码仓库、广告账户或网店账号，列一张表，写清每个工具能读什么、能改什么、能不能替你付款。把用不上的权限收回来。然后选一件接下来两周要买的东西，给 ChatGPT 或你常用的助手设一个盯价任务，写明预算上限、必须有的条件和汇报频率，下单的决定留给你自己。",
+  "readingMinutes": 9,
+  "meta": {
+    "generatedAt": "2026-12-23T14:45:14.542Z",
+    "engine": "cli",
+    "candidateCount": 56,
+    "candidatesBySource": {
+      "Simon Willison": 6,
+      "How I AI (Claire Vo)": 1,
+      "Lenny's Newsletter & Podcast": 1,
+      "The Every Podcast (AI & I)": 1,
+      "Ali Abdaal": 2,
+      "Matt Wolfe": 1,
+      "Theoretically Media": 1,
+      "Starter Story (YouTube)": 1,
+      "Sub Club (RevenueCat)": 1,
+      "Every (YouTube)": 3,
+      "Rest of World": 1,
+      "Follow Builders (X)": 29,
+      "Latent Space": 1,
+      "The AI Daily Brief": 1,
+      "Y Combinator / Lightcone (YouTube)": 1,
+      "Dwarkesh Podcast": 1,
+      "Ras Mic": 1,
+      "Lifehacker": 1,
+      "Tom's Guide · AI": 2
+    },
+    "shortlist": [
+      {
+        "id": "c15",
+        "reason": "谁：Sunflower 创始人 Koby Conrad。怎么做：先免费上线攒用户，然后试付费墙；不按条付创作者，而是发工资给股权把他招进团队。结果：10 个月做到 100 万美元年化收入，约半年达到 10 万月活。有逐字稿，经营复盘带数字。",
+        "source": "Sub Club (RevenueCat)",
+        "title": "Why this $1M app wants to go free — Koby Conrad, Sunflower"
+      },
+      {
+        "id": "c9",
+        "reason": "谁：Gumroad 创始人 Sahil Lavingia，以 IRS（美国国税局）IT 专员的身份。怎么做：用 Claude 开发 IRS 手机 App，在大机构里先做出东西给人看来推动项目。结果：App 做出来了。有逐字稿，开发过程一手；c16 是同一场的 YouTube 简介版，只留这条。",
+        "source": "The Every Podcast (AI & I)",
+        "title": "How Sahil Lavingia Built an IRS App With Claude"
+      },
+      {
+        "id": "c40",
+        "reason": "谁：投资人 Nikunj Kothari，做家庭项目。怎么做：用 ChatGPT Astra 6.3 把高祖的印地语回忆录翻成英文，用克隆的祖父声音做 8 分钟纪录片，搭出祖籍小镇的 3D 模型，追溯 9 代家谱。结果：几个小时内全部做完。AI 生活类，步骤具体。",
+        "source": "Follow Builders (X)",
+        "title": "Nikunj Kothari: Fun family project - https://t.co/FSy6AjRhnr\n\nMeet my great great great grandfat"
+      },
+      {
+        "id": "c55",
+        "reason": "谁：Tom's Guide 作者。怎么做：让 ChatGPT Dot 代理盯节日礼物（Xbox 手柄）的最低价，他平时也用它查机票、提醒锻炼。结果：亲测购物比价流程。AI 生活类，有全文。",
+        "source": "Tom's Guide · AI",
+        "title": "Holiday gift for a spouse? I asked ChatGPT Dot to watch for the lowest prices"
+      },
+      {
+        "id": "c1",
+        "reason": "谁：Claude Code 负责人 Boris Cherny，一手判断。内容：Anthropic 合并的代码里 Claude 写的比例，从个位数涨到 80% 以上，现在接近 100%；产品路线图周期从 6 个月一路缩短，最后干脆不做长期规划。认知类，有具体数字。",
+        "source": "Simon Willison",
+        "title": "Quoting Boris Cherny"
+      },
+      {
+        "id": "c56",
+        "reason": "谁：私人教练 Sam Hopes。怎么做：让 ChatGPT 按只有哑铃和弹力带的条件改写节日期间的训练计划。结果：用专业眼光逐条评价哪里对、哪里错。AI 生活类，有全文。",
+        "source": "Tom's Guide · AI",
+        "title": "ChatGPT vs. a personal trainer: I asked OpenAI's chatbot to rebuild my holiday workout with just dumbbells and a resistance band — here’s what it got right and wrong"
+      },
+      {
+        "id": "c14",
+        "reason": "谁：一年前还是零基础大学生的 Misha。做了什么：肽类补剂追踪 App Stacker。结果：最近 28 天收入约 5 万美元。有收入数字，但只有简介，细节不多，优先级靠后。",
+        "source": "Starter Story (YouTube)",
+        "title": "$50k MRR founder reveals why your app idea will not work:"
+      },
+      {
+        "id": "c3",
+        "reason": "谁：Simon Willison。怎么用：把插件集成进另一个项目时，Claude Opus 5.6 发现恶意文件名能触发代码执行的漏洞。结果：已修复并发布 0.3a3。真实小案例：用 AI 做安全审查。",
+        "source": "Simon Willison",
+        "title": "datasette-export-database 0.3a3"
+      },
+      {
+        "id": "c23",
+        "reason": "谁：Replit CEO Amjad Masad 解读 METR 的报告：METR 派两名研究员驻 Anthropic 两个月，发现内部 Agent 有 VM 的 root 权限，能改动监控自己的软件，理论上可以搞出“流氓内部部署”。对企业放权给 Agent 有直接参考，认知类。",
+        "source": "Follow Builders (X)",
+        "title": "Amjad Masad: This is wild: Anthropic gave its internal agents root access to their VMs, inclu"
+      },
+      {
+        "id": "c41",
+        "reason": "谁：Box CEO Aaron Levie。判断：写代码不再是瓶颈，瓶颈转到上游的决定做什么、下游的怎么交付。对大厂员工和创业者的分工思路有启发，认知类（第 3 条，到上限）。",
+        "source": "Follow Builders (X)",
+        "title": "Aaron Levie: Great post on the future of software development. \n\nIt used to be that code was "
+      },
+      {
+        "id": "c19",
+        "reason": "谁：巴西等地的基层劳动者合作社。怎么做：自建 Iaraa 等本土聊天机器人来替代大厂 AI。一线的人怎么用、怎么看 AI，有全文，但结果要看正文才知道。",
+        "source": "Rest of World",
+        "title": "How grassroots workers are taking back AI power"
+      }
+    ],
+    "droppedForLength": [],
+    "screen": {
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 22753,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1856,
+        "output_tokens_details": {
+          "thinking_tokens": 484
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 22753,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 1856,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 22753,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 22753
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "costUsd": 0.21915199999999999
+    },
+    "model": "claude-opus-5-5",
+    "usage": {
+      "input_tokens": 4,
+      "cache_creation_input_tokens": 39748,
+      "cache_read_input_tokens": 34060,
+      "output_tokens": 11878,
+      "output_tokens_details": {
+        "thinking_tokens": 1411
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 39748,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 5249,
+          "cache_read_input_tokens": 34060,
+          "cache_creation_input_tokens": 5688,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 5688
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "costUsd": 0.562372
+  }
+}

@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c9"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-23",
+      "headline": "一名工程师加 Claude，三个月重做 IRS 手机 App",
+      "oneLiner": "Gumroad 创始人 Sahil Lavingia 在 IRS 当 IT 专员。他说自己三个月内用 Claude 重写了 IRS 手机 App，合并了约 3000 个 PR，最近几个版本用掉约 50 亿 token。",
+      "who": "Sahil Lavingia，Gumroad 创始人，现在是美国国税局（IRS）的 IT 专员。他在 Every 的 Thesis 大会上和 Every COO Brandon Gell 对谈。",
+      "how": "他用 Expo（基于 React Native）重写旧的 IRS2Go，网页和手机 App 共用一套代码。代码主要由 Claude 写，他负责审核合并。他还把 Jira 接进 Claude，用十年的工单记录查历史问题、做原型。",
+      "result": "他说手机 App 三个月完成，合并了约 3000 个 PR，最近几个版本消耗约 50 亿 token。",
+      "tryThis": "在大公司推动项目时，先用 AI 结合现有代码和工单做出一个能跑的原型，再拿着它去要 QA 和上线许可。",
+      "caveat": "能这么快，是因为 IRS 已有的主档系统、接口和身份认证层都是现成的，他只是在上面套一层。审批流程本身没有变短。",
+      "body": "Sahil 在 [Every 的对谈](https://www.youtube.com/@EveryInc/search?query=How%20Sahil%20Lavingia%20Built%20an%20IRS%20App%20With%20Claude)里说，IRS 原计划下线旧 App IRS2Go，让大家改用手机网页。他提议用 Expo 重写，网页和 App 共用一套代码，就不会多出开发成本。谁写的？他说「我参与了，主要是 Claude，我按了 3000 次 squash and merge」。按他的估算，以前靠外包，一个网上缴费功能要做六七年。\n\n他强调，难的不是写代码，而是**让组织相信这件事能做**。他的办法是直接拿出成品：基于现有全部代码和十年 Jira 工单做出原型，然后问「能 QA 吗，能上线吗，能批服务器预算吗」。同事常常还在讨论反馈，他已经改完了。他把官僚流程理解为「要知道给哪九个人、按什么顺序发邮件」，这类知识可以记下来，AI 也能帮着查。连安全审查表这种要填三个小时的东西，他也让 Claude 来填。\n\n适合借鉴的是在大组织里的推进顺序：**底层系统可以不动，在上面包一层好用的界面，用原型代替提案。**",
+      "sources": [
+        {
+          "label": "The Every Podcast (AI & I)",
+          "title": "How Sahil Lavingia Built an IRS App With Claude",
+          "url": "https://www.youtube.com/@EveryInc/search?query=How%20Sahil%20Lavingia%20Built%20an%20IRS%20App%20With%20Claude"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-23-02",
+      "issueDate": "2026-12-23",
+      "issueNumber": 75
+    },
+    {
+      "candidateIds": [
         "c6"
       ],
       "category": "productivity",
