@@ -1,5 +1,98 @@
 [
   {
+    "date": "2026-12-24",
+    "title": "19 岁做出月入约 60 万美元的剪辑 App，Skydive 五分钟整理 35 张发票",
+    "summary": "19 岁带货达人做剪辑 App，三个月月入约 60 万美元；35 张客户发票，ChatGPT Skydive 五分钟下载并改名归档；五行任务说明加一个文本文件夹，让 AI 智能体不再写套话；OpenAI 开发者的早晨：和个人助手通话五分钟；Claude Code 负责人：把你觉得太难的任务交给 Claude",
+    "link": "https://www.jiabinlu.com/ai-practice/d/2026-12-24/",
+    "items": [
+      {
+        "headline": "19 岁带货达人做剪辑 App，三个月月入约 60 万美元",
+        "sources": [
+          {
+            "label": "Starter Story Podcast",
+            "title": "How I Built It: $600K/Month AI App",
+            "url": "https://www.youtube.com/@starterstory/search?query=How%20I%20Built%20It%3A%20%24600K%2FMonth%20AI%20App"
+          }
+        ]
+      },
+      {
+        "headline": "35 张客户发票，ChatGPT Skydive 五分钟下载并改名归档",
+        "sources": [
+          {
+            "label": "Lifehacker",
+            "title": "ChatGPT Skydive Is Equal Parts Impressive and Unsettling",
+            "url": "https://lifehacker.com/tech/chatgpt-skydive-is-equal-parts-impressive-and-unsettling?utm_medium=RSS"
+          }
+        ]
+      },
+      {
+        "headline": "五行任务说明加一个文本文件夹，让 AI 智能体不再写套话",
+        "sources": [
+          {
+            "label": "Startup Ideas Podcast (Greg Isenberg)",
+            "title": "Get dangerously good at AI Agents in 2027",
+            "url": "https://www.youtube.com/@GregIsenberg/search?query=Get%20dangerously%20good%20at%20AI%20Agents%20in%202027"
+          }
+        ]
+      },
+      {
+        "headline": "OpenAI 开发者的早晨：和个人助手通话五分钟",
+        "sources": [
+          {
+            "label": "Latent Space",
+            "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+            "url": "https://latent.space/p/openai-agentic-modes/"
+          }
+        ]
+      },
+      {
+        "headline": "Claude Code 负责人：把你觉得太难的任务交给 Claude",
+        "sources": [
+          {
+            "label": "Follow Builders (X)",
+            "title": "Boris Cherny: 12/ I ask Claude for things that I think are too hard\n\nOk, final tip, and this i",
+            "url": "https://x.com/bcherny/status/2135821804933611812"
+          },
+          {
+            "label": "Follow Builders (X)",
+            "title": "Boris Cherny: 11/ I love asking Claude for explanatory videos and artifacts\n\nWhen I work in ne",
+            "url": "https://x.com/bcherny/status/2135821803000156538"
+          }
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "start": 0,
+        "title": "19 岁带货达人做剪辑 App，三个月月入约 60 万美元"
+      },
+      {
+        "start": 153,
+        "title": "35 张客户发票，ChatGPT Skydive 五分钟下载并改名归档"
+      },
+      {
+        "start": 246,
+        "title": "五行任务说明加一个文本文件夹，让 AI 智能体不再写套话"
+      },
+      {
+        "start": 344,
+        "title": "OpenAI 开发者的早晨：和个人助手通话五分钟"
+      },
+      {
+        "start": 436,
+        "title": "Claude Code 负责人：把你觉得太难的任务交给 Claude"
+      },
+      {
+        "start": 513,
+        "title": "今天可以做的一件事"
+      }
+    ],
+    "duration": 561,
+    "audioUrl": "https://audio.jiabinlu.com/ai-practice-2026-12-24.mp3",
+    "audioBytes": 3368252,
+    "publishedAt": "2026-12-24T22:46:22.342Z"
+  },
+  {
     "date": "2026-12-23",
     "title": "戒瘾 App 每周上线上百条 AI 广告，一个工程师用 Claude 重做了 IRS App",
     "summary": "戒瘾 App 十个月做到年化百万美元，广告全交给 AI 做；一名工程师加 Claude，三个月重做 IRS 手机 App；让 ChatGPT Dot 盯了几天价格，三件礼物省下约 95 美元；几个小时，把高祖的印地语回忆录做成译本、短片和家谱；861 次模拟攻击零升级：给智能体放权前先看隔离",
