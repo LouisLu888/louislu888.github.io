@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>五行任务说明加一个文本文件夹，让 AI 智能体不再写套话｜AI 实干派</title>
+  <meta name="description" content="Greg Isenberg 在一期单人节目里拆解了智能体的配置方法：用五行写任务说明，用纯文本文件存记忆，用过去 30 次运行的失败写成通过/不通过的测试。">
+  <link rel="canonical" href="https://www.jiabinlu.com/ai-practice/i/2026-12-24-03/">
+  <meta property="og:site_name" content="AI 实干派">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="五行任务说明加一个文本文件夹，让 AI 智能体不再写套话｜AI 实干派">
+  <meta property="og:description" content="Greg Isenberg 在一期单人节目里拆解了智能体的配置方法：用五行写任务说明，用纯文本文件存记忆，用过去 30 次运行的失败写成通过/不通过的测试。">
+  <meta property="og:url" content="https://www.jiabinlu.com/ai-practice/i/2026-12-24-03/">
+  <meta property="og:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-24.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="五行任务说明加一个文本文件夹，让 AI 智能体不再写套话｜AI 实干派">
+  <meta name="twitter:description" content="Greg Isenberg 在一期单人节目里拆解了智能体的配置方法：用五行写任务说明，用纯文本文件存记忆，用过去 30 次运行的失败写成通过/不通过的测试。">
+  <meta name="twitter:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-24.png">
+  <link rel="icon" href="/ai-practice/logo.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 实干派" href="/ai-practice/feed.xml">
+  <link rel="stylesheet" href="/ai-practice/styles.css">
+  <script src="/vendor/amplitude-min.js" defer></script>
+  <script src="/analytics.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Jiabin Lu</a>
+      <nav class="site-nav" aria-label="站点">
+        <a href="/blog">博客</a>
+        <a href="/ai-practice/" class="active">AI 实干派</a>
+        <a href="/decks/">演讲</a>
+        <a href="/services">咨询</a>
+        <a href="/products">产品</a>
+      </nav>
+    </div>
+  </header>
+  <div class="section-bar">
+    <div class="wrap header-inner">
+      <a class="brand" href="/ai-practice/">
+        <img class="brand-mark" src="/ai-practice/logo.svg" alt="" width="34" height="34">
+        <span>
+          <span class="brand-name">AI 实干派</span>
+          <span class="brand-tag">看真正用 AI 拿到结果的人怎么做</span>
+        </span>
+      </a>
+      <nav class="tabs" aria-label="视图">
+        <a href="/ai-practice/">按日期</a>
+        <a href="/ai-practice/c/">按栏目</a>
+      </nav>
+    </div>
+    <div class="wrap"><nav class="cat-bar" aria-label="栏目"><a class="cat-chip" data-cat="perspective" href="/ai-practice/c/perspective/"><span class="dot"></span>AI 认知<span class="count">76</span></a><a class="cat-chip" data-cat="consulting" href="/ai-practice/c/consulting/"><span class="dot"></span>AI 咨询<span class="count">17</span></a><a class="cat-chip" data-cat="content" href="/ai-practice/c/content/"><span class="dot"></span>内容创作<span class="count">31</span></a><a class="cat-chip" data-cat="saas" href="/ai-practice/c/saas/"><span class="dot"></span>Micro SaaS<span class="count">31</span></a><a class="cat-chip" data-cat="app" href="/ai-practice/c/app/"><span class="dot"></span>AI App<span class="count">42</span></a><a class="cat-chip active" data-cat="productivity" href="/ai-practice/c/productivity/"><span class="dot"></span>工作提效<span class="count">95</span></a><a class="cat-chip" data-cat="life" href="/ai-practice/c/life/"><span class="dot"></span>AI 生活<span class="count">49</span></a></nav></div>
+  </div>
+  <main class="wrap">
+    <article>
+      <div class="eyebrow"><a href="/ai-practice/d/2026-12-24/">AI 实干派 076 · 2026 年 12 月 24 日 · 周四</a></div>
+      <section class="item item-single">
+        <div class="item-meta"><span class="tag" data-cat="productivity">工作提效</span><span>·</span>本周演示<span>·</span>2026-12-23<span>·</span>US</div>
+        <h1>五行任务说明加一个文本文件夹，让 AI 智能体不再写套话</h1>
+        <p class="summary">Greg Isenberg 在一期单人节目里拆解了智能体的配置方法：用五行写任务说明，用纯文本文件存记忆，用过去 30 次运行的失败写成通过/不通过的测试。</p>
+        <dl class="facts"><dt>谁·场景</dt><dd>创业播客主持人 Greg Isenberg 录了一期单人教学节目，面向用 Claude Code、Codex 等智能体的非工程师，节目由 Google 赞助。</dd><dt>怎么用</dt><dd>任务说明分五行：目标、背景、什么算完成、要避免什么、怎么检查。记忆放在一个叫 brain 的文件夹里，包括 me.md、voice.md、facts.md 和 decisions.md。重复做的工作先和智能体做一遍，再让它把过程整理成一页 skill。</dd><dt>结果</dt><dd>他引用 ETH Zurich 的研究：用 AI 自动生成的 agents.md 让任务表现下降 0.5% 到 2%，成本增加约 20%。</dd><dt>你可以试</dt><dd>挑一件每周都要做的事，比如周五的团队周报，用五行说明跑一次，并在末尾加一句「开始前最多问我五个问题」。</dd><dt>注意</dt><dd>一句话就能说清的小事不需要写五行说明。来路不明的社区 skill 有安全风险，不要随便装。</dd></dl>
+        <div class="body"><p>Isenberg 在<a href="https://www.youtube.com/@GregIsenberg/search?query=Get%20dangerously%20good%20at%20AI%20Agents%20in%202027">节目里</a>用投资人月报举例。「避免」这一行，最好写上你上次已经否掉的东西，比如那句「这是激动人心的一个月」。「检查」这一行，要求每个数字都和 CSV 对得上，再让智能体扮成一位挑剔的投资人提出质疑。初稿不合格时，回头改说明再重跑，不要直接手改初稿。</p><p>记忆文件要<strong>短</strong>。agents.md 控制在 60 到 100 行，只写智能体自己猜不到的内容，其他信息按需指向别的文件。每周花五分钟，清理过时、重复或互相矛盾的事实。对话拖得太长时，让智能体写一页交接文档，然后开一个新会话接着做。</p><p>测试的做法：回看最近 30 次运行，每次标通过或不通过，找出反复出现的错误，写成三到六个是非题。另外留出 5 个案例不参与调试，评分换另一个模型来做。他建议给 skill.md 设一个过夜循环：每次只改一处，通过率上升就保留，没有上升就撤回，最多跑 20 轮。</p></div>
+        <div class="sources">原文：<a href="https://www.youtube.com/@GregIsenberg/search?query=Get%20dangerously%20good%20at%20AI%20Agents%20in%202027" target="_blank" rel="noopener" title="Get dangerously good at AI Agents in 2027">Startup Ideas Podcast (Greg Isenberg)</a></div>
+      </section>
+      <nav class="pager">
+        <span><a href="/ai-practice/d/2026-12-24/">← 当期全部 5 条</a></span>
+        <span><a href="/ai-practice/c/productivity/">更多「工作提效」→</a></span>
+      </nav>
+    </article>
+  </main>
+  <footer class="wrap site-footer">
+    <form class="subscribe" action="https://buttondown.com/api/emails/embed-subscribe/325louis" method="post" target="_blank">
+  <div class="subscribe-title">订阅 AI 实干派</div>
+  <input type="hidden" name="embed" value="1">
+  <input type="hidden" name="tag" value="ai-practice">
+  <div class="subscribe-row">
+    <input type="email" name="email" placeholder="你的邮箱" required aria-label="邮箱">
+    <button type="submit">订阅</button>
+  </div>
+  <div class="subscribe-freq">
+    <label><input type="radio" name="tag" value="ai-practice-daily" checked> 每天一期</label>
+    <label><input type="radio" name="tag" value="ai-practice-weekly"> 每周精选</label>
+  </div>
+  <p class="subscribe-note">邮件由 Buttondown 发送，可随时退订。订阅后也会收到卢佳斌博客的新文章通知。</p>
+  <p class="subscribe-note">也可以听：<a href="https://podcasts.apple.com/us/podcast/ai-%E5%AE%9E%E5%B9%B2%E6%B4%BE/id6826900340" target="_blank" rel="noopener" data-track-event="CTA Clicked" data-track-cta_id="podcast_apple" data-track-location="subscribe_form">Apple 播客</a> · <a href="/ai-practice/podcast/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="podcast_rss" data-track-location="subscribe_form">播客 RSS</a></p>
+</form>
+    <p>每天从全球一手来源中挑选，由 Claude 按编辑规则成稿。收入和效果按本人披露的口径呈现，不等于审计；每条都附原文链接。<a href="/">卢佳斌</a> 编辑 · <a href="/ai-practice/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="rss" data-track-location="footer">RSS</a></p>
+  </footer>
+</body>
+</html>

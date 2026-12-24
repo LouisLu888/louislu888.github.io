@@ -8,6 +8,60 @@
   "items": [
     {
       "candidateIds": [
+        "c49"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-23",
+      "headline": "五行任务说明加一个文本文件夹，让 AI 智能体不再写套话",
+      "oneLiner": "Greg Isenberg 在一期单人节目里拆解了智能体的配置方法：用五行写任务说明，用纯文本文件存记忆，用过去 30 次运行的失败写成通过/不通过的测试。",
+      "who": "创业播客主持人 Greg Isenberg 录了一期单人教学节目，面向用 Claude Code、Codex 等智能体的非工程师，节目由 Google 赞助。",
+      "how": "任务说明分五行：目标、背景、什么算完成、要避免什么、怎么检查。记忆放在一个叫 brain 的文件夹里，包括 me.md、voice.md、facts.md 和 decisions.md。重复做的工作先和智能体做一遍，再让它把过程整理成一页 skill。",
+      "result": "他引用 ETH Zurich 的研究：用 AI 自动生成的 agents.md 让任务表现下降 0.5% 到 2%，成本增加约 20%。",
+      "tryThis": "挑一件每周都要做的事，比如周五的团队周报，用五行说明跑一次，并在末尾加一句「开始前最多问我五个问题」。",
+      "caveat": "一句话就能说清的小事不需要写五行说明。来路不明的社区 skill 有安全风险，不要随便装。",
+      "body": "Isenberg 在[节目里](https://www.youtube.com/@GregIsenberg/search?query=Get%20dangerously%20good%20at%20AI%20Agents%20in%202027)用投资人月报举例。「避免」这一行，最好写上你上次已经否掉的东西，比如那句「这是激动人心的一个月」。「检查」这一行，要求每个数字都和 CSV 对得上，再让智能体扮成一位挑剔的投资人提出质疑。初稿不合格时，回头改说明再重跑，不要直接手改初稿。\n\n记忆文件要**短**。agents.md 控制在 60 到 100 行，只写智能体自己猜不到的内容，其他信息按需指向别的文件。每周花五分钟，清理过时、重复或互相矛盾的事实。对话拖得太长时，让智能体写一页交接文档，然后开一个新会话接着做。\n\n测试的做法：回看最近 30 次运行，每次标通过或不通过，找出反复出现的错误，写成三到六个是非题。另外留出 5 个案例不参与调试，评分换另一个模型来做。他建议给 skill.md 设一个过夜循环：每次只改一处，通过率上升就保留，没有上升就撤回，最多跑 20 轮。",
+      "sources": [
+        {
+          "label": "Startup Ideas Podcast (Greg Isenberg)",
+          "title": "Get dangerously good at AI Agents in 2027",
+          "url": "https://www.youtube.com/@GregIsenberg/search?query=Get%20dangerously%20good%20at%20AI%20Agents%20in%202027"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-24-03",
+      "issueDate": "2026-12-24",
+      "issueNumber": 76
+    },
+    {
+      "candidateIds": [
+        "c47"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-23",
+      "headline": "OpenAI 开发者的早晨：和个人助手通话五分钟",
+      "oneLiner": "OpenAI 的 Vaibhav Srivastav 每天早上和个人智能体 dot 通话五分钟，过一遍合并的 PR、Slack 和邮件；回复只起草不发送，空档用 15 分钟一段排进日历。",
+      "who": "Vaibhav Srivastav 是 OpenAI 欧洲、中东和非洲地区的开发者体验与社区负责人。他在 Latent Space 的访谈里讲了自己怎么用 OpenAI 的产品。",
+      "how": "他把自己的 dot 取名 Max。早上让 Max 汇报过去 12 到 24 小时里合并了哪些 PR、还缺什么、Slack 上哪些事优先、哪些邮件要回。Max 白天继续盯着 Slack，还要盯他 PR 的 CI，报错就直接修。",
+      "result": "他还用 GPT-6.3 Astra 的 persistent mode 合并重复组件，从 OpenAI 开发者文档里删掉了两三万行代码。",
+      "tryThis": "用你手头的智能体试一个只读的晨间简报：汇总昨天的待办和未回消息，回复只让它起草。",
+      "caveat": "他说代码重构这类任务需要事先花功夫定义好什么算好结果、具体量什么，之后才能放手让智能体长时间跑。",
+      "body": "[Latent Space 的访谈](https://latent.space/p/openai-agentic-modes/)里，Srivastav 说这些事以前要交给行政助理。Max 会读他的日历，找出 15 分钟的空档锁住，标明这段时间审哪个 PR、跟谁谈。回复都只是草稿，他到办公室后再自己发。\n\n关于长时间运行的任务，他说一年前的模型最多跑半小时到 45 分钟就会提前停下。persistent mode 把整个任务放进一个超长的单轮里完成。有视觉效果的任务，「好结果」容易界定；如果是缩短冷启动时间这类任务，就要先讲清楚测什么指标、怎样算好、怎样算坏。他还会把规则写进 AGENTS.md，并让智能体能读到相关的 Slack、GitHub 和 Linear 讨论。\n\n可借鉴的分工是：**汇总、起草、排期、修 CI 这类事交给 AI，发送和最终决定留给自己。**",
+      "sources": [
+        {
+          "label": "Latent Space",
+          "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+          "url": "https://latent.space/p/openai-agentic-modes/"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-24-04",
+      "issueDate": "2026-12-24",
+      "issueNumber": 76
+    },
+    {
+      "candidateIds": [
         "c9"
       ],
       "category": "productivity",

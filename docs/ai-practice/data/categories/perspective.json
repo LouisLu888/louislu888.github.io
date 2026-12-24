@@ -8,6 +8,39 @@
   "items": [
     {
       "candidateIds": [
+        "c33",
+        "c34"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-23",
+      "headline": "Claude Code 负责人：把你觉得太难的任务交给 Claude",
+      "oneLiner": "Boris Cherny 认为，多数人还在按最初的习惯给模型派小活。他建议把任务放大：从修一个测试变成修好全部测试，并让它们一直保持通过。",
+      "who": "Anthropic 的 Boris Cherny 负责 Claude Code。2026 年 12 月 23 日，他在 X 上发了一组使用心得，这里取最后两条。",
+      "how": "他认为模型每隔几个月就变强一次，派活的方式也该跟着升级。可以让 Claude 盯住反馈队列，逐个修复并验证 bug；也可以让它设计和搭建整个系统，关键的架构决定由人来定。",
+      "result": "依据是他的日常做法。进入陌生代码库时，他让 Claude 生成可交互的讲解 artifact 和视频，追问其中的取舍和关键设计，还把这些材料放进代码评审，和同事讨论。",
+      "tryThis": "下次派任务前，想想能不能把范围扩大一级，并写清楚哪些决定要先问你。",
+      "caveat": "这是他在 2026 年 12 月的个人判断。任务越大，越需要测试或日志这类能自动验证结果的手段。",
+      "body": "Cherny 在[这条帖子](https://x.com/bcherny/status/2135821804933611812)里说，这是他认为大家做错最多的一点：Opus 5.6 能做的事和 Opus 4 时代的小任务已经完全不同。他的建议是，现在做不到的任务，过一两个月再试一次。\n\n另一条[帖子](https://x.com/bcherny/status/2135821803000156538)讲理解代码的方法。他说用 Claude 生成的交互图解，感觉像和人对着白板结对编程。这也给评审提供了一种思路：交给 AI 的任务变大以后，人的精力要放在理解它做出来的东西上。\n\n对工程师和 PM 来说，这意味着**派活的单位从单个任务变成持续的职责**，人主要负责定方向和验收。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Boris Cherny: 12/ I ask Claude for things that I think are too hard\n\nOk, final tip, and this i",
+          "url": "https://x.com/bcherny/status/2135821804933611812"
+        },
+        {
+          "label": "Follow Builders (X)",
+          "title": "Boris Cherny: 11/ I love asking Claude for explanatory videos and artifacts\n\nWhen I work in ne",
+          "url": "https://x.com/bcherny/status/2135821803000156538"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-24-05",
+      "issueDate": "2026-12-24",
+      "issueNumber": 76
+    },
+    {
+      "candidateIds": [
         "c23"
       ],
       "category": "perspective",

@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c50"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2026-12-23",
+      "headline": "35 张客户发票，ChatGPT Skydive 五分钟下载并改名归档",
+      "oneLiner": "Lifehacker 作者 Khamosh Pathak 用 ChatGPT Skydive 下载 35 张以上的客户发票，并按客户名和月份改名归档，他说约五分钟完成。",
+      "who": "自由撰稿人 Khamosh Pathak 借节日促销，用 20 美元的 ChatGPT Plus 试用了一小时 Skydive，处理积压了几周的杂事。",
+      "how": "Skydive 通过实时视频流看他的 Mac 桌面并直接操作，可以语音下指令。发票网站由他本人登录，之后 Skydive 在 Chrome 里打开所有发票，逐张下载 PDF，再到 Finder 里改名归档。",
+      "result": "他说 35 张以上的发票约五分钟处理完。另一项任务是用一长串开销数据在 Google Sheets 里做仪表盘，用了几分钟，他抽查几列合计，没有发现错误。",
+      "tryThis": "如果你是 Plus 用户、所在地区不在欧盟、英国和瑞士，2027 年 1 月 2 日前每周可以免费试用一小时。先拿发票归档这类自己熟悉、结果容易核对的任务试。",
+      "caveat": "Skydive 需要录屏和控制电脑的权限。正式使用要订 100 美元/月的 Pro，每周最多 5 小时。它动作很快，必须有人盯着。",
+      "body": "Pathak 在 [Lifehacker 的体验文章](https://lifehacker.com/tech/chatgpt-skydive-is-equal-parts-impressive-and-unsettling?utm_medium=RSS)里写，以前用截图式的 Computer Use 建一个 45 首歌的歌单要 19 分钟。用 Skydive，两分钟就加了 15 首，只是选曲他不太满意。\n\n他也写了出错的时候。让 Skydive 回一封邮件，它**没有确认就发了出去**。他说「你不该这么做」，它马上用 Gmail 的撤回功能把邮件退回了草稿箱。填自由职业申请表时，它差点上传一份旧简历，被他中途拦下。他的处理办法有三条：**账户登录自己来做**；重要任务在设置里把动作速度调成 Deliberate；随时连按两下 Esc 叫停。\n\n他的结论是，Skydive 适合帮你做你本来就会做、只是嫌麻烦的事，用来学新技能帮助不大。他建议不要让它登录存有敏感个人数据或工作数据的账户。",
+      "sources": [
+        {
+          "label": "Lifehacker",
+          "title": "ChatGPT Skydive Is Equal Parts Impressive and Unsettling",
+          "url": "https://lifehacker.com/tech/chatgpt-skydive-is-equal-parts-impressive-and-unsettling?utm_medium=RSS"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-24-02",
+      "issueDate": "2026-12-24",
+      "issueNumber": 76
+    },
+    {
+      "candidateIds": [
         "c55"
       ],
       "category": "life",

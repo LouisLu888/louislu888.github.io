@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-23T14:45:17.767Z",
+  "updatedAt": "2026-12-24T14:44:22.303Z",
   "categories": [
     {
       "id": "perspective",
       "name": "AI 认知",
       "en": "Perspectives on AI",
       "desc": "方法论与世界观：一线的人怎么看 AI 的能力边界和走向，人该怎么和 AI 一起工作",
-      "count": 75
+      "count": 76
     },
     {
       "id": "consulting",
@@ -34,24 +34,61 @@
       "name": "AI App",
       "en": "AI app",
       "desc": "消费者体验与分发：获客、商店、付费转化、退款和留存",
-      "count": 41
+      "count": 42
     },
     {
       "id": "productivity",
       "name": "工作提效",
       "en": "AI at work",
       "desc": "真实工作场景里的步骤、输入与产物、人工检查和失败",
-      "count": 93
+      "count": 95
     },
     {
       "id": "life",
       "name": "AI 生活",
       "en": "AI in daily life",
       "desc": "个人和家庭用 AI 办生活里的事：个人助手、清理忘了取消的订阅、打客服电话追回退款、账单、看病、出行",
-      "count": 48
+      "count": 49
     }
   ],
   "days": [
+    {
+      "date": "2026-12-24",
+      "number": 76,
+      "title": "19 岁做出月入约 60 万美元的剪辑 App，Skydive 五分钟整理 35 张发票",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 8,
+      "itemCount": 5,
+      "categoryCounts": {
+        "app": 1,
+        "life": 1,
+        "productivity": 2,
+        "perspective": 1
+      },
+      "headlines": [
+        {
+          "category": "app",
+          "headline": "19 岁带货达人做剪辑 App，三个月月入约 60 万美元"
+        },
+        {
+          "category": "life",
+          "headline": "35 张客户发票，ChatGPT Skydive 五分钟下载并改名归档"
+        },
+        {
+          "category": "productivity",
+          "headline": "五行任务说明加一个文本文件夹，让 AI 智能体不再写套话"
+        },
+        {
+          "category": "productivity",
+          "headline": "OpenAI 开发者的早晨：和个人助手通话五分钟"
+        },
+        {
+          "category": "perspective",
+          "headline": "Claude Code 负责人：把你觉得太难的任务交给 Claude"
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "number": 75,

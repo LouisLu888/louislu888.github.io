@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c5"
+      ],
+      "category": "app",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-23",
+      "headline": "19 岁带货达人做剪辑 App，三个月月入约 60 万美元",
+      "oneLiner": "Keoni Thornhill 为 TikTok Shop 带货达人做了 AI 剪辑 App Cut AI，他说首月收入超 50 万美元，现在月经常性收入约 56 万到 58 万美元，试用转付费接近 70%。",
+      "who": "19 岁的 Keoni Thornhill 从 15、16 岁开始做 TikTok Shop 带货，拍 2 小时视频要剪 5 小时。他把这个痛点做成了 Cut AI，这是他做的第一个 App。",
+      "how": "产品自动剪掉口播视频里的空白、重录和口头禅。团队用 Claude 写代码，用 Modal 和 Deepgram 处理视频和语音；推广先找自己认识的头部达人，再付钱请小达人发帖，最后投 TikTok 广告放量。",
+      "result": "他在 RevenueCat 和 Stripe 后台合计约 56 万到 58 万美元 MRR。月费 50 美元，年费约 700 美元。他说基础设施毛利约 90%，算上广告约 60% 到 65%。",
+      "tryThis": "先选一个自己身在其中、成员都爱在网上发帖的人群，做一个只解决他们一个痛点的工具。",
+      "caveat": "他的起点是多年积累的达人人脉和个人账号。首月之后收入基本持平，他也承认光靠口碑撑不长久。",
+      "body": "Keoni Thornhill 在 [Starter Story 访谈](https://www.youtube.com/@starterstory/search?query=How%20I%20Built%20It%3A%20%24600K%2FMonth%20AI%20App)里打开了收入后台。上线第一天收入接近 1 万美元，第 11 天单日 3 万美元。点子是他问 ChatGPT 问出来的，之后发了一条 Instagram 快拍招人，找到了现在的 CTO。技术上他提醒：Supabase 和 fly.io 对他们来说太贵了。\n\n增长的关键是**金字塔式的同步发帖**。顶层是相熟的头部带货达人，按约定日期一个接一个发；中间层是一两千粉丝的小达人，每人付几百美元；底层的帖子用 TikTok 广告加热。有个 UGC 创作者给他报价 1.5 万美元一条，他没接受，转而进入带货社群，给成员两周免费试用加推广佣金。广告投放从 100 美元试起，他说这一笔带来约 3000 美元收入，加到一两千美元一天时，单日收入达到 3.2 万美元。\n\n他的判断是：CapCut 这类大厂不会下场争 TikTok Shop 这块细分市场，所以先拿下一个小切口，再往外扩。他还说，**产品决定上限，营销只是把你带到那里**。试用转付费近 70% 是放量的前提。",
+      "sources": [
+        {
+          "label": "Starter Story Podcast",
+          "title": "How I Built It: $600K/Month AI App",
+          "url": "https://www.youtube.com/@starterstory/search?query=How%20I%20Built%20It%3A%20%24600K%2FMonth%20AI%20App"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-24-01",
+      "issueDate": "2026-12-24",
+      "issueNumber": 76
+    },
+    {
+      "candidateIds": [
         "c15"
       ],
       "category": "app",
