@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c34"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2026-12-25",
+      "headline": "拍下 12 张发黄的手写菜谱，AI 一次排成节日食谱书",
+      "oneLiner": "记者 John Brandon 用手机拍了约 12 份旧菜谱，交给 ChatGPT Dots，一条提示词就得到可打印的彩色食谱书，作为送妻子的节日礼物。",
+      "who": "Tom's Guide 撰稿人 John Brandon，想给妻子做一份手工感的圣诞礼物。",
+      "how": "翻出厨房里字迹模糊的手写菜谱和 20 多年前的旧食谱书，拍照上传到 ChatGPT Dots，只说要做一本带封面、每个菜谱一页、配色好看的可打印食谱书，之后又要了一个圣诞主题版。",
+      "result": "他说第一版不用改：自动标注菜谱原作者，加了成品示意图和烹饪时间栏；他照着其中的巧克力蛋糕做了一遍。",
+      "tryThis": "把家里老人的手写菜谱拍照，交给能处理图片和排版的 AI，要求保留原作者署名，先打印低分辨率版试读。",
+      "caveat": "Dots 需要付费订阅，Plus 每月 20 美元，他用的是每月 100 美元的 Pro；家用打印机效果不够，他最后去了打印店。",
+      "body": "John Brandon 在 [Tom's Guide](https://www.tomsguide.com/ai/chatgpt/i-scanned-handwritten-holiday-recipes-into-chatgpt-dots-now-i-have-a-lush-recipe-book) 记录了这次制作。他在厨房翻出沾满污渍、快认不出字的手写菜谱和两本 20 多年前的印刷食谱书，用手机拍了约 12 份，上传给 ChatGPT 的 Agent 功能 Dots，提示词只有一句：做一本漂亮的可打印食谱书送妻子，一个封面加每个菜谱一页，配色要好看。\n\n他说第一版就能用，没要求修改。Dots 自己加上了原菜谱作者的署名、成品示意图和标注烹饪时间的横幅。他再要一个圣诞版，Dots 加了常青枝、蔓越莓红和金色点缀，还有一段节日献词。之后他又扫了更多菜谱，把书扩充了不少。\n\n交给 AI 的只有菜谱照片，不涉及账户或隐私数据，风险很低。**手写字迹的识别结果仍要本人核对**，配料用量认错了，做菜就会出问题。示意图是 AI 生成的，不是家里做出来的实物。最费事的一步是打印，他去了本地办公用品店。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "I scanned handwritten holiday recipes into ChatGPT Dots — now I have a lush recipe book",
+          "url": "https://www.tomsguide.com/ai/chatgpt/i-scanned-handwritten-holiday-recipes-into-chatgpt-dots-now-i-have-a-lush-recipe-book"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-25-02",
+      "issueDate": "2026-12-25",
+      "issueNumber": 77
+    },
+    {
+      "candidateIds": [
         "c50"
       ],
       "category": "life",

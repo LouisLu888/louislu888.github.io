@@ -8,6 +8,60 @@
   "items": [
     {
       "candidateIds": [
+        "c15"
+      ],
+      "category": "productivity",
+      "kind": "本周动态",
+      "eventDate": "2026-12-24",
+      "headline": "并行 Agent 从 165 个砍到 24 个，合并量一个没少",
+      "oneLiner": "Garry Tan 说，同样 17 小时里，24 个编码 Agent 线程合并了 87 个改动，前一天 165 个线程合并 86 个，测试运行次数少了 69%。",
+      "who": "YC 总裁 Garry Tan，用大量编码 Agent 并行开发自己的项目 GBrain。",
+      "how": "把并行上限定为 10 个活跃线程，谁写的改动谁负责合入，积压超过 10 个待合并改动就暂停开新任务；精简指令，删掉不划算的 skill，按任务难度分配模型。",
+      "result": "他统计的 17 小时对比：合并 87 vs 86 个改动，测试运行 237 vs 775 次；用 particle-1 写小修复、Opus 审一遍，前 3 个合并总花费不到 7 美元。",
+      "tryThis": "如果你同时开着多个 Agent，先设一个并行上限和一个积压上限，跑一天，对比合并数和 token 花费。",
+      "caveat": "这是他一天的对比，他还在做 Sonnet 和 Opus 处理日常任务的对比测试，3 天后才有结果；particle-1 来自 YC 投资的公司。",
+      "body": "Garry Tan 在 [X 上](https://x.com/garrytan/status/2136219911873855935)贴了两天的对比：前一天他同时跑 165 个编码 Agent 线程，第二天降到 24 个。同样 17 小时，GBrain 合并的改动是 87 个对 86 个，测试运行从 775 次降到 237 次。他的结论是：Agent 多了感觉快，少了产出一样，返工更少，也便宜得多。\n\n他列出的新规则可以直接抄：**活跃线程上限 10 个；写改动的 Agent 自己负责合入，不交接；待合并改动超过 10 个就不开新任务**。他还在做一个失控检测器，Agent 一直烧 token 却不交付时就停止派新任务。管理 Agent 的指令页从 27KB 删到 6KB，删掉 3 个不划算的 skill，共 23,869 行。额外的 AI 审查只用在出了错无法撤回的改动上。\n\n模型分工也很具体：小模型 particle-1 写小修复和做研究，强模型只读一遍结果。对在公司里试多 Agent 开发的工程师，这套做法的要点是**限制在制品数量**，瓶颈通常在审查和合入，开更多 Agent 解决不了。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Garry Tan: In agent swarms and in life: Slow is smooth and smooth is fast.\n\nYesterday I ran",
+          "url": "https://x.com/garrytan/status/2136219911873855935"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-25-01",
+      "issueDate": "2026-12-25",
+      "issueNumber": 77
+    },
+    {
+      "candidateIds": [
+        "c1"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-25",
+      "headline": "Simon Willison 录下从模板到 PyPI 的插件发布全流程",
+      "oneLiner": "Simon Willison 发布视频，演示他用 cookiecutter 模板、GitHub Actions 和 Claude Code 做出并发布 Datasette 插件 datasette-sparklines。",
+      "who": "开发者 Simon Willison，Datasette 的作者，在“Datasette Advent”系列第 25 天展示自己的插件开发流程。",
+      "how": "用 datasette-plugin cookiecutter 模板生成项目骨架，GitHub Actions 负责测试和发布，Claude Code 协助写一部分代码。",
+      "result": "做出的插件 datasette-sparklines 能把 JSON 数字数组渲染成行内小图表，已经发布到 PyPI，可以在 Datasette Lite 里试用。",
+      "tryThis": "给你常维护的那类小工具做一个项目模板，把测试和发布交给 CI，再让编码 Agent 只负责具体功能。",
+      "caveat": "他对 Datasette 和这套模板非常熟悉，AI 只承担了一小部分工作，流程的主体是模板和自动化发布。",
+      "body": "Simon Willison 在[博客](https://simonwillison.net/2026/Dec/25/building-datasette-plugins/)发布了一段视频，完整演示他怎样做出并发布一个新的 Datasette 插件。视频里做的插件叫 datasette-sparklines，能把 JSON 数字数组变成行内小图表，已上架 PyPI，可在 Datasette Lite 里直接试。\n\n他的分工值得参考：**项目结构交给 cookiecutter 模板，测试和发布交给 GitHub Actions，Claude Code 只“帮一点忙”。** 重复的工程步骤由固定模板和 CI 承担，AI 只用在写具体功能这一环，每次的不确定性就小了很多。\n\n适合经常写小插件、小脚本的工程师：先把骨架和发布自动化做好，再让 Agent 去填功能，检查范围也会小很多。",
+      "sources": [
+        {
+          "label": "Simon Willison",
+          "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+          "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-25-05",
+      "issueDate": "2026-12-25",
+      "issueNumber": 77
+    },
+    {
+      "candidateIds": [
         "c49"
       ],
       "category": "productivity",

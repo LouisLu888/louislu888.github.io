@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c31"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-24",
+      "headline": "AI 审代码，挑刺太多反而会让 Agent 改坏能跑的代码",
+      "oneLiner": "Greptile CEO Daksh Gupta 在 Latent Space 说，评审结论交给 Agent 去改时，误报的代价变高；公司称 v6 每次 1 美元的基础审查在自家测试里抓到 69.8% 的严重 bug。",
+      "who": "代码审查工具 Greptile 联创兼 CEO Daksh Gupta，在 Latent Space 播客接受访谈。",
+      "how": "他认为，AI 审查的结论如果交给编码 Agent 去执行，评估就要看三件事：建议值得采纳的比例、为了降成本减少推理后漏掉多少 bug、第二个 Agent 能否抓到第一个犯的错。",
+      "result": "依据来自客户行为：2024 年一位伦敦医疗科技公司的开发者先用 Greptile API 做审查机器人，后来客户自己把审查接回编码 Agent，形成“标 bug、修复、复查”的循环，Greptile 才做成产品 Grep Loop。",
+      "tryThis": "如果你让 Agent 按 AI 审查意见改代码，先抽查一批审查意见，统计有多少值得改，再决定哪些仓库开放自动合并。",
+      "caveat": "是否放行自动合并要看改动范围，他说答案很大程度取决于改动碰不碰计费；69.8% 来自 Greptile 自己的 Validation Bench。",
+      "body": "[Latent Space 这期节目](https://latent.space/p/greptile/)的开头是个反差：Greptile 的客户比 Greptile 自己更早给机器人开了合并 PR 的权限，造它的人反倒更清楚它会在哪些地方出错。问 Daksh Gupta 今天会放行哪些改动，他的回答很大程度取决于改动是否涉及计费。\n\n他的核心论点是：**人看到吹毛求疵的意见可以翻个白眼跳过，Agent 可能会老老实实重写本来能跑的代码。** 所以评估审查工具要看精确率（多少建议值得执行）、召回率（把一次 8 美元的审查降到 50 美分，会漏掉哪些 bug）和独立性（第二个 Agent 能否抓住第一个的错误）。\n\n对在团队里推 AI 审查的工程师和管理者，这三个指标可以直接拿来做内部评估。节目 58:51 起谈定价和自动合并，1:13:28 讲 Grep Loop。",
+      "sources": [
+        {
+          "label": "Latent Space",
+          "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+          "url": "https://latent.space/p/greptile/"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-25-03",
+      "issueDate": "2026-12-25",
+      "issueNumber": 77
+    },
+    {
+      "candidateIds": [
         "c33",
         "c34"
       ],

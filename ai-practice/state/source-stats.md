@@ -1,13 +1,13 @@
 # AI 实干派 · 来源命中率
 
-统计范围：75 期（不含样刊）。候选数和初筛数从有记录的 75 期开始累计。
+统计范围：76 期（不含样刊）。候选数和初筛数从有记录的 76 期开始累计。
 
 | 来源 | 栏目 | 候选 | 初筛入选 | 成稿 | 成稿率 | 最近成稿 |
 |---|---|---|---|---|---|---|
-| Follow Builders (X) | productivity | 2076 | 230 | 76 | 4% | 2026-12-24 |
-| Simon Willison | productivity | 226 | 78 | 41 | 18% | 2026-12-20 |
-| Latent Space | perspective | 124 | 36 | 29 | 23% | 2026-12-24 |
-| Tom's Guide · AI | life | 75 | 35 | 26 | 35% | 2026-12-23 |
+| Follow Builders (X) | productivity | 2102 | 233 | 78 | 4% | 2026-12-25 |
+| Simon Willison | productivity | 228 | 79 | 42 | 18% | 2026-12-25 |
+| Latent Space | perspective | 125 | 37 | 30 | 24% | 2026-12-25 |
+| Tom's Guide · AI | life | 76 | 36 | 27 | 36% | 2026-12-25 |
 | Startup Ideas Podcast (Greg Isenberg) | app | 27 | 24 | 24 | 89% | 2026-12-24 |
 | Starter Story Podcast | saas | 22 | 20 | 20 | 91% | 2026-12-24 |
 | Lenny's Newsletter & Podcast | productivity | 57 | 24 | 19 | 33% | 2026-12-22 |
@@ -17,7 +17,7 @@
 | How I AI (Claire Vo) | productivity | 21 | 12 | 9 | 43% | 2026-12-12 |
 | 少数派 | life | 30 | 11 | 9 | 30% | 2026-12-17 |
 | Smart Bear Live | saas | 10 | 9 | 9 | 90% | 2026-12-13 |
-| Starter Story (YouTube) | saas | 96 | 59 | 8 | 8% | 2026-12-18 |
+| Starter Story (YouTube) | saas | 97 | 60 | 8 | 8% | 2026-12-18 |
 | The Every Podcast (AI & I) | productivity | 12 | 9 | 7 | 58% | 2026-12-23 |
 | Theoretically Media | content | 24 | 7 | 7 | 29% | 2026-12-19 |
 | Behind the Craft (Peter Yang) | productivity | 11 | 11 | 5 | 45% | 2026-12-20 |
@@ -34,9 +34,9 @@
 | Hamel Husain | consulting | 2 | 2 | 2 | 100% | 2026-12-18 |
 | Y Combinator / Lightcone (YouTube) | saas | 49 | 11 | 1 | 2% | 2026-12-03 |
 | Unsupervised Learning (Redpoint) | perspective | 7 | 1 | 1 | 14% | 2026-11-05 |
-| The AI Daily Brief | perspective | 71 | 12 | 0 | 0% | - |
+| The AI Daily Brief | perspective | 72 | 13 | 0 | 0% | - |
 | Rest of World | - | 29 | 4 | 0 | 0% | - |
-| Adam Lyttle | app | 11 | 4 | 0 | 0% | - |
+| Adam Lyttle | app | 12 | 4 | 0 | 0% | - |
 | NYT Personal Tech | life | 7 | 4 | 0 | 0% | - |
 | No Priors | perspective | 12 | 3 | 0 | 0% | - |
 | Creator Science (Jay Clouse) | content | 13 | 2 | 0 | 0% | - |
@@ -45,7 +45,7 @@
 | Training Data (Sequoia) | perspective | 6 | 1 | 0 | 0% | - |
 | Consulting Success Podcast | consulting | 3 | 1 | 0 | 0% | - |
 | Lenny's Newsletter | （已移除） | 3 | 1 | 0 | 0% | - |
-| Ali Abdaal | content | 63 | 0 | 0 | 0% | - |
+| Ali Abdaal | content | 64 | 0 | 0 | 0% | - |
 | Liam Ottley / Morningside AI | consulting | 11 | 0 | 0 | 0% | - |
 | Minus One (South Park Commons) | perspective | 6 | 0 | 0 | 0% | - |
 | Lex Fridman Podcast | perspective | 5 | 0 | 0 | 0% | - |

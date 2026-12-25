@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 实干派 077｜砍掉八成 Agent，合并量没变；12 张旧菜谱做成一本节日礼物</title>
+  <meta name="description" content="Garry Tan 说，同样 17 小时里，24 个编码 Agent 线程合并了 87 个改动，前一天 165 个线程合并 86 个，测试运行次数少了 69%。">
+  <link rel="canonical" href="https://www.jiabinlu.com/ai-practice/d/2026-12-25/">
+  <meta property="og:site_name" content="AI 实干派">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="AI 实干派 077｜砍掉八成 Agent，合并量没变；12 张旧菜谱做成一本节日礼物">
+  <meta property="og:description" content="Garry Tan 说，同样 17 小时里，24 个编码 Agent 线程合并了 87 个改动，前一天 165 个线程合并 86 个，测试运行次数少了 69%。">
+  <meta property="og:url" content="https://www.jiabinlu.com/ai-practice/d/2026-12-25/">
+  <meta property="og:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-25.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI 实干派 077｜砍掉八成 Agent，合并量没变；12 张旧菜谱做成一本节日礼物">
+  <meta name="twitter:description" content="Garry Tan 说，同样 17 小时里，24 个编码 Agent 线程合并了 87 个改动，前一天 165 个线程合并 86 个，测试运行次数少了 69%。">
+  <meta name="twitter:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-25.png">
+  <link rel="icon" href="/ai-practice/logo.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 实干派" href="/ai-practice/feed.xml">
+  <link rel="stylesheet" href="/ai-practice/styles.css">
+  <script src="/vendor/amplitude-min.js" defer></script>
+  <script src="/analytics.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Jiabin Lu</a>
+      <nav class="site-nav" aria-label="站点">
+        <a href="/blog">博客</a>
+        <a href="/ai-practice/" class="active">AI 实干派</a>
+        <a href="/decks/">演讲</a>
+        <a href="/services">咨询</a>
+        <a href="/products">产品</a>
+      </nav>
+    </div>
+  </header>
+  <div class="section-bar">
+    <div class="wrap header-inner">
+      <a class="brand" href="/ai-practice/">
+        <img class="brand-mark" src="/ai-practice/logo.svg" alt="" width="34" height="34">
+        <span>
+          <span class="brand-name">AI 实干派</span>
+          <span class="brand-tag">看真正用 AI 拿到结果的人怎么做</span>
+        </span>
+      </a>
+      <nav class="tabs" aria-label="视图">
+        <a href="/ai-practice/" class="active">按日期</a>
+        <a href="/ai-practice/c/">按栏目</a>
+      </nav>
+    </div>
+    <div class="wrap"><nav class="cat-bar" aria-label="栏目"><a class="cat-chip" data-cat="perspective" href="/ai-practice/c/perspective/"><span class="dot"></span>AI 认知<span class="count">77</span></a><a class="cat-chip" data-cat="consulting" href="/ai-practice/c/consulting/"><span class="dot"></span>AI 咨询<span class="count">17</span></a><a class="cat-chip" data-cat="content" href="/ai-practice/c/content/"><span class="dot"></span>内容创作<span class="count">32</span></a><a class="cat-chip" data-cat="saas" href="/ai-practice/c/saas/"><span class="dot"></span>Micro SaaS<span class="count">31</span></a><a class="cat-chip" data-cat="app" href="/ai-practice/c/app/"><span class="dot"></span>AI App<span class="count">42</span></a><a class="cat-chip" data-cat="productivity" href="/ai-practice/c/productivity/"><span class="dot"></span>工作提效<span class="count">97</span></a><a class="cat-chip" data-cat="life" href="/ai-practice/c/life/"><span class="dot"></span>AI 生活<span class="count">50</span></a></nav></div>
+  </div>
+  <main class="wrap">
+    <article>
+      <header class="issue-head">
+        <div class="eyebrow">AI 实干派 077 · 2026 年 12 月 25 日 · 周五 · 约 7 分钟读完</div>
+        <h1>砍掉八成 Agent，合并量没变；12 张旧菜谱做成一本节日礼物</h1>
+      </header>
+      
+      <section class="tldr">
+        <h2>30 秒速读</h2>
+        <ul><li><span class="tag" data-cat="productivity">工作提效</span><a href="#2026-12-25-01">Garry Tan 说，同样 17 小时里，24 个编码 Agent 线程合并了 87 个改动，前一天 165 个线程合并 86 个，测试运行次数少了 69%。</a></li><li><span class="tag" data-cat="life">AI 生活</span><a href="#2026-12-25-02">记者 John Brandon 用手机拍了约 12 份旧菜谱，交给 ChatGPT Dots，一条提示词就得到可打印的彩色食谱书，作为送妻子的节日礼物。</a></li><li><span class="tag" data-cat="perspective">AI 认知</span><a href="#2026-12-25-03">Greptile CEO Daksh Gupta 在 Latent Space 说，评审结论交给 Agent 去改时，误报的代价变高；公司称 v6 每次 1 美元的基础审查在自家测试里抓到 69.8% 的严重 bug。</a></li><li><span class="tag" data-cat="content">内容创作</span><a href="#2026-12-25-04">Anthropic 研究员 Alex Albert 分享了一句提示词，说加上之后 Opus 5.6 生成的讲解视频明显更好。</a></li><li><span class="tag" data-cat="productivity">工作提效</span><a href="#2026-12-25-05">Simon Willison 发布视频，演示他用 cookiecutter 模板、GitHub Actions 和 Claude Code 做出并发布 Datasette 插件 datasette-sparklines。</a></li></ul>
+      </section>
+      <section class="item" id="2026-12-25-01">
+        <div class="item-meta"><span class="tag" data-cat="productivity">工作提效</span><span>·</span>本周动态<span>·</span>2026-12-24<span>·</span>US</div>
+        <h3><a class="permalink" href="/ai-practice/i/2026-12-25-01/">01｜并行 Agent 从 165 个砍到 24 个，合并量一个没少</a></h3>
+        <dl class="facts"><dt>谁·场景</dt><dd>YC 总裁 Garry Tan，用大量编码 Agent 并行开发自己的项目 GBrain。</dd><dt>怎么用</dt><dd>把并行上限定为 10 个活跃线程，谁写的改动谁负责合入，积压超过 10 个待合并改动就暂停开新任务；精简指令，删掉不划算的 skill，按任务难度分配模型。</dd><dt>结果</dt><dd>他统计的 17 小时对比：合并 87 vs 86 个改动，测试运行 237 vs 775 次；用 particle-1 写小修复、Opus 审一遍，前 3 个合并总花费不到 7 美元。</dd><dt>你可以试</dt><dd>如果你同时开着多个 Agent，先设一个并行上限和一个积压上限，跑一天，对比合并数和 token 花费。</dd><dt>注意</dt><dd>这是他一天的对比，他还在做 Sonnet 和 Opus 处理日常任务的对比测试，3 天后才有结果；particle-1 来自 YC 投资的公司。</dd></dl>
+        <div class="body"><p>Garry Tan 在 <a href="https://x.com/garrytan/status/2136219911873855935">X 上</a>贴了两天的对比：前一天他同时跑 165 个编码 Agent 线程，第二天降到 24 个。同样 17 小时，GBrain 合并的改动是 87 个对 86 个，测试运行从 775 次降到 237 次。他的结论是：Agent 多了感觉快，少了产出一样，返工更少，也便宜得多。</p><p>他列出的新规则可以直接抄：<strong>活跃线程上限 10 个；写改动的 Agent 自己负责合入，不交接；待合并改动超过 10 个就不开新任务</strong>。他还在做一个失控检测器，Agent 一直烧 token 却不交付时就停止派新任务。管理 Agent 的指令页从 27KB 删到 6KB，删掉 3 个不划算的 skill，共 23,869 行。额外的 AI 审查只用在出了错无法撤回的改动上。</p><p>模型分工也很具体：小模型 particle-1 写小修复和做研究，强模型只读一遍结果。对在公司里试多 Agent 开发的工程师，这套做法的要点是<strong>限制在制品数量</strong>，瓶颈通常在审查和合入，开更多 Agent 解决不了。</p></div>
+        <div class="sources">原文：<a href="https://x.com/garrytan/status/2136219911873855935" target="_blank" rel="noopener" title="Garry Tan: In agent swarms and in life: Slow is smooth and smooth is fast.
+
+Yesterday I ran">Follow Builders (X)</a></div>
+      </section>
+      <section class="item" id="2026-12-25-02">
+        <div class="item-meta"><span class="tag" data-cat="life">AI 生活</span><span>·</span>本周演示<span>·</span>2026-12-25<span>·</span>US</div>
+        <h3><a class="permalink" href="/ai-practice/i/2026-12-25-02/">02｜拍下 12 张发黄的手写菜谱，AI 一次排成节日食谱书</a></h3>
+        <dl class="facts"><dt>谁·场景</dt><dd>Tom&#39;s Guide 撰稿人 John Brandon，想给妻子做一份手工感的圣诞礼物。</dd><dt>怎么用</dt><dd>翻出厨房里字迹模糊的手写菜谱和 20 多年前的旧食谱书，拍照上传到 ChatGPT Dots，只说要做一本带封面、每个菜谱一页、配色好看的可打印食谱书，之后又要了一个圣诞主题版。</dd><dt>结果</dt><dd>他说第一版不用改：自动标注菜谱原作者，加了成品示意图和烹饪时间栏；他照着其中的巧克力蛋糕做了一遍。</dd><dt>你可以试</dt><dd>把家里老人的手写菜谱拍照，交给能处理图片和排版的 AI，要求保留原作者署名，先打印低分辨率版试读。</dd><dt>注意</dt><dd>Dots 需要付费订阅，Plus 每月 20 美元，他用的是每月 100 美元的 Pro；家用打印机效果不够，他最后去了打印店。</dd></dl>
+        <div class="body"><p>John Brandon 在 <a href="https://www.tomsguide.com/ai/chatgpt/i-scanned-handwritten-holiday-recipes-into-chatgpt-dots-now-i-have-a-lush-recipe-book">Tom&#39;s Guide</a> 记录了这次制作。他在厨房翻出沾满污渍、快认不出字的手写菜谱和两本 20 多年前的印刷食谱书，用手机拍了约 12 份，上传给 ChatGPT 的 Agent 功能 Dots，提示词只有一句：做一本漂亮的可打印食谱书送妻子，一个封面加每个菜谱一页，配色要好看。</p><p>他说第一版就能用，没要求修改。Dots 自己加上了原菜谱作者的署名、成品示意图和标注烹饪时间的横幅。他再要一个圣诞版，Dots 加了常青枝、蔓越莓红和金色点缀，还有一段节日献词。之后他又扫了更多菜谱，把书扩充了不少。</p><p>交给 AI 的只有菜谱照片，不涉及账户或隐私数据，风险很低。<strong>手写字迹的识别结果仍要本人核对</strong>，配料用量认错了，做菜就会出问题。示意图是 AI 生成的，不是家里做出来的实物。最费事的一步是打印，他去了本地办公用品店。</p></div>
+        <div class="sources">原文：<a href="https://www.tomsguide.com/ai/chatgpt/i-scanned-handwritten-holiday-recipes-into-chatgpt-dots-now-i-have-a-lush-recipe-book" target="_blank" rel="noopener" title="I scanned handwritten holiday recipes into ChatGPT Dots — now I have a lush recipe book">Tom&#39;s Guide · AI</a></div>
+      </section>
+      <section class="item" id="2026-12-25-03">
+        <div class="item-meta"><span class="tag" data-cat="perspective">AI 认知</span><span>·</span>观点访谈<span>·</span>2026-12-24<span>·</span>US</div>
+        <h3><a class="permalink" href="/ai-practice/i/2026-12-25-03/">03｜AI 审代码，挑刺太多反而会让 Agent 改坏能跑的代码</a></h3>
+        <dl class="facts"><dt>谁说的</dt><dd>代码审查工具 Greptile 联创兼 CEO Daksh Gupta，在 Latent Space 播客接受访谈。</dd><dt>核心观点</dt><dd>他认为，AI 审查的结论如果交给编码 Agent 去执行，评估就要看三件事：建议值得采纳的比例、为了降成本减少推理后漏掉多少 bug、第二个 Agent 能否抓到第一个犯的错。</dd><dt>依据</dt><dd>依据来自客户行为：2024 年一位伦敦医疗科技公司的开发者先用 Greptile API 做审查机器人，后来客户自己把审查接回编码 Agent，形成“标 bug、修复、复查”的循环，Greptile 才做成产品 Grep Loop。</dd><dt>对你的意义</dt><dd>如果你让 Agent 按 AI 审查意见改代码，先抽查一批审查意见，统计有多少值得改，再决定哪些仓库开放自动合并。</dd><dt>争议·条件</dt><dd>是否放行自动合并要看改动范围，他说答案很大程度取决于改动碰不碰计费；69.8% 来自 Greptile 自己的 Validation Bench。</dd></dl>
+        <div class="body"><p><a href="https://latent.space/p/greptile/">Latent Space 这期节目</a>的开头是个反差：Greptile 的客户比 Greptile 自己更早给机器人开了合并 PR 的权限，造它的人反倒更清楚它会在哪些地方出错。问 Daksh Gupta 今天会放行哪些改动，他的回答很大程度取决于改动是否涉及计费。</p><p>他的核心论点是：<strong>人看到吹毛求疵的意见可以翻个白眼跳过，Agent 可能会老老实实重写本来能跑的代码。</strong> 所以评估审查工具要看精确率（多少建议值得执行）、召回率（把一次 8 美元的审查降到 50 美分，会漏掉哪些 bug）和独立性（第二个 Agent 能否抓住第一个的错误）。</p><p>对在团队里推 AI 审查的工程师和管理者，这三个指标可以直接拿来做内部评估。节目 58:51 起谈定价和自动合并，1:13:28 讲 Grep Loop。</p></div>
+        <div class="sources">原文：<a href="https://latent.space/p/greptile/" target="_blank" rel="noopener" title="The Death of Human Code Review? — Greptile CEO Daksh Gupta">Latent Space</a></div>
+      </section>
+      <section class="item" id="2026-12-25-04">
+        <div class="item-meta"><span class="tag" data-cat="content">内容创作</span><span>·</span>本周动态<span>·</span>2026-12-24<span>·</span>US</div>
+        <h3><a class="permalink" href="/ai-practice/i/2026-12-25-04/">04｜让 AI 做讲解视频，先告诉它观众只看一遍</a></h3>
+        <dl class="facts"><dt>谁·场景</dt><dd>Anthropic 研究员、Inside Anthropic 播客主持人 Alex Albert，在讲用 Claude 生成讲解视频。</dd><dt>怎么用</dt><dd>在提示词里加一句：假设观众没有任何背景、只会快速看一遍；只讲 2 到 3 个观点，像跟朋友聊天那样解释；有力的金句只留给几个关键时刻。</dd><dt>结果</dt><dd>他说这句话能帮 Claude 揣摩观众的处境；这条帖子获得约 2200 个赞。</dd><dt>你可以试</dt><dd>做短视频脚本或讲解稿时，把这句加进提示词，和不加的版本各生成一次，对比哪个更容易看懂。</dd><dt>注意</dt><dd>他讲的是 Opus 5.6 生成讲解视频的场景，换模型或换成长内容效果未必一样。</dd></dl>
+        <div class="body"><p>Alex Albert 在 <a href="https://x.com/alexalbert__/status/2136114693060313461">X 上</a>给了一句提示词，用来改善 Opus 5.6 生成的讲解视频：“假设观众没有任何背景，只会快速看一遍。只讲 2 到 3 个观点，像跟朋友说话一样解释。把有力的句子留给少数几个重要时刻。”他的解释是，这句话帮 Claude 建立了对观众的“心智理论”。</p><p>这句话有用，是因为它给的是<strong>观众条件</strong>，比“写得通俗点”具体得多：没有背景，只看一遍，只讲两三点，金句要少。做短视频、播客口播稿或产品演示的人，可以把这三条约束固定进自己的脚本模板。</p><p>同样的约束也适用于人写的稿子。用 AI 生成初稿后，可以按这三条自查：观点超过三个就删，金句扎堆就拆开。</p></div>
+        <div class="sources">原文：<a href="https://x.com/alexalbert__/status/2136114693060313461" target="_blank" rel="noopener" title="Alex Albert: Pro tip: add this line to your prompt to make the explainer videos Opus 5.6 gene">Follow Builders (X)</a></div>
+      </section>
+      <section class="item" id="2026-12-25-05">
+        <div class="item-meta"><span class="tag" data-cat="productivity">工作提效</span><span>·</span>本周演示<span>·</span>2026-12-25<span>·</span>US</div>
+        <h3><a class="permalink" href="/ai-practice/i/2026-12-25-05/">05｜Simon Willison 录下从模板到 PyPI 的插件发布全流程</a></h3>
+        <dl class="facts"><dt>谁·场景</dt><dd>开发者 Simon Willison，Datasette 的作者，在“Datasette Advent”系列第 25 天展示自己的插件开发流程。</dd><dt>怎么用</dt><dd>用 datasette-plugin cookiecutter 模板生成项目骨架，GitHub Actions 负责测试和发布，Claude Code 协助写一部分代码。</dd><dt>结果</dt><dd>做出的插件 datasette-sparklines 能把 JSON 数字数组渲染成行内小图表，已经发布到 PyPI，可以在 Datasette Lite 里试用。</dd><dt>你可以试</dt><dd>给你常维护的那类小工具做一个项目模板，把测试和发布交给 CI，再让编码 Agent 只负责具体功能。</dd><dt>注意</dt><dd>他对 Datasette 和这套模板非常熟悉，AI 只承担了一小部分工作，流程的主体是模板和自动化发布。</dd></dl>
+        <div class="body"><p>Simon Willison 在<a href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/">博客</a>发布了一段视频，完整演示他怎样做出并发布一个新的 Datasette 插件。视频里做的插件叫 datasette-sparklines，能把 JSON 数字数组变成行内小图表，已上架 PyPI，可在 Datasette Lite 里直接试。</p><p>他的分工值得参考：<strong>项目结构交给 cookiecutter 模板，测试和发布交给 GitHub Actions，Claude Code 只“帮一点忙”。</strong> 重复的工程步骤由固定模板和 CI 承担，AI 只用在写具体功能这一环，每次的不确定性就小了很多。</p><p>适合经常写小插件、小脚本的工程师：先把骨架和发布自动化做好，再让 Agent 去填功能，检查范围也会小很多。</p></div>
+        <div class="sources">原文：<a href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/" target="_blank" rel="noopener" title="How I build and release Datasette plugins (Datasette Advent Day 25)">Simon Willison</a></div>
+      </section>
+      <section class="action"><h2>今天可以做的一件事</h2><p>如果你在用编码 Agent，今天给它定两个上限：最多同时跑几个任务，最多积压几个没审完的改动，然后记录一天的合并数和花费，明天和平时比一比。如果你不写代码，就从家里翻出几张老人的手写菜谱，拍照交给 AI，让它整理成带署名的可打印页面，再找写菜谱的人核对一遍用量。</p></section>
+      <nav class="pager">
+        <span><a href="/ai-practice/d/2026-12-24/">← 2026 年 12 月 24 日 · 周四</a></span>
+        <span></span>
+      </nav>
+    </article>
+  </main>
+  <footer class="wrap site-footer">
+    <form class="subscribe" action="https://buttondown.com/api/emails/embed-subscribe/325louis" method="post" target="_blank">
+  <div class="subscribe-title">订阅 AI 实干派</div>
+  <input type="hidden" name="embed" value="1">
+  <input type="hidden" name="tag" value="ai-practice">
+  <div class="subscribe-row">
+    <input type="email" name="email" placeholder="你的邮箱" required aria-label="邮箱">
+    <button type="submit">订阅</button>
+  </div>
+  <div class="subscribe-freq">
+    <label><input type="radio" name="tag" value="ai-practice-daily" checked> 每天一期</label>
+    <label><input type="radio" name="tag" value="ai-practice-weekly"> 每周精选</label>
+  </div>
+  <p class="subscribe-note">邮件由 Buttondown 发送，可随时退订。订阅后也会收到卢佳斌博客的新文章通知。</p>
+  <p class="subscribe-note">也可以听：<a href="https://podcasts.apple.com/us/podcast/ai-%E5%AE%9E%E5%B9%B2%E6%B4%BE/id6826900340" target="_blank" rel="noopener" data-track-event="CTA Clicked" data-track-cta_id="podcast_apple" data-track-location="subscribe_form">Apple 播客</a> · <a href="/ai-practice/podcast/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="podcast_rss" data-track-location="subscribe_form">播客 RSS</a></p>
+</form>
+    <p>每天从全球一手来源中挑选，由 Claude 按编辑规则成稿。收入和效果按本人披露的口径呈现，不等于审计；每条都附原文链接。<a href="/">卢佳斌</a> 编辑 · <a href="/ai-practice/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="rss" data-track-location="footer">RSS</a></p>
+  </footer>
+</body>
+</html>

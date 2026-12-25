@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c26"
+      ],
+      "category": "content",
+      "kind": "本周动态",
+      "eventDate": "2026-12-24",
+      "headline": "让 AI 做讲解视频，先告诉它观众只看一遍",
+      "oneLiner": "Anthropic 研究员 Alex Albert 分享了一句提示词，说加上之后 Opus 5.6 生成的讲解视频明显更好。",
+      "who": "Anthropic 研究员、Inside Anthropic 播客主持人 Alex Albert，在讲用 Claude 生成讲解视频。",
+      "how": "在提示词里加一句：假设观众没有任何背景、只会快速看一遍；只讲 2 到 3 个观点，像跟朋友聊天那样解释；有力的金句只留给几个关键时刻。",
+      "result": "他说这句话能帮 Claude 揣摩观众的处境；这条帖子获得约 2200 个赞。",
+      "tryThis": "做短视频脚本或讲解稿时，把这句加进提示词，和不加的版本各生成一次，对比哪个更容易看懂。",
+      "caveat": "他讲的是 Opus 5.6 生成讲解视频的场景，换模型或换成长内容效果未必一样。",
+      "body": "Alex Albert 在 [X 上](https://x.com/alexalbert__/status/2136114693060313461)给了一句提示词，用来改善 Opus 5.6 生成的讲解视频：“假设观众没有任何背景，只会快速看一遍。只讲 2 到 3 个观点，像跟朋友说话一样解释。把有力的句子留给少数几个重要时刻。”他的解释是，这句话帮 Claude 建立了对观众的“心智理论”。\n\n这句话有用，是因为它给的是**观众条件**，比“写得通俗点”具体得多：没有背景，只看一遍，只讲两三点，金句要少。做短视频、播客口播稿或产品演示的人，可以把这三条约束固定进自己的脚本模板。\n\n同样的约束也适用于人写的稿子。用 AI 生成初稿后，可以按这三条自查：观点超过三个就删，金句扎堆就拆开。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Alex Albert: Pro tip: add this line to your prompt to make the explainer videos Opus 5.6 gene",
+          "url": "https://x.com/alexalbert__/status/2136114693060313461"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-25-04",
+      "issueDate": "2026-12-25",
+      "issueNumber": 77
+    },
+    {
+      "candidateIds": [
         "c12"
       ],
       "category": "content",

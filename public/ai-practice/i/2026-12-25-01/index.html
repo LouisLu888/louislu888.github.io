@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>并行 Agent 从 165 个砍到 24 个，合并量一个没少｜AI 实干派</title>
+  <meta name="description" content="Garry Tan 说，同样 17 小时里，24 个编码 Agent 线程合并了 87 个改动，前一天 165 个线程合并 86 个，测试运行次数少了 69%。">
+  <link rel="canonical" href="https://www.jiabinlu.com/ai-practice/i/2026-12-25-01/">
+  <meta property="og:site_name" content="AI 实干派">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="并行 Agent 从 165 个砍到 24 个，合并量一个没少｜AI 实干派">
+  <meta property="og:description" content="Garry Tan 说，同样 17 小时里，24 个编码 Agent 线程合并了 87 个改动，前一天 165 个线程合并 86 个，测试运行次数少了 69%。">
+  <meta property="og:url" content="https://www.jiabinlu.com/ai-practice/i/2026-12-25-01/">
+  <meta property="og:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-25.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="并行 Agent 从 165 个砍到 24 个，合并量一个没少｜AI 实干派">
+  <meta name="twitter:description" content="Garry Tan 说，同样 17 小时里，24 个编码 Agent 线程合并了 87 个改动，前一天 165 个线程合并 86 个，测试运行次数少了 69%。">
+  <meta name="twitter:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-25.png">
+  <link rel="icon" href="/ai-practice/logo.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 实干派" href="/ai-practice/feed.xml">
+  <link rel="stylesheet" href="/ai-practice/styles.css">
+  <script src="/vendor/amplitude-min.js" defer></script>
+  <script src="/analytics.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Jiabin Lu</a>
+      <nav class="site-nav" aria-label="站点">
+        <a href="/blog">博客</a>
+        <a href="/ai-practice/" class="active">AI 实干派</a>
+        <a href="/decks/">演讲</a>
+        <a href="/services">咨询</a>
+        <a href="/products">产品</a>
+      </nav>
+    </div>
+  </header>
+  <div class="section-bar">
+    <div class="wrap header-inner">
+      <a class="brand" href="/ai-practice/">
+        <img class="brand-mark" src="/ai-practice/logo.svg" alt="" width="34" height="34">
+        <span>
+          <span class="brand-name">AI 实干派</span>
+          <span class="brand-tag">看真正用 AI 拿到结果的人怎么做</span>
+        </span>
+      </a>
+      <nav class="tabs" aria-label="视图">
+        <a href="/ai-practice/">按日期</a>
+        <a href="/ai-practice/c/">按栏目</a>
+      </nav>
+    </div>
+    <div class="wrap"><nav class="cat-bar" aria-label="栏目"><a class="cat-chip" data-cat="perspective" href="/ai-practice/c/perspective/"><span class="dot"></span>AI 认知<span class="count">77</span></a><a class="cat-chip" data-cat="consulting" href="/ai-practice/c/consulting/"><span class="dot"></span>AI 咨询<span class="count">17</span></a><a class="cat-chip" data-cat="content" href="/ai-practice/c/content/"><span class="dot"></span>内容创作<span class="count">32</span></a><a class="cat-chip" data-cat="saas" href="/ai-practice/c/saas/"><span class="dot"></span>Micro SaaS<span class="count">31</span></a><a class="cat-chip" data-cat="app" href="/ai-practice/c/app/"><span class="dot"></span>AI App<span class="count">42</span></a><a class="cat-chip active" data-cat="productivity" href="/ai-practice/c/productivity/"><span class="dot"></span>工作提效<span class="count">97</span></a><a class="cat-chip" data-cat="life" href="/ai-practice/c/life/"><span class="dot"></span>AI 生活<span class="count">50</span></a></nav></div>
+  </div>
+  <main class="wrap">
+    <article>
+      <div class="eyebrow"><a href="/ai-practice/d/2026-12-25/">AI 实干派 077 · 2026 年 12 月 25 日 · 周五</a></div>
+      <section class="item item-single">
+        <div class="item-meta"><span class="tag" data-cat="productivity">工作提效</span><span>·</span>本周动态<span>·</span>2026-12-24<span>·</span>US</div>
+        <h1>并行 Agent 从 165 个砍到 24 个，合并量一个没少</h1>
+        <p class="summary">Garry Tan 说，同样 17 小时里，24 个编码 Agent 线程合并了 87 个改动，前一天 165 个线程合并 86 个，测试运行次数少了 69%。</p>
+        <dl class="facts"><dt>谁·场景</dt><dd>YC 总裁 Garry Tan，用大量编码 Agent 并行开发自己的项目 GBrain。</dd><dt>怎么用</dt><dd>把并行上限定为 10 个活跃线程，谁写的改动谁负责合入，积压超过 10 个待合并改动就暂停开新任务；精简指令，删掉不划算的 skill，按任务难度分配模型。</dd><dt>结果</dt><dd>他统计的 17 小时对比：合并 87 vs 86 个改动，测试运行 237 vs 775 次；用 particle-1 写小修复、Opus 审一遍，前 3 个合并总花费不到 7 美元。</dd><dt>你可以试</dt><dd>如果你同时开着多个 Agent，先设一个并行上限和一个积压上限，跑一天，对比合并数和 token 花费。</dd><dt>注意</dt><dd>这是他一天的对比，他还在做 Sonnet 和 Opus 处理日常任务的对比测试，3 天后才有结果；particle-1 来自 YC 投资的公司。</dd></dl>
+        <div class="body"><p>Garry Tan 在 <a href="https://x.com/garrytan/status/2136219911873855935">X 上</a>贴了两天的对比：前一天他同时跑 165 个编码 Agent 线程，第二天降到 24 个。同样 17 小时，GBrain 合并的改动是 87 个对 86 个，测试运行从 775 次降到 237 次。他的结论是：Agent 多了感觉快，少了产出一样，返工更少，也便宜得多。</p><p>他列出的新规则可以直接抄：<strong>活跃线程上限 10 个；写改动的 Agent 自己负责合入，不交接；待合并改动超过 10 个就不开新任务</strong>。他还在做一个失控检测器，Agent 一直烧 token 却不交付时就停止派新任务。管理 Agent 的指令页从 27KB 删到 6KB，删掉 3 个不划算的 skill，共 23,869 行。额外的 AI 审查只用在出了错无法撤回的改动上。</p><p>模型分工也很具体：小模型 particle-1 写小修复和做研究，强模型只读一遍结果。对在公司里试多 Agent 开发的工程师，这套做法的要点是<strong>限制在制品数量</strong>，瓶颈通常在审查和合入，开更多 Agent 解决不了。</p></div>
+        <div class="sources">原文：<a href="https://x.com/garrytan/status/2136219911873855935" target="_blank" rel="noopener" title="Garry Tan: In agent swarms and in life: Slow is smooth and smooth is fast.
+
+Yesterday I ran">Follow Builders (X)</a></div>
+      </section>
+      <nav class="pager">
+        <span><a href="/ai-practice/d/2026-12-25/">← 当期全部 5 条</a></span>
+        <span><a href="/ai-practice/c/productivity/">更多「工作提效」→</a></span>
+      </nav>
+    </article>
+  </main>
+  <footer class="wrap site-footer">
+    <form class="subscribe" action="https://buttondown.com/api/emails/embed-subscribe/325louis" method="post" target="_blank">
+  <div class="subscribe-title">订阅 AI 实干派</div>
+  <input type="hidden" name="embed" value="1">
+  <input type="hidden" name="tag" value="ai-practice">
+  <div class="subscribe-row">
+    <input type="email" name="email" placeholder="你的邮箱" required aria-label="邮箱">
+    <button type="submit">订阅</button>
+  </div>
+  <div class="subscribe-freq">
+    <label><input type="radio" name="tag" value="ai-practice-daily" checked> 每天一期</label>
+    <label><input type="radio" name="tag" value="ai-practice-weekly"> 每周精选</label>
+  </div>
+  <p class="subscribe-note">邮件由 Buttondown 发送，可随时退订。订阅后也会收到卢佳斌博客的新文章通知。</p>
+  <p class="subscribe-note">也可以听：<a href="https://podcasts.apple.com/us/podcast/ai-%E5%AE%9E%E5%B9%B2%E6%B4%BE/id6826900340" target="_blank" rel="noopener" data-track-event="CTA Clicked" data-track-cta_id="podcast_apple" data-track-location="subscribe_form">Apple 播客</a> · <a href="/ai-practice/podcast/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="podcast_rss" data-track-location="subscribe_form">播客 RSS</a></p>
+</form>
+    <p>每天从全球一手来源中挑选，由 Claude 按编辑规则成稿。收入和效果按本人披露的口径呈现，不等于审计；每条都附原文链接。<a href="/">卢佳斌</a> 编辑 · <a href="/ai-practice/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="rss" data-track-location="footer">RSS</a></p>
+  </footer>
+</body>
+</html>

@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-24T14:44:22.303Z",
+  "updatedAt": "2026-12-25T14:44:02.406Z",
   "categories": [
     {
       "id": "perspective",
       "name": "AI 认知",
       "en": "Perspectives on AI",
       "desc": "方法论与世界观：一线的人怎么看 AI 的能力边界和走向，人该怎么和 AI 一起工作",
-      "count": 76
+      "count": 77
     },
     {
       "id": "consulting",
@@ -20,7 +20,7 @@
       "name": "内容创作",
       "en": "AI content creation",
       "desc": "用 AI 辅助研究与制作，积累受众，获得广告、赞助和相关收入",
-      "count": 31
+      "count": 32
     },
     {
       "id": "saas",
@@ -41,17 +41,54 @@
       "name": "工作提效",
       "en": "AI at work",
       "desc": "真实工作场景里的步骤、输入与产物、人工检查和失败",
-      "count": 95
+      "count": 97
     },
     {
       "id": "life",
       "name": "AI 生活",
       "en": "AI in daily life",
       "desc": "个人和家庭用 AI 办生活里的事：个人助手、清理忘了取消的订阅、打客服电话追回退款、账单、看病、出行",
-      "count": 49
+      "count": 50
     }
   ],
   "days": [
+    {
+      "date": "2026-12-25",
+      "number": 77,
+      "title": "砍掉八成 Agent，合并量没变；12 张旧菜谱做成一本节日礼物",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 7,
+      "itemCount": 5,
+      "categoryCounts": {
+        "productivity": 2,
+        "life": 1,
+        "perspective": 1,
+        "content": 1
+      },
+      "headlines": [
+        {
+          "category": "productivity",
+          "headline": "并行 Agent 从 165 个砍到 24 个，合并量一个没少"
+        },
+        {
+          "category": "life",
+          "headline": "拍下 12 张发黄的手写菜谱，AI 一次排成节日食谱书"
+        },
+        {
+          "category": "perspective",
+          "headline": "AI 审代码，挑刺太多反而会让 Agent 改坏能跑的代码"
+        },
+        {
+          "category": "content",
+          "headline": "让 AI 做讲解视频，先告诉它观众只看一遍"
+        },
+        {
+          "category": "productivity",
+          "headline": "Simon Willison 录下从模板到 PyPI 的插件发布全流程"
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "number": 76,
