@@ -14,6 +14,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>2026-12-25 · 砍掉八成 Agent，合并量没变；12 张旧菜谱做成一本节日礼物</title>
+      <link>https://www.jiabinlu.com/ai-practice/d/2026-12-25/</link>
+      <description>并行 Agent 从 165 个砍到 24 个，合并量一个没少；拍下 12 张发黄的手写菜谱，AI 一次排成节日食谱书；AI 审代码，挑刺太多反而会让 Agent 改坏能跑的代码；让 AI 做讲解视频，先告诉它观众只看一遍；Simon Willison 录下从模板到 PyPI 的插件发布全流程（本集语音由 AI 合成）</description>
+      <content:encoded><![CDATA[<p><a href="https://www.jiabinlu.com/ai-practice/d/2026-12-25/">图文版</a> · 本集口播稿与语音由 AI 生成合成</p><p>00:00 并行 Agent 从 165 个砍到 24 个，合并量一个没少<br>02:15 拍下 12 张发黄的手写菜谱，AI 一次排成节日食谱书<br>03:43 AI 审代码，挑刺太多反而会让 Agent 改坏能跑的代码<br>05:14 让 AI 做讲解视频，先告诉它观众只看一遍<br>06:20 Simon Willison 录下从模板到 PyPI 的插件发布全流程<br>07:23 今天可以做的一件事</p><p><b>并行 Agent 从 165 个砍到 24 个，合并量一个没少</b><br><a href="https://x.com/garrytan/status/2136219911873855935">Follow Builders (X)</a></p><p><b>拍下 12 张发黄的手写菜谱，AI 一次排成节日食谱书</b><br><a href="https://www.tomsguide.com/ai/chatgpt/i-scanned-handwritten-holiday-recipes-into-chatgpt-dots-now-i-have-a-lush-recipe-book">Tom's Guide · AI</a></p><p><b>AI 审代码，挑刺太多反而会让 Agent 改坏能跑的代码</b><br><a href="https://latent.space/p/greptile/">Latent Space</a></p><p><b>让 AI 做讲解视频，先告诉它观众只看一遍</b><br><a href="https://x.com/alexalbert__/status/2136114693060313461">Follow Builders (X)</a></p><p><b>Simon Willison 录下从模板到 PyPI 的插件发布全流程</b><br><a href="https://simonwillison.net/2026/Dec/25/building-datasette-plugins/">Simon Willison</a></p>]]></content:encoded>
+      <enclosure url="https://audio.jiabinlu.com/ai-practice-2026-12-25.mp3" length="2923004" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-practice-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 22:45:21 GMT</pubDate>
+      <itunes:duration>00:08:07</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-24 · 19 岁做出月入约 60 万美元的剪辑 App，Skydive 五分钟整理 35 张发票</title>
       <link>https://www.jiabinlu.com/ai-practice/d/2026-12-24/</link>
       <description>19 岁带货达人做剪辑 App，三个月月入约 60 万美元；35 张客户发票，ChatGPT Skydive 五分钟下载并改名归档；五行任务说明加一个文本文件夹，让 AI 智能体不再写套话；OpenAI 开发者的早晨：和个人助手通话五分钟；Claude Code 负责人：把你觉得太难的任务交给 Claude（本集语音由 AI 合成）</description>
