@@ -14,6 +14,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>2026-12-26 · 月耗 2000 亿 Token 的家用机房，以及最强模型“太守规矩”的问题</title>
+      <link>https://www.jiabinlu.com/ai-practice/d/2026-12-26/</link>
+      <description>月耗 2000 亿 Token，他的工作时间反而变短了；Anthropic 研究员：最强模型太守规矩，拖慢了内部效率；记者用 AI 耳机录了两周会议和电话，待办自动生成（本集语音由 AI 合成）</description>
+      <content:encoded><![CDATA[<p><a href="https://www.jiabinlu.com/ai-practice/d/2026-12-26/">图文版</a> · 本集口播稿与语音由 AI 生成合成</p><p>00:00 月耗 2000 亿 Token，他的工作时间反而变短了<br>03:20 Anthropic 研究员：最强模型太守规矩，拖慢了内部效率<br>04:34 记者用 AI 耳机录了两周会议和电话，待办自动生成<br>06:08 今天可以做的一件事</p><p><b>月耗 2000 亿 Token，他的工作时间反而变短了</b><br><a href="https://ranchen.org/content/20261225-ranchen-article-road-to-one-trillion-tokens-2">陈然 ranchen.org</a></p><p><b>Anthropic 研究员：最强模型太守规矩，拖慢了内部效率</b><br><a href="https://simonwillison.net/2026/Dec/26/sholto-douglas/">Simon Willison</a></p><p><b>记者用 AI 耳机录了两周会议和电话，待办自动生成</b><br><a href="https://www.tomsguide.com/ai/i-made-the-plaud-one-wearable-my-primary-ai-note-taker-for-two-weeks-and-now-its-my-favorite-meeting-interview-and-phone-call-transcriber">Tom's Guide · AI</a></p>]]></content:encoded>
+      <enclosure url="https://audio.jiabinlu.com/ai-practice-2026-12-26.mp3" length="2479484" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-practice-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 22:45:01 GMT</pubDate>
+      <itunes:duration>00:06:53</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-25 · 砍掉八成 Agent，合并量没变；12 张旧菜谱做成一本节日礼物</title>
       <link>https://www.jiabinlu.com/ai-practice/d/2026-12-25/</link>
       <description>并行 Agent 从 165 个砍到 24 个，合并量一个没少；拍下 12 张发黄的手写菜谱，AI 一次排成节日食谱书；AI 审代码，挑刺太多反而会让 Agent 改坏能跑的代码；让 AI 做讲解视频，先告诉它观众只看一遍；Simon Willison 录下从模板到 PyPI 的插件发布全流程（本集语音由 AI 合成）</description>
