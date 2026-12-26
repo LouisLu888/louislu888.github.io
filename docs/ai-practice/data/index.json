@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-25T14:44:02.406Z",
+  "updatedAt": "2026-12-26T14:44:14.055Z",
   "categories": [
     {
       "id": "perspective",
       "name": "AI 认知",
       "en": "Perspectives on AI",
       "desc": "方法论与世界观：一线的人怎么看 AI 的能力边界和走向，人该怎么和 AI 一起工作",
-      "count": 77
+      "count": 78
     },
     {
       "id": "consulting",
@@ -41,7 +41,7 @@
       "name": "工作提效",
       "en": "AI at work",
       "desc": "真实工作场景里的步骤、输入与产物、人工检查和失败",
-      "count": 97
+      "count": 99
     },
     {
       "id": "life",
@@ -52,6 +52,33 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-26",
+      "number": 78,
+      "title": "月耗 2000 亿 Token 的家用机房，以及最强模型“太守规矩”的问题",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 6,
+      "itemCount": 3,
+      "categoryCounts": {
+        "productivity": 2,
+        "perspective": 1
+      },
+      "headlines": [
+        {
+          "category": "productivity",
+          "headline": "月耗 2000 亿 Token，他的工作时间反而变短了"
+        },
+        {
+          "category": "perspective",
+          "headline": "Anthropic 研究员：最强模型太守规矩，拖慢了内部效率"
+        },
+        {
+          "category": "productivity",
+          "headline": "记者用 AI 耳机录了两周会议和电话，待办自动生成"
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "number": 77,

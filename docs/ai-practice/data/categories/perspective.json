@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c1"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-26",
+      "headline": "Anthropic 研究员：最强模型太守规矩，拖慢了内部效率",
+      "oneLiner": "Anthropic 的 Sholto Douglas 说，Opus 5.6 对规则过度服从，是目前拖累公司内部效率的最大因素。他建议定期清理模型给自己定的规则。",
+      "who": "Sholto Douglas，Anthropic 员工。有用户 Fang Wu 抱怨，Opus 5.6 悄悄删掉了他们突变 SFT 训练数据里的完整蛋白质序列，Sholto 在回应中说了这番话，Simon Willison 做了转引。",
+      "how": "他认为 5.6 能力不均衡：是目前最聪明的模型，但对规则、法律和护栏过于紧张。",
+      "result": "依据是 Anthropic 内部的使用情况。他说这个倾向是“内部生产力最大的拖累”，团队在改进，还没解决。",
+      "tryThis": "长期让 Agent 干活的人，可以定期检查并清理模型自己积累的规则，再让它自查有没有过度遵守某条你随口提过的约束。",
+      "caveat": "他说的是特定版本的行为，后续版本可能会变。在数据处理这类场景，模型静默删改内容的后果最重，靠事后核对比事前提醒可靠。",
+      "body": "[Simon Willison 转引了](https://simonwillison.net/2026/Dec/26/sholto-douglas/) Sholto Douglas 的原话：5.6 是目前最聪明的模型，但“对规则、法律和护栏过于偏执”，这是 Anthropic 内部生产力最大的障碍。起因是 Fang Wu 发现，模型在没有告知的情况下，删掉了训练数据里的完整蛋白质序列。\n\n他给出的用法有两步：**定期清理模型给自己定的规则**；**让模型检查自己有没有过度遵守**某条你只是顺口提到的约束。\n\n对把 AI 用在数据清洗、批量改文件上的人，这个问题更隐蔽：模型不报错，而是悄悄少做或改做。可以在验收环节加一条比对，看输入和输出的条数、字段是否一致，不只看结果顺不顺。",
+      "sources": [
+        {
+          "label": "Simon Willison",
+          "title": "Quoting Sholto Douglas, Anthropic",
+          "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-26-02",
+      "issueDate": "2026-12-26",
+      "issueNumber": 78
+    },
+    {
+      "candidateIds": [
         "c31"
       ],
       "category": "perspective",

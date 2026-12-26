@@ -1,18 +1,18 @@
 # AI 实干派 · 来源命中率
 
-统计范围：76 期（不含样刊）。候选数和初筛数从有记录的 76 期开始累计。
+统计范围：77 期（不含样刊）。候选数和初筛数从有记录的 77 期开始累计。
 
 | 来源 | 栏目 | 候选 | 初筛入选 | 成稿 | 成稿率 | 最近成稿 |
 |---|---|---|---|---|---|---|
-| Follow Builders (X) | productivity | 2102 | 233 | 78 | 4% | 2026-12-25 |
-| Simon Willison | productivity | 228 | 79 | 42 | 18% | 2026-12-25 |
+| Follow Builders (X) | productivity | 2120 | 237 | 78 | 4% | 2026-12-25 |
+| Simon Willison | productivity | 231 | 80 | 43 | 19% | 2026-12-26 |
 | Latent Space | perspective | 125 | 37 | 30 | 24% | 2026-12-25 |
-| Tom's Guide · AI | life | 76 | 36 | 27 | 36% | 2026-12-25 |
+| Tom's Guide · AI | life | 78 | 37 | 28 | 36% | 2026-12-26 |
 | Startup Ideas Podcast (Greg Isenberg) | app | 27 | 24 | 24 | 89% | 2026-12-24 |
 | Starter Story Podcast | saas | 22 | 20 | 20 | 91% | 2026-12-24 |
 | Lenny's Newsletter & Podcast | productivity | 57 | 24 | 19 | 33% | 2026-12-22 |
+| 陈然 ranchen.org | content | 16 | 14 | 13 | 81% | 2026-12-26 |
 | Lifehacker | life | 34 | 20 | 12 | 35% | 2026-12-24 |
-| 陈然 ranchen.org | content | 15 | 13 | 12 | 80% | 2026-12-22 |
 | Riley Brown | productivity | 44 | 23 | 9 | 20% | 2026-12-20 |
 | How I AI (Claire Vo) | productivity | 21 | 12 | 9 | 43% | 2026-12-12 |
 | 少数派 | life | 30 | 11 | 9 | 30% | 2026-12-17 |
@@ -45,7 +45,7 @@
 | Training Data (Sequoia) | perspective | 6 | 1 | 0 | 0% | - |
 | Consulting Success Podcast | consulting | 3 | 1 | 0 | 0% | - |
 | Lenny's Newsletter | （已移除） | 3 | 1 | 0 | 0% | - |
-| Ali Abdaal | content | 64 | 0 | 0 | 0% | - |
+| Ali Abdaal | content | 66 | 0 | 0 | 0% | - |
 | Liam Ottley / Morningside AI | consulting | 11 | 0 | 0 | 0% | - |
 | Minus One (South Park Commons) | perspective | 6 | 0 | 0 | 0% | - |
 | Lex Fridman Podcast | perspective | 5 | 0 | 0 | 0% | - |
