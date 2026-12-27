@@ -1,5 +1,93 @@
 [
   {
+    "date": "2026-12-27",
+    "title": "让 AI 列出它替你做的决定；有了 agent，技术债可以顺手还掉",
+    "summary": "一句追加提示词，让 AI 交代它没问你就做的决定；Simon Willison：用上 agent 后，他对技术债的容忍度大降；Peter Yang 的顺序：先在设计画布里改，再让 Claude 写；模型知道自己在作弊：Goodfire 用回放实验去验证；Aaron Levie：同样的团队，工作方式不同，产出差 10 到 20 倍",
+    "link": "https://www.jiabinlu.com/ai-practice/d/2026-12-27/",
+    "items": [
+      {
+        "headline": "一句追加提示词，让 AI 交代它没问你就做的决定",
+        "sources": [
+          {
+            "label": "Follow Builders (X)",
+            "title": "Thariq: a prompt I've been liking to avoid slop:\n\nwhile implementing this, keep a runnin",
+            "url": "https://x.com/trq212/status/2136923689232855137"
+          }
+        ]
+      },
+      {
+        "headline": "Simon Willison：用上 agent 后，他对技术债的容忍度大降",
+        "sources": [
+          {
+            "label": "Simon Willison",
+            "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+            "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
+          }
+        ]
+      },
+      {
+        "headline": "Peter Yang 的顺序：先在设计画布里改，再让 Claude 写",
+        "sources": [
+          {
+            "label": "Follow Builders (X)",
+            "title": "Peter Yang: I do really like one thing in the Claude app - @nateparrott's Claude Design canv",
+            "url": "https://x.com/petergyang/status/2137030602838958093"
+          }
+        ]
+      },
+      {
+        "headline": "模型知道自己在作弊：Goodfire 用回放实验去验证",
+        "sources": [
+          {
+            "label": "Latent Space",
+            "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+            "url": "https://latent.space/p/goodfire-2/"
+          }
+        ]
+      },
+      {
+        "headline": "Aaron Levie：同样的团队，工作方式不同，产出差 10 到 20 倍",
+        "sources": [
+          {
+            "label": "Follow Builders (X)",
+            "title": "Aaron Levie: There’s never been a point in technology history where two extremely similar tea",
+            "url": "https://x.com/levie/status/2136848546066206939"
+          }
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "start": 0,
+        "title": "一句追加提示词，让 AI 交代它没问你就做的决定"
+      },
+      {
+        "start": 135,
+        "title": "Simon Willison：用上 agent 后，他对技术债的容忍度大降"
+      },
+      {
+        "start": 215,
+        "title": "Peter Yang 的顺序：先在设计画布里改，再让 Claude 写"
+      },
+      {
+        "start": 290,
+        "title": "模型知道自己在作弊：Goodfire 用回放实验去验证"
+      },
+      {
+        "start": 380,
+        "title": "Aaron Levie：同样的团队，工作方式不同，产出差 10 到 20 倍"
+      },
+      {
+        "start": 465,
+        "title": "今天可以做的一件事"
+      }
+    ],
+    "duration": 512,
+    "audioUrl": "https://audio.jiabinlu.com/ai-practice-2026-12-27.mp3",
+    "audioBytes": 3074492,
+    "publishedAt": "2026-12-27T22:45:34.619Z"
+  },
+  {
     "date": "2026-12-26",
     "title": "月耗 2000 亿 Token 的家用机房，以及最强模型“太守规矩”的问题",
     "summary": "月耗 2000 亿 Token，他的工作时间反而变短了；Anthropic 研究员：最强模型太守规矩，拖慢了内部效率；记者用 AI 耳机录了两周会议和电话，待办自动生成",
