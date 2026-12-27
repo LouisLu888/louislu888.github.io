@@ -1,13 +1,13 @@
 # AI 实干派 · 来源命中率
 
-统计范围：77 期（不含样刊）。候选数和初筛数从有记录的 77 期开始累计。
+统计范围：78 期（不含样刊）。候选数和初筛数从有记录的 78 期开始累计。
 
 | 来源 | 栏目 | 候选 | 初筛入选 | 成稿 | 成稿率 | 最近成稿 |
 |---|---|---|---|---|---|---|
-| Follow Builders (X) | productivity | 2120 | 237 | 78 | 4% | 2026-12-25 |
-| Simon Willison | productivity | 231 | 80 | 43 | 19% | 2026-12-26 |
-| Latent Space | perspective | 125 | 37 | 30 | 24% | 2026-12-25 |
-| Tom's Guide · AI | life | 78 | 37 | 28 | 36% | 2026-12-26 |
+| Follow Builders (X) | productivity | 2143 | 240 | 81 | 4% | 2026-12-27 |
+| Simon Willison | productivity | 234 | 82 | 44 | 19% | 2026-12-27 |
+| Latent Space | perspective | 126 | 38 | 31 | 25% | 2026-12-27 |
+| Tom's Guide · AI | life | 79 | 37 | 28 | 35% | 2026-12-26 |
 | Startup Ideas Podcast (Greg Isenberg) | app | 27 | 24 | 24 | 89% | 2026-12-24 |
 | Starter Story Podcast | saas | 22 | 20 | 20 | 91% | 2026-12-24 |
 | Lenny's Newsletter & Podcast | productivity | 57 | 24 | 19 | 33% | 2026-12-22 |
@@ -15,12 +15,12 @@
 | Lifehacker | life | 34 | 20 | 12 | 35% | 2026-12-24 |
 | Riley Brown | productivity | 44 | 23 | 9 | 20% | 2026-12-20 |
 | How I AI (Claire Vo) | productivity | 21 | 12 | 9 | 43% | 2026-12-12 |
-| 少数派 | life | 30 | 11 | 9 | 30% | 2026-12-17 |
+| 少数派 | life | 31 | 11 | 9 | 29% | 2026-12-17 |
 | Smart Bear Live | saas | 10 | 9 | 9 | 90% | 2026-12-13 |
 | Starter Story (YouTube) | saas | 97 | 60 | 8 | 8% | 2026-12-18 |
 | The Every Podcast (AI & I) | productivity | 12 | 9 | 7 | 58% | 2026-12-23 |
 | Theoretically Media | content | 24 | 7 | 7 | 29% | 2026-12-19 |
-| Behind the Craft (Peter Yang) | productivity | 11 | 11 | 5 | 45% | 2026-12-20 |
+| Behind the Craft (Peter Yang) | productivity | 12 | 11 | 5 | 42% | 2026-12-20 |
 | Sub Club (RevenueCat) | app | 6 | 5 | 5 | 83% | 2026-12-23 |
 | Supercompanies (Greg Shove / Section) | consulting | 8 | 8 | 4 | 50% | 2026-12-02 |
 | The Superwall Podcast | app | 8 | 7 | 4 | 50% | 2026-12-04 |
@@ -34,7 +34,7 @@
 | Hamel Husain | consulting | 2 | 2 | 2 | 100% | 2026-12-18 |
 | Y Combinator / Lightcone (YouTube) | saas | 49 | 11 | 1 | 2% | 2026-12-03 |
 | Unsupervised Learning (Redpoint) | perspective | 7 | 1 | 1 | 14% | 2026-11-05 |
-| The AI Daily Brief | perspective | 72 | 13 | 0 | 0% | - |
+| The AI Daily Brief | perspective | 73 | 13 | 0 | 0% | - |
 | Rest of World | - | 29 | 4 | 0 | 0% | - |
 | Adam Lyttle | app | 12 | 4 | 0 | 0% | - |
 | NYT Personal Tech | life | 7 | 4 | 0 | 0% | - |
@@ -45,7 +45,7 @@
 | Training Data (Sequoia) | perspective | 6 | 1 | 0 | 0% | - |
 | Consulting Success Podcast | consulting | 3 | 1 | 0 | 0% | - |
 | Lenny's Newsletter | （已移除） | 3 | 1 | 0 | 0% | - |
-| Ali Abdaal | content | 66 | 0 | 0 | 0% | - |
+| Ali Abdaal | content | 67 | 0 | 0 | 0% | - |
 | Liam Ottley / Morningside AI | consulting | 11 | 0 | 0 | 0% | - |
 | Minus One (South Park Commons) | perspective | 6 | 0 | 0 | 0% | - |
 | Lex Fridman Podcast | perspective | 5 | 0 | 0 | 0% | - |

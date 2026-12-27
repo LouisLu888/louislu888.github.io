@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simon Willison：用上 agent 后，他对技术债的容忍度大降｜AI 实干派</title>
+  <meta name="description" content="Simon Willison 说，重度使用 coding agent 后，重构一个方法、同步改测试和文档只需要一句提示词，可以当支线任务跑，几分钟后他再来审查。所以他现在很少容忍技术债。">
+  <link rel="canonical" href="https://www.jiabinlu.com/ai-practice/i/2026-12-27-02/">
+  <meta property="og:site_name" content="AI 实干派">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Simon Willison：用上 agent 后，他对技术债的容忍度大降｜AI 实干派">
+  <meta property="og:description" content="Simon Willison 说，重度使用 coding agent 后，重构一个方法、同步改测试和文档只需要一句提示词，可以当支线任务跑，几分钟后他再来审查。所以他现在很少容忍技术债。">
+  <meta property="og:url" content="https://www.jiabinlu.com/ai-practice/i/2026-12-27-02/">
+  <meta property="og:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-27.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Simon Willison：用上 agent 后，他对技术债的容忍度大降｜AI 实干派">
+  <meta name="twitter:description" content="Simon Willison 说，重度使用 coding agent 后，重构一个方法、同步改测试和文档只需要一句提示词，可以当支线任务跑，几分钟后他再来审查。所以他现在很少容忍技术债。">
+  <meta name="twitter:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-27.png">
+  <link rel="icon" href="/ai-practice/logo.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 实干派" href="/ai-practice/feed.xml">
+  <link rel="stylesheet" href="/ai-practice/styles.css">
+  <script src="/vendor/amplitude-min.js" defer></script>
+  <script src="/analytics.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Jiabin Lu</a>
+      <nav class="site-nav" aria-label="站点">
+        <a href="/blog">博客</a>
+        <a href="/ai-practice/" class="active">AI 实干派</a>
+        <a href="/decks/">演讲</a>
+        <a href="/services">咨询</a>
+        <a href="/products">产品</a>
+      </nav>
+    </div>
+  </header>
+  <div class="section-bar">
+    <div class="wrap header-inner">
+      <a class="brand" href="/ai-practice/">
+        <img class="brand-mark" src="/ai-practice/logo.svg" alt="" width="34" height="34">
+        <span>
+          <span class="brand-name">AI 实干派</span>
+          <span class="brand-tag">看真正用 AI 拿到结果的人怎么做</span>
+        </span>
+      </a>
+      <nav class="tabs" aria-label="视图">
+        <a href="/ai-practice/">按日期</a>
+        <a href="/ai-practice/c/">按栏目</a>
+      </nav>
+    </div>
+    <div class="wrap"><nav class="cat-bar" aria-label="栏目"><a class="cat-chip" data-cat="perspective" href="/ai-practice/c/perspective/"><span class="dot"></span>AI 认知<span class="count">80</span></a><a class="cat-chip" data-cat="consulting" href="/ai-practice/c/consulting/"><span class="dot"></span>AI 咨询<span class="count">17</span></a><a class="cat-chip" data-cat="content" href="/ai-practice/c/content/"><span class="dot"></span>内容创作<span class="count">32</span></a><a class="cat-chip" data-cat="saas" href="/ai-practice/c/saas/"><span class="dot"></span>Micro SaaS<span class="count">31</span></a><a class="cat-chip" data-cat="app" href="/ai-practice/c/app/"><span class="dot"></span>AI App<span class="count">42</span></a><a class="cat-chip active" data-cat="productivity" href="/ai-practice/c/productivity/"><span class="dot"></span>工作提效<span class="count">102</span></a><a class="cat-chip" data-cat="life" href="/ai-practice/c/life/"><span class="dot"></span>AI 生活<span class="count">50</span></a></nav></div>
+  </div>
+  <main class="wrap">
+    <article>
+      <div class="eyebrow"><a href="/ai-practice/d/2026-12-27/">AI 实干派 079 · 2026 年 12 月 27 日 · 周日</a></div>
+      <section class="item item-single">
+        <div class="item-meta"><span class="tag" data-cat="productivity">工作提效</span><span>·</span>本周动态<span>·</span>2026-12-27<span>·</span>US</div>
+        <h1>Simon Willison：用上 agent 后，他对技术债的容忍度大降</h1>
+        <p class="summary">Simon Willison 说，重度使用 coding agent 后，重构一个方法、同步改测试和文档只需要一句提示词，可以当支线任务跑，几分钟后他再来审查。所以他现在很少容忍技术债。</p>
+        <dl class="facts"><dt>谁·场景</dt><dd>开发者 Simon Willison，在 Hacker News 一篇关于 Colin Percival 访谈的讨论下写了这条评论，后来贴到了自己的博客。</dd><dt>怎么用</dt><dd>他把重构当成交给 agent 的“side quest”，比如让它把某个方法拆成新类，并更新测试、文档和所有调用的地方，自己继续做主线工作。</dd><dt>结果</dt><dd>他说几分钟后就能审查重构结果。过去拖着不还的技术债，现在顺手就能还掉，他的容忍度“大幅下降”。</dd><dt>你可以试</dt><dd>从代码库里挑一处你一直想重构却嫌麻烦的地方，写一条范围清楚的指令，明确要求连测试、文档和调用点一起改，交给 agent 在后台跑，你负责审查 diff。</dd><dt>注意</dt><dd>前提是测试覆盖足够，审查能接得住。测试薄弱的项目里，大范围重构出错的风险会转到审查这一步。</dd></dl>
+        <div class="body"><p>Simon Willison 在<a href="https://simonwillison.net/2026/Dec/27/hn-51072289/">博客</a>里说，开始重度使用 coding agent 以后，他对技术债的容忍度“大幅下降”。过去欠技术债是在开发时间上做交易：先拿到短期速度，以后再还。现在，“把这个方法重构成一个新类，然后更新测试、文档和所有用到它的地方”只是一句提示词，可以作为支线任务跑，他几分钟后回来审查就行。</p><p>这改变的是<strong>成本核算</strong>。如果清理的主要成本是人的时间，团队自然会一直往后拖。agent 接手执行以后，剩下的成本主要是写清指令和审查结果。适合这样做的重构有个共同点：<strong>范围明确，影响面能列出来</strong>，比如拆类、改名、统一接口。</p><p>可以参考的习惯是：主线工作照常推进，发现小毛病不记进待办，直接派给 agent 当支线去修。审查时重点看测试有没有真跑通，以及有没有漏改的调用点。</p></div>
+        <div class="sources">原文：<a href="https://simonwillison.net/2026/Dec/27/hn-51072289/" target="_blank" rel="noopener" title="You Can&#39;t Force People to Fix Things: An Interview with Colin Percival">Simon Willison</a></div>
+      </section>
+      <nav class="pager">
+        <span><a href="/ai-practice/d/2026-12-27/">← 当期全部 5 条</a></span>
+        <span><a href="/ai-practice/c/productivity/">更多「工作提效」→</a></span>
+      </nav>
+    </article>
+  </main>
+  <footer class="wrap site-footer">
+    <form class="subscribe" action="https://buttondown.com/api/emails/embed-subscribe/325louis" method="post" target="_blank">
+  <div class="subscribe-title">订阅 AI 实干派</div>
+  <input type="hidden" name="embed" value="1">
+  <input type="hidden" name="tag" value="ai-practice">
+  <div class="subscribe-row">
+    <input type="email" name="email" placeholder="你的邮箱" required aria-label="邮箱">
+    <button type="submit">订阅</button>
+  </div>
+  <div class="subscribe-freq">
+    <label><input type="radio" name="tag" value="ai-practice-daily" checked> 每天一期</label>
+    <label><input type="radio" name="tag" value="ai-practice-weekly"> 每周精选</label>
+  </div>
+  <p class="subscribe-note">邮件由 Buttondown 发送，可随时退订。订阅后也会收到卢佳斌博客的新文章通知。</p>
+  <p class="subscribe-note">也可以听：<a href="https://podcasts.apple.com/us/podcast/ai-%E5%AE%9E%E5%B9%B2%E6%B4%BE/id6826900340" target="_blank" rel="noopener" data-track-event="CTA Clicked" data-track-cta_id="podcast_apple" data-track-location="subscribe_form">Apple 播客</a> · <a href="/ai-practice/podcast/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="podcast_rss" data-track-location="subscribe_form">播客 RSS</a></p>
+</form>
+    <p>每天从全球一手来源中挑选，由 Claude 按编辑规则成稿。收入和效果按本人披露的口径呈现，不等于审计；每条都附原文链接。<a href="/">卢佳斌</a> 编辑 · <a href="/ai-practice/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="rss" data-track-location="footer">RSS</a></p>
+  </footer>
+</body>
+</html>

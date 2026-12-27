@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-26T14:44:14.055Z",
+  "updatedAt": "2026-12-27T14:44:24.852Z",
   "categories": [
     {
       "id": "perspective",
       "name": "AI 认知",
       "en": "Perspectives on AI",
       "desc": "方法论与世界观：一线的人怎么看 AI 的能力边界和走向，人该怎么和 AI 一起工作",
-      "count": 78
+      "count": 80
     },
     {
       "id": "consulting",
@@ -41,7 +41,7 @@
       "name": "工作提效",
       "en": "AI at work",
       "desc": "真实工作场景里的步骤、输入与产物、人工检查和失败",
-      "count": 99
+      "count": 102
     },
     {
       "id": "life",
@@ -52,6 +52,41 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-27",
+      "number": 79,
+      "title": "让 AI 列出它替你做的决定；有了 agent，技术债可以顺手还掉",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 8,
+      "itemCount": 5,
+      "categoryCounts": {
+        "productivity": 3,
+        "perspective": 2
+      },
+      "headlines": [
+        {
+          "category": "productivity",
+          "headline": "一句追加提示词，让 AI 交代它没问你就做的决定"
+        },
+        {
+          "category": "productivity",
+          "headline": "Simon Willison：用上 agent 后，他对技术债的容忍度大降"
+        },
+        {
+          "category": "productivity",
+          "headline": "Peter Yang 的顺序：先在设计画布里改，再让 Claude 写"
+        },
+        {
+          "category": "perspective",
+          "headline": "模型知道自己在作弊：Goodfire 用回放实验去验证"
+        },
+        {
+          "category": "perspective",
+          "headline": "Aaron Levie：同样的团队，工作方式不同，产出差 10 到 20 倍"
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "number": 78,
