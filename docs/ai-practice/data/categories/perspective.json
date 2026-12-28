@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c13"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-28",
+      "headline": "Box CEO：agent 的辅助架构 3 到 6 个月就过时",
+      "oneLiner": "Aaron Levie 认为，模型进步会让给 agent 搭建的辅助结构迅速失效，团队要随时准备拆掉花了几个季度做的东西。",
+      "who": "Box CEO Aaron Levie，2026-12-28 在 X 上发帖。",
+      "how": "他提出「agent 版苦涩教训」：给 agent 搭的辅助结构半衰期极短，agent 架构大约每 3 到 6 个月就会发生根本变化。",
+      "result": "他的依据是一个对比：两年前，团队的主要工作是约束 agent，让它准确完成指定的事；现在的主要工作反过来，是在保证安全的前提下大幅扩展 agent 能做的事。",
+      "tryThis": "给内部 agent 项目列一份「辅助结构清单」，每次换新模型时，逐项测试去掉它之后效果会不会更好。",
+      "caveat": "这是他基于 Box 团队经验的判断，帖子下有 70 条回复。在合规要求高的场景里，约束本身可能就是需求，不能随便拆掉。",
+      "body": "Aaron Levie 在[帖子](https://x.com/levie/status/2137398295471509893)里写道，为了让 agent 好用而搭的各种辅助结构，过时速度超过以往任何技术，新模型的能力会让很多补丁变得多余。他的建议是**保持架构灵活，对过去的设计选择不留感情**，模型一旦让某个组件变得不必要，就马上拆掉，留着往往会拖累 agent 的表现。\n\n对正在公司里搭 AI 流程的人来说，这会影响投入方向：在提示链、规则层、多步校验这类补丁上少压重注，多花功夫在可替换的接口、评估集和权限控制上。每次换模型后用同一套任务重跑一遍，就能看出哪些补丁该删了。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Aaron Levie: The agent bitter lesson is a very real thing. The half-life on the scaffolding y",
+          "url": "https://x.com/levie/status/2137398295471509893"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-28-05",
+      "issueDate": "2026-12-28",
+      "issueNumber": 80
+    },
+    {
+      "candidateIds": [
         "c29"
       ],
       "category": "perspective",

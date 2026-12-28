@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c2"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-28",
+      "headline": "两个人用六周，借助 AI 重写 Loom 的 Mac 版",
+      "oneLiner": "Atlassian 给工程师 Zach Waugh 和设计师 Rick Messer 六周时间，用 AI 从零重写 Loom 的 Mac 应用；现在团队里的设计师和 PM 也自己提交代码。",
+      "who": "Loom 工程师 Zach Waugh 和设计师 Rick Messer，在 Claire Vo 主持的 How I AI 节目里讲这个项目。",
+      "how": "他们用 Codex、Claude 和 Cursor 写代码，把调试面板当作给 AI 的提示，把 Figma 设计稿做成像素级的提示，还为失败的录制写了专门排查问题的 AI skills。",
+      "result": "新版 Loom for Mac 已经上线。设计师和 PM 能直接向代码库提交 PR。",
+      "tryThis": "如果你是设计师或 PM，可以先从调试面板或某个界面细节入手，让 AI 改代码，再交给工程师审查。",
+      "caveat": "一次重写可能产生 5 万行的 PR，代码怎么组织、怎么 rebase 都要提前规划。这类做法需要有工程师把关。",
+      "body": "在 [How I AI 这期节目](https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor)里，Loom 团队讲了如何在六周内证明：两个人借助 AI，可以从零做出一个替换旧版的 Mac 应用。他们提到一个介于原型和正式代码之间的「第三种东西」：做出来的东西能跑，又能直接进入产品代码。\n\n节目讨论了几个做法：**把调试面板当作提示**，让 AI 看到程序的真实状态；用 Figma 设计稿给出像素级的要求；设计师直接参与 PR；面对 5 万行的 PR 时如何整理代码和 rebase；为排查失败的录制写专用的 AI skills，接入 Datadog、Sentry 这类监控数据。\n\n对大厂团队，可借鉴的是**给一个小团队明确的时限和范围**，并让设计和产品岗位也能改代码。前提是代码结构清楚、审查流程到位。具体演示从 14:05 的「ghost holes」开始看，自定义 skills 部分在 18:12。",
+      "sources": [
+        {
+          "label": "Lenny's Newsletter & Podcast",
+          "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+          "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-28-03",
+      "issueDate": "2026-12-28",
+      "issueNumber": 80
+    },
+    {
+      "candidateIds": [
         "c17"
       ],
       "category": "productivity",

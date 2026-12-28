@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-27T14:44:24.852Z",
+  "updatedAt": "2026-12-28T14:44:12.079Z",
   "categories": [
     {
       "id": "perspective",
       "name": "AI 认知",
       "en": "Perspectives on AI",
       "desc": "方法论与世界观：一线的人怎么看 AI 的能力边界和走向，人该怎么和 AI 一起工作",
-      "count": 80
+      "count": 81
     },
     {
       "id": "consulting",
@@ -27,7 +27,7 @@
       "name": "Micro SaaS",
       "en": "AI micro SaaS",
       "desc": "窄需求、首批客户、定价、模型成本、续费、利润与维护",
-      "count": 31
+      "count": 33
     },
     {
       "id": "app",
@@ -41,17 +41,54 @@
       "name": "工作提效",
       "en": "AI at work",
       "desc": "真实工作场景里的步骤、输入与产物、人工检查和失败",
-      "count": 102
+      "count": 103
     },
     {
       "id": "life",
       "name": "AI 生活",
       "en": "AI in daily life",
       "desc": "个人和家庭用 AI 办生活里的事：个人助手、清理忘了取消的订阅、打客服电话追回退款、账单、看病、出行",
-      "count": 50
+      "count": 51
     }
   ],
   "days": [
+    {
+      "date": "2026-12-28",
+      "number": 80,
+      "title": "两个 AI 助手比赛帮人省钱，月入两万多美元的 AI 客服流失几乎和新增一样多",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 8,
+      "itemCount": 5,
+      "categoryCounts": {
+        "life": 1,
+        "saas": 2,
+        "productivity": 1,
+        "perspective": 1
+      },
+      "headlines": [
+        {
+          "category": "life",
+          "headline": "让 ChatGPT Dots 和 Meta Muse 比赛帮他省钱"
+        },
+        {
+          "category": "saas",
+          "headline": "AI 客服月入两万多美元，取消的人几乎和新来的一样多"
+        },
+        {
+          "category": "productivity",
+          "headline": "两个人用六周，借助 AI 重写 Loom 的 Mac 版"
+        },
+        {
+          "category": "saas",
+          "headline": "用一句话设计实物，Greg Isenberg 给出七条上手建议"
+        },
+        {
+          "category": "perspective",
+          "headline": "Box CEO：agent 的辅助架构 3 到 6 个月就过时"
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "number": 79,

@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-28",
+  "title": "两个 AI 助手比赛帮人省钱，月入两万多美元的 AI 客服流失几乎和新增一样多",
+  "items": [
+    {
+      "candidateIds": [
+        "c28"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2026-12-28",
+      "headline": "让 ChatGPT Dots 和 Meta Muse 比赛帮他省钱",
+      "oneLiner": "记者 David Crookes 用同样三组任务测了 Dots 和 Muse，按他的算法，Dots 每月省 133.64 英镑，Muse 省 32.36 英镑。",
+      "who": "Tom's Guide 记者 David Crookes 住在英国，他给自己定的目标是每月省下 100 美元左右。",
+      "how": "他把邮箱接入两个助手，让它们盯住账单涨价、搜索比价，再按 48 项购物清单比较超市价格；两个助手都会自己开浏览器查价格。",
+      "result": "按他的计算，Dots 每月省 133.64 英镑，减去 ChatGPT Plus 的 19.99 英镑仍然划算；Muse 免费，省 32.36 英镑。其中宽带降价是他自己打电话谈下来的。",
+      "tryThis": "先把邮箱接给一个助手，照搬他用的提示词，让它盯住周期性账单的涨价和优惠到期。",
+      "caveat": "游戏机和超市两项是拿零售价或另一家助手的报价算出来的差额，不是账单上已经少付的钱。比价结果还受商品规格影响，他自己也说照清单买时还会再调整。",
+      "body": "Tom's Guide 记者 David Crookes 在[测评](https://www.tomsguide.com/ai/chatgpt/i-wanted-chatgpt-dots-meta-muse-to-save-me-usd100-a-month-heres-which-one-delivered)里给 OpenAI 的 Dots 和 Meta 的 Muse 布置了三项任务。第一项是查账单。他原样使用 ChatGPT 给出的提示词：盯住周期性账单，发现意外涨价就查原因，并找同样服务的更便宜方案。两个助手都发现，他的宽带优惠到期后月费会从 19 英镑涨到 41 英镑。Dots 拿到邮编后，自己在网页上查到另一家 27 英镑的同速套餐。Muse 查到原运营商给新客户的价格是 24 英镑，建议他拿这个价格去谈。他打了电话，每月省下 17 英镑。Muse 还翻出一份每半年 70 英镑的杂志订阅，他取消了。\n\n第二项是买 Nintendo Switch 2。两个助手都查到当前最低价 389.99 英镑，也都发现 9 月曾降到 354.99 英镑。Dots 还找到订阅某家商店的 newsletter 可以再减 5 英镑，并自己定好下次查价的日期。Muse 承诺 1 月底前每天早上查一次。第三项是 48 样商品的购物清单。Dots 报出一家本地超市共 91.20 英镑，换成自有品牌能再省 6.25 英镑。Muse 的最低报价是 106.11 英镑，原因是它选了更大规格的商品，比如 100ml 而不是 75ml 的牙膏。\n\n可借鉴的分工是：**AI 负责翻邮件、查价格、定期盯价，人负责打电话谈价、确认取消和下单。** 交给 AI 的数据是整个邮箱和住址邮编，Muse 还提出可以替他下单。不想交出付款权限的话，让它停在给出建议那一步就够了。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "I wanted ChatGPT Dots/Meta Muse to save me $100 a month. Here's which one delivered",
+          "url": "https://www.tomsguide.com/ai/chatgpt/i-wanted-chatgpt-dots-meta-muse-to-save-me-usd100-a-month-heres-which-one-delivered"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-28-01"
+    },
+    {
+      "candidateIds": [
+        "c7"
+      ],
+      "category": "saas",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-28",
+      "headline": "AI 客服月入两万多美元，取消的人几乎和新来的一样多",
+      "oneLiner": "SiteGPT 做了三年半，有 270 个客户，创始人每周投入不到两小时；Jason Cohen 指出，它的取消数接近新增数。",
+      "who": "Bhanu Teja Pachipulusu 和哥哥不靠融资经营 SiteGPT，产品是用客户网站内容训练的网站聊天机器人。节目介绍说月收入 2.8 万美元，他想做到 4 倍、年收入 100 万美元。",
+      "how": "在 Smart Bear Live 上，Jason Cohen 和 HeadshotPro 创始人 Danny Postma 帮他梳理目标客户、首页定位和获客渠道。Danny 建议让 AI agent 通读全部客服对话、营销渠道和事件数据，找出真正付钱最多的客户群。",
+      "result": "Danny 说，他做过这样的分析：自己投入了五六个月的客户群只占 7% 到 8% 的收入，销售周期长达一年；最省事的那类客户贡献了约 70%。",
+      "tryThis": "把付费客户按行业、内容量、套餐和流失情况导出来，让 AI 分组，再对照你凭感觉认定的理想客户。",
+      "caveat": "AI 工具很容易拉到注册。Jason 认为这在 AI 产品里不再是需求信号，要看半年后还剩多少人。",
+      "body": "[这期节目](https://smartbearlive.transistor.fm/20)是一次公开诊断。SiteGPT 2023 年上线，客户主要从 Google 和 ChatGPT 自己找来。Bhanu 承认没有明确的理想客户，节目里展示的数据看板也是为录节目才做的。他做过的几个选择有效果：刻意少加功能，结果被写进「想要简单聊天机器人就用 SiteGPT」这类测评；接入 Zendesk 后，有客户继续用 Zendesk 的工单系统，只花每月 100 美元用 SiteGPT 代替昂贵的 Zendesk AI。他说有客户每年付他 3 万美元，同样需求在 Zendesk 要 30 万美元。\n\n他凭直觉说出的最佳客户是**内容很多、却没有技术团队的机构**，例如非营利组织、制造业手册、法律机构，内容量多在 1000 到 10000 页。这类客户约电话之前，他会先抓取对方的资料，做好一个机器人，通话时直接演示，演示完就交给对方使用。\n\n可借鉴的有两点。一是在确定方向之前，先用 AI 把客服记录和收入数据过一遍，别只靠印象。二是首页要讲清楚产品给谁用。Jason 指出，SiteGPT 首页写的是「客服 agent」，菜单第一项是「获客」，最好的客户其实把它当作站内搜索。",
+      "sources": [
+        {
+          "label": "Smart Bear Live",
+          "title": "Can an AI Solo Founder Really Build a $1M Business? | E20",
+          "url": "https://smartbearlive.transistor.fm/20"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-28-02"
+    },
+    {
+      "candidateIds": [
+        "c2"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-28",
+      "headline": "两个人用六周，借助 AI 重写 Loom 的 Mac 版",
+      "oneLiner": "Atlassian 给工程师 Zach Waugh 和设计师 Rick Messer 六周时间，用 AI 从零重写 Loom 的 Mac 应用；现在团队里的设计师和 PM 也自己提交代码。",
+      "who": "Loom 工程师 Zach Waugh 和设计师 Rick Messer，在 Claire Vo 主持的 How I AI 节目里讲这个项目。",
+      "how": "他们用 Codex、Claude 和 Cursor 写代码，把调试面板当作给 AI 的提示，把 Figma 设计稿做成像素级的提示，还为失败的录制写了专门排查问题的 AI skills。",
+      "result": "新版 Loom for Mac 已经上线。设计师和 PM 能直接向代码库提交 PR。",
+      "tryThis": "如果你是设计师或 PM，可以先从调试面板或某个界面细节入手，让 AI 改代码，再交给工程师审查。",
+      "caveat": "一次重写可能产生 5 万行的 PR，代码怎么组织、怎么 rebase 都要提前规划。这类做法需要有工程师把关。",
+      "body": "在 [How I AI 这期节目](https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor)里，Loom 团队讲了如何在六周内证明：两个人借助 AI，可以从零做出一个替换旧版的 Mac 应用。他们提到一个介于原型和正式代码之间的「第三种东西」：做出来的东西能跑，又能直接进入产品代码。\n\n节目讨论了几个做法：**把调试面板当作提示**，让 AI 看到程序的真实状态；用 Figma 设计稿给出像素级的要求；设计师直接参与 PR；面对 5 万行的 PR 时如何整理代码和 rebase；为排查失败的录制写专用的 AI skills，接入 Datadog、Sentry 这类监控数据。\n\n对大厂团队，可借鉴的是**给一个小团队明确的时限和范围**，并让设计和产品岗位也能改代码。前提是代码结构清楚、审查流程到位。具体演示从 14:05 的「ghost holes」开始看，自定义 skills 部分在 18:12。",
+      "sources": [
+        {
+          "label": "Lenny's Newsletter & Podcast",
+          "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+          "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-28-03"
+    },
+    {
+      "candidateIds": [
+        "c25"
+      ],
+      "category": "saas",
+      "kind": "机会观察",
+      "eventDate": "2026-12-27",
+      "headline": "用一句话设计实物，Greg Isenberg 给出七条上手建议",
+      "oneLiner": "Greg Isenberg 拆解 Claude 新推出的 3D Builds：设计、仿真测试、生成制作方案都在一个对话里完成，他建议从修配件和定制尺寸的小生意做起。",
+      "who": "Startup Ideas Podcast 主持人 Greg Isenberg，在单人节目里讲解 Claude 3D Builds，并汇总了早期测试者的作品。",
+      "how": "先在一段描述里写清物品的用途、要配合的尺寸和制作方式，再追问 Claude「你做了哪些假设」，把错误的数字改进参数面板，跑一遍仿真和应力测试后再打印。",
+      "result": "他举的例子有 iPhone 15 手机壳、能吹响的陶笛和无人机天线。也有人想做一个「永远滚不完」的弹珠轨道，90 多分钟还没做完。",
+      "tryThis": "挑一个家里尺寸特殊的小东西，量好尺寸，先打印风险最大的那个零件，再决定是否打印整件。",
+      "caveat": "目前是 beta 版，只对付费套餐开放，消耗的额度比普通对话多。应力测试只是估算，承重的东西必须实物测试。",
+      "body": "Greg Isenberg 在[节目](https://www.youtube.com/@GregIsenberg/search?query=Claude%203D%20Builds%20Will%20Create%201%2C000%20Millionaires)里介绍，3D Builds 和以往的 3D 生成工具不同：模型带有可以修改的真实尺寸，能放进物理仿真里推拉测试，最后给出零件清单和装配步骤，并导出打印文件。没有打印机也可以选择木工方案或纸板模板。\n\n他的实操建议里最有用的几条是：**先量实物**；**追问它做了哪些假设**，有测试者发现它沿用了之前对话里记错的激光切割机尺寸；**先打印最难配合的零件**，花 20 分钟验证，免得浪费 6 小时；设计跑通后让它优化打印方案，有人这样把预计 5 个多小时的打印压缩到约 1.5 小时。简单零件用 Sonnet 5.6，有活动结构的用 Opus 5.6。\n\n他提出的生意方向有三个：已经停产的配件，比如老咖啡机、房车上的零件；给某个社群定制尺寸的支架；能动的机械玩具套件。获客方法是在 subreddit 和 Facebook 群组里找到问「哪里能买到这个零件」的帖子，回复装好后的照片，商品标题里写清零件型号。他认为设计成本已经降下来，难的是选准细分市场、找到这群人。",
+      "sources": [
+        {
+          "label": "Startup Ideas Podcast (Greg Isenberg)",
+          "title": "Claude 3D Builds Will Create 1,000 Millionaires",
+          "url": "https://www.youtube.com/@GregIsenberg/search?query=Claude%203D%20Builds%20Will%20Create%201%2C000%20Millionaires"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-28-04"
+    },
+    {
+      "candidateIds": [
+        "c13"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-28",
+      "headline": "Box CEO：agent 的辅助架构 3 到 6 个月就过时",
+      "oneLiner": "Aaron Levie 认为，模型进步会让给 agent 搭建的辅助结构迅速失效，团队要随时准备拆掉花了几个季度做的东西。",
+      "who": "Box CEO Aaron Levie，2026-12-28 在 X 上发帖。",
+      "how": "他提出「agent 版苦涩教训」：给 agent 搭的辅助结构半衰期极短，agent 架构大约每 3 到 6 个月就会发生根本变化。",
+      "result": "他的依据是一个对比：两年前，团队的主要工作是约束 agent，让它准确完成指定的事；现在的主要工作反过来，是在保证安全的前提下大幅扩展 agent 能做的事。",
+      "tryThis": "给内部 agent 项目列一份「辅助结构清单」，每次换新模型时，逐项测试去掉它之后效果会不会更好。",
+      "caveat": "这是他基于 Box 团队经验的判断，帖子下有 70 条回复。在合规要求高的场景里，约束本身可能就是需求，不能随便拆掉。",
+      "body": "Aaron Levie 在[帖子](https://x.com/levie/status/2137398295471509893)里写道，为了让 agent 好用而搭的各种辅助结构，过时速度超过以往任何技术，新模型的能力会让很多补丁变得多余。他的建议是**保持架构灵活，对过去的设计选择不留感情**，模型一旦让某个组件变得不必要，就马上拆掉，留着往往会拖累 agent 的表现。\n\n对正在公司里搭 AI 流程的人来说，这会影响投入方向：在提示链、规则层、多步校验这类补丁上少压重注，多花功夫在可替换的接口、评估集和权限控制上。每次换模型后用同一套任务重跑一遍，就能看出哪些补丁该删了。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Aaron Levie: The agent bitter lesson is a very real thing. The half-life on the scaffolding y",
+          "url": "https://x.com/levie/status/2137398295471509893"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-28-05"
+    }
+  ],
+  "action": "打开邮箱，搜索过去三个月里含「price increase」「renewal」「涨价」「续费」的邮件，把周期性扣费列成一张表，写上服务名、现价、优惠到期日。把这张表交给你常用的 AI，让它查同样服务给新客户的价格。挑差价最大的一项，今天就打电话，拿新客户价去谈，或者直接取消。最后记下花了多少分钟、每月省下多少钱。",
+  "readingMinutes": 8,
+  "meta": {
+    "generatedAt": "2026-12-28T14:44:09.750Z",
+    "engine": "cli",
+    "candidateCount": 28,
+    "candidatesBySource": {
+      "How I AI (Claire Vo)": 1,
+      "Lenny's Newsletter & Podcast": 1,
+      "Ali Abdaal": 1,
+      "Starter Story Podcast": 1,
+      "Starter Story (YouTube)": 2,
+      "Smart Bear Live": 1,
+      "Every (YouTube)": 1,
+      "Rest of World": 1,
+      "Follow Builders (X)": 15,
+      "Startup Ideas Podcast (Greg Isenberg)": 1,
+      "Adam Lyttle": 1,
+      "Tom's Guide · AI": 2
+    },
+    "shortlist": [
+      {
+        "id": "c2",
+        "reason": "谁：Loom 工程师 Zach Waugh 和设计师 Rick Messer；怎么用：用 Codex/Cursor 六周从零重写 Mac 应用，设计师和产品经理直接提 PR，靠调试面板、Figma 截图写提示词，还自建排查录制失败的技能；结果：新应用替换了旧版。简介已列出具体做法（与 c1 是同一期，留这一条）",
+        "source": "Lenny's Newsletter & Podcast",
+        "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams"
+      },
+      {
+        "id": "c7",
+        "reason": "谁：SiteGPT 创始人 Bhanu 兄弟；怎么用：用 AI 聊天机器人做 SaaS；结果：月收入 2.8 万美元，但他每周只投入不到两小时。有逐字稿，内容是带数字的增长复盘：AI 注册量虚高、选哪类目标客户、首页定位",
+        "source": "Smart Bear Live",
+        "title": "Can an AI Solo Founder Really Build a $1M Business? | E20"
+      },
+      {
+        "id": "c28",
+        "reason": "AI 生活类：作者用 ChatGPT Dots 和 Meta Muse 两个个人助手，让它们去读邮件、比价、找可以砍掉的开支，目标是每月省 100 美元，全文对比哪个真的做到了",
+        "source": "Tom's Guide · AI",
+        "title": "I wanted ChatGPT Dots/Meta Muse to save me $100 a month. Here's which one delivered"
+      },
+      {
+        "id": "c4",
+        "reason": "谁：大学时创业的 Elijah；做什么：创作者交易平台 Vidovo；结果：年收入接近 500 万美元，月收入到过 40 万。有逐字稿，讲了验证想法、定价和增长的数字。摘录没提到 AI 用法，有逐字稿优先于 c5",
+        "source": "Starter Story Podcast",
+        "title": "I Started This Business In College. It's About To Hit $5M ARR"
+      },
+      {
+        "id": "c6",
+        "reason": "谁：19 岁的 Keoni；做什么：AI 视频剪辑应用 Cut AI，给做带货短视频的创作者用；结果：月收入约 60 万美元。简介写了公开开发、候补名单 2000 人但首发失败、随后闭关打磨的经过",
+        "source": "Starter Story (YouTube)",
+        "title": "Dude built a 2,000-person waitlist and his app launch still flopped 🤯"
+      },
+      {
+        "id": "c13",
+        "reason": "AI 认知类：Box CEO Aaron Levie 的一线判断——为智能体搭的辅助框架每 3–6 个月就会被新模型淘汰，团队的重心已从约束智能体转向安全地扩大它能做的事",
+        "source": "Follow Builders (X)",
+        "title": "Aaron Levie: The agent bitter lesson is a very real thing. The half-life on the scaffolding y"
+      },
+      {
+        "id": "c25",
+        "reason": "Greg Isenberg 单人逐字稿：讲 Claude 3D Builds 怎么把一句话变成可以卖的实物，首批用户做了什么，七条首次建模技巧和三个创业方向。可以照着试，但标题偏夸张",
+        "source": "Startup Ideas Podcast (Greg Isenberg)",
+        "title": "Claude 3D Builds Will Create 1,000 Millionaires"
+      },
+      {
+        "id": "c22",
+        "reason": "Zara Zhang 发帖，附了她用 AI 更新作品集的完整演示链接，个人可以照做；摘录只有短帖，细节要看链接",
+        "source": "Follow Builders (X)",
+        "title": "Zara Zhang: If you’re working on updating your portfolio over the holidays, here’s a complet"
+      },
+      {
+        "id": "c14",
+        "reason": "Peter Yang 的一线使用体会：Claude Projects 适合同时开发写代码和做游戏的多个功能，但不适合需要在单个对话里深挖的知识工作。信息量较小，备用",
+        "source": "Follow Builders (X)",
+        "title": "Peter Yang: Claude Projects is great for coding apps and games because it lets you work on m"
+      }
+    ],
+    "droppedForLength": [],
+    "screen": {
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 12198,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1935,
+        "output_tokens_details": {
+          "thinking_tokens": 516
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 12198,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 1935,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 12198,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 12198
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "costUsd": 0.136292
+    },
+    "model": "claude-opus-5-5",
+    "usage": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 38312,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 6985,
+      "output_tokens_details": {
+        "thinking_tokens": 1871
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 38312,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 6985,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 38312,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 38312
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "costUsd": 0.446204
+  }
+}

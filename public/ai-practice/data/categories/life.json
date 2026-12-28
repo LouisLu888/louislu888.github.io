@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c28"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2026-12-28",
+      "headline": "让 ChatGPT Dots 和 Meta Muse 比赛帮他省钱",
+      "oneLiner": "记者 David Crookes 用同样三组任务测了 Dots 和 Muse，按他的算法，Dots 每月省 133.64 英镑，Muse 省 32.36 英镑。",
+      "who": "Tom's Guide 记者 David Crookes 住在英国，他给自己定的目标是每月省下 100 美元左右。",
+      "how": "他把邮箱接入两个助手，让它们盯住账单涨价、搜索比价，再按 48 项购物清单比较超市价格；两个助手都会自己开浏览器查价格。",
+      "result": "按他的计算，Dots 每月省 133.64 英镑，减去 ChatGPT Plus 的 19.99 英镑仍然划算；Muse 免费，省 32.36 英镑。其中宽带降价是他自己打电话谈下来的。",
+      "tryThis": "先把邮箱接给一个助手，照搬他用的提示词，让它盯住周期性账单的涨价和优惠到期。",
+      "caveat": "游戏机和超市两项是拿零售价或另一家助手的报价算出来的差额，不是账单上已经少付的钱。比价结果还受商品规格影响，他自己也说照清单买时还会再调整。",
+      "body": "Tom's Guide 记者 David Crookes 在[测评](https://www.tomsguide.com/ai/chatgpt/i-wanted-chatgpt-dots-meta-muse-to-save-me-usd100-a-month-heres-which-one-delivered)里给 OpenAI 的 Dots 和 Meta 的 Muse 布置了三项任务。第一项是查账单。他原样使用 ChatGPT 给出的提示词：盯住周期性账单，发现意外涨价就查原因，并找同样服务的更便宜方案。两个助手都发现，他的宽带优惠到期后月费会从 19 英镑涨到 41 英镑。Dots 拿到邮编后，自己在网页上查到另一家 27 英镑的同速套餐。Muse 查到原运营商给新客户的价格是 24 英镑，建议他拿这个价格去谈。他打了电话，每月省下 17 英镑。Muse 还翻出一份每半年 70 英镑的杂志订阅，他取消了。\n\n第二项是买 Nintendo Switch 2。两个助手都查到当前最低价 389.99 英镑，也都发现 9 月曾降到 354.99 英镑。Dots 还找到订阅某家商店的 newsletter 可以再减 5 英镑，并自己定好下次查价的日期。Muse 承诺 1 月底前每天早上查一次。第三项是 48 样商品的购物清单。Dots 报出一家本地超市共 91.20 英镑，换成自有品牌能再省 6.25 英镑。Muse 的最低报价是 106.11 英镑，原因是它选了更大规格的商品，比如 100ml 而不是 75ml 的牙膏。\n\n可借鉴的分工是：**AI 负责翻邮件、查价格、定期盯价，人负责打电话谈价、确认取消和下单。** 交给 AI 的数据是整个邮箱和住址邮编，Muse 还提出可以替他下单。不想交出付款权限的话，让它停在给出建议那一步就够了。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "I wanted ChatGPT Dots/Meta Muse to save me $100 a month. Here's which one delivered",
+          "url": "https://www.tomsguide.com/ai/chatgpt/i-wanted-chatgpt-dots-meta-muse-to-save-me-usd100-a-month-heres-which-one-delivered"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-28-01",
+      "issueDate": "2026-12-28",
+      "issueNumber": 80
+    },
+    {
+      "candidateIds": [
         "c34"
       ],
       "category": "life",
