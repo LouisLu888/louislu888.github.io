@@ -1,5 +1,93 @@
 [
   {
+    "date": "2026-12-28",
+    "title": "两个 AI 助手比赛帮人省钱，月入两万多美元的 AI 客服流失几乎和新增一样多",
+    "summary": "让 ChatGPT Dots 和 Meta Muse 比赛帮他省钱；AI 客服月入两万多美元，取消的人几乎和新来的一样多；两个人用六周，借助 AI 重写 Loom 的 Mac 版；用一句话设计实物，Greg Isenberg 给出七条上手建议；Box CEO：agent 的辅助架构 3 到 6 个月就过时",
+    "link": "https://www.jiabinlu.com/ai-practice/d/2026-12-28/",
+    "items": [
+      {
+        "headline": "让 ChatGPT Dots 和 Meta Muse 比赛帮他省钱",
+        "sources": [
+          {
+            "label": "Tom's Guide · AI",
+            "title": "I wanted ChatGPT Dots/Meta Muse to save me $100 a month. Here's which one delivered",
+            "url": "https://www.tomsguide.com/ai/chatgpt/i-wanted-chatgpt-dots-meta-muse-to-save-me-usd100-a-month-heres-which-one-delivered"
+          }
+        ]
+      },
+      {
+        "headline": "AI 客服月入两万多美元，取消的人几乎和新来的一样多",
+        "sources": [
+          {
+            "label": "Smart Bear Live",
+            "title": "Can an AI Solo Founder Really Build a $1M Business? | E20",
+            "url": "https://smartbearlive.transistor.fm/20"
+          }
+        ]
+      },
+      {
+        "headline": "两个人用六周，借助 AI 重写 Loom 的 Mac 版",
+        "sources": [
+          {
+            "label": "Lenny's Newsletter & Podcast",
+            "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+            "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor"
+          }
+        ]
+      },
+      {
+        "headline": "用一句话设计实物，Greg Isenberg 给出七条上手建议",
+        "sources": [
+          {
+            "label": "Startup Ideas Podcast (Greg Isenberg)",
+            "title": "Claude 3D Builds Will Create 1,000 Millionaires",
+            "url": "https://www.youtube.com/@GregIsenberg/search?query=Claude%203D%20Builds%20Will%20Create%201%2C000%20Millionaires"
+          }
+        ]
+      },
+      {
+        "headline": "Box CEO：agent 的辅助架构 3 到 6 个月就过时",
+        "sources": [
+          {
+            "label": "Follow Builders (X)",
+            "title": "Aaron Levie: The agent bitter lesson is a very real thing. The half-life on the scaffolding y",
+            "url": "https://x.com/levie/status/2137398295471509893"
+          }
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "start": 0,
+        "title": "让 ChatGPT Dots 和 Meta Muse 比赛帮他省钱"
+      },
+      {
+        "start": 183,
+        "title": "AI 客服月入两万多美元，取消的人几乎和新来的一样多"
+      },
+      {
+        "start": 308,
+        "title": "两个人用六周，借助 AI 重写 Loom 的 Mac 版"
+      },
+      {
+        "start": 386,
+        "title": "用一句话设计实物，Greg Isenberg 给出七条上手建议"
+      },
+      {
+        "start": 496,
+        "title": "Box CEO：agent 的辅助架构 3 到 6 个月就过时"
+      },
+      {
+        "start": 562,
+        "title": "今天可以做的一件事"
+      }
+    ],
+    "duration": 605,
+    "audioUrl": "https://audio.jiabinlu.com/ai-practice-2026-12-28.mp3",
+    "audioBytes": 3631772,
+    "publishedAt": "2026-12-28T22:46:26.996Z"
+  },
+  {
     "date": "2026-12-27",
     "title": "让 AI 列出它替你做的决定；有了 agent，技术债可以顺手还掉",
     "summary": "一句追加提示词，让 AI 交代它没问你就做的决定；Simon Willison：用上 agent 后，他对技术债的容忍度大降；Peter Yang 的顺序：先在设计画布里改，再让 Claude 写；模型知道自己在作弊：Goodfire 用回放实验去验证；Aaron Levie：同样的团队，工作方式不同，产出差 10 到 20 倍",

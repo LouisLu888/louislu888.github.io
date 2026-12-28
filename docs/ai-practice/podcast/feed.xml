@@ -14,6 +14,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>2026-12-28 · 两个 AI 助手比赛帮人省钱，月入两万多美元的 AI 客服流失几乎和新增一样多</title>
+      <link>https://www.jiabinlu.com/ai-practice/d/2026-12-28/</link>
+      <description>让 ChatGPT Dots 和 Meta Muse 比赛帮他省钱；AI 客服月入两万多美元，取消的人几乎和新来的一样多；两个人用六周，借助 AI 重写 Loom 的 Mac 版；用一句话设计实物，Greg Isenberg 给出七条上手建议；Box CEO：agent 的辅助架构 3 到 6 个月就过时（本集语音由 AI 合成）</description>
+      <content:encoded><![CDATA[<p><a href="https://www.jiabinlu.com/ai-practice/d/2026-12-28/">图文版</a> · 本集口播稿与语音由 AI 生成合成</p><p>00:00 让 ChatGPT Dots 和 Meta Muse 比赛帮他省钱<br>03:03 AI 客服月入两万多美元，取消的人几乎和新来的一样多<br>05:08 两个人用六周，借助 AI 重写 Loom 的 Mac 版<br>06:26 用一句话设计实物，Greg Isenberg 给出七条上手建议<br>08:16 Box CEO：agent 的辅助架构 3 到 6 个月就过时<br>09:22 今天可以做的一件事</p><p><b>让 ChatGPT Dots 和 Meta Muse 比赛帮他省钱</b><br><a href="https://www.tomsguide.com/ai/chatgpt/i-wanted-chatgpt-dots-meta-muse-to-save-me-usd100-a-month-heres-which-one-delivered">Tom's Guide · AI</a></p><p><b>AI 客服月入两万多美元，取消的人几乎和新来的一样多</b><br><a href="https://smartbearlive.transistor.fm/20">Smart Bear Live</a></p><p><b>两个人用六周，借助 AI 重写 Loom 的 Mac 版</b><br><a href="https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor">Lenny's Newsletter &amp; Podcast</a></p><p><b>用一句话设计实物，Greg Isenberg 给出七条上手建议</b><br><a href="https://www.youtube.com/@GregIsenberg/search?query=Claude%203D%20Builds%20Will%20Create%201%2C000%20Millionaires">Startup Ideas Podcast (Greg Isenberg)</a></p><p><b>Box CEO：agent 的辅助架构 3 到 6 个月就过时</b><br><a href="https://x.com/levie/status/2137398295471509893">Follow Builders (X)</a></p>]]></content:encoded>
+      <enclosure url="https://audio.jiabinlu.com/ai-practice-2026-12-28.mp3" length="3631772" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-practice-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 22:46:26 GMT</pubDate>
+      <itunes:duration>00:10:05</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-27 · 让 AI 列出它替你做的决定；有了 agent，技术债可以顺手还掉</title>
       <link>https://www.jiabinlu.com/ai-practice/d/2026-12-27/</link>
       <description>一句追加提示词，让 AI 交代它没问你就做的决定；Simon Willison：用上 agent 后，他对技术债的容忍度大降；Peter Yang 的顺序：先在设计画布里改，再让 Claude 写；模型知道自己在作弊：Goodfire 用回放实验去验证；Aaron Levie：同样的团队，工作方式不同，产出差 10 到 20 倍（本集语音由 AI 合成）</description>
