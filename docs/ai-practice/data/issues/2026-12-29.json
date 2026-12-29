@@ -1,0 +1,298 @@
+{
+  "date": "2026-12-29",
+  "title": "30 分钟复刻一个 Clay，Loom 用六周重写八年老 App",
+  "items": [
+    {
+      "candidateIds": [
+        "c37"
+      ],
+      "category": "consulting",
+      "kind": "本周演示",
+      "eventDate": "2026-12-28",
+      "headline": "30 分钟做出 Clay 替代品，营销软件交给 agent 用",
+      "oneLiner": "Cody Schneider 在节目里演示用 Claude Code 安装开源营销 skill：他说一条 AI 头像广告约 3 美元，几小时就能看出效果，一个 Clay 式线索表模板 30 分钟做完。",
+      "who": "Graphed 创始人 Cody Schneider 上 Greg Isenberg 的播客，现场演示他给自己和客户做营销的工具链。",
+      "how": "把 skill 文件的链接贴给 Claude Code，说一句「装上」，agent 就会搭起 UGC 广告工作室、广告情报、线索补全表和 Slack 里的营销助手。之后用自然语言让 agent 操作这些软件，也用自然语言给软件加功能。",
+      "result": "他说团队每月发出数万条广告；一条 AI 头像视频约 3 美元，几小时内就知道概念行不行；线索表模板 30 分钟做完，加只读权限的功能用了 5 分钟。",
+      "tryThis": "挑一个你每月付订阅、但只用其中一两个功能的营销工具，让 coding agent 按你的流程做一个最小替代版，先在内部跑一个月。",
+      "caveat": "要自己准备实时数据源、工具路由和托管服务器。演示里也出了错，脚本没写进广告活动，得截图让 agent 排查；广告月投入上百万美元的公司，真人出镜可能仍然更划算。",
+      "body": "Cody Schneider 在 Startup Ideas Podcast) 现场演示了一套「营销工程」做法。他把 Graphed 目录里 UGC 广告工作室的链接交给 Claude Code，agent 装好之后，他没有自己点界面，而是吩咐 agent：研究目标用户的痛点，写 10 条脚本，放进广告活动。用户反馈想要 1080p 和打包下载，他也只是用一句话让 agent 改代码。他的核心说法是：**界面是给人看的，agent 只需要底层功能。**\n\n第二个例子是线索表。他用 Postgres 加一个表格界面，30 分钟做出类似 Clay 的瀑布式邮箱补全工具，然后让 agent 去找 LinkedIn 上谈过 AI 转型的市场总监，再补全邮箱。团队成员需要只读权限，他就让 agent 加一个只读的 MCP 或 API，五分钟后功能上线。\n\n对接营销外包的人来说，可交付的东西变了：交付对象从一批素材换成**按客户流程定制、由 agent 驱动的一套工具**。他的建议是一口一口来，先自动化流程里的一段，再往外扩。这套工具托管在他自己的公司 Graphed 上，换别的托管也行，但基础设施得自己配。",
+      "sources": [
+        {
+          "label": "Startup Ideas Podcast (Greg Isenberg)",
+          "title": "AI Agents for Marketing FULL COURSE (2027)",
+          "url": "https://www.youtube.com/@GregIsenberg/search?query=AI%20Agents%20for%20Marketing%20FULL%20COURSE%20(2027)"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-29-01"
+    },
+    {
+      "candidateIds": [
+        "c1"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-28",
+      "headline": "Loom 三人六周重写 Mac App，设计师自己提 PR",
+      "oneLiner": "Loom 让工程师和设计师用六周证明能用 AI 重写八年老的 Electron 应用，他们约六天就拿出了第一个版本。",
+      "who": "Loom 工程师 Zach Waugh 和设计师 Rick Messer 在 How I AI 节目里复盘重写 Mac 原生 App 的过程。",
+      "how": "用 Codex 和 Cursor 把 Figma 设计做成生产代码；先做调试面板暴露参数，设计师在真实 App 里调好后截图交给 AI 写进代码；排查故障的流程也做成可复用的 skill。",
+      "result": "他们说第一个版本约六天做出，PM 和设计师现在直接提 pull request，不再提工单；新版已有 12,000 名 Atlassian 员工在用。",
+      "tryThis": "下次改界面时，先让 AI 做一个调试面板，把圆角、字号、动画时长做成可调的参数，调好后连截图带数值一起贴进 prompt。",
+      "caveat": "大 PR 照样会卡住：一个演讲者备注功能的 PR 放了 30 天没合并，最后拆开才合进去。项目要能一键跑起来，非工程师才参与得进来。",
+      "body": "[How I AI 这期](https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on)讲 Loom 怎样用小团队重写 Mac App。公司给了六周，要证明原生版能替代已经八年的 Electron 版，团队约六天就出了第一个版本。他们说，放在以前 18 个月的工期，这个项目根本不会立项。\n\n最有用的是**先做调试面板，再做打磨**。Zach 把摄像头遮罩等参数做成可调控件，Rick 直接在真实 App 里调，满意后截图交给 AI 写进代码，后来又加了一个「复制数值」按钮。参与门槛也压得很低，下载 Xcode 项目按 Run 就能跑，于是设计师自己在 PR 里改圆角和动画时长。Zach 说他一年没手动解决过合并冲突，都交给 Codex，卡住了就让 Claude 来，或者新开一个线程。\n\n排障也做成了 skill：贴进一个 Loom 链接，就能去 Datadog 找到失败的录制记录，客服也能自己跑。这套做法适合已有设计系统、代码评审规范清楚的团队。",
+      "sources": [
+        {
+          "label": "Lenny's Newsletter & Podcast",
+          "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-29-02"
+    },
+    {
+      "candidateIds": [
+        "c6"
+      ],
+      "category": "app",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-28",
+      "headline": "19 岁做剪辑 App，年付定价约 700 美元",
+      "oneLiner": "Starter Story 称，19 岁的 Keoni 做的 Cut AI 月收入约 60 万美元；他说扣除广告和其他开支后利润率在 60% 到 65%。",
+      "who": "19 岁开发者 Keoni，第一款 App 是 Cut AI，用户是 UGC 创作者和 TikTok Shop 带货达人。",
+      "how": "AI 自动剪掉口播视频里的停顿、重拍和口头禅。",
+      "result": "Starter Story 称月收入约 60 万美元；他说投广告前毛利约 90%，扣除广告等全部开支后约剩 60% 到 65%；年付约 700 美元，折扣不大，但年付用户很多。",
+      "tryThis": "找一群把视频当生产工具、靠它赚钱的人，按他们省下的时间定价，并测试一个只打小折扣的年付档。",
+      "caveat": "高定价成立的前提是用户靠视频赚钱、剪辑频率高。广告吃掉了约三成利润，获客成本是这类 App 最大的变量。",
+      "body": "Starter Story 的[短视频](https://www.youtube.com/shorts/tufbeq8CCv4)介绍了 Keoni 的第一款 App：Cut AI 专剪口播视频，自动去掉停顿、重拍和口头禅，面向 UGC 创作者和 TikTok Shop 带货达人。节目称它现在月收入约 60 万美元。\n\n他的定价和多数 App 走的路相反：不靠便宜取胜，**年付约 700 美元，比月付只便宜一点**，他说买年付的人仍然很多。他给出的利润口径是投广告前约 90%，扣掉广告和其他开支后约 60% 到 65%。\n\n这里可借鉴的是选人群：用户把视频当生意的一部分，剪得快就能多发、多卖，所以付得起高价。做窄需求工具时，可以先问目标用户每周花多少小时在这件事上、这些时间值多少钱，再定价。",
+      "sources": [
+        {
+          "label": "Starter Story (YouTube)",
+          "title": "Bro generated $500,000 in 31 days with his first AI app 😱",
+          "url": "https://www.youtube.com/shorts/tufbeq8CCv4"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-29-03"
+    },
+    {
+      "candidateIds": [
+        "c36"
+      ],
+      "category": "content",
+      "kind": "本周演示",
+      "eventDate": "2026-12-28",
+      "headline": "三个 AI 剪同一段素材，挑最好的再补 3D 镜头",
+      "oneLiner": "Riley Brown 把同一段素材交给 Codex、Claude Code 和 Gemini 剪片头，选中 Astra 的版本，再让 Claude 在 Blender 里做 3D 镜头插进去。",
+      "who": "YouTube 创作者 Riley Brown，在录教程的同时用 AI agent 剪自己的视频。",
+      "how": "在 T3 Code 里同时跑三个 agent，按任务挑模型；用手机留带时间戳的修改意见；拿自己过去的成片教 agent 什么是好剪辑。",
+      "result": "成片片头用的是 Astra 剪的版本，里面那个 MacBook 3D 镜头是 Claude 在 Blender 里做的。",
+      "tryThis": "拿一段已经剪好的旧视频的原始素材，让两个模型各剪一版，和你的成片对比，把差别写成下次的剪辑说明。",
+      "caveat": "要会用 coding agent 环境，素材和工具链都得在本地或云端配好；三个模型并行跑，额度消耗也是三份。",
+      "body": "Riley Brown 在[这期视频](https://www.youtube.com/watch?v=r-36rTcO_h4)里，把同一段素材分别交给 Codex、Claude Code 和 Gemini，让它们各剪一版片头。他最喜欢 Astra 的版本，但想要一个 MacBook 的 3D 镜头，于是让 Claude 在 Blender 里做出来，再由 Astra 剪进片子。整个过程是他边录教程边在 T3 Code 里完成的。\n\n这属于**用 AI 做内容制作**，跟拿 AI 当选题不是一回事。可以借鉴三点：同一任务让多个模型各出一版，挑最好的；**按任务分配模型**，剪辑和 3D 建模交给不同的 agent；把过去的成片当范例喂给 agent，让它学你的节奏。他在 13:40 讲按任务选模型，29:36 讲用旧剪辑改进新视频。\n\n他还用手机看片、留带时间戳的评论，不在电脑前也能推进修改。",
+      "sources": [
+        {
+          "label": "Riley Brown",
+          "title": "I Combined Claude, ChatGPT & Gemini (and Finally Solved Video Editing)",
+          "url": "https://www.youtube.com/watch?v=r-36rTcO_h4"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-29-04"
+    },
+    {
+      "candidateIds": [
+        "c1"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-28",
+      "headline": "Copilot 负责人：办公 AI 更缺上下文，智力其次",
+      "oneLiner": "微软 Copilot 执行副总裁 Jacob Andreou 承认 Copilot 七八个月前还不算好产品，先补评测和质量，才回头试新形态。",
+      "who": "微软 Copilot 执行副总裁 Jacob Andreou，在 How I AI 节目里讲 Copilot 是怎么改好的。",
+      "how": "他认为对知识工作来说，让 AI 理解公司里正在发生的事，比提高模型智力更重要；企业 AI 也不该要求所有人同时换工具。",
+      "result": "他说团队先做基础评测、修具体客户的问题、做财务、销售和 HR 的职能工作流，之后才回头实验新产品形态。他手下的用户研究负责人用 Copilot Code 做了一个看板，替代了以前邮件里发的 PDF 附件。",
+      "tryThis": "给团队引入 AI 前，先整理它需要读到的文档、会议和项目上下文，再挑一份每周都要发的报告改成实时看板。",
+      "caveat": "他也说，强 agent 在家里很惊艳，搬到公司就很难：他家的 OpenClaw 不需要他的密码就修好了摄像头，而在企业里给到同等自主权非常困难。",
+      "body": "Jacob Andreou 在 [How I AI](https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on) 里打了个比方：同样是帮一个人，提高他的智商，和让他理解公司里正在发生的每件事，后者对知识工作更有用。微软的 Work IQ 就是在做这一层，画的是「工作关系图」，不只是组织架构图。\n\n他坦白说，七八个月前 Copilot 还不是好产品。团队先**挣到创新的资格**：做评测、修质量、做职能工作流，然后才试新形态。另一个判断是别逼全公司一起迁移：用 Copilot 的人和用普通 Word 的同事可以编辑同一份文档。\n\n给非工程师写代码，他倾向放在云端的公司安全环境里，不给本地机器的全部权限。对在大厂推 AI 的人，这几条可以直接对照：先补上下文和评测，再追新功能。",
+      "sources": [
+        {
+          "label": "Lenny's Newsletter & Podcast",
+          "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-29-05"
+    }
+  ],
+  "action": "找一个你每周都在重复的营销或运营动作，比如整理线索表、改广告文案、或者发一份固定格式的周报。今天把它的步骤一条条写下来：输入是什么，在哪个工具里点了哪些按钮，产出交给谁。然后把这份说明交给你常用的 coding agent，让它做一个只覆盖第一步的小工具，或者写成一个 skill。记下 agent 卡在哪里、你改了几次、总共花了多久。这份记录能帮你判断下一步自动化哪一段，也能拿给有同样需求的同事或客户看。",
+  "readingMinutes": 8,
+  "meta": {
+    "generatedAt": "2026-12-29T14:44:25.703Z",
+    "engine": "cli",
+    "candidateCount": 41,
+    "candidatesBySource": {
+      "Lenny's Newsletter & Podcast": 1,
+      "Ali Abdaal": 1,
+      "Matt Wolfe": 2,
+      "Creator Science (Jay Clouse)": 1,
+      "Starter Story (YouTube)": 1,
+      "Every (YouTube)": 1,
+      "Follow Builders (X)": 24,
+      "Latent Space": 2,
+      "The AI Daily Brief": 1,
+      "Y Combinator / Lightcone (YouTube)": 1,
+      "Riley Brown": 1,
+      "Startup Ideas Podcast (Greg Isenberg)": 1,
+      "Adam Lyttle": 1,
+      "少数派": 2,
+      "Tom's Guide · AI": 1
+    },
+    "shortlist": [
+      {
+        "id": "c37",
+        "reason": "谁：Graphed 的 Cody Schneider；怎么用：现场用编程 agent 装 UGC 广告工作室、竞品广告监控、线索补全表和住在 Slack 里的 AI 营销员工；结果：给出一套今天就能装的营销工具。有逐字稿，个人和小团队照着就能做",
+        "source": "Startup Ideas Podcast (Greg Isenberg)",
+        "title": "AI Agents for Marketing FULL COURSE (2027)"
+      },
+      {
+        "id": "c36",
+        "reason": "谁：Riley Brown；怎么用：同一段素材交给 Codex、Claude Code 和 Gemini 分别剪，再让 Claude 在 Blender 里做 3D 镜头；简介写到了提示词、用手机给反馈、用旧视频教 agent 什么是好剪辑这些具体做法；结果：拿到一条成片的开场",
+        "source": "Riley Brown",
+        "title": "I Combined Claude, ChatGPT & Gemini (and Finally Solved Video Editing)"
+      },
+      {
+        "id": "c6",
+        "reason": "谁：19 岁的 Keoni；怎么用：做了 Cut AI，自动剪掉口播视频里的停顿、重录和口头禅；结果：月收入约 60 万美元，年付定价约 700 美元，广告前毛利约 90%、扣完广告后约 60-65%。经营数字和定价思路都写清了",
+        "source": "Starter Story (YouTube)",
+        "title": "Bro generated $500,000 in 31 days with his first AI app 😱"
+      },
+      {
+        "id": "c1",
+        "reason": "谁：Microsoft Copilot 负责人 Jacob Andreou，另有 Loom 的 AI 做法；怎么用：讲上下文为什么比模型智力更重要，以及用 Copilot Code 让非开发者在公司里安全地自己做应用；结果：一个原本不达标的产品是怎么改好的。有全文，适合大厂读者",
+        "source": "Lenny's Newsletter & Podcast",
+        "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook"
+      },
+      {
+        "id": "c41",
+        "reason": "谁：白天做公关、晚上做自由撰稿人的 Lloyd Coombes；怎么用：用 Structured 这个 Mac 应用统一安排两份工作、家务采购清单和带娃；结果：说对他是“改变游戏规则”，具体效果要看全文。属于普通人工作加生活的亲历，有全文",
+        "source": "Tom's Guide · AI",
+        "title": "This Mac app helps run my day across two jobs, and it's been a game-changer"
+      },
+      {
+        "id": "c39",
+        "reason": "谁：少数派社区用户；怎么用：标题里有“派友 AI 账单”板块，晒自己花在 AI 上的钱；结果：可能有真实订阅开销和取舍，但摘录没写到这部分，要看全文确认。中文一手材料，属 AI 生活类",
+        "source": "少数派",
+        "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单"
+      },
+      {
+        "id": "c10",
+        "reason": "谁：@catherineee_md；怎么用：用 Pomelo 做了一个网页，能把自己的 2026 年度总结打印成小票样式；结果：在 Instagram 上爆了，18 万次观看。是个人小项目做成小爆款的案例",
+        "source": "Follow Builders (X)",
+        "title": "Zara Zhang: Wow @catherineee_md made this beautiful website that allows you to print out you"
+      },
+      {
+        "id": "c28",
+        "reason": "谁：Thariq（曾做 Claude Code，现在 OpenAI）；怎么用：一边在城市里散步一边给 Dot 打电话聊想法，聊完让它分派任务、写笔记；结果：形成了一个语音驱动的个人工作流，帖子 2000 多赞，有一定共鸣。可作为个人助手的用法参考",
+        "source": "Follow Builders (X)",
+        "title": "Thariq: I have been really enjoying calling my Dot, walking around the city, talking abo"
+      },
+      {
+        "id": "c8",
+        "reason": "认知类。谁：做了 25 年软件的 Box CEO Aaron Levie；判断：写代码正在变成最快的一环，瓶颈转到“提前想清楚给客户做什么”和交付上；对做产品的人有直接启发",
+        "source": "Follow Builders (X)",
+        "title": "Aaron Levie: Been in software for 25 years and in less than 1 year the entire thing has flipp"
+      },
+      {
+        "id": "c33",
+        "reason": "认知类。有数据的行业判断：2026 年第三季度付费短剧 App 播放量前 20 里有 18 部是 AI 生成，Netflix 据报花 5.87 亿美元收购一家 AI 影视初创公司；说明短内容、连续剧和二创类格式适合 AI 生产，对内容创作者有参考",
+        "source": "Latent Space",
+        "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds"
+      },
+      {
+        "id": "c7",
+        "reason": "认知类。谁：Little Plains 创始人 Emmett Shine；判断：AI 产出合规却乏味，是因为它不知道品牌规则背后的理由；做法：把策略、语气、视觉和背后的理由整理成人和 agent 都能用的一套系统。只有简介，做咨询和做品牌的人可以参考",
+        "source": "Every (YouTube)",
+        "title": "AI Makes Your Brand Look Boring"
+      }
+    ],
+    "droppedForLength": [],
+    "screen": {
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 17026,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1888,
+        "output_tokens_details": {
+          "thinking_tokens": 464
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 17026,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 1888,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 17026,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 17026
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "costUsd": 0.173976
+    },
+    "model": "claude-opus-5-5",
+    "usage": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 36253,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 6392,
+      "output_tokens_details": {
+        "thinking_tokens": 1668
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 36253,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 6392,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 36253,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 36253
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "costUsd": 0.417872
+  }
+}

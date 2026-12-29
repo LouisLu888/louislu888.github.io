@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-28T14:44:12.079Z",
+  "updatedAt": "2026-12-29T14:44:29.066Z",
   "categories": [
     {
       "id": "perspective",
       "name": "AI 认知",
       "en": "Perspectives on AI",
       "desc": "方法论与世界观：一线的人怎么看 AI 的能力边界和走向，人该怎么和 AI 一起工作",
-      "count": 81
+      "count": 82
     },
     {
       "id": "consulting",
       "name": "AI 咨询",
       "en": "AI consulting",
       "desc": "找客户、诊断业务、界定交付、培训、实施与维护",
-      "count": 17
+      "count": 18
     },
     {
       "id": "content",
       "name": "内容创作",
       "en": "AI content creation",
       "desc": "用 AI 辅助研究与制作，积累受众，获得广告、赞助和相关收入",
-      "count": 32
+      "count": 33
     },
     {
       "id": "saas",
@@ -34,14 +34,14 @@
       "name": "AI App",
       "en": "AI app",
       "desc": "消费者体验与分发：获客、商店、付费转化、退款和留存",
-      "count": 42
+      "count": 43
     },
     {
       "id": "productivity",
       "name": "工作提效",
       "en": "AI at work",
       "desc": "真实工作场景里的步骤、输入与产物、人工检查和失败",
-      "count": 103
+      "count": 104
     },
     {
       "id": "life",
@@ -52,6 +52,44 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-29",
+      "number": 81,
+      "title": "30 分钟复刻一个 Clay，Loom 用六周重写八年老 App",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 8,
+      "itemCount": 5,
+      "categoryCounts": {
+        "consulting": 1,
+        "productivity": 1,
+        "app": 1,
+        "content": 1,
+        "perspective": 1
+      },
+      "headlines": [
+        {
+          "category": "consulting",
+          "headline": "30 分钟做出 Clay 替代品，营销软件交给 agent 用"
+        },
+        {
+          "category": "productivity",
+          "headline": "Loom 三人六周重写 Mac App，设计师自己提 PR"
+        },
+        {
+          "category": "app",
+          "headline": "19 岁做剪辑 App，年付定价约 700 美元"
+        },
+        {
+          "category": "content",
+          "headline": "三个 AI 剪同一段素材，挑最好的再补 3D 镜头"
+        },
+        {
+          "category": "perspective",
+          "headline": "Copilot 负责人：办公 AI 更缺上下文，智力其次"
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "number": 80,

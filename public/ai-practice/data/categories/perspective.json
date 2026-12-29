@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c1"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-28",
+      "headline": "Copilot 负责人：办公 AI 更缺上下文，智力其次",
+      "oneLiner": "微软 Copilot 执行副总裁 Jacob Andreou 承认 Copilot 七八个月前还不算好产品，先补评测和质量，才回头试新形态。",
+      "who": "微软 Copilot 执行副总裁 Jacob Andreou，在 How I AI 节目里讲 Copilot 是怎么改好的。",
+      "how": "他认为对知识工作来说，让 AI 理解公司里正在发生的事，比提高模型智力更重要；企业 AI 也不该要求所有人同时换工具。",
+      "result": "他说团队先做基础评测、修具体客户的问题、做财务、销售和 HR 的职能工作流，之后才回头实验新产品形态。他手下的用户研究负责人用 Copilot Code 做了一个看板，替代了以前邮件里发的 PDF 附件。",
+      "tryThis": "给团队引入 AI 前，先整理它需要读到的文档、会议和项目上下文，再挑一份每周都要发的报告改成实时看板。",
+      "caveat": "他也说，强 agent 在家里很惊艳，搬到公司就很难：他家的 OpenClaw 不需要他的密码就修好了摄像头，而在企业里给到同等自主权非常困难。",
+      "body": "Jacob Andreou 在 [How I AI](https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on) 里打了个比方：同样是帮一个人，提高他的智商，和让他理解公司里正在发生的每件事，后者对知识工作更有用。微软的 Work IQ 就是在做这一层，画的是「工作关系图」，不只是组织架构图。\n\n他坦白说，七八个月前 Copilot 还不是好产品。团队先**挣到创新的资格**：做评测、修质量、做职能工作流，然后才试新形态。另一个判断是别逼全公司一起迁移：用 Copilot 的人和用普通 Word 的同事可以编辑同一份文档。\n\n给非工程师写代码，他倾向放在云端的公司安全环境里，不给本地机器的全部权限。对在大厂推 AI 的人，这几条可以直接对照：先补上下文和评测，再追新功能。",
+      "sources": [
+        {
+          "label": "Lenny's Newsletter & Podcast",
+          "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-29-05",
+      "issueDate": "2026-12-29",
+      "issueNumber": 81
+    },
+    {
+      "candidateIds": [
         "c13"
       ],
       "category": "perspective",

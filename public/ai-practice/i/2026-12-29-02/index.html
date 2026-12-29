@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Loom 三人六周重写 Mac App，设计师自己提 PR｜AI 实干派</title>
+  <meta name="description" content="Loom 让工程师和设计师用六周证明能用 AI 重写八年老的 Electron 应用，他们约六天就拿出了第一个版本。">
+  <link rel="canonical" href="https://www.jiabinlu.com/ai-practice/i/2026-12-29-02/">
+  <meta property="og:site_name" content="AI 实干派">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Loom 三人六周重写 Mac App，设计师自己提 PR｜AI 实干派">
+  <meta property="og:description" content="Loom 让工程师和设计师用六周证明能用 AI 重写八年老的 Electron 应用，他们约六天就拿出了第一个版本。">
+  <meta property="og:url" content="https://www.jiabinlu.com/ai-practice/i/2026-12-29-02/">
+  <meta property="og:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-29.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Loom 三人六周重写 Mac App，设计师自己提 PR｜AI 实干派">
+  <meta name="twitter:description" content="Loom 让工程师和设计师用六周证明能用 AI 重写八年老的 Electron 应用，他们约六天就拿出了第一个版本。">
+  <meta name="twitter:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-29.png">
+  <link rel="icon" href="/ai-practice/logo.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 实干派" href="/ai-practice/feed.xml">
+  <link rel="stylesheet" href="/ai-practice/styles.css">
+  <script src="/vendor/amplitude-min.js" defer></script>
+  <script src="/analytics.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Jiabin Lu</a>
+      <nav class="site-nav" aria-label="站点">
+        <a href="/blog">博客</a>
+        <a href="/ai-practice/" class="active">AI 实干派</a>
+        <a href="/decks/">演讲</a>
+        <a href="/services">咨询</a>
+        <a href="/products">产品</a>
+      </nav>
+    </div>
+  </header>
+  <div class="section-bar">
+    <div class="wrap header-inner">
+      <a class="brand" href="/ai-practice/">
+        <img class="brand-mark" src="/ai-practice/logo.svg" alt="" width="34" height="34">
+        <span>
+          <span class="brand-name">AI 实干派</span>
+          <span class="brand-tag">看真正用 AI 拿到结果的人怎么做</span>
+        </span>
+      </a>
+      <nav class="tabs" aria-label="视图">
+        <a href="/ai-practice/">按日期</a>
+        <a href="/ai-practice/c/">按栏目</a>
+      </nav>
+    </div>
+    <div class="wrap"><nav class="cat-bar" aria-label="栏目"><a class="cat-chip" data-cat="perspective" href="/ai-practice/c/perspective/"><span class="dot"></span>AI 认知<span class="count">82</span></a><a class="cat-chip" data-cat="consulting" href="/ai-practice/c/consulting/"><span class="dot"></span>AI 咨询<span class="count">18</span></a><a class="cat-chip" data-cat="content" href="/ai-practice/c/content/"><span class="dot"></span>内容创作<span class="count">33</span></a><a class="cat-chip" data-cat="saas" href="/ai-practice/c/saas/"><span class="dot"></span>Micro SaaS<span class="count">33</span></a><a class="cat-chip" data-cat="app" href="/ai-practice/c/app/"><span class="dot"></span>AI App<span class="count">43</span></a><a class="cat-chip active" data-cat="productivity" href="/ai-practice/c/productivity/"><span class="dot"></span>工作提效<span class="count">104</span></a><a class="cat-chip" data-cat="life" href="/ai-practice/c/life/"><span class="dot"></span>AI 生活<span class="count">51</span></a></nav></div>
+  </div>
+  <main class="wrap">
+    <article>
+      <div class="eyebrow"><a href="/ai-practice/d/2026-12-29/">AI 实干派 081 · 2026 年 12 月 29 日 · 周二</a></div>
+      <section class="item item-single">
+        <div class="item-meta"><span class="tag" data-cat="productivity">工作提效</span><span>·</span>本周演示<span>·</span>2026-12-28<span>·</span>US</div>
+        <h1>Loom 三人六周重写 Mac App，设计师自己提 PR</h1>
+        <p class="summary">Loom 让工程师和设计师用六周证明能用 AI 重写八年老的 Electron 应用，他们约六天就拿出了第一个版本。</p>
+        <dl class="facts"><dt>谁·场景</dt><dd>Loom 工程师 Zach Waugh 和设计师 Rick Messer 在 How I AI 节目里复盘重写 Mac 原生 App 的过程。</dd><dt>怎么用</dt><dd>用 Codex 和 Cursor 把 Figma 设计做成生产代码；先做调试面板暴露参数，设计师在真实 App 里调好后截图交给 AI 写进代码；排查故障的流程也做成可复用的 skill。</dd><dt>结果</dt><dd>他们说第一个版本约六天做出，PM 和设计师现在直接提 pull request，不再提工单；新版已有 12,000 名 Atlassian 员工在用。</dd><dt>你可以试</dt><dd>下次改界面时，先让 AI 做一个调试面板，把圆角、字号、动画时长做成可调的参数，调好后连截图带数值一起贴进 prompt。</dd><dt>注意</dt><dd>大 PR 照样会卡住：一个演讲者备注功能的 PR 放了 30 天没合并，最后拆开才合进去。项目要能一键跑起来，非工程师才参与得进来。</dd></dl>
+        <div class="body"><p><a href="https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on">How I AI 这期</a>讲 Loom 怎样用小团队重写 Mac App。公司给了六周，要证明原生版能替代已经八年的 Electron 版，团队约六天就出了第一个版本。他们说，放在以前 18 个月的工期，这个项目根本不会立项。</p><p>最有用的是<strong>先做调试面板，再做打磨</strong>。Zach 把摄像头遮罩等参数做成可调控件，Rick 直接在真实 App 里调，满意后截图交给 AI 写进代码，后来又加了一个「复制数值」按钮。参与门槛也压得很低，下载 Xcode 项目按 Run 就能跑，于是设计师自己在 PR 里改圆角和动画时长。Zach 说他一年没手动解决过合并冲突，都交给 Codex，卡住了就让 Claude 来，或者新开一个线程。</p><p>排障也做成了 skill：贴进一个 Loom 链接，就能去 Datadog 找到失败的录制记录，客服也能自己跑。这套做法适合已有设计系统、代码评审规范清楚的团队。</p></div>
+        <div class="sources">原文：<a href="https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on" target="_blank" rel="noopener" title="🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook">Lenny&#39;s Newsletter &amp; Podcast</a></div>
+      </section>
+      <nav class="pager">
+        <span><a href="/ai-practice/d/2026-12-29/">← 当期全部 5 条</a></span>
+        <span><a href="/ai-practice/c/productivity/">更多「工作提效」→</a></span>
+      </nav>
+    </article>
+  </main>
+  <footer class="wrap site-footer">
+    <form class="subscribe" action="https://buttondown.com/api/emails/embed-subscribe/325louis" method="post" target="_blank">
+  <div class="subscribe-title">订阅 AI 实干派</div>
+  <input type="hidden" name="embed" value="1">
+  <input type="hidden" name="tag" value="ai-practice">
+  <div class="subscribe-row">
+    <input type="email" name="email" placeholder="你的邮箱" required aria-label="邮箱">
+    <button type="submit">订阅</button>
+  </div>
+  <div class="subscribe-freq">
+    <label><input type="radio" name="tag" value="ai-practice-daily" checked> 每天一期</label>
+    <label><input type="radio" name="tag" value="ai-practice-weekly"> 每周精选</label>
+  </div>
+  <p class="subscribe-note">邮件由 Buttondown 发送，可随时退订。订阅后也会收到卢佳斌博客的新文章通知。</p>
+  <p class="subscribe-note">也可以听：<a href="https://podcasts.apple.com/us/podcast/ai-%E5%AE%9E%E5%B9%B2%E6%B4%BE/id6826900340" target="_blank" rel="noopener" data-track-event="CTA Clicked" data-track-cta_id="podcast_apple" data-track-location="subscribe_form">Apple 播客</a> · <a href="/ai-practice/podcast/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="podcast_rss" data-track-location="subscribe_form">播客 RSS</a></p>
+</form>
+    <p>每天从全球一手来源中挑选，由 Claude 按编辑规则成稿。收入和效果按本人披露的口径呈现，不等于审计；每条都附原文链接。<a href="/">卢佳斌</a> 编辑 · <a href="/ai-practice/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="rss" data-track-location="footer">RSS</a></p>
+  </footer>
+</body>
+</html>

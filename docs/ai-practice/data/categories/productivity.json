@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c1"
+      ],
+      "category": "productivity",
+      "kind": "本周演示",
+      "eventDate": "2026-12-28",
+      "headline": "Loom 三人六周重写 Mac App，设计师自己提 PR",
+      "oneLiner": "Loom 让工程师和设计师用六周证明能用 AI 重写八年老的 Electron 应用，他们约六天就拿出了第一个版本。",
+      "who": "Loom 工程师 Zach Waugh 和设计师 Rick Messer 在 How I AI 节目里复盘重写 Mac 原生 App 的过程。",
+      "how": "用 Codex 和 Cursor 把 Figma 设计做成生产代码；先做调试面板暴露参数，设计师在真实 App 里调好后截图交给 AI 写进代码；排查故障的流程也做成可复用的 skill。",
+      "result": "他们说第一个版本约六天做出，PM 和设计师现在直接提 pull request，不再提工单；新版已有 12,000 名 Atlassian 员工在用。",
+      "tryThis": "下次改界面时，先让 AI 做一个调试面板，把圆角、字号、动画时长做成可调的参数，调好后连截图带数值一起贴进 prompt。",
+      "caveat": "大 PR 照样会卡住：一个演讲者备注功能的 PR 放了 30 天没合并，最后拆开才合进去。项目要能一键跑起来，非工程师才参与得进来。",
+      "body": "[How I AI 这期](https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on)讲 Loom 怎样用小团队重写 Mac App。公司给了六周，要证明原生版能替代已经八年的 Electron 版，团队约六天就出了第一个版本。他们说，放在以前 18 个月的工期，这个项目根本不会立项。\n\n最有用的是**先做调试面板，再做打磨**。Zach 把摄像头遮罩等参数做成可调控件，Rick 直接在真实 App 里调，满意后截图交给 AI 写进代码，后来又加了一个「复制数值」按钮。参与门槛也压得很低，下载 Xcode 项目按 Run 就能跑，于是设计师自己在 PR 里改圆角和动画时长。Zach 说他一年没手动解决过合并冲突，都交给 Codex，卡住了就让 Claude 来，或者新开一个线程。\n\n排障也做成了 skill：贴进一个 Loom 链接，就能去 Datadog 找到失败的录制记录，客服也能自己跑。这套做法适合已有设计系统、代码评审规范清楚的团队。",
+      "sources": [
+        {
+          "label": "Lenny's Newsletter & Podcast",
+          "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-29-02",
+      "issueDate": "2026-12-29",
+      "issueNumber": 81
+    },
+    {
+      "candidateIds": [
         "c2"
       ],
       "category": "productivity",

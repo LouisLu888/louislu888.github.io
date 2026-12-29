@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c6"
+      ],
+      "category": "app",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-28",
+      "headline": "19 岁做剪辑 App，年付定价约 700 美元",
+      "oneLiner": "Starter Story 称，19 岁的 Keoni 做的 Cut AI 月收入约 60 万美元；他说扣除广告和其他开支后利润率在 60% 到 65%。",
+      "who": "19 岁开发者 Keoni，第一款 App 是 Cut AI，用户是 UGC 创作者和 TikTok Shop 带货达人。",
+      "how": "AI 自动剪掉口播视频里的停顿、重拍和口头禅。",
+      "result": "Starter Story 称月收入约 60 万美元；他说投广告前毛利约 90%，扣除广告等全部开支后约剩 60% 到 65%；年付约 700 美元，折扣不大，但年付用户很多。",
+      "tryThis": "找一群把视频当生产工具、靠它赚钱的人，按他们省下的时间定价，并测试一个只打小折扣的年付档。",
+      "caveat": "高定价成立的前提是用户靠视频赚钱、剪辑频率高。广告吃掉了约三成利润，获客成本是这类 App 最大的变量。",
+      "body": "Starter Story 的[短视频](https://www.youtube.com/shorts/tufbeq8CCv4)介绍了 Keoni 的第一款 App：Cut AI 专剪口播视频，自动去掉停顿、重拍和口头禅，面向 UGC 创作者和 TikTok Shop 带货达人。节目称它现在月收入约 60 万美元。\n\n他的定价和多数 App 走的路相反：不靠便宜取胜，**年付约 700 美元，比月付只便宜一点**，他说买年付的人仍然很多。他给出的利润口径是投广告前约 90%，扣掉广告和其他开支后约 60% 到 65%。\n\n这里可借鉴的是选人群：用户把视频当生意的一部分，剪得快就能多发、多卖，所以付得起高价。做窄需求工具时，可以先问目标用户每周花多少小时在这件事上、这些时间值多少钱，再定价。",
+      "sources": [
+        {
+          "label": "Starter Story (YouTube)",
+          "title": "Bro generated $500,000 in 31 days with his first AI app 😱",
+          "url": "https://www.youtube.com/shorts/tufbeq8CCv4"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-29-03",
+      "issueDate": "2026-12-29",
+      "issueNumber": 81
+    },
+    {
+      "candidateIds": [
         "c5"
       ],
       "category": "app",

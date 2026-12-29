@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c37"
+      ],
+      "category": "consulting",
+      "kind": "本周演示",
+      "eventDate": "2026-12-28",
+      "headline": "30 分钟做出 Clay 替代品，营销软件交给 agent 用",
+      "oneLiner": "Cody Schneider 在节目里演示用 Claude Code 安装开源营销 skill：他说一条 AI 头像广告约 3 美元，几小时就能看出效果，一个 Clay 式线索表模板 30 分钟做完。",
+      "who": "Graphed 创始人 Cody Schneider 上 Greg Isenberg 的播客，现场演示他给自己和客户做营销的工具链。",
+      "how": "把 skill 文件的链接贴给 Claude Code，说一句「装上」，agent 就会搭起 UGC 广告工作室、广告情报、线索补全表和 Slack 里的营销助手。之后用自然语言让 agent 操作这些软件，也用自然语言给软件加功能。",
+      "result": "他说团队每月发出数万条广告；一条 AI 头像视频约 3 美元，几小时内就知道概念行不行；线索表模板 30 分钟做完，加只读权限的功能用了 5 分钟。",
+      "tryThis": "挑一个你每月付订阅、但只用其中一两个功能的营销工具，让 coding agent 按你的流程做一个最小替代版，先在内部跑一个月。",
+      "caveat": "要自己准备实时数据源、工具路由和托管服务器。演示里也出了错，脚本没写进广告活动，得截图让 agent 排查；广告月投入上百万美元的公司，真人出镜可能仍然更划算。",
+      "body": "Cody Schneider 在 Startup Ideas Podcast) 现场演示了一套「营销工程」做法。他把 Graphed 目录里 UGC 广告工作室的链接交给 Claude Code，agent 装好之后，他没有自己点界面，而是吩咐 agent：研究目标用户的痛点，写 10 条脚本，放进广告活动。用户反馈想要 1080p 和打包下载，他也只是用一句话让 agent 改代码。他的核心说法是：**界面是给人看的，agent 只需要底层功能。**\n\n第二个例子是线索表。他用 Postgres 加一个表格界面，30 分钟做出类似 Clay 的瀑布式邮箱补全工具，然后让 agent 去找 LinkedIn 上谈过 AI 转型的市场总监，再补全邮箱。团队成员需要只读权限，他就让 agent 加一个只读的 MCP 或 API，五分钟后功能上线。\n\n对接营销外包的人来说，可交付的东西变了：交付对象从一批素材换成**按客户流程定制、由 agent 驱动的一套工具**。他的建议是一口一口来，先自动化流程里的一段，再往外扩。这套工具托管在他自己的公司 Graphed 上，换别的托管也行，但基础设施得自己配。",
+      "sources": [
+        {
+          "label": "Startup Ideas Podcast (Greg Isenberg)",
+          "title": "AI Agents for Marketing FULL COURSE (2027)",
+          "url": "https://www.youtube.com/@GregIsenberg/search?query=AI%20Agents%20for%20Marketing%20FULL%20COURSE%20(2027)"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-29-01",
+      "issueDate": "2026-12-29",
+      "issueNumber": 81
+    },
+    {
+      "candidateIds": [
         "c63",
         "c30"
       ],

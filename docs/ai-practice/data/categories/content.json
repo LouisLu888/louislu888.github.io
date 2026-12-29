@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c36"
+      ],
+      "category": "content",
+      "kind": "本周演示",
+      "eventDate": "2026-12-28",
+      "headline": "三个 AI 剪同一段素材，挑最好的再补 3D 镜头",
+      "oneLiner": "Riley Brown 把同一段素材交给 Codex、Claude Code 和 Gemini 剪片头，选中 Astra 的版本，再让 Claude 在 Blender 里做 3D 镜头插进去。",
+      "who": "YouTube 创作者 Riley Brown，在录教程的同时用 AI agent 剪自己的视频。",
+      "how": "在 T3 Code 里同时跑三个 agent，按任务挑模型；用手机留带时间戳的修改意见；拿自己过去的成片教 agent 什么是好剪辑。",
+      "result": "成片片头用的是 Astra 剪的版本，里面那个 MacBook 3D 镜头是 Claude 在 Blender 里做的。",
+      "tryThis": "拿一段已经剪好的旧视频的原始素材，让两个模型各剪一版，和你的成片对比，把差别写成下次的剪辑说明。",
+      "caveat": "要会用 coding agent 环境，素材和工具链都得在本地或云端配好；三个模型并行跑，额度消耗也是三份。",
+      "body": "Riley Brown 在[这期视频](https://www.youtube.com/watch?v=r-36rTcO_h4)里，把同一段素材分别交给 Codex、Claude Code 和 Gemini，让它们各剪一版片头。他最喜欢 Astra 的版本，但想要一个 MacBook 的 3D 镜头，于是让 Claude 在 Blender 里做出来，再由 Astra 剪进片子。整个过程是他边录教程边在 T3 Code 里完成的。\n\n这属于**用 AI 做内容制作**，跟拿 AI 当选题不是一回事。可以借鉴三点：同一任务让多个模型各出一版，挑最好的；**按任务分配模型**，剪辑和 3D 建模交给不同的 agent；把过去的成片当范例喂给 agent，让它学你的节奏。他在 13:40 讲按任务选模型，29:36 讲用旧剪辑改进新视频。\n\n他还用手机看片、留带时间戳的评论，不在电脑前也能推进修改。",
+      "sources": [
+        {
+          "label": "Riley Brown",
+          "title": "I Combined Claude, ChatGPT & Gemini (and Finally Solved Video Editing)",
+          "url": "https://www.youtube.com/watch?v=r-36rTcO_h4"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-29-04",
+      "issueDate": "2026-12-29",
+      "issueNumber": 81
+    },
+    {
+      "candidateIds": [
         "c26"
       ],
       "category": "content",
