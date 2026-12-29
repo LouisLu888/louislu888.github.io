@@ -1,5 +1,93 @@
 [
   {
+    "date": "2026-12-29",
+    "title": "30 分钟复刻一个 Clay，Loom 用六周重写八年老 App",
+    "summary": "30 分钟做出 Clay 替代品，营销软件交给 agent 用；Loom 三人六周重写 Mac App，设计师自己提 PR；19 岁做剪辑 App，年付定价约 700 美元；三个 AI 剪同一段素材，挑最好的再补 3D 镜头；Copilot 负责人：办公 AI 更缺上下文，智力其次",
+    "link": "https://www.jiabinlu.com/ai-practice/d/2026-12-29/",
+    "items": [
+      {
+        "headline": "30 分钟做出 Clay 替代品，营销软件交给 agent 用",
+        "sources": [
+          {
+            "label": "Startup Ideas Podcast (Greg Isenberg)",
+            "title": "AI Agents for Marketing FULL COURSE (2027)",
+            "url": "https://www.youtube.com/@GregIsenberg/search?query=AI%20Agents%20for%20Marketing%20FULL%20COURSE%20(2027)"
+          }
+        ]
+      },
+      {
+        "headline": "Loom 三人六周重写 Mac App，设计师自己提 PR",
+        "sources": [
+          {
+            "label": "Lenny's Newsletter & Podcast",
+            "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+            "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on"
+          }
+        ]
+      },
+      {
+        "headline": "19 岁做剪辑 App，年付定价约 700 美元",
+        "sources": [
+          {
+            "label": "Starter Story (YouTube)",
+            "title": "Bro generated $500,000 in 31 days with his first AI app 😱",
+            "url": "https://www.youtube.com/shorts/tufbeq8CCv4"
+          }
+        ]
+      },
+      {
+        "headline": "三个 AI 剪同一段素材，挑最好的再补 3D 镜头",
+        "sources": [
+          {
+            "label": "Riley Brown",
+            "title": "I Combined Claude, ChatGPT & Gemini (and Finally Solved Video Editing)",
+            "url": "https://www.youtube.com/watch?v=r-36rTcO_h4"
+          }
+        ]
+      },
+      {
+        "headline": "Copilot 负责人：办公 AI 更缺上下文，智力其次",
+        "sources": [
+          {
+            "label": "Lenny's Newsletter & Podcast",
+            "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+            "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on"
+          }
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "start": 0,
+        "title": "30 分钟做出 Clay 替代品，营销软件交给 agent 用"
+      },
+      {
+        "start": 164,
+        "title": "Loom 三人六周重写 Mac App，设计师自己提 PR"
+      },
+      {
+        "start": 260,
+        "title": "19 岁做剪辑 App，年付定价约 700 美元"
+      },
+      {
+        "start": 325,
+        "title": "三个 AI 剪同一段素材，挑最好的再补 3D 镜头"
+      },
+      {
+        "start": 395,
+        "title": "Copilot 负责人：办公 AI 更缺上下文，智力其次"
+      },
+      {
+        "start": 478,
+        "title": "今天可以做的一件事"
+      }
+    ],
+    "duration": 530,
+    "audioUrl": "https://audio.jiabinlu.com/ai-practice-2026-12-29.mp3",
+    "audioBytes": 3178028,
+    "publishedAt": "2026-12-29T22:45:13.885Z"
+  },
+  {
     "date": "2026-12-28",
     "title": "两个 AI 助手比赛帮人省钱，月入两万多美元的 AI 客服流失几乎和新增一样多",
     "summary": "让 ChatGPT Dots 和 Meta Muse 比赛帮他省钱；AI 客服月入两万多美元，取消的人几乎和新来的一样多；两个人用六周，借助 AI 重写 Loom 的 Mac 版；用一句话设计实物，Greg Isenberg 给出七条上手建议；Box CEO：agent 的辅助架构 3 到 6 个月就过时",
