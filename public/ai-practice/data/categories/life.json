@@ -8,6 +8,39 @@
   "items": [
     {
       "candidateIds": [
+        "c2",
+        "c19"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2026-12-30",
+      "headline": "让电脑 agent 清理过期信用卡，开口就能 3D 打印",
+      "oneLiner": "两位开发者分享 OpenAI Skydive 操控 Mac 的用法：一个口述物体让它建模并送去 3D 打印，一个让它清掉 Apple 自动填充里的旧地址和过期信用卡。",
+      "who": "开发者 Simon Willison，以及 OpenAI Codex 团队的 Nan Yu（前 Linear）。",
+      "how": "Willison 用语音让 Skydive 操作 Bambu Studio：描述一个简单物体，它建模后发送到打印机。Nan Yu 建议让它删除 Apple 自动填充里的旧地址和过期卡。",
+      "result": "Willison 说这是他体验过最像钢铁侠 Jarvis 的一次。",
+      "tryThis": "从低风险的杂事开始，比如清理浏览器自动填充，看着它操作，确认后再删。",
+      "caveat": "这是让 agent 操作存有支付信息的系统设置，删除前要自己核对，系统要求验证身份时仍需本人完成。",
+      "body": "Simon Willison 在[博客](https://simonwillison.net/2026/Dec/30/jarvis/)里写，他用 Skydive 语音控制 Mac 上的 Bambu Studio，口述一个简单的 3D 物体，它建好模型并发送到打印机。Nan Yu 在 [X 上](https://x.com/thenanyu/status/2138059920809632148)建议，没事做时可以让它清掉 Apple 一直在自动填充的旧地址和过期信用卡。\n\n两个例子都是**过去要在图形界面里点很多下、没人愿意做的小事**。这类能直接操作电脑的 agent，适合先拿删除旧数据这种可逆、范围清楚的任务练手。",
+      "sources": [
+        {
+          "label": "Simon Willison",
+          "title": "Jarvis",
+          "url": "https://simonwillison.net/2026/Dec/30/jarvis/"
+        },
+        {
+          "label": "Follow Builders (X)",
+          "title": "Nan Yu: If you can’t think of anything else to do right now, just have skydive get rid o",
+          "url": "https://x.com/thenanyu/status/2138059920809632148"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-30-05",
+      "issueDate": "2026-12-30",
+      "issueNumber": 82
+    },
+    {
+      "candidateIds": [
         "c28"
       ],
       "category": "life",

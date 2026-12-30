@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-29T14:44:29.066Z",
+  "updatedAt": "2026-12-30T14:45:41.575Z",
   "categories": [
     {
       "id": "perspective",
       "name": "AI 认知",
       "en": "Perspectives on AI",
       "desc": "方法论与世界观：一线的人怎么看 AI 的能力边界和走向，人该怎么和 AI 一起工作",
-      "count": 82
+      "count": 84
     },
     {
       "id": "consulting",
@@ -34,24 +34,61 @@
       "name": "AI App",
       "en": "AI app",
       "desc": "消费者体验与分发：获客、商店、付费转化、退款和留存",
-      "count": 43
+      "count": 44
     },
     {
       "id": "productivity",
       "name": "工作提效",
       "en": "AI at work",
       "desc": "真实工作场景里的步骤、输入与产物、人工检查和失败",
-      "count": 104
+      "count": 105
     },
     {
       "id": "life",
       "name": "AI 生活",
       "en": "AI in daily life",
       "desc": "个人和家庭用 AI 办生活里的事：个人助手、清理忘了取消的订阅、打客服电话追回退款、账单、看病、出行",
-      "count": 51
+      "count": 52
     }
   ],
   "days": [
+    {
+      "date": "2026-12-30",
+      "number": 82,
+      "title": "25 天视频后几期交给 AI 剪，Every 三个月没开过一次终端培训课",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 7,
+      "itemCount": 5,
+      "categoryCounts": {
+        "productivity": 1,
+        "perspective": 2,
+        "app": 1,
+        "life": 1
+      },
+      "headlines": [
+        {
+          "category": "productivity",
+          "headline": "每天一条演示视频，后几期交给 coding agent 剪"
+        },
+        {
+          "category": "perspective",
+          "headline": "Dan Shipper 复盘 2026 预测：对约五个，错三个"
+        },
+        {
+          "category": "app",
+          "headline": "19 岁开发者把用户的帖子投成 TikTok 广告，一天进账 3.2 万美元"
+        },
+        {
+          "category": "perspective",
+          "headline": "Vercel CEO：他见过的 AI 惊艳成果，全出自资深工程师"
+        },
+        {
+          "category": "life",
+          "headline": "让电脑 agent 清理过期信用卡，开口就能 3D 打印"
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "number": 81,

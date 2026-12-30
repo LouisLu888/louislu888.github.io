@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c4"
+      ],
+      "category": "productivity",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-29",
+      "headline": "每天一条演示视频，后几期交给 coding agent 剪",
+      "oneLiner": "Simon Willison 12 月每天发一条 Datasette 演示视频，他说流程磨顺后，5 分钟成片最快半小时做完，最后几期由 Claude Code 和 Codex 直接剪。",
+      "who": "开源工具 Datasette 作者 Simon Willison，想补上视频文档的空缺，也想逼自己多做视频。12 月 1 日到 25 日共 25 条，他录了 22 条。",
+      "how": "Descript 一条录到底，Studio Sound 降噪，MacWhisper 生成 SRT 字幕。先让 Claude Code 或 Codex 校对字幕，后来直接把 MP4 和 SRT 交给它们剪。",
+      "result": "他说 5 分钟内容最快半小时做完。他自认不会剪辑，觉得模型剪得和自己手剪差不多，甚至略好。",
+      "tryThis": "录屏时一条录到底，说错就停几秒重来；录完把原片和字幕一起交给 agent，让它删掉重复段。",
+      "caveat": "本地要能跑 ffmpeg 和 coding agent，素材按固定目录整理。Descript 的缩放动画他到最后都没用顺。",
+      "body": "Simon Willison 在[年终复盘](https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/)里写了这次视频降临日历的完整流程。录制只有一条规矩：**按大纲一条录到底，说错就停几秒再说一遍，查资料时不出声。** 一条通常录下 15 到 20 分钟。他发现从长素材里删重复段，比拼接短片段快得多。\n\n前几期他在 Descript 里手剪。后来他导出降噪后的原片，用 MacWhisper 出字幕，再让 Claude Code 或 Codex 同时读视频和 SRT 来剪。模型会调用 ffmpeg，把一组帧拼成一张联系表来看画面布局；Claude 听不了音频，就画出波形图判断停顿。关键是他**整个月用同一段长对话**：之前的反馈它都记得，后来只说一句「edit day 23」，它就知道去哪个目录、按什么标准剪。上线前他会先传成 YouTube 私密视频，自己完整看一遍。\n\n他还让 Claude 把字幕整理成带截图的图文页，这类文章以前要花他几个小时。教训也有一条：10 个重要新功能分散在 25 期里发布，每个都被稀释了。",
+      "sources": [
+        {
+          "label": "Simon Willison",
+          "title": "Datasette video advent calendar retrospective",
+          "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-30-01",
+      "issueDate": "2026-12-30",
+      "issueNumber": 82
+    },
+    {
+      "candidateIds": [
         "c1"
       ],
       "category": "productivity",

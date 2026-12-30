@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c9"
+      ],
+      "category": "app",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-29",
+      "headline": "19 岁开发者把用户的帖子投成 TikTok 广告，一天进账 3.2 万美元",
+      "oneLiner": "Starter Story 介绍，19 岁的 Keoni 做的 AI 视频剪辑 App Cut AI 月收入约 60 万美元；他把创作者自发发布的视频投成 TikTok 广告，其中一条约 180 万播放，一天带来约 3.2 万美元。",
+      "who": "19 岁的 Keoni，第一款 App Cut AI，给 UGC 创作者和 TikTok Shop 带货达人用 AI 剪视频。",
+      "how": "他发现创作者已经在自发发帖介绍这个 App，就直接拿这些视频当广告素材投放。",
+      "result": "据 Starter Story，一条广告约 180 万次播放，单日收入约 3.2 万美元；App 月收入约 60 万美元。",
+      "tryThis": "先搜一遍用户自发发布的介绍视频，挑互动最高的几条，征得同意后小预算投放测试。",
+      "caveat": "前提是已经有用户自发传播；他本人说自己完全不懂 TikTok 广告，所以单日爆量的可复制性要打折扣。",
+      "body": "[Starter Story 的短视频](https://www.youtube.com/shorts/BPDAzFoqCno)只讲了一个获客动作。Keoni 的 Cut AI 用户群本身就是做内容的人，他们已经在发帖展示这个 App。他没有自己拍广告，**直接把这些创作者视频放进 TikTok 广告**。其中一条约 180 万播放，那天收入约 3.2 万美元。他说：「我对 TikTok 广告也是一窍不通。」\n\n这个做法适合用户本身会公开发内容的产品，比如剪辑、设计、写作类工具。顺序是先确认有人在自发推荐，再把最好的真实视频当素材，用小预算测试。用户视频比自制广告更像平台原生内容，前提是要拿到作者授权。",
+      "sources": [
+        {
+          "label": "Starter Story (YouTube)",
+          "title": "Dude had 0 ads experience and accidentally made $32,000 in one day 😃",
+          "url": "https://www.youtube.com/shorts/BPDAzFoqCno"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-30-03",
+      "issueDate": "2026-12-30",
+      "issueNumber": 82
+    },
+    {
+      "candidateIds": [
         "c6"
       ],
       "category": "app",
