@@ -1,5 +1,79 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "一个二手比价 App 靠独家数据月入 2.5 万美元，微调模型第一版比原模型还差",
+    "summary": "不投广告的二手比价 App，靠独家价格数据月入 2.5 万美元；给巴西律所微调小模型：第一版 82 分，迭代九轮到满分；Commure CTO：AI 写了七成医保申诉，但他不会再做 AI 病历；带着 AI 研究笔记去看病，两位医生都要了他的笔记",
+    "link": "https://www.jiabinlu.com/ai-practice/d/2026-12-31/",
+    "items": [
+      {
+        "headline": "不投广告的二手比价 App，靠独家价格数据月入 2.5 万美元",
+        "sources": [
+          {
+            "label": "Starter Story Podcast",
+            "title": "How I Built It: $25K/Month Mobile App",
+            "url": "https://www.youtube.com/@starterstory/search?query=How%20I%20Built%20It%3A%20%2425K%2FMonth%20Mobile%20App"
+          }
+        ]
+      },
+      {
+        "headline": "给巴西律所微调小模型：第一版 82 分，迭代九轮到满分",
+        "sources": [
+          {
+            "label": "Startup Ideas Podcast (Greg Isenberg)",
+            "title": "The 4 Best AI Startup Ideas to Make $2,740/day in 2027",
+            "url": "https://www.youtube.com/@GregIsenberg/search?query=The%204%20Best%20AI%20Startup%20Ideas%20to%20Make%20%242%2C740%2Fday%20in%202027"
+          }
+        ]
+      },
+      {
+        "headline": "Commure CTO：AI 写了七成医保申诉，但他不会再做 AI 病历",
+        "sources": [
+          {
+            "label": "Latent Space",
+            "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+            "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/"
+          }
+        ]
+      },
+      {
+        "headline": "带着 AI 研究笔记去看病，两位医生都要了他的笔记",
+        "sources": [
+          {
+            "label": "Follow Builders (X)",
+            "title": "Madhu Guru: A leading indicator of AI's impact on healthcare might be the quality of questio",
+            "url": "https://x.com/realmadhuguru/status/2138414517575107061"
+          }
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "start": 0,
+        "title": "不投广告的二手比价 App，靠独家价格数据月入 2.5 万美元"
+      },
+      {
+        "start": 188,
+        "title": "给巴西律所微调小模型：第一版 82 分，迭代九轮到满分"
+      },
+      {
+        "start": 304,
+        "title": "Commure CTO：AI 写了七成医保申诉，但他不会再做 AI 病历"
+      },
+      {
+        "start": 407,
+        "title": "带着 AI 研究笔记去看病，两位医生都要了他的笔记"
+      },
+      {
+        "start": 486,
+        "title": "今天可以做的一件事"
+      }
+    ],
+    "duration": 529,
+    "audioUrl": "https://audio.jiabinlu.com/ai-practice-2026-12-31.mp3",
+    "audioBytes": 3175148,
+    "publishedAt": "2026-12-31T22:44:57.894Z"
+  },
+  {
     "date": "2026-12-30",
     "title": "25 天视频后几期交给 AI 剪，Every 三个月没开过一次终端培训课",
     "summary": "每天一条演示视频，后几期交给 coding agent 剪；Dan Shipper 复盘 2026 预测：对约五个，错三个；19 岁开发者把用户的帖子投成 TikTok 广告，一天进账 3.2 万美元；Vercel CEO：他见过的 AI 惊艳成果，全出自资深工程师；让电脑 agent 清理过期信用卡，开口就能 3D 打印",
