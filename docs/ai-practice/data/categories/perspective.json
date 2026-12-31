@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c29"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-30",
+      "headline": "Commure CTO：AI 写了七成医保申诉，但他不会再做 AI 病历",
+      "oneLiner": "Commure 联合创始人兼 CTO Dhruv Parthasarathy 说，公司的 AI agent 已经负责撰写并发送 70% 的保险申诉，他认为现在钱更多在“第一次就报对”。",
+      "who": "Dhruv 做过 FDA 批准的居家血检设备，后来转做诊所计费和电子病历，现在是 Commure 联合创始人兼 CTO。这次在 Latent Space 节目受访。",
+      "how": "他认为把理赔第一次就报对，比自动化后续追款电话更值钱。AI 病历记录（scribe）赛道的窗口已经关闭，因为电子病历厂商都在自带这个功能。",
+      "result": "他说，即使管理良好的诊所，首次理赔通过率通常也只有 80% 到 90%；保险公司可能合同写 20 美元、实付 15 美元，要诊所自己发现差额。有的保险公司在合同里明令禁止机器人打电话，被抓到可能被踢出网络。",
+      "tryThis": "选垂直行业 AI 方向时，先问这个功能大平台会不会顺手做掉。离钱最近、规则最复杂的环节（这里是编码和预授权），往往比显眼的功能更有空间。",
+      "caveat": "这是美国医保体系里的判断，换一个支付结构，结论未必成立。另外 AI 生成的计费编码仍需医生签字。",
+      "body": "在 [Latent Space 访谈](https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/)里，Dhruv 把看病收费的全流程拆开讲：病人来电或转诊传真到了，先回电的诊所通常就拿到这个病人；看诊前要核对保险是否有效、诊所收不收这个计划、要不要预授权，单是 UnitedHealthcare 的政策就有上千种变体；看诊时 AI 听对话写病历，之后再把病历翻译成计费编码。他举例说，高复杂度就诊的赔付可能是中等复杂度的约 1.5 倍。\n\n他把保险拒赔叫做“非对称战争”：保险公司拒一单的成本，远低于诊所申诉一单花的人力。AI 写申诉正好改善了这种不对等，Commure 打给保险公司的电话，接听方也可能是 AI。\n\n他对 AI scribe 的判断对做垂直 AI 的人有参考价值：需求最明确、最容易证明省时间的功能，往往也最先被平台收编。他认为想竞争就得做更完整的平台。另外他还认为，AI 让糟糕的工程决策代价更高，前置部署工程师（forward deployed engineering）这种模式会长期存在。",
+      "sources": [
+        {
+          "label": "Latent Space",
+          "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+          "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-31-03",
+      "issueDate": "2026-12-31",
+      "issueNumber": 83
+    },
+    {
+      "candidateIds": [
         "c5"
       ],
       "category": "perspective",

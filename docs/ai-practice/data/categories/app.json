@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c4"
+      ],
+      "category": "app",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-30",
+      "headline": "不投广告的二手比价 App，靠独家价格数据月入 2.5 万美元",
+      "oneLiner": "Sam 一个人运营二手比价 App Flipify，他说今年月收入从三四千加元涨到约 3.5 万加元（约 2.5 万美元），八九成流量来自自然搜索和 AI 引用。",
+      "who": "加拿大开发者 Sam，自己做过翻新倒卖手机，一个人运营 Flipify。这个 App 监控 Facebook Marketplace、Craigslist、eBay 等平台，帮“倒爷”抢到便宜货。",
+      "how": "他先用 AI 自动批量写博客，再给每个平台单独做落地页，最近把数据库里约 50 万条二手挂牌做成公开的价格查询页，让 Google 和 AI 搜索引用。",
+      "result": "他说价格页上线一两周，Google 点击量涨到约 3 倍，曝光涨到约 10 倍。按订阅收费，基础监控列表每月 5 美元，高级版 10 美元；每月工具和服务器开销约 670 美元。",
+      "tryThis": "如果你的产品手里有别人没有的数据，可以挑一类整理成公开查询页。再让 agent 接上 SEO 数据工具，每两周查一次竞品有、你没有的关键词，补上对应内容。",
+      "caveat": "挂牌数据要靠代理抓取，平台一改规则或封堵，产品就可能停摆。他自己也说这是一直以来最大的担心。",
+      "body": "Sam 在 [Starter Story 节目](https://www.youtube.com/@starterstory/search?query=How%20I%20Built%20It%3A%20%2425K%2FMonth%20Mobile%20App)里展示了后台：iOS 和 Android 有 714 个活跃订阅、107 个试用，网页端走 Stripe，另有 290 个订阅、5300 美元月收入。最早他自己买车，不想一直刷新页面，就写了个脚本，又去 Reddit 发帖问有没有人愿意付钱。第一版因为拿不到数据关停了，之后两三年那条帖子每周还有人来问，他才决定重做。第二版用 React Native 花了约七周。月开销里，OpenRouter 模型调用约 309 美元，代理约 175 美元，Supabase 约 110 美元。\n\n获客上，他一直在做 SEO。2024 年 9 月写了第一篇攻略，后来改成自动生成，有一阵每天一篇，前期用 Outrank，主要是它能带来外链。流量一度涨不动，直到上线**独家数据页**：有人搜“二手 PS5 价格”，AI 回答会引用 Flipify，这样又带动整站排名。他认为让 AI 引用和做 Google 排名的方法没有区别：内容要独特，按 SEO 的基本规矩来做。\n\n这套做法要有一个前提：你的产品在运转中能自然积累别人拿不到的数据。只靠 AI 批量写的文章，他自己的流量曲线也是很快就平了。为了应对平台风险，他在 Discord 上建了倒爷社群，也在攒用户邮箱，万一工具停了，还能联系到这批人。",
+      "sources": [
+        {
+          "label": "Starter Story Podcast",
+          "title": "How I Built It: $25K/Month Mobile App",
+          "url": "https://www.youtube.com/@starterstory/search?query=How%20I%20Built%20It%3A%20%2425K%2FMonth%20Mobile%20App"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-31-01",
+      "issueDate": "2026-12-31",
+      "issueNumber": 83
+    },
+    {
+      "candidateIds": [
         "c9"
       ],
       "category": "app",

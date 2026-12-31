@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c19"
+      ],
+      "category": "life",
+      "kind": "本周动态",
+      "eventDate": "2026-12-30",
+      "headline": "带着 AI 研究笔记去看病，两位医生都要了他的笔记",
+      "oneLiner": "Meta AI 高级总监 Madhu Guru 说，他最近两次就诊前先用 AI 研究病情，两位医生都觉得其中一些假设说得通，还要走了他的详细笔记跟进。",
+      "who": "Madhu Guru，Meta AI 高级总监，曾在 Google 负责 Gemini 等产品。他为一个不好确诊的健康问题看了两位医生。",
+      "how": "看诊前他先用 AI 研究自己的病情，整理出几种可能的假设和建议做的检查，写成详细笔记带去见医生。",
+      "result": "他在 X 上说，两位医生都认为一些出乎意料的假设有道理，也欣赏建议检查的思路，都让他把笔记发过去，之后做了跟进。",
+      "tryThis": "下次看医生前，把症状出现的时间线、用药、已有检查结果整理好，让 AI 列出可能的方向和可以问医生的问题，打印成一页纸带过去。",
+      "caveat": "AI 给的是供讨论的假设，检查和诊断都要医生来定。给 AI 的病情信息尽量去掉姓名、证件号这类身份信息。",
+      "body": "Madhu Guru 在 [X 上的帖子](https://x.com/realmadhuguru/status/2138414517575107061)里提出一个观察：AI 对医疗的影响，早期也许最先体现在病人带给医生的问题质量上，而不是治疗结果。他自己的例子是两次就诊，医生都接过他的 AI 研究笔记继续追查。他也说，对健康结果的大规模影响要更久才测得出来，还在问有没有医生见过类似数据。\n\n普通人可以借鉴的是**就诊前的准备方式**：门诊时间短，病情又难确诊时，一份结构清楚的笔记能让医生更快抓住重点。关键是带去的是“假设和问题”，不是自我诊断。能不能做、做哪项检查，都由医生判断。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Madhu Guru: A leading indicator of AI's impact on healthcare might be the quality of questio",
+          "url": "https://x.com/realmadhuguru/status/2138414517575107061"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-31-04",
+      "issueDate": "2026-12-31",
+      "issueNumber": 83
+    },
+    {
+      "candidateIds": [
         "c2",
         "c19"
       ],

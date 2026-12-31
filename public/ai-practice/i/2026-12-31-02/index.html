@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>给巴西律所微调小模型：第一版 82 分，迭代九轮到满分｜AI 实干派</title>
+  <meta name="description" content="Ras Mic 给一家巴西律所微调开源小模型。他说第一版得分 82%，原模型是 97%，迭代八九轮后微调版做到 100%。">
+  <link rel="canonical" href="https://www.jiabinlu.com/ai-practice/i/2026-12-31-02/">
+  <meta property="og:site_name" content="AI 实干派">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="给巴西律所微调小模型：第一版 82 分，迭代九轮到满分｜AI 实干派">
+  <meta property="og:description" content="Ras Mic 给一家巴西律所微调开源小模型。他说第一版得分 82%，原模型是 97%，迭代八九轮后微调版做到 100%。">
+  <meta property="og:url" content="https://www.jiabinlu.com/ai-practice/i/2026-12-31-02/">
+  <meta property="og:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-31.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="给巴西律所微调小模型：第一版 82 分，迭代九轮到满分｜AI 实干派">
+  <meta name="twitter:description" content="Ras Mic 给一家巴西律所微调开源小模型。他说第一版得分 82%，原模型是 97%，迭代八九轮后微调版做到 100%。">
+  <meta name="twitter:image" content="https://www.jiabinlu.com/ai-practice/og/2026-12-31.png">
+  <link rel="icon" href="/ai-practice/logo.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 实干派" href="/ai-practice/feed.xml">
+  <link rel="stylesheet" href="/ai-practice/styles.css">
+  <script src="/vendor/amplitude-min.js" defer></script>
+  <script src="/analytics.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Jiabin Lu</a>
+      <nav class="site-nav" aria-label="站点">
+        <a href="/blog">博客</a>
+        <a href="/ai-practice/" class="active">AI 实干派</a>
+        <a href="/decks/">演讲</a>
+        <a href="/services">咨询</a>
+        <a href="/products">产品</a>
+      </nav>
+    </div>
+  </header>
+  <div class="section-bar">
+    <div class="wrap header-inner">
+      <a class="brand" href="/ai-practice/">
+        <img class="brand-mark" src="/ai-practice/logo.svg" alt="" width="34" height="34">
+        <span>
+          <span class="brand-name">AI 实干派</span>
+          <span class="brand-tag">看真正用 AI 拿到结果的人怎么做</span>
+        </span>
+      </a>
+      <nav class="tabs" aria-label="视图">
+        <a href="/ai-practice/">按日期</a>
+        <a href="/ai-practice/c/">按栏目</a>
+      </nav>
+    </div>
+    <div class="wrap"><nav class="cat-bar" aria-label="栏目"><a class="cat-chip" data-cat="perspective" href="/ai-practice/c/perspective/"><span class="dot"></span>AI 认知<span class="count">85</span></a><a class="cat-chip active" data-cat="consulting" href="/ai-practice/c/consulting/"><span class="dot"></span>AI 咨询<span class="count">19</span></a><a class="cat-chip" data-cat="content" href="/ai-practice/c/content/"><span class="dot"></span>内容创作<span class="count">33</span></a><a class="cat-chip" data-cat="saas" href="/ai-practice/c/saas/"><span class="dot"></span>Micro SaaS<span class="count">33</span></a><a class="cat-chip" data-cat="app" href="/ai-practice/c/app/"><span class="dot"></span>AI App<span class="count">45</span></a><a class="cat-chip" data-cat="productivity" href="/ai-practice/c/productivity/"><span class="dot"></span>工作提效<span class="count">105</span></a><a class="cat-chip" data-cat="life" href="/ai-practice/c/life/"><span class="dot"></span>AI 生活<span class="count">53</span></a></nav></div>
+  </div>
+  <main class="wrap">
+    <article>
+      <div class="eyebrow"><a href="/ai-practice/d/2026-12-31/">AI 实干派 083 · 2026 年 12 月 31 日 · 周四</a></div>
+      <section class="item item-single">
+        <div class="item-meta"><span class="tag" data-cat="consulting">AI 咨询</span><span>·</span>机会观察<span>·</span>2026-12-30<span>·</span>US</div>
+        <h1>给巴西律所微调小模型：第一版 82 分，迭代九轮到满分</h1>
+        <p class="summary">Ras Mic 给一家巴西律所微调开源小模型。他说第一版得分 82%，原模型是 97%，迭代八九轮后微调版做到 100%。</p>
+        <dl class="facts"><dt>谁·场景</dt><dd>软件工程师 Ras Mic 上了 Greg Isenberg 的节目，讲他正在给中大型企业做的模型微调服务，其中一个客户是巴西律所。</dd><dt>怎么用</dt><dd>先收集客户的 SOP、做成功和做失败的案例、填写良好和糟糕的表单样例，去掉个人信息，交给本地模型清洗成数据集；然后微调开源模型，跑评测，请人给结果打分，再循环迭代。</dd><dt>结果</dt><dd>他说第一版比原模型还差（82% 对 97%），第八九轮做到 100%。微调后的模型可以跑在客户自购的一台一两万美元的机器上，数据不出公司。</dd><dt>你可以试</dt><dd>如果你认识会计所、律所、药房这类掌握敏感数据的中型企业，先拿你自己工作里的文档和 AI 对话记录做一版数据集练手，跑通“数据、微调、评测”这个循环再去谈客户。</dd><dt>注意</dt><dd>难点在数据和评测，不在点一下“开始微调”。第一版往往比原模型差，扛不住几轮失败的人做不下去。</dd></dl>
+        <div class="body"><p>Ras Mic 在 <a href="https://www.youtube.com/@GregIsenberg/search?query=The%204%20Best%20AI%20Startup%20Ideas%20to%20Make%20%242%2C740%2Fday%20in%202027">Startup Ideas Podcast</a> 里说，巴西律所有两个痛点：通用大模型对巴西法律经常胡编，律所规定也不能用这类云端模型。所以他选了开源模型，用律所自己的材料去微调。他说，至今合作过的客户自己的数据都够用，不必去外面买。</p><p>他的思路是按进入门槛选生意。门槛低的生意，比如给小商家做网站，要做到顶尖才能赚钱；门槛高的生意，做得一般也有空间。<strong>微调服务属于后一种</strong>。Greg 补充了收费方式：交付以后按月收管理费，因为前沿模型在进步，客户需要有人持续评测、维护，出了问题有人可以找。</p><p>这个方向适合有工程底子、又能接触到某个行业内部人的人。可以先拿自己的数据练手，弄清楚评测怎么设计、数据清洗要花多少工夫，再判断能不能报价。他还提到，Hugging Face 上的公开数据集谁都能拿到，用这些数据做不出差异。</p></div>
+        <div class="sources">原文：<a href="https://www.youtube.com/@GregIsenberg/search?query=The%204%20Best%20AI%20Startup%20Ideas%20to%20Make%20%242%2C740%2Fday%20in%202027" target="_blank" rel="noopener" title="The 4 Best AI Startup Ideas to Make $2,740/day in 2027">Startup Ideas Podcast (Greg Isenberg)</a></div>
+      </section>
+      <nav class="pager">
+        <span><a href="/ai-practice/d/2026-12-31/">← 当期全部 4 条</a></span>
+        <span><a href="/ai-practice/c/consulting/">更多「AI 咨询」→</a></span>
+      </nav>
+    </article>
+  </main>
+  <footer class="wrap site-footer">
+    <form class="subscribe" action="https://buttondown.com/api/emails/embed-subscribe/325louis" method="post" target="_blank">
+  <div class="subscribe-title">订阅 AI 实干派</div>
+  <input type="hidden" name="embed" value="1">
+  <input type="hidden" name="tag" value="ai-practice">
+  <div class="subscribe-row">
+    <input type="email" name="email" placeholder="你的邮箱" required aria-label="邮箱">
+    <button type="submit">订阅</button>
+  </div>
+  <div class="subscribe-freq">
+    <label><input type="radio" name="tag" value="ai-practice-daily" checked> 每天一期</label>
+    <label><input type="radio" name="tag" value="ai-practice-weekly"> 每周精选</label>
+  </div>
+  <p class="subscribe-note">邮件由 Buttondown 发送，可随时退订。订阅后也会收到卢佳斌博客的新文章通知。</p>
+  <p class="subscribe-note">也可以听：<a href="https://podcasts.apple.com/us/podcast/ai-%E5%AE%9E%E5%B9%B2%E6%B4%BE/id6826900340" target="_blank" rel="noopener" data-track-event="CTA Clicked" data-track-cta_id="podcast_apple" data-track-location="subscribe_form">Apple 播客</a> · <a href="/ai-practice/podcast/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="podcast_rss" data-track-location="subscribe_form">播客 RSS</a></p>
+</form>
+    <p>每天从全球一手来源中挑选，由 Claude 按编辑规则成稿。收入和效果按本人披露的口径呈现，不等于审计；每条都附原文链接。<a href="/">卢佳斌</a> 编辑 · <a href="/ai-practice/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="rss" data-track-location="footer">RSS</a></p>
+  </footer>
+</body>
+</html>

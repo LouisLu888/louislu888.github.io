@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-30T14:45:41.575Z",
+  "updatedAt": "2026-12-31T14:44:16.529Z",
   "categories": [
     {
       "id": "perspective",
       "name": "AI 认知",
       "en": "Perspectives on AI",
       "desc": "方法论与世界观：一线的人怎么看 AI 的能力边界和走向，人该怎么和 AI 一起工作",
-      "count": 84
+      "count": 85
     },
     {
       "id": "consulting",
       "name": "AI 咨询",
       "en": "AI consulting",
       "desc": "找客户、诊断业务、界定交付、培训、实施与维护",
-      "count": 18
+      "count": 19
     },
     {
       "id": "content",
@@ -34,7 +34,7 @@
       "name": "AI App",
       "en": "AI app",
       "desc": "消费者体验与分发：获客、商店、付费转化、退款和留存",
-      "count": 44
+      "count": 45
     },
     {
       "id": "productivity",
@@ -48,10 +48,43 @@
       "name": "AI 生活",
       "en": "AI in daily life",
       "desc": "个人和家庭用 AI 办生活里的事：个人助手、清理忘了取消的订阅、打客服电话追回退款、账单、看病、出行",
-      "count": 52
+      "count": 53
     }
   ],
   "days": [
+    {
+      "date": "2026-12-31",
+      "number": 83,
+      "title": "一个二手比价 App 靠独家数据月入 2.5 万美元，微调模型第一版比原模型还差",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 7,
+      "itemCount": 4,
+      "categoryCounts": {
+        "app": 1,
+        "consulting": 1,
+        "perspective": 1,
+        "life": 1
+      },
+      "headlines": [
+        {
+          "category": "app",
+          "headline": "不投广告的二手比价 App，靠独家价格数据月入 2.5 万美元"
+        },
+        {
+          "category": "consulting",
+          "headline": "给巴西律所微调小模型：第一版 82 分，迭代九轮到满分"
+        },
+        {
+          "category": "perspective",
+          "headline": "Commure CTO：AI 写了七成医保申诉，但他不会再做 AI 病历"
+        },
+        {
+          "category": "life",
+          "headline": "带着 AI 研究笔记去看病，两位医生都要了他的笔记"
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "number": 82,

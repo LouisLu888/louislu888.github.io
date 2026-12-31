@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-31",
+  "title": "一个二手比价 App 靠独家数据月入 2.5 万美元，微调模型第一版比原模型还差",
+  "items": [
+    {
+      "candidateIds": [
+        "c4"
+      ],
+      "category": "app",
+      "kind": "经营复盘",
+      "eventDate": "2026-12-30",
+      "headline": "不投广告的二手比价 App，靠独家价格数据月入 2.5 万美元",
+      "oneLiner": "Sam 一个人运营二手比价 App Flipify，他说今年月收入从三四千加元涨到约 3.5 万加元（约 2.5 万美元），八九成流量来自自然搜索和 AI 引用。",
+      "who": "加拿大开发者 Sam，自己做过翻新倒卖手机，一个人运营 Flipify。这个 App 监控 Facebook Marketplace、Craigslist、eBay 等平台，帮“倒爷”抢到便宜货。",
+      "how": "他先用 AI 自动批量写博客，再给每个平台单独做落地页，最近把数据库里约 50 万条二手挂牌做成公开的价格查询页，让 Google 和 AI 搜索引用。",
+      "result": "他说价格页上线一两周，Google 点击量涨到约 3 倍，曝光涨到约 10 倍。按订阅收费，基础监控列表每月 5 美元，高级版 10 美元；每月工具和服务器开销约 670 美元。",
+      "tryThis": "如果你的产品手里有别人没有的数据，可以挑一类整理成公开查询页。再让 agent 接上 SEO 数据工具，每两周查一次竞品有、你没有的关键词，补上对应内容。",
+      "caveat": "挂牌数据要靠代理抓取，平台一改规则或封堵，产品就可能停摆。他自己也说这是一直以来最大的担心。",
+      "body": "Sam 在 [Starter Story 节目](https://www.youtube.com/@starterstory/search?query=How%20I%20Built%20It%3A%20%2425K%2FMonth%20Mobile%20App)里展示了后台：iOS 和 Android 有 714 个活跃订阅、107 个试用，网页端走 Stripe，另有 290 个订阅、5300 美元月收入。最早他自己买车，不想一直刷新页面，就写了个脚本，又去 Reddit 发帖问有没有人愿意付钱。第一版因为拿不到数据关停了，之后两三年那条帖子每周还有人来问，他才决定重做。第二版用 React Native 花了约七周。月开销里，OpenRouter 模型调用约 309 美元，代理约 175 美元，Supabase 约 110 美元。\n\n获客上，他一直在做 SEO。2024 年 9 月写了第一篇攻略，后来改成自动生成，有一阵每天一篇，前期用 Outrank，主要是它能带来外链。流量一度涨不动，直到上线**独家数据页**：有人搜“二手 PS5 价格”，AI 回答会引用 Flipify，这样又带动整站排名。他认为让 AI 引用和做 Google 排名的方法没有区别：内容要独特，按 SEO 的基本规矩来做。\n\n这套做法要有一个前提：你的产品在运转中能自然积累别人拿不到的数据。只靠 AI 批量写的文章，他自己的流量曲线也是很快就平了。为了应对平台风险，他在 Discord 上建了倒爷社群，也在攒用户邮箱，万一工具停了，还能联系到这批人。",
+      "sources": [
+        {
+          "label": "Starter Story Podcast",
+          "title": "How I Built It: $25K/Month Mobile App",
+          "url": "https://www.youtube.com/@starterstory/search?query=How%20I%20Built%20It%3A%20%2425K%2FMonth%20Mobile%20App"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-31-01"
+    },
+    {
+      "candidateIds": [
+        "c32"
+      ],
+      "category": "consulting",
+      "kind": "机会观察",
+      "eventDate": "2026-12-30",
+      "headline": "给巴西律所微调小模型：第一版 82 分，迭代九轮到满分",
+      "oneLiner": "Ras Mic 给一家巴西律所微调开源小模型。他说第一版得分 82%，原模型是 97%，迭代八九轮后微调版做到 100%。",
+      "who": "软件工程师 Ras Mic 上了 Greg Isenberg 的节目，讲他正在给中大型企业做的模型微调服务，其中一个客户是巴西律所。",
+      "how": "先收集客户的 SOP、做成功和做失败的案例、填写良好和糟糕的表单样例，去掉个人信息，交给本地模型清洗成数据集；然后微调开源模型，跑评测，请人给结果打分，再循环迭代。",
+      "result": "他说第一版比原模型还差（82% 对 97%），第八九轮做到 100%。微调后的模型可以跑在客户自购的一台一两万美元的机器上，数据不出公司。",
+      "tryThis": "如果你认识会计所、律所、药房这类掌握敏感数据的中型企业，先拿你自己工作里的文档和 AI 对话记录做一版数据集练手，跑通“数据、微调、评测”这个循环再去谈客户。",
+      "caveat": "难点在数据和评测，不在点一下“开始微调”。第一版往往比原模型差，扛不住几轮失败的人做不下去。",
+      "body": "Ras Mic 在 [Startup Ideas Podcast](https://www.youtube.com/@GregIsenberg/search?query=The%204%20Best%20AI%20Startup%20Ideas%20to%20Make%20%242%2C740%2Fday%20in%202027) 里说，巴西律所有两个痛点：通用大模型对巴西法律经常胡编，律所规定也不能用这类云端模型。所以他选了开源模型，用律所自己的材料去微调。他说，至今合作过的客户自己的数据都够用，不必去外面买。\n\n他的思路是按进入门槛选生意。门槛低的生意，比如给小商家做网站，要做到顶尖才能赚钱；门槛高的生意，做得一般也有空间。**微调服务属于后一种**。Greg 补充了收费方式：交付以后按月收管理费，因为前沿模型在进步，客户需要有人持续评测、维护，出了问题有人可以找。\n\n这个方向适合有工程底子、又能接触到某个行业内部人的人。可以先拿自己的数据练手，弄清楚评测怎么设计、数据清洗要花多少工夫，再判断能不能报价。他还提到，Hugging Face 上的公开数据集谁都能拿到，用这些数据做不出差异。",
+      "sources": [
+        {
+          "label": "Startup Ideas Podcast (Greg Isenberg)",
+          "title": "The 4 Best AI Startup Ideas to Make $2,740/day in 2027",
+          "url": "https://www.youtube.com/@GregIsenberg/search?query=The%204%20Best%20AI%20Startup%20Ideas%20to%20Make%20%242%2C740%2Fday%20in%202027"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-31-02"
+    },
+    {
+      "candidateIds": [
+        "c29"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2026-12-30",
+      "headline": "Commure CTO：AI 写了七成医保申诉，但他不会再做 AI 病历",
+      "oneLiner": "Commure 联合创始人兼 CTO Dhruv Parthasarathy 说，公司的 AI agent 已经负责撰写并发送 70% 的保险申诉，他认为现在钱更多在“第一次就报对”。",
+      "who": "Dhruv 做过 FDA 批准的居家血检设备，后来转做诊所计费和电子病历，现在是 Commure 联合创始人兼 CTO。这次在 Latent Space 节目受访。",
+      "how": "他认为把理赔第一次就报对，比自动化后续追款电话更值钱。AI 病历记录（scribe）赛道的窗口已经关闭，因为电子病历厂商都在自带这个功能。",
+      "result": "他说，即使管理良好的诊所，首次理赔通过率通常也只有 80% 到 90%；保险公司可能合同写 20 美元、实付 15 美元，要诊所自己发现差额。有的保险公司在合同里明令禁止机器人打电话，被抓到可能被踢出网络。",
+      "tryThis": "选垂直行业 AI 方向时，先问这个功能大平台会不会顺手做掉。离钱最近、规则最复杂的环节（这里是编码和预授权），往往比显眼的功能更有空间。",
+      "caveat": "这是美国医保体系里的判断，换一个支付结构，结论未必成立。另外 AI 生成的计费编码仍需医生签字。",
+      "body": "在 [Latent Space 访谈](https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/)里，Dhruv 把看病收费的全流程拆开讲：病人来电或转诊传真到了，先回电的诊所通常就拿到这个病人；看诊前要核对保险是否有效、诊所收不收这个计划、要不要预授权，单是 UnitedHealthcare 的政策就有上千种变体；看诊时 AI 听对话写病历，之后再把病历翻译成计费编码。他举例说，高复杂度就诊的赔付可能是中等复杂度的约 1.5 倍。\n\n他把保险拒赔叫做“非对称战争”：保险公司拒一单的成本，远低于诊所申诉一单花的人力。AI 写申诉正好改善了这种不对等，Commure 打给保险公司的电话，接听方也可能是 AI。\n\n他对 AI scribe 的判断对做垂直 AI 的人有参考价值：需求最明确、最容易证明省时间的功能，往往也最先被平台收编。他认为想竞争就得做更完整的平台。另外他还认为，AI 让糟糕的工程决策代价更高，前置部署工程师（forward deployed engineering）这种模式会长期存在。",
+      "sources": [
+        {
+          "label": "Latent Space",
+          "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+          "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-31-03"
+    },
+    {
+      "candidateIds": [
+        "c19"
+      ],
+      "category": "life",
+      "kind": "本周动态",
+      "eventDate": "2026-12-30",
+      "headline": "带着 AI 研究笔记去看病，两位医生都要了他的笔记",
+      "oneLiner": "Meta AI 高级总监 Madhu Guru 说，他最近两次就诊前先用 AI 研究病情，两位医生都觉得其中一些假设说得通，还要走了他的详细笔记跟进。",
+      "who": "Madhu Guru，Meta AI 高级总监，曾在 Google 负责 Gemini 等产品。他为一个不好确诊的健康问题看了两位医生。",
+      "how": "看诊前他先用 AI 研究自己的病情，整理出几种可能的假设和建议做的检查，写成详细笔记带去见医生。",
+      "result": "他在 X 上说，两位医生都认为一些出乎意料的假设有道理，也欣赏建议检查的思路，都让他把笔记发过去，之后做了跟进。",
+      "tryThis": "下次看医生前，把症状出现的时间线、用药、已有检查结果整理好，让 AI 列出可能的方向和可以问医生的问题，打印成一页纸带过去。",
+      "caveat": "AI 给的是供讨论的假设，检查和诊断都要医生来定。给 AI 的病情信息尽量去掉姓名、证件号这类身份信息。",
+      "body": "Madhu Guru 在 [X 上的帖子](https://x.com/realmadhuguru/status/2138414517575107061)里提出一个观察：AI 对医疗的影响，早期也许最先体现在病人带给医生的问题质量上，而不是治疗结果。他自己的例子是两次就诊，医生都接过他的 AI 研究笔记继续追查。他也说，对健康结果的大规模影响要更久才测得出来，还在问有没有医生见过类似数据。\n\n普通人可以借鉴的是**就诊前的准备方式**：门诊时间短，病情又难确诊时，一份结构清楚的笔记能让医生更快抓住重点。关键是带去的是“假设和问题”，不是自我诊断。能不能做、做哪项检查，都由医生判断。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Madhu Guru: A leading indicator of AI's impact on healthcare might be the quality of questio",
+          "url": "https://x.com/realmadhuguru/status/2138414517575107061"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-31-04"
+    }
+  ],
+  "action": "找一件你产品、工作或生活里自然积累、别人拿不到的数据：客户最常问的问题、你记了一年的报价、自己的就诊记录都可以。花半小时让 AI 帮你把它整理成一页结构清楚的文档，然后想一想谁会用到它：是 Google 和 AI 搜索里搜这个问题的人，是一家需要微调模型的企业，还是下周要见的医生。",
+  "readingMinutes": 7,
+  "meta": {
+    "generatedAt": "2026-12-31T14:44:11.767Z",
+    "engine": "cli",
+    "candidateCount": 34,
+    "candidatesBySource": {
+      "Ali Abdaal": 1,
+      "Matt Wolfe": 2,
+      "Starter Story Podcast": 1,
+      "Starter Story (YouTube)": 2,
+      "Niche Pursuits": 1,
+      "Every (YouTube)": 1,
+      "Follow Builders (X)": 19,
+      "Latent Space": 2,
+      "The AI Daily Brief": 1,
+      "Riley Brown": 1,
+      "Startup Ideas Podcast (Greg Isenberg)": 1,
+      "Adam Lyttle": 1,
+      "Tom's Guide · AI": 1
+    },
+    "shortlist": [
+      {
+        "id": "c4",
+        "reason": "有逐字稿：独立开发者 Sam 自己做 Flipify 移动应用，几乎不做营销，做到月收入 2.5 万美元。会讲经营数字、技术栈、SEO 增长和平台风险，谁、怎么做、结果都齐。",
+        "source": "Starter Story Podcast",
+        "title": "How I Built It: $25K/Month Mobile App"
+      },
+      {
+        "id": "c29",
+        "reason": "Commure 联合创始人兼 CTO 讲真实落地：AI agent 已经在写并发送 70% 的医保申诉，还会打电话和保险公司交涉。结果有具体数字，场景清楚。",
+        "source": "Latent Space",
+        "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure"
+      },
+      {
+        "id": "c31",
+        "reason": "Riley Brown 讲自己拍视频时用手机让 Codex 剪了三段素材，还演示怎么教 agent 学会他喜欢的剪辑风格，个人创作者可以照着试。",
+        "source": "Riley Brown",
+        "title": "How to Get Ahead of AI in 2027 (10 Things to Know)"
+      },
+      {
+        "id": "c5",
+        "reason": "21 岁的瑞士独立开发者，花 1.5 个月做了 AI agent 也能调用的 UI 组件库 UI Arc，不投广告、只在 X 上发帖，收入超过 9 万美元。谁、做什么、结果都清楚，但只有简介。",
+        "source": "Starter Story (YouTube)",
+        "title": "Bro built a website in a few weeks that made him over $95K 😳"
+      },
+      {
+        "id": "c19",
+        "reason": "AI 生活类：Meta AI 高级总监亲身经历，看病前用 AI 研究自己的病情，带着假设和建议的检查去找两位医生，医生都要了他的笔记并跟进。",
+        "source": "Follow Builders (X)",
+        "title": "Madhu Guru: A leading indicator of AI's impact on healthcare might be the quality of questio"
+      },
+      {
+        "id": "c32",
+        "reason": "有逐字稿：Greg Isenberg 和 Ras Mic 按创业门槛分析四个 2027 年的 AI 生意方向：给企业微调小模型、卖专有数据、做移动应用、做硬件。会讲谁付钱、从哪起步、难点在哪，适合想做副业或创业的人。",
+        "source": "Startup Ideas Podcast (Greg Isenberg)",
+        "title": "The 4 Best AI Startup Ideas to Make $2,740/day in 2027"
+      },
+      {
+        "id": "c30",
+        "reason": "团队落地框架：用 10 个问题制定 2027 年 AI 策略，涵盖预算、自建还是外购、围绕 agent 重新设计流程、人工在哪些环节把关，附可用模板。大厂员工可以直接拿去用。",
+        "source": "The AI Daily Brief",
+        "title": "A 2027 AI Strategy Playbook for Your Team"
+      },
+      {
+        "id": "c25",
+        "reason": "认知类：Every CEO Dan Shipper 回头给自己一年前的 2026 年 AI 预测打分，说清楚哪些对、哪些错，例如 agent 原生软件、AI 带来更多工作而不是大规模失业。",
+        "source": "Follow Builders (X)",
+        "title": "Dan Shipper: One year ago, I made a bunch of predictions for 2026 in AI. \n\nWe graded what I g"
+      },
+      {
+        "id": "c27",
+        "reason": "认知类：Box CEO 判断 AI 编程把工程师的时间分配倒了过来，繁琐活交给 AI，反馈周期从几个月缩到几天，给出了理由。",
+        "source": "Follow Builders (X)",
+        "title": "Aaron Levie: It’s not immediately obvious which professions have this same type of experience"
+      },
+      {
+        "id": "c3",
+        "reason": "Matt Wolfe 用 OpenAI 新语音模型 GPT-Live 1.2 自己搭了一个虚拟墨西哥餐厅来练西班牙语口语，个人用 AI 学东西的具体玩法。不过摘录带明显的产品推广味。",
+        "source": "Matt Wolfe",
+        "title": "I Built A Virtual World to Learn A Language"
+      },
+      {
+        "id": "c8",
+        "reason": "认知类：Air CEO 谈 AI 能不能自动化 90% 的创意工作、创意团队用 AI 的阻碍，以及宝洁为什么支持一支没通过受众测试的广告。一线管理者的视角，但只有简介。",
+        "source": "Every (YouTube)",
+        "title": "Air’s CEO on the Creative Work AI Won’t Finish"
+      }
+    ],
+    "droppedForLength": [],
+    "screen": {
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 15401,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 2012,
+        "output_tokens_details": {
+          "thinking_tokens": 590
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 15401,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 2012,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 15401,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 15401
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "costUsd": 0.163456
+    },
+    "model": "claude-opus-5-5",
+    "usage": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 37803,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 5892,
+      "output_tokens_details": {
+        "thinking_tokens": 1719
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 37803,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 5892,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 37803,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 37803
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "costUsd": 0.42027200000000003
+  }
+}

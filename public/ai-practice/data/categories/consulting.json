@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c32"
+      ],
+      "category": "consulting",
+      "kind": "机会观察",
+      "eventDate": "2026-12-30",
+      "headline": "给巴西律所微调小模型：第一版 82 分，迭代九轮到满分",
+      "oneLiner": "Ras Mic 给一家巴西律所微调开源小模型。他说第一版得分 82%，原模型是 97%，迭代八九轮后微调版做到 100%。",
+      "who": "软件工程师 Ras Mic 上了 Greg Isenberg 的节目，讲他正在给中大型企业做的模型微调服务，其中一个客户是巴西律所。",
+      "how": "先收集客户的 SOP、做成功和做失败的案例、填写良好和糟糕的表单样例，去掉个人信息，交给本地模型清洗成数据集；然后微调开源模型，跑评测，请人给结果打分，再循环迭代。",
+      "result": "他说第一版比原模型还差（82% 对 97%），第八九轮做到 100%。微调后的模型可以跑在客户自购的一台一两万美元的机器上，数据不出公司。",
+      "tryThis": "如果你认识会计所、律所、药房这类掌握敏感数据的中型企业，先拿你自己工作里的文档和 AI 对话记录做一版数据集练手，跑通“数据、微调、评测”这个循环再去谈客户。",
+      "caveat": "难点在数据和评测，不在点一下“开始微调”。第一版往往比原模型差，扛不住几轮失败的人做不下去。",
+      "body": "Ras Mic 在 [Startup Ideas Podcast](https://www.youtube.com/@GregIsenberg/search?query=The%204%20Best%20AI%20Startup%20Ideas%20to%20Make%20%242%2C740%2Fday%20in%202027) 里说，巴西律所有两个痛点：通用大模型对巴西法律经常胡编，律所规定也不能用这类云端模型。所以他选了开源模型，用律所自己的材料去微调。他说，至今合作过的客户自己的数据都够用，不必去外面买。\n\n他的思路是按进入门槛选生意。门槛低的生意，比如给小商家做网站，要做到顶尖才能赚钱；门槛高的生意，做得一般也有空间。**微调服务属于后一种**。Greg 补充了收费方式：交付以后按月收管理费，因为前沿模型在进步，客户需要有人持续评测、维护，出了问题有人可以找。\n\n这个方向适合有工程底子、又能接触到某个行业内部人的人。可以先拿自己的数据练手，弄清楚评测怎么设计、数据清洗要花多少工夫，再判断能不能报价。他还提到，Hugging Face 上的公开数据集谁都能拿到，用这些数据做不出差异。",
+      "sources": [
+        {
+          "label": "Startup Ideas Podcast (Greg Isenberg)",
+          "title": "The 4 Best AI Startup Ideas to Make $2,740/day in 2027",
+          "url": "https://www.youtube.com/@GregIsenberg/search?query=The%204%20Best%20AI%20Startup%20Ideas%20to%20Make%20%242%2C740%2Fday%20in%202027"
+        }
+      ],
+      "region": "US",
+      "id": "2026-12-31-02",
+      "issueDate": "2026-12-31",
+      "issueNumber": 83
+    },
+    {
+      "candidateIds": [
         "c37"
       ],
       "category": "consulting",
