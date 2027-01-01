@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-31T14:44:16.529Z",
+  "updatedAt": "2027-01-01T14:44:47.773Z",
   "categories": [
     {
       "id": "perspective",
       "name": "AI 认知",
       "en": "Perspectives on AI",
       "desc": "方法论与世界观：一线的人怎么看 AI 的能力边界和走向，人该怎么和 AI 一起工作",
-      "count": 85
+      "count": 86
     },
     {
       "id": "consulting",
@@ -41,17 +41,49 @@
       "name": "工作提效",
       "en": "AI at work",
       "desc": "真实工作场景里的步骤、输入与产物、人工检查和失败",
-      "count": 105
+      "count": 107
     },
     {
       "id": "life",
       "name": "AI 生活",
       "en": "AI in daily life",
       "desc": "个人和家庭用 AI 办生活里的事：个人助手、清理忘了取消的订阅、打客服电话追回退款、账单、看病、出行",
-      "count": 53
+      "count": 54
     }
   ],
   "days": [
+    {
+      "date": "2027-01-01",
+      "number": 84,
+      "title": "Garry Tan 用评测删减 agent 上下文，Peter Yang 让三个模型一起看 CT 片",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 7,
+      "itemCount": 4,
+      "categoryCounts": {
+        "productivity": 2,
+        "perspective": 1,
+        "life": 1
+      },
+      "headlines": [
+        {
+          "category": "productivity",
+          "headline": "Garry Tan 给自己的 agent 技能包做减法，用评测决定留什么"
+        },
+        {
+          "category": "perspective",
+          "headline": "Box CEO 预测 2027：企业 AI 卡在安全、评测和落地人手"
+        },
+        {
+          "category": "life",
+          "headline": "跨年夜，他让三个 AI 分别看妈妈的 CT 片再互相辩论"
+        },
+        {
+          "category": "productivity",
+          "headline": "Codex 关了分析开关，本地代码改动仍被上传了半年"
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "number": 83,

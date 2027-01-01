@@ -8,6 +8,33 @@
   "items": [
     {
       "candidateIds": [
+        "c11"
+      ],
+      "category": "life",
+      "kind": "本周动态",
+      "eventDate": "2027-01-01",
+      "headline": "跨年夜，他让三个 AI 分别看妈妈的 CT 片再互相辩论",
+      "oneLiner": "Peter Yang 用 @t3dotcodes 让 Grok、Neon、Opus 三个模型独立审阅母亲的 CT 影像，再辩论并给出建议。",
+      "who": "写 AI 教程和访谈的 Peter Yang，跨年夜为母亲的 CT 检查结果找第二意见。",
+      "how": "通过 @t3dotcodes 同时调用 Grok、Neon、Opus 三个模型，都开到 high 档。先让它们各自独立看片，再互相辩论，最后汇总成一条建议。",
+      "result": "他没有公布具体结论，只说希望这是 AI 真正能起作用的地方。帖子有 13 条回复。",
+      "tryThis": "家人有检查报告时，可以让两三个模型各自独立解读，再让它们对照彼此的分歧，整理出一份问题清单，带去问主治医生。",
+      "caveat": "交给 AI 的是家人的医疗影像，会上传到多家模型服务商。几个模型意见一致也不等于诊断正确，诊断和治疗决定仍然要由医生做。",
+      "body": "Peter Yang 在 [X 上](https://x.com/petergyang/status/2138860397189124410)说，他的跨年夜是这样过的：用 @t3dotcodes 让 Grok、Neon、Opus 三个模型（都开 high）**各自独立审阅母亲的 CT 影像，然后互相辩论，最后给他一个建议**。他说那晚也做了几个 3D 演示，但他希望这件事才是 AI 真正能起作用的地方。\n\n这个做法的关键是**先独立、后对质**。如果只问一个模型，或者让几个模型看到彼此的答案再作答，很容易顺着同一个方向走。各自先出结论，再把分歧摆出来，哪里有争议就一目了然。这些争议点正好可以拿去问医生。\n\n要注意两件事。一是隐私：医疗影像会发给多家服务商，上传前先去掉姓名、证件号这类信息。二是用途：AI 的输出适合当成就诊前的问题清单，不能替代放射科和主治医生的判断。他也没有公布结论，只说「希望」这能起作用。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Peter Yang: Spending New Year's Eve using @t3dotcodes to get three AIs (Grok, Neon, Opus all",
+          "url": "https://x.com/petergyang/status/2138860397189124410"
+        }
+      ],
+      "region": "US",
+      "id": "2027-01-01-03",
+      "issueDate": "2027-01-01",
+      "issueNumber": 84
+    },
+    {
+      "candidateIds": [
         "c19"
       ],
       "category": "life",

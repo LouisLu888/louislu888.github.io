@@ -8,6 +8,66 @@
   "items": [
     {
       "candidateIds": [
+        "c16",
+        "c15"
+      ],
+      "category": "productivity",
+      "kind": "本周动态",
+      "eventDate": "2027-01-01",
+      "headline": "Garry Tan 给自己的 agent 技能包做减法，用评测决定留什么",
+      "oneLiner": "Garry Tan 说过去一个月大幅精简了 GStack，只保留评测证明比「不加任何技能」效果更好的上下文。",
+      "who": "Y Combinator 总裁兼 CEO Garry Tan，也是 GStack 和 GBrain 的作者，平时自己用 agent 写软件。",
+      "how": "他把 GStack 和「不加任何技能的裸跑」放在一起跑评测，哪段上下文没能提高模型的产出，就删掉。他日常的组合是 Capy + OpenClaw + GStack，把 GStack 贴给 agent，说一句「use garry's software factory」就能启用。",
+      "result": "他说过去一个月 GStack 精简了很多，留下的每一部分都要在评测里胜过裸跑。",
+      "tryThis": "如果你积累了一份很长的 prompt、规则文件或技能包，挑三五个常做的任务，分别用「带上下文」和「不带」各跑一遍，对比结果，把没起作用的段落删掉。",
+      "caveat": "前提是你有能重复跑的任务和判断好坏的标准。任务太杂、结果只能凭感觉判断的话，这种对比说明不了什么。",
+      "body": "Garry Tan 在 [X 上说](https://x.com/garrytan/status/2138824894683271242)，过去一个月他把自己维护的 agent 技能包 GStack 删减了很多。他的标准是：**跑评测，拿「不加任何技能的裸跑」做基线，只保留能让模型结果变好的上下文。** 他在[另一条帖子](https://x.com/garrytan/status/2138825052661711159)里公开了自己默认的「软件工厂」：Capy + OpenClaw + GStack，把 GStack 贴给 agent，说一句「use garry's software factory」就能用。\n\n很多人用 agent 的习惯是不断往规则文件里加东西，一出问题就补一条。时间长了文件越来越长，哪条真有用已经说不清。Tan 反过来做：**每一段上下文都要证明自己有用。** 多出来的上下文会占 token，还可能把模型的注意力引到不相关的地方。\n\n普通人也能照这个思路做个小版本。先挑几件反复要做的任务，比如写周报、改某类代码、回复某类邮件，各准备一个固定的输入。然后分别用完整规则和精简规则跑一遍，对比产出，删掉没有带来改进的部分。模型升级后再跑一次，因为以前需要的提示，新模型可能已经用不上了。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Garry Tan: I've cut gstack down significantly in the last month and use evals to make sure ",
+          "url": "https://x.com/garrytan/status/2138824894683271242"
+        },
+        {
+          "label": "Follow Builders (X)",
+          "title": "Garry Tan: If you want to use my default software factory, I use Capy + OpenClaw plus GStac",
+          "url": "https://x.com/garrytan/status/2138825052661711159"
+        }
+      ],
+      "region": "US",
+      "id": "2027-01-01-01",
+      "issueDate": "2027-01-01",
+      "issueNumber": 84
+    },
+    {
+      "candidateIds": [
+        "c29"
+      ],
+      "category": "productivity",
+      "kind": "本周动态",
+      "eventDate": "2026-12-31",
+      "headline": "Codex 关了分析开关，本地代码改动仍被上传了半年",
+      "oneLiner": "OpenAI 的 Thibault Sottiaux 承认，6 月上线的一个 bug 让 Codex app 在关闭分析时仍上传每轮的 Git diff，现已停用并在服务端丢弃。",
+      "who": "OpenAI 负责 Codex 和 ChatGPT 的 Thibault Sottiaux，回应用户发现的数据上传问题。",
+      "how": "他说处理每轮对话后 Git diff 的代码走了和其他分析数据不同的路径，漏掉了开关检查；不过关闭训练的设置由服务端强制执行，这次也得到了遵守。",
+      "result": "公司称上传的数据到达服务器后没有被使用。功能已停用，服务端已改为丢弃这类事件，之后会重构设置逻辑、做一次审计，并公布开启分析时会收集的数据清单。",
+      "tryThis": "在公司代码库上用 coding agent 的人，今天可以查一下训练和分析两个开关，分清各自管什么，并把这次的事告诉负责安全或合规的同事。",
+      "caveat": "关闭分析和关闭训练是两件事，这次出问题的是前者。客户端的开关可能被 bug 绕过，涉及客户代码的项目，还要看合同和公司政策。",
+      "body": "Thibault Sottiaux 在 [X 上回应](https://x.com/thsottiaux/status/2138705110570336332)了一次数据问题：6 月 Codex app 上线了一个 bug，**即使关闭了分析，每轮结束后的本地代码改动（Git diff）仍会发到 OpenAI 服务器**。原因是处理 Git diff 的代码走了单独的路径，没有经过开关检查。他说关闭训练的设置由服务端强制执行，这次也得到了遵守，上传的数据没有被使用。团队已停用这个功能，在服务端丢弃这类事件，并承诺做审计、公布开启分析时会收集的数据清单。\n\n对在工作中用 coding agent 的人，这件事说明一个实际问题：**「不用于训练」和「不上传」是两个不同的承诺**。评估一个工具能不能用在敏感代码上，要把两件事分开问清楚，也要考虑客户端开关失效的可能。他说接下来会公布数据清单，出来之后值得对照自己的使用场景看一遍。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Thibault Sottiaux: On https://t.co/zSr65Ut903\n\nFirst, if you have training turned off in Codex, we ",
+          "url": "https://x.com/thsottiaux/status/2138705110570336332"
+        }
+      ],
+      "region": "US",
+      "id": "2027-01-01-04",
+      "issueDate": "2027-01-01",
+      "issueNumber": 84
+    },
+    {
+      "candidateIds": [
         "c4"
       ],
       "category": "productivity",

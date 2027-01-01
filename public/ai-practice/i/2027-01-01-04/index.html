@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Codex 关了分析开关，本地代码改动仍被上传了半年｜AI 实干派</title>
+  <meta name="description" content="OpenAI 的 Thibault Sottiaux 承认，6 月上线的一个 bug 让 Codex app 在关闭分析时仍上传每轮的 Git diff，现已停用并在服务端丢弃。">
+  <link rel="canonical" href="https://www.jiabinlu.com/ai-practice/i/2027-01-01-04/">
+  <meta property="og:site_name" content="AI 实干派">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Codex 关了分析开关，本地代码改动仍被上传了半年｜AI 实干派">
+  <meta property="og:description" content="OpenAI 的 Thibault Sottiaux 承认，6 月上线的一个 bug 让 Codex app 在关闭分析时仍上传每轮的 Git diff，现已停用并在服务端丢弃。">
+  <meta property="og:url" content="https://www.jiabinlu.com/ai-practice/i/2027-01-01-04/">
+  <meta property="og:image" content="https://www.jiabinlu.com/ai-practice/og/2027-01-01.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Codex 关了分析开关，本地代码改动仍被上传了半年｜AI 实干派">
+  <meta name="twitter:description" content="OpenAI 的 Thibault Sottiaux 承认，6 月上线的一个 bug 让 Codex app 在关闭分析时仍上传每轮的 Git diff，现已停用并在服务端丢弃。">
+  <meta name="twitter:image" content="https://www.jiabinlu.com/ai-practice/og/2027-01-01.png">
+  <link rel="icon" href="/ai-practice/logo.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 实干派" href="/ai-practice/feed.xml">
+  <link rel="stylesheet" href="/ai-practice/styles.css">
+  <script src="/vendor/amplitude-min.js" defer></script>
+  <script src="/analytics.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Jiabin Lu</a>
+      <nav class="site-nav" aria-label="站点">
+        <a href="/blog">博客</a>
+        <a href="/ai-practice/" class="active">AI 实干派</a>
+        <a href="/decks/">演讲</a>
+        <a href="/services">咨询</a>
+        <a href="/products">产品</a>
+      </nav>
+    </div>
+  </header>
+  <div class="section-bar">
+    <div class="wrap header-inner">
+      <a class="brand" href="/ai-practice/">
+        <img class="brand-mark" src="/ai-practice/logo.svg" alt="" width="34" height="34">
+        <span>
+          <span class="brand-name">AI 实干派</span>
+          <span class="brand-tag">看真正用 AI 拿到结果的人怎么做</span>
+        </span>
+      </a>
+      <nav class="tabs" aria-label="视图">
+        <a href="/ai-practice/">按日期</a>
+        <a href="/ai-practice/c/">按栏目</a>
+      </nav>
+    </div>
+    <div class="wrap"><nav class="cat-bar" aria-label="栏目"><a class="cat-chip" data-cat="perspective" href="/ai-practice/c/perspective/"><span class="dot"></span>AI 认知<span class="count">86</span></a><a class="cat-chip" data-cat="consulting" href="/ai-practice/c/consulting/"><span class="dot"></span>AI 咨询<span class="count">19</span></a><a class="cat-chip" data-cat="content" href="/ai-practice/c/content/"><span class="dot"></span>内容创作<span class="count">33</span></a><a class="cat-chip" data-cat="saas" href="/ai-practice/c/saas/"><span class="dot"></span>Micro SaaS<span class="count">33</span></a><a class="cat-chip" data-cat="app" href="/ai-practice/c/app/"><span class="dot"></span>AI App<span class="count">45</span></a><a class="cat-chip active" data-cat="productivity" href="/ai-practice/c/productivity/"><span class="dot"></span>工作提效<span class="count">107</span></a><a class="cat-chip" data-cat="life" href="/ai-practice/c/life/"><span class="dot"></span>AI 生活<span class="count">54</span></a></nav></div>
+  </div>
+  <main class="wrap">
+    <article>
+      <div class="eyebrow"><a href="/ai-practice/d/2027-01-01/">AI 实干派 084 · 2027 年 1 月 1 日 · 周五</a></div>
+      <section class="item item-single">
+        <div class="item-meta"><span class="tag" data-cat="productivity">工作提效</span><span>·</span>本周动态<span>·</span>2026-12-31<span>·</span>US</div>
+        <h1>Codex 关了分析开关，本地代码改动仍被上传了半年</h1>
+        <p class="summary">OpenAI 的 Thibault Sottiaux 承认，6 月上线的一个 bug 让 Codex app 在关闭分析时仍上传每轮的 Git diff，现已停用并在服务端丢弃。</p>
+        <dl class="facts"><dt>谁·场景</dt><dd>OpenAI 负责 Codex 和 ChatGPT 的 Thibault Sottiaux，回应用户发现的数据上传问题。</dd><dt>怎么用</dt><dd>他说处理每轮对话后 Git diff 的代码走了和其他分析数据不同的路径，漏掉了开关检查；不过关闭训练的设置由服务端强制执行，这次也得到了遵守。</dd><dt>结果</dt><dd>公司称上传的数据到达服务器后没有被使用。功能已停用，服务端已改为丢弃这类事件，之后会重构设置逻辑、做一次审计，并公布开启分析时会收集的数据清单。</dd><dt>你可以试</dt><dd>在公司代码库上用 coding agent 的人，今天可以查一下训练和分析两个开关，分清各自管什么，并把这次的事告诉负责安全或合规的同事。</dd><dt>注意</dt><dd>关闭分析和关闭训练是两件事，这次出问题的是前者。客户端的开关可能被 bug 绕过，涉及客户代码的项目，还要看合同和公司政策。</dd></dl>
+        <div class="body"><p>Thibault Sottiaux 在 <a href="https://x.com/thsottiaux/status/2138705110570336332">X 上回应</a>了一次数据问题：6 月 Codex app 上线了一个 bug，<strong>即使关闭了分析，每轮结束后的本地代码改动（Git diff）仍会发到 OpenAI 服务器</strong>。原因是处理 Git diff 的代码走了单独的路径，没有经过开关检查。他说关闭训练的设置由服务端强制执行，这次也得到了遵守，上传的数据没有被使用。团队已停用这个功能，在服务端丢弃这类事件，并承诺做审计、公布开启分析时会收集的数据清单。</p><p>对在工作中用 coding agent 的人，这件事说明一个实际问题：<strong>「不用于训练」和「不上传」是两个不同的承诺</strong>。评估一个工具能不能用在敏感代码上，要把两件事分开问清楚，也要考虑客户端开关失效的可能。他说接下来会公布数据清单，出来之后值得对照自己的使用场景看一遍。</p></div>
+        <div class="sources">原文：<a href="https://x.com/thsottiaux/status/2138705110570336332" target="_blank" rel="noopener" title="Thibault Sottiaux: On https://t.co/zSr65Ut903
+
+First, if you have training turned off in Codex, we ">Follow Builders (X)</a></div>
+      </section>
+      <nav class="pager">
+        <span><a href="/ai-practice/d/2027-01-01/">← 当期全部 4 条</a></span>
+        <span><a href="/ai-practice/c/productivity/">更多「工作提效」→</a></span>
+      </nav>
+    </article>
+  </main>
+  <footer class="wrap site-footer">
+    <form class="subscribe" action="https://buttondown.com/api/emails/embed-subscribe/325louis" method="post" target="_blank">
+  <div class="subscribe-title">订阅 AI 实干派</div>
+  <input type="hidden" name="embed" value="1">
+  <input type="hidden" name="tag" value="ai-practice">
+  <div class="subscribe-row">
+    <input type="email" name="email" placeholder="你的邮箱" required aria-label="邮箱">
+    <button type="submit">订阅</button>
+  </div>
+  <div class="subscribe-freq">
+    <label><input type="radio" name="tag" value="ai-practice-daily" checked> 每天一期</label>
+    <label><input type="radio" name="tag" value="ai-practice-weekly"> 每周精选</label>
+  </div>
+  <p class="subscribe-note">邮件由 Buttondown 发送，可随时退订。订阅后也会收到卢佳斌博客的新文章通知。</p>
+  <p class="subscribe-note">也可以听：<a href="https://podcasts.apple.com/us/podcast/ai-%E5%AE%9E%E5%B9%B2%E6%B4%BE/id6826900340" target="_blank" rel="noopener" data-track-event="CTA Clicked" data-track-cta_id="podcast_apple" data-track-location="subscribe_form">Apple 播客</a> · <a href="/ai-practice/podcast/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="podcast_rss" data-track-location="subscribe_form">播客 RSS</a></p>
+</form>
+    <p>每天从全球一手来源中挑选，由 Claude 按编辑规则成稿。收入和效果按本人披露的口径呈现，不等于审计；每条都附原文链接。<a href="/">卢佳斌</a> 编辑 · <a href="/ai-practice/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="rss" data-track-location="footer">RSS</a></p>
+  </footer>
+</body>
+</html>

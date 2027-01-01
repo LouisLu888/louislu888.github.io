@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 实干派 084｜Garry Tan 用评测删减 agent 上下文，Peter Yang 让三个模型一起看 CT 片</title>
+  <meta name="description" content="Garry Tan 说过去一个月大幅精简了 GStack，只保留评测证明比「不加任何技能」效果更好的上下文。 Aaron Levie 认为 2027 年企业 AI 的头号议题是安全；">
+  <link rel="canonical" href="https://www.jiabinlu.com/ai-practice/d/2027-01-01/">
+  <meta property="og:site_name" content="AI 实干派">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="AI 实干派 084｜Garry Tan 用评测删减 agent 上下文，Peter Yang 让三个模型一起看 CT 片">
+  <meta property="og:description" content="Garry Tan 说过去一个月大幅精简了 GStack，只保留评测证明比「不加任何技能」效果更好的上下文。 Aaron Levie 认为 2027 年企业 AI 的头号议题是安全；">
+  <meta property="og:url" content="https://www.jiabinlu.com/ai-practice/d/2027-01-01/">
+  <meta property="og:image" content="https://www.jiabinlu.com/ai-practice/og/2027-01-01.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI 实干派 084｜Garry Tan 用评测删减 agent 上下文，Peter Yang 让三个模型一起看 CT 片">
+  <meta name="twitter:description" content="Garry Tan 说过去一个月大幅精简了 GStack，只保留评测证明比「不加任何技能」效果更好的上下文。 Aaron Levie 认为 2027 年企业 AI 的头号议题是安全；">
+  <meta name="twitter:image" content="https://www.jiabinlu.com/ai-practice/og/2027-01-01.png">
+  <link rel="icon" href="/ai-practice/logo.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 实干派" href="/ai-practice/feed.xml">
+  <link rel="stylesheet" href="/ai-practice/styles.css">
+  <script src="/vendor/amplitude-min.js" defer></script>
+  <script src="/analytics.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Jiabin Lu</a>
+      <nav class="site-nav" aria-label="站点">
+        <a href="/blog">博客</a>
+        <a href="/ai-practice/" class="active">AI 实干派</a>
+        <a href="/decks/">演讲</a>
+        <a href="/services">咨询</a>
+        <a href="/products">产品</a>
+      </nav>
+    </div>
+  </header>
+  <div class="section-bar">
+    <div class="wrap header-inner">
+      <a class="brand" href="/ai-practice/">
+        <img class="brand-mark" src="/ai-practice/logo.svg" alt="" width="34" height="34">
+        <span>
+          <span class="brand-name">AI 实干派</span>
+          <span class="brand-tag">看真正用 AI 拿到结果的人怎么做</span>
+        </span>
+      </a>
+      <nav class="tabs" aria-label="视图">
+        <a href="/ai-practice/" class="active">按日期</a>
+        <a href="/ai-practice/c/">按栏目</a>
+      </nav>
+    </div>
+    <div class="wrap"><nav class="cat-bar" aria-label="栏目"><a class="cat-chip" data-cat="perspective" href="/ai-practice/c/perspective/"><span class="dot"></span>AI 认知<span class="count">86</span></a><a class="cat-chip" data-cat="consulting" href="/ai-practice/c/consulting/"><span class="dot"></span>AI 咨询<span class="count">19</span></a><a class="cat-chip" data-cat="content" href="/ai-practice/c/content/"><span class="dot"></span>内容创作<span class="count">33</span></a><a class="cat-chip" data-cat="saas" href="/ai-practice/c/saas/"><span class="dot"></span>Micro SaaS<span class="count">33</span></a><a class="cat-chip" data-cat="app" href="/ai-practice/c/app/"><span class="dot"></span>AI App<span class="count">45</span></a><a class="cat-chip" data-cat="productivity" href="/ai-practice/c/productivity/"><span class="dot"></span>工作提效<span class="count">107</span></a><a class="cat-chip" data-cat="life" href="/ai-practice/c/life/"><span class="dot"></span>AI 生活<span class="count">54</span></a></nav></div>
+  </div>
+  <main class="wrap">
+    <article>
+      <header class="issue-head">
+        <div class="eyebrow">AI 实干派 084 · 2027 年 1 月 1 日 · 周五 · 约 7 分钟读完</div>
+        <h1>Garry Tan 用评测删减 agent 上下文，Peter Yang 让三个模型一起看 CT 片</h1>
+      </header>
+      
+      <section class="tldr">
+        <h2>30 秒速读</h2>
+        <ul><li><span class="tag" data-cat="productivity">工作提效</span><a href="#2027-01-01-01">Garry Tan 说过去一个月大幅精简了 GStack，只保留评测证明比「不加任何技能」效果更好的上下文。</a></li><li><span class="tag" data-cat="perspective">AI 认知</span><a href="#2027-01-01-02">Aaron Levie 认为 2027 年企业 AI 的头号议题是安全；他还判断，agent 并行跑在后台能带来 10 到 100 倍的提升，人盯着每一步只有 20% 到 30%。</a></li><li><span class="tag" data-cat="life">AI 生活</span><a href="#2027-01-01-03">Peter Yang 用 @t3dotcodes 让 Grok、Neon、Opus 三个模型独立审阅母亲的 CT 影像，再辩论并给出建议。</a></li><li><span class="tag" data-cat="productivity">工作提效</span><a href="#2027-01-01-04">OpenAI 的 Thibault Sottiaux 承认，6 月上线的一个 bug 让 Codex app 在关闭分析时仍上传每轮的 Git diff，现已停用并在服务端丢弃。</a></li></ul>
+      </section>
+      <section class="item" id="2027-01-01-01">
+        <div class="item-meta"><span class="tag" data-cat="productivity">工作提效</span><span>·</span>本周动态<span>·</span>2027-01-01<span>·</span>US</div>
+        <h3><a class="permalink" href="/ai-practice/i/2027-01-01-01/">01｜Garry Tan 给自己的 agent 技能包做减法，用评测决定留什么</a></h3>
+        <dl class="facts"><dt>谁·场景</dt><dd>Y Combinator 总裁兼 CEO Garry Tan，也是 GStack 和 GBrain 的作者，平时自己用 agent 写软件。</dd><dt>怎么用</dt><dd>他把 GStack 和「不加任何技能的裸跑」放在一起跑评测，哪段上下文没能提高模型的产出，就删掉。他日常的组合是 Capy + OpenClaw + GStack，把 GStack 贴给 agent，说一句「use garry&#39;s software factory」就能启用。</dd><dt>结果</dt><dd>他说过去一个月 GStack 精简了很多，留下的每一部分都要在评测里胜过裸跑。</dd><dt>你可以试</dt><dd>如果你积累了一份很长的 prompt、规则文件或技能包，挑三五个常做的任务，分别用「带上下文」和「不带」各跑一遍，对比结果，把没起作用的段落删掉。</dd><dt>注意</dt><dd>前提是你有能重复跑的任务和判断好坏的标准。任务太杂、结果只能凭感觉判断的话，这种对比说明不了什么。</dd></dl>
+        <div class="body"><p>Garry Tan 在 <a href="https://x.com/garrytan/status/2138824894683271242">X 上说</a>，过去一个月他把自己维护的 agent 技能包 GStack 删减了很多。他的标准是：<strong>跑评测，拿「不加任何技能的裸跑」做基线，只保留能让模型结果变好的上下文。</strong> 他在<a href="https://x.com/garrytan/status/2138825052661711159">另一条帖子</a>里公开了自己默认的「软件工厂」：Capy + OpenClaw + GStack，把 GStack 贴给 agent，说一句「use garry&#39;s software factory」就能用。</p><p>很多人用 agent 的习惯是不断往规则文件里加东西，一出问题就补一条。时间长了文件越来越长，哪条真有用已经说不清。Tan 反过来做：<strong>每一段上下文都要证明自己有用。</strong> 多出来的上下文会占 token，还可能把模型的注意力引到不相关的地方。</p><p>普通人也能照这个思路做个小版本。先挑几件反复要做的任务，比如写周报、改某类代码、回复某类邮件，各准备一个固定的输入。然后分别用完整规则和精简规则跑一遍，对比产出，删掉没有带来改进的部分。模型升级后再跑一次，因为以前需要的提示，新模型可能已经用不上了。</p></div>
+        <div class="sources">原文：<a href="https://x.com/garrytan/status/2138824894683271242" target="_blank" rel="noopener" title="Garry Tan: I&#39;ve cut gstack down significantly in the last month and use evals to make sure ">Follow Builders (X)</a><a href="https://x.com/garrytan/status/2138825052661711159" target="_blank" rel="noopener" title="Garry Tan: If you want to use my default software factory, I use Capy + OpenClaw plus GStac">Follow Builders (X)</a></div>
+      </section>
+      <section class="item" id="2027-01-01-02">
+        <div class="item-meta"><span class="tag" data-cat="perspective">AI 认知</span><span>·</span>观点访谈<span>·</span>2026-12-31<span>·</span>US</div>
+        <h3><a class="permalink" href="/ai-practice/i/2027-01-01-02/">02｜Box CEO 预测 2027：企业 AI 卡在安全、评测和落地人手</a></h3>
+        <dl class="facts"><dt>谁说的</dt><dd>Box CEO Aaron Levie，2026-12-31 在 X 发长文，谈他眼中 2027 年企业 AI 的扩散方式。</dd><dt>核心观点</dt><dd>他认为企业会先花大量精力防范 agent 带来的新攻击面，同时解决怎么安全地把数据交给 agent；工作会从「人与 AI 聊天」转向「一群 agent 在后台并行」，越来越多工作会被改造成类似写代码的形态。</dd><dt>依据</dt><dd>他的依据是已经看到的现象：全面采用 agent 开发的创业公司杠杆很大，目前主要集中在编程领域；2026 年已经出现部署 agent 的团队明显领先同行的早期迹象。</dd><dt>对你的意义</dt><dd>做 AI 咨询或企业内部转型的人，可以对照他列的缺口来看：核心业务流程的评测集、数据整理和权限接入、系统迁移和变更管理，每一项都需要懂技术又懂业务的人。</dd><dt>争议·条件</dt><dd>这些都是预测。他自己也说扩散会持续很多年，监管和节奏都是未知因素；「FDE（驻场工程师）模式会继续增长」这一点，他承认网上争论很多。</dd></dl>
+        <div class="body"><p>Aaron Levie 在 <a href="https://x.com/levie/status/2138684821333537222">X 长文</a>里列了他对 2027 年企业 AI 的判断。他认为<strong>安全会成为头号议题</strong>，一方面要防 agent 带来的新攻击方式，另一方面，不先解决「怎么把数据安全地交给 agent」，自动化就无从谈起。他还认为 2027 年 agent 会成为企业里数据和工具的主要使用者。</p><p>对想做服务的人，有三点更直接。第一，<strong>「能评测什么，才能自动化什么」</strong>：保险理赔、贷款审批、客户开户这类赚钱流程，每家公司都得有自己的测试和优化套件，模型、工具或数据一变就要重新跑。第二，上下文散落在企业各处的结构化和非结构化数据里，目前还没有标准的整理方法。第三，他认为实施长时间运行的 agent 比多数人想的复杂：要升级系统、重造流程、做迁移和变更管理，模型一换往往要重来一遍，所以垂直 AI 平台和用 AI 加速的服务公司会有持续需求。</p><p>他还给了一个竞争判断：如果 50 人的公司能用更便宜、更快的服务威胁 500 人的公司，后者迟早得认真对待。这些仍是他个人的预测，具体发生多少，要到明年再看。</p></div>
+        <div class="sources">原文：<a href="https://x.com/levie/status/2138684821333537222" target="_blank" rel="noopener" title="Aaron Levie: Here are a few thoughts on what the diffusion of enterprise AI looks like in 202">Follow Builders (X)</a></div>
+      </section>
+      <section class="item" id="2027-01-01-03">
+        <div class="item-meta"><span class="tag" data-cat="life">AI 生活</span><span>·</span>本周动态<span>·</span>2027-01-01<span>·</span>US</div>
+        <h3><a class="permalink" href="/ai-practice/i/2027-01-01-03/">03｜跨年夜，他让三个 AI 分别看妈妈的 CT 片再互相辩论</a></h3>
+        <dl class="facts"><dt>谁·场景</dt><dd>写 AI 教程和访谈的 Peter Yang，跨年夜为母亲的 CT 检查结果找第二意见。</dd><dt>怎么用</dt><dd>通过 @t3dotcodes 同时调用 Grok、Neon、Opus 三个模型，都开到 high 档。先让它们各自独立看片，再互相辩论，最后汇总成一条建议。</dd><dt>结果</dt><dd>他没有公布具体结论，只说希望这是 AI 真正能起作用的地方。帖子有 13 条回复。</dd><dt>你可以试</dt><dd>家人有检查报告时，可以让两三个模型各自独立解读，再让它们对照彼此的分歧，整理出一份问题清单，带去问主治医生。</dd><dt>注意</dt><dd>交给 AI 的是家人的医疗影像，会上传到多家模型服务商。几个模型意见一致也不等于诊断正确，诊断和治疗决定仍然要由医生做。</dd></dl>
+        <div class="body"><p>Peter Yang 在 <a href="https://x.com/petergyang/status/2138860397189124410">X 上</a>说，他的跨年夜是这样过的：用 @t3dotcodes 让 Grok、Neon、Opus 三个模型（都开 high）<strong>各自独立审阅母亲的 CT 影像，然后互相辩论，最后给他一个建议</strong>。他说那晚也做了几个 3D 演示，但他希望这件事才是 AI 真正能起作用的地方。</p><p>这个做法的关键是<strong>先独立、后对质</strong>。如果只问一个模型，或者让几个模型看到彼此的答案再作答，很容易顺着同一个方向走。各自先出结论，再把分歧摆出来，哪里有争议就一目了然。这些争议点正好可以拿去问医生。</p><p>要注意两件事。一是隐私：医疗影像会发给多家服务商，上传前先去掉姓名、证件号这类信息。二是用途：AI 的输出适合当成就诊前的问题清单，不能替代放射科和主治医生的判断。他也没有公布结论，只说「希望」这能起作用。</p></div>
+        <div class="sources">原文：<a href="https://x.com/petergyang/status/2138860397189124410" target="_blank" rel="noopener" title="Peter Yang: Spending New Year&#39;s Eve using @t3dotcodes to get three AIs (Grok, Neon, Opus all">Follow Builders (X)</a></div>
+      </section>
+      <section class="item" id="2027-01-01-04">
+        <div class="item-meta"><span class="tag" data-cat="productivity">工作提效</span><span>·</span>本周动态<span>·</span>2026-12-31<span>·</span>US</div>
+        <h3><a class="permalink" href="/ai-practice/i/2027-01-01-04/">04｜Codex 关了分析开关，本地代码改动仍被上传了半年</a></h3>
+        <dl class="facts"><dt>谁·场景</dt><dd>OpenAI 负责 Codex 和 ChatGPT 的 Thibault Sottiaux，回应用户发现的数据上传问题。</dd><dt>怎么用</dt><dd>他说处理每轮对话后 Git diff 的代码走了和其他分析数据不同的路径，漏掉了开关检查；不过关闭训练的设置由服务端强制执行，这次也得到了遵守。</dd><dt>结果</dt><dd>公司称上传的数据到达服务器后没有被使用。功能已停用，服务端已改为丢弃这类事件，之后会重构设置逻辑、做一次审计，并公布开启分析时会收集的数据清单。</dd><dt>你可以试</dt><dd>在公司代码库上用 coding agent 的人，今天可以查一下训练和分析两个开关，分清各自管什么，并把这次的事告诉负责安全或合规的同事。</dd><dt>注意</dt><dd>关闭分析和关闭训练是两件事，这次出问题的是前者。客户端的开关可能被 bug 绕过，涉及客户代码的项目，还要看合同和公司政策。</dd></dl>
+        <div class="body"><p>Thibault Sottiaux 在 <a href="https://x.com/thsottiaux/status/2138705110570336332">X 上回应</a>了一次数据问题：6 月 Codex app 上线了一个 bug，<strong>即使关闭了分析，每轮结束后的本地代码改动（Git diff）仍会发到 OpenAI 服务器</strong>。原因是处理 Git diff 的代码走了单独的路径，没有经过开关检查。他说关闭训练的设置由服务端强制执行，这次也得到了遵守，上传的数据没有被使用。团队已停用这个功能，在服务端丢弃这类事件，并承诺做审计、公布开启分析时会收集的数据清单。</p><p>对在工作中用 coding agent 的人，这件事说明一个实际问题：<strong>「不用于训练」和「不上传」是两个不同的承诺</strong>。评估一个工具能不能用在敏感代码上，要把两件事分开问清楚，也要考虑客户端开关失效的可能。他说接下来会公布数据清单，出来之后值得对照自己的使用场景看一遍。</p></div>
+        <div class="sources">原文：<a href="https://x.com/thsottiaux/status/2138705110570336332" target="_blank" rel="noopener" title="Thibault Sottiaux: On https://t.co/zSr65Ut903
+
+First, if you have training turned off in Codex, we ">Follow Builders (X)</a></div>
+      </section>
+      <section class="action"><h2>今天可以做的一件事</h2><p>打开你最常用的 agent 规则文件或常用 prompt，挑两个每周都会做的任务，各准备一份固定输入。分别用「完整规则」和「删掉一半规则」跑一遍，把两份产出放在一起对比。删掉之后结果没变差的段落，就可以不要了。顺便看一眼这个工具的训练和分析开关，记下各自管什么。</p></section>
+      <nav class="pager">
+        <span><a href="/ai-practice/d/2026-12-31/">← 2026 年 12 月 31 日 · 周四</a></span>
+        <span></span>
+      </nav>
+    </article>
+  </main>
+  <footer class="wrap site-footer">
+    <form class="subscribe" action="https://buttondown.com/api/emails/embed-subscribe/325louis" method="post" target="_blank">
+  <div class="subscribe-title">订阅 AI 实干派</div>
+  <input type="hidden" name="embed" value="1">
+  <input type="hidden" name="tag" value="ai-practice">
+  <div class="subscribe-row">
+    <input type="email" name="email" placeholder="你的邮箱" required aria-label="邮箱">
+    <button type="submit">订阅</button>
+  </div>
+  <div class="subscribe-freq">
+    <label><input type="radio" name="tag" value="ai-practice-daily" checked> 每天一期</label>
+    <label><input type="radio" name="tag" value="ai-practice-weekly"> 每周精选</label>
+  </div>
+  <p class="subscribe-note">邮件由 Buttondown 发送，可随时退订。订阅后也会收到卢佳斌博客的新文章通知。</p>
+  <p class="subscribe-note">也可以听：<a href="https://podcasts.apple.com/us/podcast/ai-%E5%AE%9E%E5%B9%B2%E6%B4%BE/id6826900340" target="_blank" rel="noopener" data-track-event="CTA Clicked" data-track-cta_id="podcast_apple" data-track-location="subscribe_form">Apple 播客</a> · <a href="/ai-practice/podcast/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="podcast_rss" data-track-location="subscribe_form">播客 RSS</a></p>
+</form>
+    <p>每天从全球一手来源中挑选，由 Claude 按编辑规则成稿。收入和效果按本人披露的口径呈现，不等于审计；每条都附原文链接。<a href="/">卢佳斌</a> 编辑 · <a href="/ai-practice/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="rss" data-track-location="footer">RSS</a></p>
+  </footer>
+</body>
+</html>
