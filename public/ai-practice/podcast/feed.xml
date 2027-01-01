@@ -14,6 +14,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>2027-01-01 · Garry Tan 用评测删减 agent 上下文，Peter Yang 让三个模型一起看 CT 片</title>
+      <link>https://www.jiabinlu.com/ai-practice/d/2027-01-01/</link>
+      <description>Garry Tan 给自己的 agent 技能包做减法，用评测决定留什么；Box CEO 预测 2027：企业 AI 卡在安全、评测和落地人手；跨年夜，他让三个 AI 分别看妈妈的 CT 片再互相辩论；Codex 关了分析开关，本地代码改动仍被上传了半年（本集语音由 AI 合成）</description>
+      <content:encoded><![CDATA[<p><a href="https://www.jiabinlu.com/ai-practice/d/2027-01-01/">图文版</a> · 本集口播稿与语音由 AI 生成合成</p><p>00:00 Garry Tan 给自己的 agent 技能包做减法，用评测决定留什么<br>02:06 Box CEO 预测 2027：企业 AI 卡在安全、评测和落地人手<br>04:00 跨年夜，他让三个 AI 分别看妈妈的 CT 片再互相辩论<br>05:01 Codex 关了分析开关，本地代码改动仍被上传了半年<br>06:07 今天可以做的一件事</p><p><b>Garry Tan 给自己的 agent 技能包做减法，用评测决定留什么</b><br><a href="https://x.com/garrytan/status/2138824894683271242">Follow Builders (X)</a> · <a href="https://x.com/garrytan/status/2138825052661711159">Follow Builders (X)</a></p><p><b>Box CEO 预测 2027：企业 AI 卡在安全、评测和落地人手</b><br><a href="https://x.com/levie/status/2138684821333537222">Follow Builders (X)</a></p><p><b>跨年夜，他让三个 AI 分别看妈妈的 CT 片再互相辩论</b><br><a href="https://x.com/petergyang/status/2138860397189124410">Follow Builders (X)</a></p><p><b>Codex 关了分析开关，本地代码改动仍被上传了半年</b><br><a href="https://x.com/thsottiaux/status/2138705110570336332">Follow Builders (X)</a></p>]]></content:encoded>
+      <enclosure url="https://audio.jiabinlu.com/ai-practice-2027-01-01.mp3" length="2438156" type="audio/mpeg"/>
+      <guid isPermaLink="false">ai-practice-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 22:45:04 GMT</pubDate>
+      <itunes:duration>00:06:46</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>2026-12-31 · 一个二手比价 App 靠独家数据月入 2.5 万美元，微调模型第一版比原模型还差</title>
       <link>https://www.jiabinlu.com/ai-practice/d/2026-12-31/</link>
       <description>不投广告的二手比价 App，靠独家价格数据月入 2.5 万美元；给巴西律所微调小模型：第一版 82 分，迭代九轮到满分；Commure CTO：AI 写了七成医保申诉，但他不会再做 AI 病历；带着 AI 研究笔记去看病，两位医生都要了他的笔记（本集语音由 AI 合成）</description>

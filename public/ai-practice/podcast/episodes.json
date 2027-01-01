@@ -1,5 +1,84 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "Garry Tan 用评测删减 agent 上下文，Peter Yang 让三个模型一起看 CT 片",
+    "summary": "Garry Tan 给自己的 agent 技能包做减法，用评测决定留什么；Box CEO 预测 2027：企业 AI 卡在安全、评测和落地人手；跨年夜，他让三个 AI 分别看妈妈的 CT 片再互相辩论；Codex 关了分析开关，本地代码改动仍被上传了半年",
+    "link": "https://www.jiabinlu.com/ai-practice/d/2027-01-01/",
+    "items": [
+      {
+        "headline": "Garry Tan 给自己的 agent 技能包做减法，用评测决定留什么",
+        "sources": [
+          {
+            "label": "Follow Builders (X)",
+            "title": "Garry Tan: I've cut gstack down significantly in the last month and use evals to make sure ",
+            "url": "https://x.com/garrytan/status/2138824894683271242"
+          },
+          {
+            "label": "Follow Builders (X)",
+            "title": "Garry Tan: If you want to use my default software factory, I use Capy + OpenClaw plus GStac",
+            "url": "https://x.com/garrytan/status/2138825052661711159"
+          }
+        ]
+      },
+      {
+        "headline": "Box CEO 预测 2027：企业 AI 卡在安全、评测和落地人手",
+        "sources": [
+          {
+            "label": "Follow Builders (X)",
+            "title": "Aaron Levie: Here are a few thoughts on what the diffusion of enterprise AI looks like in 202",
+            "url": "https://x.com/levie/status/2138684821333537222"
+          }
+        ]
+      },
+      {
+        "headline": "跨年夜，他让三个 AI 分别看妈妈的 CT 片再互相辩论",
+        "sources": [
+          {
+            "label": "Follow Builders (X)",
+            "title": "Peter Yang: Spending New Year's Eve using @t3dotcodes to get three AIs (Grok, Neon, Opus all",
+            "url": "https://x.com/petergyang/status/2138860397189124410"
+          }
+        ]
+      },
+      {
+        "headline": "Codex 关了分析开关，本地代码改动仍被上传了半年",
+        "sources": [
+          {
+            "label": "Follow Builders (X)",
+            "title": "Thibault Sottiaux: On https://t.co/zSr65Ut903\n\nFirst, if you have training turned off in Codex, we ",
+            "url": "https://x.com/thsottiaux/status/2138705110570336332"
+          }
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "start": 0,
+        "title": "Garry Tan 给自己的 agent 技能包做减法，用评测决定留什么"
+      },
+      {
+        "start": 126,
+        "title": "Box CEO 预测 2027：企业 AI 卡在安全、评测和落地人手"
+      },
+      {
+        "start": 240,
+        "title": "跨年夜，他让三个 AI 分别看妈妈的 CT 片再互相辩论"
+      },
+      {
+        "start": 301,
+        "title": "Codex 关了分析开关，本地代码改动仍被上传了半年"
+      },
+      {
+        "start": 367,
+        "title": "今天可以做的一件事"
+      }
+    ],
+    "duration": 406,
+    "audioUrl": "https://audio.jiabinlu.com/ai-practice-2027-01-01.mp3",
+    "audioBytes": 2438156,
+    "publishedAt": "2027-01-01T22:45:04.892Z"
+  },
+  {
     "date": "2026-12-31",
     "title": "一个二手比价 App 靠独家数据月入 2.5 万美元，微调模型第一版比原模型还差",
     "summary": "不投广告的二手比价 App，靠独家价格数据月入 2.5 万美元；给巴西律所微调小模型：第一版 82 分，迭代九轮到满分；Commure CTO：AI 写了七成医保申诉，但他不会再做 AI 病历；带着 AI 研究笔记去看病，两位医生都要了他的笔记",
