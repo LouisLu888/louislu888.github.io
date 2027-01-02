@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2027-01-01T14:44:47.773Z",
+  "updatedAt": "2027-01-02T14:44:02.238Z",
   "categories": [
     {
       "id": "perspective",
       "name": "AI 认知",
       "en": "Perspectives on AI",
       "desc": "方法论与世界观：一线的人怎么看 AI 的能力边界和走向，人该怎么和 AI 一起工作",
-      "count": 86
+      "count": 88
     },
     {
       "id": "consulting",
@@ -48,10 +48,41 @@
       "name": "AI 生活",
       "en": "AI in daily life",
       "desc": "个人和家庭用 AI 办生活里的事：个人助手、清理忘了取消的订阅、打客服电话追回退款、账单、看病、出行",
-      "count": 54
+      "count": 56
     }
   ],
   "days": [
+    {
+      "date": "2027-01-02",
+      "number": 85,
+      "title": "私教给 AI 的卧推计划打分，Simon Willison 说能想出来的软件模型都能做",
+      "sample": false,
+      "hasEditorNote": false,
+      "readingMinutes": 7,
+      "itemCount": 4,
+      "categoryCounts": {
+        "life": 2,
+        "perspective": 2
+      },
+      "headlines": [
+        {
+          "category": "life",
+          "headline": "私教给 AI 出卧推考题，Gemini 得 8 分胜出"
+        },
+        {
+          "category": "life",
+          "headline": "他让 Gemini 对比五次验血报告，还帮他列好问医生的问题"
+        },
+        {
+          "category": "perspective",
+          "headline": "Simon Willison 年终总结：想得到的软件，模型大多能做"
+        },
+        {
+          "category": "perspective",
+          "headline": "Aaron Levie：agent 越强，企业越需要有人帮它落地"
+        }
+      ]
+    },
     {
       "date": "2027-01-01",
       "number": 84,

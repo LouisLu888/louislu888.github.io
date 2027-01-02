@@ -8,6 +8,60 @@
   "items": [
     {
       "candidateIds": [
+        "c2"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2027-01-01",
+      "headline": "Simon Willison 年终总结：想得到的软件，模型大多能做",
+      "oneLiner": "Simon Willison 在 2026 年终总结里把最新一代前沿模型叫作「想象力级」：一句模糊的需求，它们也能自己定目标、做设计决策，把软件做出来。",
+      "who": "开发者 Simon Willison 第四次写年度 LLM 总结，发在个人博客上。",
+      "how": "他认为 agent 本质上是「为了一个目标循环调用工具」，LLM 最重要的能力就是多轮循环中不跑偏；12 月前后发布的 Claude Opus 5.6、GPT-6.3 Astra、Gemini 4 Neon 已经可以从很模糊的请求里推导出目标。",
+      "result": "他举了一个例子：让 GPT-6.3 Astra 找大峡谷和威尔士 Brecon Beacons 山脉的高程数据，做一个 3D 模型看山能不能放进峡谷。经过几轮追问，他拿到了带剖面图和第一人称视角的作品，比他原先设想的更完整。",
+      "tryThis": "翻出一个因为太费事搁置的想法，用一句话交给最新模型，之后多追问几轮，看它会做出哪些你没想到的设计决策。",
+      "caveat": "他同时说，不读 agent 写的代码，怎样确认质量可以上生产，是今年最难的问题之一；这一点还没有定论。",
+      "body": "[Simon Willison 的年终总结](https://simonwillison.net/2027/Jan/1/2026-in-llms/)把模型分成三代：2025 年 11 月的「agent 级」第一次能稳定驱动 Codex 和 Claude Code；2026 年 6 月的「目标级」给了目标和工具就能硬啃下来；年底的「想象力级」连模糊需求都能自己补全。他说自己积压的大项目「像多米诺骨牌一样倒下」。这是他 2027 年 1 月 1 日的判断，不是行业共识。\n\n对读者更有用的是他提出的两个问题。一是**验证**：StrongDM 主张人既不写代码也不读代码，那靠什么保证质量？二是开发者内部的分化：一类人享受用软件解决问题，另一类人享受写代码本身，后者面对 agent 会感到不安，Adam Leventhal 把这种情绪叫作「Deep Blue」。Willison 说自己基本走出来了，因为他在更有野心的项目里得到的智识挑战前所未有。\n\n放到自己的工作里，可以少纠结「这件事 AI 能不能写」，多花时间想**怎么验收**：测试、对比数据、让另一个模型审查。能把验收做扎实的人，可以把更大的项目交出去。",
+      "sources": [
+        {
+          "label": "Simon Willison",
+          "title": "2026 in LLMs: The year of tools in a loop",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+        }
+      ],
+      "region": "US",
+      "id": "2027-01-02-03",
+      "issueDate": "2027-01-02",
+      "issueNumber": 85
+    },
+    {
+      "candidateIds": [
+        "c16"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2027-01-02",
+      "headline": "Aaron Levie：agent 越强，企业越需要有人帮它落地",
+      "oneLiner": "Box CEO Aaron Levie 认为，大多数企业会买「解决方案」而不是自己追模型，agent 越复杂，落地需要的支持和变革管理就越多。",
+      "who": "Box CEO Aaron Levie，2027 年 1 月 2 日在 X 上发帖。",
+      "how": "他认为模型拿走了大部分经济价值，但企业需要一层「应用 AI」来解决具体问题，比如法务、财务、文档处理、医疗流程、IT 自动化和 HR。",
+      "result": "他的依据是对客户的观察：大量客户更愿意买现成方案，指望供应商帮他们跟进新进展、带来其他客户的经验；agent 能力越强，能出错的地方和要做的变革管理就越多。",
+      "tryThis": "做咨询或垂直工具的人，可以选一个你熟悉的职能（如财务对账、合同审阅），把「持续更新、带来同行做法、负责上线培训」写进服务内容。",
+      "caveat": "他自己也承认，可能出现一次「苦涩的教训」式的跳跃，让这一层被模型直接吞掉；Box 本身就在卖这一层，立场要考虑在内。",
+      "body": "[Aaron Levie 的帖子](https://x.com/levie/status/2139173126785396990)针对的是一种常见错觉：技术圈的人每天追模型、框架和提示词技巧，容易低估「应用层」的价值。他说现实中的企业更愿意买方案，因为他们想把跟进新技术、借鉴别家实施经验这些事交给别人。\n\n他的看法是，**agent 越强大、越复杂，企业越需要实施支持**：能出错的地方更多，变革管理更多，要跟进的东西也更多，做好之后的回报也更高。他点名的场景是法务、财务、文档处理、医疗流程、IT 自动化和 HR。这是他的判断，不是已经被验证的规律。\n\n对想做 AI 咨询的人，这给了一个定位思路：卖的不是一次性搭建，而是**持续维护和跟进**。先在一个你懂的职能里做深，把模型升级后的调整、员工培训和效果复盘放进合同，比只交付一个 demo 更接近企业真正愿意付钱的部分。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Aaron Levie: It can be easy to underestimate the value of the applied AI layer because we all",
+          "url": "https://x.com/levie/status/2139173126785396990"
+        }
+      ],
+      "region": "US",
+      "id": "2027-01-02-04",
+      "issueDate": "2027-01-02",
+      "issueNumber": 85
+    },
+    {
+      "candidateIds": [
         "c32"
       ],
       "category": "perspective",

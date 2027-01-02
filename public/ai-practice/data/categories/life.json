@@ -8,6 +8,60 @@
   "items": [
     {
       "candidateIds": [
+        "c31"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2027-01-02",
+      "headline": "私教给 AI 出卧推考题，Gemini 得 8 分胜出",
+      "oneLiner": "私人教练 Sam Hopes 用同一份结构化提示词让 ChatGPT 和 Gemini 各写一份 4 周卧推计划，她给 ChatGPT 打 6.5 到 7 分，给 Gemini 打 8 分。",
+      "who": "Tom's Guide 作者、私人教练 Sam Hopes，36 岁女性，卧推一次最大重量（1RM）45kg（含杠），最近遇到平台期。",
+      "how": "她把目标、器械、4 周时间、每周 2 次、进阶水平、左肩偏弱和身高体重一次写清，再加上「/CHECKLIST」要求清单式输出，分别发给两个模型。",
+      "result": "两者都建议把目标定在 47.5kg。她认为 Gemini 的重量、组数和休息安排更接近她给客户开的计划，ChatGPT 偏保守、辅助动作太多。打分是她按专业判断给的，不是 4 周后的实测结果。",
+      "tryThis": "给自己的训练、饮食或学习计划写一份带目标、期限、频率和身体限制的提示词，同时发给两个模型，再请懂行的人挑出问题。",
+      "caveat": "她仍认为 AI 比不上能按个人情况调整计划的教练；冲击大重量需要有保护人，有伤病的人要先问医生或康复师。",
+      "body": "Sam Hopes 是私人教练，她想看 AI 给的健身建议到底靠不靠谱，于是自己当考生，让 [ChatGPT 和 Gemini 各写一份卧推计划](https://www.tomsguide.com/wellness/fitness/i-asked-gemini-and-chatgpt-to-help-me-improve-my-bench-press-one-rep-max-and-one-did-a-much-better-job)。输入写得很完整：1RM 45kg、4 周、每周两次上肢训练、左肩偏弱、自认进阶水平，要求清单式输出。\n\nChatGPT 把第一周主项定在 32.5kg 4×4，第三周 37.5kg，第四周降到 30kg 后测试。她认为起步太轻，第三周到测试日中间差了 10kg，辅助动作也偏多；但拉类动作、动作要领，以及蛋白质、睡眠、肌酸这些补充建议她觉得有用。Gemini 从 38.5kg（85% 1RM）起，第二周 40.5kg（90%），第三周 42.5kg（94%），每组写明休息时间和 RPE，测试日先做 45kg 过渡，再冲 47.5kg，还建议备好小片杠铃片。这份她打了 8 分，扣分点是没有恢复方面的建议。\n\n可借鉴的有两点。**提示词按「目标、器械、时间、频率、水平、伤病、个人数据」逐项写**，两个模型给出的目标都在合理范围内。**同一个问题问两个模型，再让懂行的人评审**，比只信一份答案更稳。她的评分只说明计划写得合不合理，4 周后能不能练到 47.5kg 还没有结果。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "I asked Gemini and ChatGPT to help me improve my bench press one-rep max — and one did a much better job",
+          "url": "https://www.tomsguide.com/wellness/fitness/i-asked-gemini-and-chatgpt-to-help-me-improve-my-bench-press-one-rep-max-and-one-did-a-much-better-job"
+        }
+      ],
+      "region": "US",
+      "id": "2027-01-02-01",
+      "issueDate": "2027-01-02",
+      "issueNumber": 85
+    },
+    {
+      "candidateIds": [
+        "c32"
+      ],
+      "category": "life",
+      "kind": "本周动态",
+      "eventDate": "2027-01-02",
+      "headline": "他让 Gemini 对比五次验血报告，还帮他列好问医生的问题",
+      "oneLiner": "手机评测编辑 John Velasco 说，这一年他用得最多的是 Gemini：把 CES 邀约邮件整理成日程表、拿摄像头排查家里的电闸，还帮家人解读连续几次的化验结果。",
+      "who": "Tom's Guide 手机评测编辑 John Velasco，常年换着用各种手机，要准备 CES 行程，还要帮一位亲近的人理解医疗报告。",
+      "how": "他在 Gmail 里让 Gemini 提取邀约邮件里的时间、展位号和地址，整理成按时间排序的表格；用 Gemini Live 开摄像头当场提问；把 PDF 报告、图表和影像持续交给 Gemini，让它翻译专业术语、对比趋势。",
+      "result": "他说行程表比往年手工整理的清楚得多。Gemini 把最新一次验血和之前四次做了对比，指出哪些指标在好转、哪些需要留意，还建议了该问医生的具体问题。",
+      "tryThis": "把家人最近几次的化验单按日期整理好，让 AI 做成趋势对比，列出「下次复诊要问的问题」，带去给医生。",
+      "caveat": "交出去的是邮箱内容和家人的医疗记录，上传前要得到家人同意，并确认账户的隐私设置；Gemini 的解读只帮你准备问题，诊断和用药仍要由医生决定。",
+      "body": "John Velasco 在 [Tom's Guide 的文章](https://www.tomsguide.com/phones/gemini-is-the-app-on-my-phone-that-ive-leaned-on-the-most-this-year-from-staying-organized-to-managing-complex-medical-results)里写了三个用法。以前准备 CES，他要把大量邀约邮件里的时间和地址手抄进表格；今年他在 Gmail 里让 Gemini 直接提取，临时加会议时再让它重新按时间排序。Gemini Live 的摄像头帮他确认过给姐姐的车加防冻液时没有加错位置，也在配电箱里找出了他漏看的跳闸开关。\n\n他说影响最大的是医疗报告。他没有只上传一次，而是**把 PDF、图表和影像当作一份持续更新的日志**交给 Gemini，让它用通俗的话解释，并把最近一次验血和之前四次放在一起对比，还列出建议问医生的问题。\n\n普通家庭可以照这个顺序试：按日期收齐化验单，让 AI 做趋势对比和术语解释，最后整理成问题清单，复诊时带给医生核实。他自己也写明，这类解读代替不了医生的专业意见。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "Gemini is the app on my phone that I’ve leaned on the most this year — from staying organized to managing complex medical results",
+          "url": "https://www.tomsguide.com/phones/gemini-is-the-app-on-my-phone-that-ive-leaned-on-the-most-this-year-from-staying-organized-to-managing-complex-medical-results"
+        }
+      ],
+      "region": "US",
+      "id": "2027-01-02-02",
+      "issueDate": "2027-01-02",
+      "issueNumber": 85
+    },
+    {
+      "candidateIds": [
         "c11"
       ],
       "category": "life",

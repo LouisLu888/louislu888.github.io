@@ -1,0 +1,253 @@
+{
+  "date": "2027-01-02",
+  "title": "私教给 AI 的卧推计划打分，Simon Willison 说能想出来的软件模型都能做",
+  "items": [
+    {
+      "candidateIds": [
+        "c31"
+      ],
+      "category": "life",
+      "kind": "本周演示",
+      "eventDate": "2027-01-02",
+      "headline": "私教给 AI 出卧推考题，Gemini 得 8 分胜出",
+      "oneLiner": "私人教练 Sam Hopes 用同一份结构化提示词让 ChatGPT 和 Gemini 各写一份 4 周卧推计划，她给 ChatGPT 打 6.5 到 7 分，给 Gemini 打 8 分。",
+      "who": "Tom's Guide 作者、私人教练 Sam Hopes，36 岁女性，卧推一次最大重量（1RM）45kg（含杠），最近遇到平台期。",
+      "how": "她把目标、器械、4 周时间、每周 2 次、进阶水平、左肩偏弱和身高体重一次写清，再加上「/CHECKLIST」要求清单式输出，分别发给两个模型。",
+      "result": "两者都建议把目标定在 47.5kg。她认为 Gemini 的重量、组数和休息安排更接近她给客户开的计划，ChatGPT 偏保守、辅助动作太多。打分是她按专业判断给的，不是 4 周后的实测结果。",
+      "tryThis": "给自己的训练、饮食或学习计划写一份带目标、期限、频率和身体限制的提示词，同时发给两个模型，再请懂行的人挑出问题。",
+      "caveat": "她仍认为 AI 比不上能按个人情况调整计划的教练；冲击大重量需要有保护人，有伤病的人要先问医生或康复师。",
+      "body": "Sam Hopes 是私人教练，她想看 AI 给的健身建议到底靠不靠谱，于是自己当考生，让 [ChatGPT 和 Gemini 各写一份卧推计划](https://www.tomsguide.com/wellness/fitness/i-asked-gemini-and-chatgpt-to-help-me-improve-my-bench-press-one-rep-max-and-one-did-a-much-better-job)。输入写得很完整：1RM 45kg、4 周、每周两次上肢训练、左肩偏弱、自认进阶水平，要求清单式输出。\n\nChatGPT 把第一周主项定在 32.5kg 4×4，第三周 37.5kg，第四周降到 30kg 后测试。她认为起步太轻，第三周到测试日中间差了 10kg，辅助动作也偏多；但拉类动作、动作要领，以及蛋白质、睡眠、肌酸这些补充建议她觉得有用。Gemini 从 38.5kg（85% 1RM）起，第二周 40.5kg（90%），第三周 42.5kg（94%），每组写明休息时间和 RPE，测试日先做 45kg 过渡，再冲 47.5kg，还建议备好小片杠铃片。这份她打了 8 分，扣分点是没有恢复方面的建议。\n\n可借鉴的有两点。**提示词按「目标、器械、时间、频率、水平、伤病、个人数据」逐项写**，两个模型给出的目标都在合理范围内。**同一个问题问两个模型，再让懂行的人评审**，比只信一份答案更稳。她的评分只说明计划写得合不合理，4 周后能不能练到 47.5kg 还没有结果。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "I asked Gemini and ChatGPT to help me improve my bench press one-rep max — and one did a much better job",
+          "url": "https://www.tomsguide.com/wellness/fitness/i-asked-gemini-and-chatgpt-to-help-me-improve-my-bench-press-one-rep-max-and-one-did-a-much-better-job"
+        }
+      ],
+      "region": "US",
+      "id": "2027-01-02-01"
+    },
+    {
+      "candidateIds": [
+        "c32"
+      ],
+      "category": "life",
+      "kind": "本周动态",
+      "eventDate": "2027-01-02",
+      "headline": "他让 Gemini 对比五次验血报告，还帮他列好问医生的问题",
+      "oneLiner": "手机评测编辑 John Velasco 说，这一年他用得最多的是 Gemini：把 CES 邀约邮件整理成日程表、拿摄像头排查家里的电闸，还帮家人解读连续几次的化验结果。",
+      "who": "Tom's Guide 手机评测编辑 John Velasco，常年换着用各种手机，要准备 CES 行程，还要帮一位亲近的人理解医疗报告。",
+      "how": "他在 Gmail 里让 Gemini 提取邀约邮件里的时间、展位号和地址，整理成按时间排序的表格；用 Gemini Live 开摄像头当场提问；把 PDF 报告、图表和影像持续交给 Gemini，让它翻译专业术语、对比趋势。",
+      "result": "他说行程表比往年手工整理的清楚得多。Gemini 把最新一次验血和之前四次做了对比，指出哪些指标在好转、哪些需要留意，还建议了该问医生的具体问题。",
+      "tryThis": "把家人最近几次的化验单按日期整理好，让 AI 做成趋势对比，列出「下次复诊要问的问题」，带去给医生。",
+      "caveat": "交出去的是邮箱内容和家人的医疗记录，上传前要得到家人同意，并确认账户的隐私设置；Gemini 的解读只帮你准备问题，诊断和用药仍要由医生决定。",
+      "body": "John Velasco 在 [Tom's Guide 的文章](https://www.tomsguide.com/phones/gemini-is-the-app-on-my-phone-that-ive-leaned-on-the-most-this-year-from-staying-organized-to-managing-complex-medical-results)里写了三个用法。以前准备 CES，他要把大量邀约邮件里的时间和地址手抄进表格；今年他在 Gmail 里让 Gemini 直接提取，临时加会议时再让它重新按时间排序。Gemini Live 的摄像头帮他确认过给姐姐的车加防冻液时没有加错位置，也在配电箱里找出了他漏看的跳闸开关。\n\n他说影响最大的是医疗报告。他没有只上传一次，而是**把 PDF、图表和影像当作一份持续更新的日志**交给 Gemini，让它用通俗的话解释，并把最近一次验血和之前四次放在一起对比，还列出建议问医生的问题。\n\n普通家庭可以照这个顺序试：按日期收齐化验单，让 AI 做趋势对比和术语解释，最后整理成问题清单，复诊时带给医生核实。他自己也写明，这类解读代替不了医生的专业意见。",
+      "sources": [
+        {
+          "label": "Tom's Guide · AI",
+          "title": "Gemini is the app on my phone that I’ve leaned on the most this year — from staying organized to managing complex medical results",
+          "url": "https://www.tomsguide.com/phones/gemini-is-the-app-on-my-phone-that-ive-leaned-on-the-most-this-year-from-staying-organized-to-managing-complex-medical-results"
+        }
+      ],
+      "region": "US",
+      "id": "2027-01-02-02"
+    },
+    {
+      "candidateIds": [
+        "c2"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2027-01-01",
+      "headline": "Simon Willison 年终总结：想得到的软件，模型大多能做",
+      "oneLiner": "Simon Willison 在 2026 年终总结里把最新一代前沿模型叫作「想象力级」：一句模糊的需求，它们也能自己定目标、做设计决策，把软件做出来。",
+      "who": "开发者 Simon Willison 第四次写年度 LLM 总结，发在个人博客上。",
+      "how": "他认为 agent 本质上是「为了一个目标循环调用工具」，LLM 最重要的能力就是多轮循环中不跑偏；12 月前后发布的 Claude Opus 5.6、GPT-6.3 Astra、Gemini 4 Neon 已经可以从很模糊的请求里推导出目标。",
+      "result": "他举了一个例子：让 GPT-6.3 Astra 找大峡谷和威尔士 Brecon Beacons 山脉的高程数据，做一个 3D 模型看山能不能放进峡谷。经过几轮追问，他拿到了带剖面图和第一人称视角的作品，比他原先设想的更完整。",
+      "tryThis": "翻出一个因为太费事搁置的想法，用一句话交给最新模型，之后多追问几轮，看它会做出哪些你没想到的设计决策。",
+      "caveat": "他同时说，不读 agent 写的代码，怎样确认质量可以上生产，是今年最难的问题之一；这一点还没有定论。",
+      "body": "[Simon Willison 的年终总结](https://simonwillison.net/2027/Jan/1/2026-in-llms/)把模型分成三代：2025 年 11 月的「agent 级」第一次能稳定驱动 Codex 和 Claude Code；2026 年 6 月的「目标级」给了目标和工具就能硬啃下来；年底的「想象力级」连模糊需求都能自己补全。他说自己积压的大项目「像多米诺骨牌一样倒下」。这是他 2027 年 1 月 1 日的判断，不是行业共识。\n\n对读者更有用的是他提出的两个问题。一是**验证**：StrongDM 主张人既不写代码也不读代码，那靠什么保证质量？二是开发者内部的分化：一类人享受用软件解决问题，另一类人享受写代码本身，后者面对 agent 会感到不安，Adam Leventhal 把这种情绪叫作「Deep Blue」。Willison 说自己基本走出来了，因为他在更有野心的项目里得到的智识挑战前所未有。\n\n放到自己的工作里，可以少纠结「这件事 AI 能不能写」，多花时间想**怎么验收**：测试、对比数据、让另一个模型审查。能把验收做扎实的人，可以把更大的项目交出去。",
+      "sources": [
+        {
+          "label": "Simon Willison",
+          "title": "2026 in LLMs: The year of tools in a loop",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+        }
+      ],
+      "region": "US",
+      "id": "2027-01-02-03"
+    },
+    {
+      "candidateIds": [
+        "c16"
+      ],
+      "category": "perspective",
+      "kind": "观点访谈",
+      "eventDate": "2027-01-02",
+      "headline": "Aaron Levie：agent 越强，企业越需要有人帮它落地",
+      "oneLiner": "Box CEO Aaron Levie 认为，大多数企业会买「解决方案」而不是自己追模型，agent 越复杂，落地需要的支持和变革管理就越多。",
+      "who": "Box CEO Aaron Levie，2027 年 1 月 2 日在 X 上发帖。",
+      "how": "他认为模型拿走了大部分经济价值，但企业需要一层「应用 AI」来解决具体问题，比如法务、财务、文档处理、医疗流程、IT 自动化和 HR。",
+      "result": "他的依据是对客户的观察：大量客户更愿意买现成方案，指望供应商帮他们跟进新进展、带来其他客户的经验；agent 能力越强，能出错的地方和要做的变革管理就越多。",
+      "tryThis": "做咨询或垂直工具的人，可以选一个你熟悉的职能（如财务对账、合同审阅），把「持续更新、带来同行做法、负责上线培训」写进服务内容。",
+      "caveat": "他自己也承认，可能出现一次「苦涩的教训」式的跳跃，让这一层被模型直接吞掉；Box 本身就在卖这一层，立场要考虑在内。",
+      "body": "[Aaron Levie 的帖子](https://x.com/levie/status/2139173126785396990)针对的是一种常见错觉：技术圈的人每天追模型、框架和提示词技巧，容易低估「应用层」的价值。他说现实中的企业更愿意买方案，因为他们想把跟进新技术、借鉴别家实施经验这些事交给别人。\n\n他的看法是，**agent 越强大、越复杂，企业越需要实施支持**：能出错的地方更多，变革管理更多，要跟进的东西也更多，做好之后的回报也更高。他点名的场景是法务、财务、文档处理、医疗流程、IT 自动化和 HR。这是他的判断，不是已经被验证的规律。\n\n对想做 AI 咨询的人，这给了一个定位思路：卖的不是一次性搭建，而是**持续维护和跟进**。先在一个你懂的职能里做深，把模型升级后的调整、员工培训和效果复盘放进合同，比只交付一个 demo 更接近企业真正愿意付钱的部分。",
+      "sources": [
+        {
+          "label": "Follow Builders (X)",
+          "title": "Aaron Levie: It can be easy to underestimate the value of the applied AI layer because we all",
+          "url": "https://x.com/levie/status/2139173126785396990"
+        }
+      ],
+      "region": "US",
+      "id": "2027-01-02-04"
+    }
+  ],
+  "action": "挑一件你最近想请教专业人士的私事，比如训练计划、体检报告或装修预算。按「目标、期限、频率或预算、个人限制、现有数据」逐项写成一份提示词，同时发给两个模型。把两份结果并排放，标出它们意见不同的地方，再带着这几处分歧去问教练、医生或懂行的朋友。这样你能更快问到关键处，也能看出哪个模型更适合这一类问题。",
+  "readingMinutes": 7,
+  "meta": {
+    "generatedAt": "2027-01-02T14:43:59.690Z",
+    "engine": "cli",
+    "candidateCount": 32,
+    "candidatesBySource": {
+      "Simon Willison": 2,
+      "Ali Abdaal": 1,
+      "Matt Wolfe": 1,
+      "Starter Story (YouTube)": 1,
+      "Follow Builders (X)": 24,
+      "Adam Lyttle": 1,
+      "Tom's Guide · AI": 2
+    },
+    "shortlist": [
+      {
+        "id": "c32",
+        "reason": "AI生活类：科技记者 John Velasco 讲自己一年里最常用 Gemini，从日常整理到读懂复杂的检查结果，有亲身用法，可以写成生活案例。",
+        "source": "Tom's Guide · AI",
+        "title": "Gemini is the app on my phone that I’ve leaned on the most this year — from staying organized to managing complex medical results"
+      },
+      {
+        "id": "c5",
+        "reason": "经营案例：法国独立开发者 Loic 没拿融资做 SaaS 产品 Drop Magic，月收入 15 万美元，超过 60% 的客户来自 TikTok 上的 UGC 视频。简介已写清渠道打法和数字，但只有简介，编辑只能据此写。",
+        "source": "Starter Story (YouTube)",
+        "title": "$150K MRR founder reveals that UGC still works if you understand... #successstory"
+      },
+      {
+        "id": "c2",
+        "reason": "AI认知类：Simon Willison 的 2026 年 LLM 年度回顾全文，一线开发者总结 agent 和 AI 写代码怎么改变了软件开发，有依据，信息量大。",
+        "source": "Simon Willison",
+        "title": "2026 in LLMs: The year of tools in a loop"
+      },
+      {
+        "id": "c31",
+        "reason": "AI生活类：私人教练本人用 ChatGPT 和 Gemini 制定提高卧推最大重量的方案，并从专业角度对比两者建议的好坏，有具体做法和结论。",
+        "source": "Tom's Guide · AI",
+        "title": "I asked Gemini and ChatGPT to help me improve my bench press one-rep max — and one did a much better job"
+      },
+      {
+        "id": "c19",
+        "reason": "创作亲历：Vercel CEO Guillermo Rauch 让 Grok 5 自己写故事、写渲染代码、自我评审再改进，最后做出一支视频，能看到一条 AI 自主创作的流程。",
+        "source": "Follow Builders (X)",
+        "title": "Guillermo Rauch: I asked Grok 5 to make a video of how life started and how we got here. It wrote"
+      },
+      {
+        "id": "c16",
+        "reason": "AI认知类：Box CEO Aaron Levie 指出多数客户买的是现成解决方案，而不是自己追模型，这对做 AI 咨询或做产品的人很有参考价值。",
+        "source": "Follow Builders (X)",
+        "title": "Aaron Levie: It can be easy to underestimate the value of the applied AI layer because we all"
+      },
+      {
+        "id": "c29",
+        "reason": "AI认知类：Vercel CEO 对 2027 年的预测，包括企业员工自己生成的个人软件、SaaS 让位给 agent 部署平台，对创业选方向有启发。",
+        "source": "Follow Builders (X)",
+        "title": "Guillermo Rauch: 2027 predictions\n\n▫️ *A lot* of software will be (re)written. Continuously\n\n▫️ W"
+      },
+      {
+        "id": "c10",
+        "reason": "个人可试的做法：Peter Yang 提出白天用 AI 做一款只给几个朋友玩的小游戏，晚上就能一起联机，觉得不好玩就再改一句提示词。偏感想，做法细节要看原帖。",
+        "source": "Follow Builders (X)",
+        "title": "Peter Yang: I'm so excited that gaming is forever transformed by Grok 5 and whatever models "
+      },
+      {
+        "id": "c17",
+        "reason": "工作方式判断：Peter Yang 总结现在的 agent 用法，是给它一个很有野心的任务，再给它衡量自己进度的办法，然后人离开一整天。能给读者一点工作流启发，但细节有限。",
+        "source": "Follow Builders (X)",
+        "title": "Peter Yang: Work is basically trending to giving the agents some ridiculously ambitious task"
+      }
+    ],
+    "droppedForLength": [],
+    "screen": {
+      "model": "claude-opus-5-5",
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 13064,
+        "cache_read_input_tokens": 0,
+        "output_tokens": 1630,
+        "output_tokens_details": {
+          "thinking_tokens": 381
+        },
+        "server_tool_use": {
+          "web_search_requests": 0,
+          "web_fetch_requests": 0
+        },
+        "service_tier": "standard",
+        "cache_creation": {
+          "ephemeral_1h_input_tokens": 13064,
+          "ephemeral_5m_input_tokens": 0
+        },
+        "inference_geo": "global",
+        "iterations": [
+          {
+            "input_tokens": 2,
+            "output_tokens": 1630,
+            "cache_read_input_tokens": 0,
+            "cache_creation_input_tokens": 13064,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 13064
+            },
+            "type": "message"
+          }
+        ],
+        "speed": "standard",
+        "fallback_credit": null
+      },
+      "costUsd": 0.13712
+    },
+    "model": "claude-opus-5-5",
+    "usage": {
+      "input_tokens": 2,
+      "cache_creation_input_tokens": 19794,
+      "cache_read_input_tokens": 0,
+      "output_tokens": 6050,
+      "output_tokens_details": {
+        "thinking_tokens": 1780
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 19794,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 6050,
+          "cache_read_input_tokens": 0,
+          "cache_creation_input_tokens": 19794,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 19794
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "costUsd": 0.27936
+  }
+}

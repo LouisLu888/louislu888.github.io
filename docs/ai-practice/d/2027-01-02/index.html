@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 实干派 085｜私教给 AI 的卧推计划打分，Simon Willison 说能想出来的软件模型都能做</title>
+  <meta name="description" content="私人教练 Sam Hopes 用同一份结构化提示词让 ChatGPT 和 Gemini 各写一份 4 周卧推计划，她给 ChatGPT 打 6.5 到 7 分，给 Gemini 打 8 分。">
+  <link rel="canonical" href="https://www.jiabinlu.com/ai-practice/d/2027-01-02/">
+  <meta property="og:site_name" content="AI 实干派">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="AI 实干派 085｜私教给 AI 的卧推计划打分，Simon Willison 说能想出来的软件模型都能做">
+  <meta property="og:description" content="私人教练 Sam Hopes 用同一份结构化提示词让 ChatGPT 和 Gemini 各写一份 4 周卧推计划，她给 ChatGPT 打 6.5 到 7 分，给 Gemini 打 8 分。">
+  <meta property="og:url" content="https://www.jiabinlu.com/ai-practice/d/2027-01-02/">
+  <meta property="og:image" content="https://www.jiabinlu.com/ai-practice/og/2027-01-02.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI 实干派 085｜私教给 AI 的卧推计划打分，Simon Willison 说能想出来的软件模型都能做">
+  <meta name="twitter:description" content="私人教练 Sam Hopes 用同一份结构化提示词让 ChatGPT 和 Gemini 各写一份 4 周卧推计划，她给 ChatGPT 打 6.5 到 7 分，给 Gemini 打 8 分。">
+  <meta name="twitter:image" content="https://www.jiabinlu.com/ai-practice/og/2027-01-02.png">
+  <link rel="icon" href="/ai-practice/logo.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="AI 实干派" href="/ai-practice/feed.xml">
+  <link rel="stylesheet" href="/ai-practice/styles.css">
+  <script src="/vendor/amplitude-min.js" defer></script>
+  <script src="/analytics.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Jiabin Lu</a>
+      <nav class="site-nav" aria-label="站点">
+        <a href="/blog">博客</a>
+        <a href="/ai-practice/" class="active">AI 实干派</a>
+        <a href="/decks/">演讲</a>
+        <a href="/services">咨询</a>
+        <a href="/products">产品</a>
+      </nav>
+    </div>
+  </header>
+  <div class="section-bar">
+    <div class="wrap header-inner">
+      <a class="brand" href="/ai-practice/">
+        <img class="brand-mark" src="/ai-practice/logo.svg" alt="" width="34" height="34">
+        <span>
+          <span class="brand-name">AI 实干派</span>
+          <span class="brand-tag">看真正用 AI 拿到结果的人怎么做</span>
+        </span>
+      </a>
+      <nav class="tabs" aria-label="视图">
+        <a href="/ai-practice/" class="active">按日期</a>
+        <a href="/ai-practice/c/">按栏目</a>
+      </nav>
+    </div>
+    <div class="wrap"><nav class="cat-bar" aria-label="栏目"><a class="cat-chip" data-cat="perspective" href="/ai-practice/c/perspective/"><span class="dot"></span>AI 认知<span class="count">88</span></a><a class="cat-chip" data-cat="consulting" href="/ai-practice/c/consulting/"><span class="dot"></span>AI 咨询<span class="count">19</span></a><a class="cat-chip" data-cat="content" href="/ai-practice/c/content/"><span class="dot"></span>内容创作<span class="count">33</span></a><a class="cat-chip" data-cat="saas" href="/ai-practice/c/saas/"><span class="dot"></span>Micro SaaS<span class="count">33</span></a><a class="cat-chip" data-cat="app" href="/ai-practice/c/app/"><span class="dot"></span>AI App<span class="count">45</span></a><a class="cat-chip" data-cat="productivity" href="/ai-practice/c/productivity/"><span class="dot"></span>工作提效<span class="count">107</span></a><a class="cat-chip" data-cat="life" href="/ai-practice/c/life/"><span class="dot"></span>AI 生活<span class="count">56</span></a></nav></div>
+  </div>
+  <main class="wrap">
+    <article>
+      <header class="issue-head">
+        <div class="eyebrow">AI 实干派 085 · 2027 年 1 月 2 日 · 周六 · 约 7 分钟读完</div>
+        <h1>私教给 AI 的卧推计划打分，Simon Willison 说能想出来的软件模型都能做</h1>
+      </header>
+      
+      <section class="tldr">
+        <h2>30 秒速读</h2>
+        <ul><li><span class="tag" data-cat="life">AI 生活</span><a href="#2027-01-02-01">私人教练 Sam Hopes 用同一份结构化提示词让 ChatGPT 和 Gemini 各写一份 4 周卧推计划，她给 ChatGPT 打 6.5 到 7 分，给 Gemini 打 8 分。</a></li><li><span class="tag" data-cat="life">AI 生活</span><a href="#2027-01-02-02">手机评测编辑 John Velasco 说，这一年他用得最多的是 Gemini：把 CES 邀约邮件整理成日程表、拿摄像头排查家里的电闸，还帮家人解读连续几次的化验结果。</a></li><li><span class="tag" data-cat="perspective">AI 认知</span><a href="#2027-01-02-03">Simon Willison 在 2026 年终总结里把最新一代前沿模型叫作「想象力级」：一句模糊的需求，它们也能自己定目标、做设计决策，把软件做出来。</a></li><li><span class="tag" data-cat="perspective">AI 认知</span><a href="#2027-01-02-04">Box CEO Aaron Levie 认为，大多数企业会买「解决方案」而不是自己追模型，agent 越复杂，落地需要的支持和变革管理就越多。</a></li></ul>
+      </section>
+      <section class="item" id="2027-01-02-01">
+        <div class="item-meta"><span class="tag" data-cat="life">AI 生活</span><span>·</span>本周演示<span>·</span>2027-01-02<span>·</span>US</div>
+        <h3><a class="permalink" href="/ai-practice/i/2027-01-02-01/">01｜私教给 AI 出卧推考题，Gemini 得 8 分胜出</a></h3>
+        <dl class="facts"><dt>谁·场景</dt><dd>Tom&#39;s Guide 作者、私人教练 Sam Hopes，36 岁女性，卧推一次最大重量（1RM）45kg（含杠），最近遇到平台期。</dd><dt>怎么用</dt><dd>她把目标、器械、4 周时间、每周 2 次、进阶水平、左肩偏弱和身高体重一次写清，再加上「/CHECKLIST」要求清单式输出，分别发给两个模型。</dd><dt>结果</dt><dd>两者都建议把目标定在 47.5kg。她认为 Gemini 的重量、组数和休息安排更接近她给客户开的计划，ChatGPT 偏保守、辅助动作太多。打分是她按专业判断给的，不是 4 周后的实测结果。</dd><dt>你可以试</dt><dd>给自己的训练、饮食或学习计划写一份带目标、期限、频率和身体限制的提示词，同时发给两个模型，再请懂行的人挑出问题。</dd><dt>注意</dt><dd>她仍认为 AI 比不上能按个人情况调整计划的教练；冲击大重量需要有保护人，有伤病的人要先问医生或康复师。</dd></dl>
+        <div class="body"><p>Sam Hopes 是私人教练，她想看 AI 给的健身建议到底靠不靠谱，于是自己当考生，让 <a href="https://www.tomsguide.com/wellness/fitness/i-asked-gemini-and-chatgpt-to-help-me-improve-my-bench-press-one-rep-max-and-one-did-a-much-better-job">ChatGPT 和 Gemini 各写一份卧推计划</a>。输入写得很完整：1RM 45kg、4 周、每周两次上肢训练、左肩偏弱、自认进阶水平，要求清单式输出。</p><p>ChatGPT 把第一周主项定在 32.5kg 4×4，第三周 37.5kg，第四周降到 30kg 后测试。她认为起步太轻，第三周到测试日中间差了 10kg，辅助动作也偏多；但拉类动作、动作要领，以及蛋白质、睡眠、肌酸这些补充建议她觉得有用。Gemini 从 38.5kg（85% 1RM）起，第二周 40.5kg（90%），第三周 42.5kg（94%），每组写明休息时间和 RPE，测试日先做 45kg 过渡，再冲 47.5kg，还建议备好小片杠铃片。这份她打了 8 分，扣分点是没有恢复方面的建议。</p><p>可借鉴的有两点。<strong>提示词按「目标、器械、时间、频率、水平、伤病、个人数据」逐项写</strong>，两个模型给出的目标都在合理范围内。<strong>同一个问题问两个模型，再让懂行的人评审</strong>，比只信一份答案更稳。她的评分只说明计划写得合不合理，4 周后能不能练到 47.5kg 还没有结果。</p></div>
+        <div class="sources">原文：<a href="https://www.tomsguide.com/wellness/fitness/i-asked-gemini-and-chatgpt-to-help-me-improve-my-bench-press-one-rep-max-and-one-did-a-much-better-job" target="_blank" rel="noopener" title="I asked Gemini and ChatGPT to help me improve my bench press one-rep max — and one did a much better job">Tom&#39;s Guide · AI</a></div>
+      </section>
+      <section class="item" id="2027-01-02-02">
+        <div class="item-meta"><span class="tag" data-cat="life">AI 生活</span><span>·</span>本周动态<span>·</span>2027-01-02<span>·</span>US</div>
+        <h3><a class="permalink" href="/ai-practice/i/2027-01-02-02/">02｜他让 Gemini 对比五次验血报告，还帮他列好问医生的问题</a></h3>
+        <dl class="facts"><dt>谁·场景</dt><dd>Tom&#39;s Guide 手机评测编辑 John Velasco，常年换着用各种手机，要准备 CES 行程，还要帮一位亲近的人理解医疗报告。</dd><dt>怎么用</dt><dd>他在 Gmail 里让 Gemini 提取邀约邮件里的时间、展位号和地址，整理成按时间排序的表格；用 Gemini Live 开摄像头当场提问；把 PDF 报告、图表和影像持续交给 Gemini，让它翻译专业术语、对比趋势。</dd><dt>结果</dt><dd>他说行程表比往年手工整理的清楚得多。Gemini 把最新一次验血和之前四次做了对比，指出哪些指标在好转、哪些需要留意，还建议了该问医生的具体问题。</dd><dt>你可以试</dt><dd>把家人最近几次的化验单按日期整理好，让 AI 做成趋势对比，列出「下次复诊要问的问题」，带去给医生。</dd><dt>注意</dt><dd>交出去的是邮箱内容和家人的医疗记录，上传前要得到家人同意，并确认账户的隐私设置；Gemini 的解读只帮你准备问题，诊断和用药仍要由医生决定。</dd></dl>
+        <div class="body"><p>John Velasco 在 <a href="https://www.tomsguide.com/phones/gemini-is-the-app-on-my-phone-that-ive-leaned-on-the-most-this-year-from-staying-organized-to-managing-complex-medical-results">Tom&#39;s Guide 的文章</a>里写了三个用法。以前准备 CES，他要把大量邀约邮件里的时间和地址手抄进表格；今年他在 Gmail 里让 Gemini 直接提取，临时加会议时再让它重新按时间排序。Gemini Live 的摄像头帮他确认过给姐姐的车加防冻液时没有加错位置，也在配电箱里找出了他漏看的跳闸开关。</p><p>他说影响最大的是医疗报告。他没有只上传一次，而是<strong>把 PDF、图表和影像当作一份持续更新的日志</strong>交给 Gemini，让它用通俗的话解释，并把最近一次验血和之前四次放在一起对比，还列出建议问医生的问题。</p><p>普通家庭可以照这个顺序试：按日期收齐化验单，让 AI 做趋势对比和术语解释，最后整理成问题清单，复诊时带给医生核实。他自己也写明，这类解读代替不了医生的专业意见。</p></div>
+        <div class="sources">原文：<a href="https://www.tomsguide.com/phones/gemini-is-the-app-on-my-phone-that-ive-leaned-on-the-most-this-year-from-staying-organized-to-managing-complex-medical-results" target="_blank" rel="noopener" title="Gemini is the app on my phone that I’ve leaned on the most this year — from staying organized to managing complex medical results">Tom&#39;s Guide · AI</a></div>
+      </section>
+      <section class="item" id="2027-01-02-03">
+        <div class="item-meta"><span class="tag" data-cat="perspective">AI 认知</span><span>·</span>观点访谈<span>·</span>2027-01-01<span>·</span>US</div>
+        <h3><a class="permalink" href="/ai-practice/i/2027-01-02-03/">03｜Simon Willison 年终总结：想得到的软件，模型大多能做</a></h3>
+        <dl class="facts"><dt>谁说的</dt><dd>开发者 Simon Willison 第四次写年度 LLM 总结，发在个人博客上。</dd><dt>核心观点</dt><dd>他认为 agent 本质上是「为了一个目标循环调用工具」，LLM 最重要的能力就是多轮循环中不跑偏；12 月前后发布的 Claude Opus 5.6、GPT-6.3 Astra、Gemini 4 Neon 已经可以从很模糊的请求里推导出目标。</dd><dt>依据</dt><dd>他举了一个例子：让 GPT-6.3 Astra 找大峡谷和威尔士 Brecon Beacons 山脉的高程数据，做一个 3D 模型看山能不能放进峡谷。经过几轮追问，他拿到了带剖面图和第一人称视角的作品，比他原先设想的更完整。</dd><dt>对你的意义</dt><dd>翻出一个因为太费事搁置的想法，用一句话交给最新模型，之后多追问几轮，看它会做出哪些你没想到的设计决策。</dd><dt>争议·条件</dt><dd>他同时说，不读 agent 写的代码，怎样确认质量可以上生产，是今年最难的问题之一；这一点还没有定论。</dd></dl>
+        <div class="body"><p><a href="https://simonwillison.net/2027/Jan/1/2026-in-llms/">Simon Willison 的年终总结</a>把模型分成三代：2025 年 11 月的「agent 级」第一次能稳定驱动 Codex 和 Claude Code；2026 年 6 月的「目标级」给了目标和工具就能硬啃下来；年底的「想象力级」连模糊需求都能自己补全。他说自己积压的大项目「像多米诺骨牌一样倒下」。这是他 2027 年 1 月 1 日的判断，不是行业共识。</p><p>对读者更有用的是他提出的两个问题。一是<strong>验证</strong>：StrongDM 主张人既不写代码也不读代码，那靠什么保证质量？二是开发者内部的分化：一类人享受用软件解决问题，另一类人享受写代码本身，后者面对 agent 会感到不安，Adam Leventhal 把这种情绪叫作「Deep Blue」。Willison 说自己基本走出来了，因为他在更有野心的项目里得到的智识挑战前所未有。</p><p>放到自己的工作里，可以少纠结「这件事 AI 能不能写」，多花时间想<strong>怎么验收</strong>：测试、对比数据、让另一个模型审查。能把验收做扎实的人，可以把更大的项目交出去。</p></div>
+        <div class="sources">原文：<a href="https://simonwillison.net/2027/Jan/1/2026-in-llms/" target="_blank" rel="noopener" title="2026 in LLMs: The year of tools in a loop">Simon Willison</a></div>
+      </section>
+      <section class="item" id="2027-01-02-04">
+        <div class="item-meta"><span class="tag" data-cat="perspective">AI 认知</span><span>·</span>观点访谈<span>·</span>2027-01-02<span>·</span>US</div>
+        <h3><a class="permalink" href="/ai-practice/i/2027-01-02-04/">04｜Aaron Levie：agent 越强，企业越需要有人帮它落地</a></h3>
+        <dl class="facts"><dt>谁说的</dt><dd>Box CEO Aaron Levie，2027 年 1 月 2 日在 X 上发帖。</dd><dt>核心观点</dt><dd>他认为模型拿走了大部分经济价值，但企业需要一层「应用 AI」来解决具体问题，比如法务、财务、文档处理、医疗流程、IT 自动化和 HR。</dd><dt>依据</dt><dd>他的依据是对客户的观察：大量客户更愿意买现成方案，指望供应商帮他们跟进新进展、带来其他客户的经验；agent 能力越强，能出错的地方和要做的变革管理就越多。</dd><dt>对你的意义</dt><dd>做咨询或垂直工具的人，可以选一个你熟悉的职能（如财务对账、合同审阅），把「持续更新、带来同行做法、负责上线培训」写进服务内容。</dd><dt>争议·条件</dt><dd>他自己也承认，可能出现一次「苦涩的教训」式的跳跃，让这一层被模型直接吞掉；Box 本身就在卖这一层，立场要考虑在内。</dd></dl>
+        <div class="body"><p><a href="https://x.com/levie/status/2139173126785396990">Aaron Levie 的帖子</a>针对的是一种常见错觉：技术圈的人每天追模型、框架和提示词技巧，容易低估「应用层」的价值。他说现实中的企业更愿意买方案，因为他们想把跟进新技术、借鉴别家实施经验这些事交给别人。</p><p>他的看法是，<strong>agent 越强大、越复杂，企业越需要实施支持</strong>：能出错的地方更多，变革管理更多，要跟进的东西也更多，做好之后的回报也更高。他点名的场景是法务、财务、文档处理、医疗流程、IT 自动化和 HR。这是他的判断，不是已经被验证的规律。</p><p>对想做 AI 咨询的人，这给了一个定位思路：卖的不是一次性搭建，而是<strong>持续维护和跟进</strong>。先在一个你懂的职能里做深，把模型升级后的调整、员工培训和效果复盘放进合同，比只交付一个 demo 更接近企业真正愿意付钱的部分。</p></div>
+        <div class="sources">原文：<a href="https://x.com/levie/status/2139173126785396990" target="_blank" rel="noopener" title="Aaron Levie: It can be easy to underestimate the value of the applied AI layer because we all">Follow Builders (X)</a></div>
+      </section>
+      <section class="action"><h2>今天可以做的一件事</h2><p>挑一件你最近想请教专业人士的私事，比如训练计划、体检报告或装修预算。按「目标、期限、频率或预算、个人限制、现有数据」逐项写成一份提示词，同时发给两个模型。把两份结果并排放，标出它们意见不同的地方，再带着这几处分歧去问教练、医生或懂行的朋友。这样你能更快问到关键处，也能看出哪个模型更适合这一类问题。</p></section>
+      <nav class="pager">
+        <span><a href="/ai-practice/d/2027-01-01/">← 2027 年 1 月 1 日 · 周五</a></span>
+        <span></span>
+      </nav>
+    </article>
+  </main>
+  <footer class="wrap site-footer">
+    <form class="subscribe" action="https://buttondown.com/api/emails/embed-subscribe/325louis" method="post" target="_blank">
+  <div class="subscribe-title">订阅 AI 实干派</div>
+  <input type="hidden" name="embed" value="1">
+  <input type="hidden" name="tag" value="ai-practice">
+  <div class="subscribe-row">
+    <input type="email" name="email" placeholder="你的邮箱" required aria-label="邮箱">
+    <button type="submit">订阅</button>
+  </div>
+  <div class="subscribe-freq">
+    <label><input type="radio" name="tag" value="ai-practice-daily" checked> 每天一期</label>
+    <label><input type="radio" name="tag" value="ai-practice-weekly"> 每周精选</label>
+  </div>
+  <p class="subscribe-note">邮件由 Buttondown 发送，可随时退订。订阅后也会收到卢佳斌博客的新文章通知。</p>
+  <p class="subscribe-note">也可以听：<a href="https://podcasts.apple.com/us/podcast/ai-%E5%AE%9E%E5%B9%B2%E6%B4%BE/id6826900340" target="_blank" rel="noopener" data-track-event="CTA Clicked" data-track-cta_id="podcast_apple" data-track-location="subscribe_form">Apple 播客</a> · <a href="/ai-practice/podcast/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="podcast_rss" data-track-location="subscribe_form">播客 RSS</a></p>
+</form>
+    <p>每天从全球一手来源中挑选，由 Claude 按编辑规则成稿。收入和效果按本人披露的口径呈现，不等于审计；每条都附原文链接。<a href="/">卢佳斌</a> 编辑 · <a href="/ai-practice/feed.xml" data-track-event="CTA Clicked" data-track-cta_id="rss" data-track-location="footer">RSS</a></p>
+  </footer>
+</body>
+</html>
