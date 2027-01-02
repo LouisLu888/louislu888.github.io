@@ -17,9 +17,17 @@ const PAGES = [
     route: 'services',
     title: 'AI 落地与商业咨询 · 硅谷风哥 Jiabin Lu',
     description:
-      '面向中小企业老板和团队的 AI 落地与商业咨询：免费 30 分钟诊断，帮你看清 AI 该不该做、从哪个环节切进去、怎么做才不白花钱。前 Amazon、Apple 工程师，现在领导 Amplitude 的 GTM 转型和 AI 落地。',
+      '面向中小企业老板和团队的 AI 落地与商业咨询：45 分钟 ¥888，90 分钟 ¥1588，帮你看清 AI 该不该做、从哪个环节切进去、怎么做才不白花钱。前 Amazon、Apple 工程师，现在领导 Amplitude 的 GTM 转型和 AI 落地。',
     image: `${SITE_URL}/profile.jpg`,
   },
+  // Career coaching page hidden for now (not offered yet).
+  // {
+  //   route: 'career',
+  //   title: 'Senior / Staff / 一线经理面试辅导 · 硅谷风哥 Jiabin Lu',
+  //   description:
+  //     '面向科技行业华人的 Senior / Staff / 一线经理面试辅导：活干得漂亮，也要讲得出来。一对一改简历、打磨 3 个行为面试故事、英文模拟面试。30 分钟面试诊断 $49，四次套餐 $899。',
+  //   image: `${SITE_URL}/profile.jpg`,
+  // },
 ];
 
 const escapeAttr = (text) => text.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
